@@ -14,11 +14,13 @@ import json
 import os
 import pathlib
 import sys
+import time
 from typing import Any
 
 
 JST = dt.timezone(dt.timedelta(hours=9))
 DEFAULT_MODEL = "gemini-4-hydrogen"
+FALLBACK_MODELS = ("gemini-4-hydrogen", "gemini-4-neon", "gemini-3.5-flash-lite")
 
 
 DAILY_CURATION_SCHEMA: dict[str, Any] = {
@@ -490,6 +492,28 @@ def update_history_file(
     return updated_history
 
 
+def is_transient_api_error(exc: Exception) -> bool:
+    """Return True for transient capacity/rate-limit/server errors worth retrying or falling back."""
+    msg = str(exc).lower()
+    return any(
+        token in msg
+        for token in (
+            "503",
+            "500",
+            "502",
+            "504",
+            "429",
+            "service_unavailable",
+            "unavailable",
+            "high demand",
+            "overloaded",
+            "rate limit",
+            "resource_exhausted",
+            "timeout",
+        )
+    )
+
+
 def call_gemini_structured(
     client: Any,
     model: str,
@@ -497,25 +521,46 @@ def call_gemini_structured(
     user_prompt: str,
     schema: dict[str, Any],
 ) -> dict[str, Any]:
-    """Call Gemini Interactions API with structured JSON output."""
-    interaction = client.interactions.create(
-        model=model,
-        system_instruction=system_prompt,
-        input=user_prompt,
-        store=False,
-        response_format={
-            "type": "text",
-            "mime_type": "application/json",
-            "schema": schema,
-        },
-    )
-    raw_text = interaction.output_text
-    if not raw_text:
-        raise RuntimeError(f"Gemini interaction returned empty output (status={getattr(interaction, 'status', 'unknown')}).")
-    parsed = json.loads(raw_text)
-    if not isinstance(parsed, dict):
-        raise RuntimeError("Gemini structured response did not decode to a JSON object.")
-    return parsed
+    """Call Gemini Interactions API with structured JSON output, retries, and model fallback."""
+    candidate_models = list(dict.fromkeys([model, *FALLBACK_MODELS]))
+    last_err: Exception | None = None
+
+    for candidate_model in candidate_models:
+        try:
+            interaction = client.interactions.create(
+                model=candidate_model,
+                system_instruction=system_prompt,
+                input=user_prompt,
+                store=False,
+                response_format={
+                    "type": "text",
+                    "mime_type": "application/json",
+                    "schema": schema,
+                },
+            )
+            raw_text = interaction.output_text
+            if not raw_text:
+                raise RuntimeError(
+                    f"Gemini interaction ({candidate_model}) returned empty output "
+                    f"(status={getattr(interaction, 'status', 'unknown')})."
+                )
+            parsed = json.loads(raw_text)
+            if not isinstance(parsed, dict):
+                raise RuntimeError("Gemini structured response did not decode to a JSON object.")
+            if candidate_model != model:
+                print(f"[info] Fallback model '{candidate_model}' succeeded after '{model}' was unavailable.")
+            return parsed
+        except Exception as exc:
+            last_err = exc
+            if not is_transient_api_error(exc):
+                raise
+            print(
+                f"[warn] Model '{candidate_model}' transient error, trying fallback: {exc}",
+                file=sys.stderr,
+            )
+            time.sleep(2)
+
+    raise RuntimeError(f"All Gemini models failed ({candidate_models}): {last_err}") from last_err
 
 
 def curate_daily_feeds(
