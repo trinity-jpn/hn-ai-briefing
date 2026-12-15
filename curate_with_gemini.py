@@ -19,8 +19,8 @@ from typing import Any
 
 
 JST = dt.timezone(dt.timedelta(hours=9))
-DEFAULT_MODEL = "gemini-4-hydrogen"
-FALLBACK_MODELS = ("gemini-4-hydrogen", "gemini-3.5-flash-lite", "gemini-4-neon")
+DEFAULT_MODEL = "gemini-4-neon"
+FALLBACK_MODELS = ("gemini-4-neon", "gemini-4-hydrogen", "gemini-3.5-flash-lite")
 
 
 DAILY_CURATION_SCHEMA: dict[str, Any] = {
@@ -529,17 +529,20 @@ def call_gemini_structured(
 
     for candidate_model in candidate_models:
         try:
-            interaction = client.interactions.create(
-                model=candidate_model,
-                system_instruction=system_prompt,
-                input=user_prompt,
-                store=False,
-                response_format={
+            create_kwargs: dict[str, Any] = {
+                "model": candidate_model,
+                "system_instruction": system_prompt,
+                "input": user_prompt,
+                "store": False,
+                "response_format": {
                     "type": "text",
                     "mime_type": "application/json",
                     "schema": schema,
                 },
-            )
+            }
+            if candidate_model.startswith("gemini-4-"):
+                create_kwargs["generation_config"] = {"thinking_level": "medium"}
+            interaction = client.interactions.create(**create_kwargs)
             raw_text = interaction.output_text
             if not raw_text:
                 raise RuntimeError(
