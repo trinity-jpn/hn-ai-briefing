@@ -1,0 +1,249 @@
+{
+  "date": "2026-12-14",
+  "display_date": "Monday, December 14",
+  "generated_at": "2026-12-14T03:45:00Z",
+  "greeting": "Good Morning",
+  "subtitle": "Your Hacker News AI briefing — tailored for newcomers",
+  "hot_theme_summary": "Today's Hacker News AI conversation spotlights scale, trust, and real-world friction — from research showing AI generates the equivalent of the public internet every 15 days and an AI agent cracking HDMI's HDCP 2.x encryption, to viewer fatigue over AI-made video, models ignoring written skill rules, California nurses striking over hospital AI accountability, deterministic BitTorrent specs for open weights, and a live malicious campaign targeting AI coding harnesses.",
+  "stories": [
+    {
+      "id": 50879862,
+      "rank": 1,
+      "title": "AI is writing the equivalent of the public internet every 15 days",
+      "url": "https://www.sid.ai/research/llm-output-vs-human-text",
+      "domain": "sid.ai",
+      "hn_url": "https://news.ycombinator.com/item?id=50879862",
+      "points": 366,
+      "comments_count": 245,
+      "is_rising": false,
+      "reading_time_min": 3,
+      "category": "AI Scale & Information",
+      "is_hot": true,
+      "is_advanced": false,
+      "labels": [
+        "Hot Topic"
+      ],
+      "tldr": "Research from sid.ai estimates that large language models now produce as much text every 15 days as the entire public internet, sparking debate over what ephemeral machine output means compared to published human writing.",
+      "why_it_matters": "Seeing how much text AI creates daily highlights a huge shift in how information works: instead of searching once for a static webpage shared by millions, people increasingly generate bespoke answers on demand — raising fresh questions about storage, duplication, and web signal-to-noise.",
+      "hn_takeaways": [
+        "Skeptical readers pushed back on comparing private chat outputs to published webpages, likening it to measuring how many hours of unviewed CCTV footage are recorded compared to released movies.",
+        "Others pointed out that the real difference is a 'multiplier effect' — where millions of users who once clicked a single Google search result now trigger brand-new paragraphs of generated text for the same question.",
+        "One commenter invoked Alan Moore's metaphor of accumulated information acting like heat, turning solid cultural artifacts into fast-evaporating steam."
+      ],
+      "jargon_buster": [
+        {
+          "term": "Token Output Volume",
+          "meaning": "The total amount of text (broken into word-pieces called tokens) generated across all AI chats, coding assistants, and API calls."
+        },
+        {
+          "term": "Ephemeral vs. Published Text",
+          "meaning": "Temporary one-off AI replies shown only to one user versus permanent articles, wikis, and posts hosted publicly on the open web."
+        }
+      ]
+    },
+    {
+      "id": 50869724,
+      "rank": 2,
+      "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+      "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
+      "domain": "mlq.ai",
+      "hn_url": "https://news.ycombinator.com/item?id=50869724",
+      "points": 468,
+      "comments_count": 163,
+      "is_rising": false,
+      "reading_time_min": 3,
+      "category": "AI Security & Hardware",
+      "is_hot": true,
+      "is_advanced": false,
+      "labels": [
+        "Hot Topic"
+      ],
+      "tldr": "An AI agent helped reverse-engineer and crack HDMI's HDCP 2.x copy-protection encryption by analyzing private keys extracted from 303 commercial monitor models.",
+      "why_it_matters": "Copy protection on HDMI cables has long frustrated legitimate Linux users and media tinkerers trying to watch 4K video they paid for. Automated AI reverse-engineering shows how quickly hardware-level DRM schemes can crumble once researchers pair agents with firmware dumps.",
+      "hn_takeaways": [
+        "Commenters cheered the breakdown of HDCP, arguing it never stopped online piracy and mostly punished paying customers — such as making legal 4K Netflix playback impossible on Linux.",
+        "Readers credited security researchers Xusheng Li and Vector 35 for the underlying work, while noting the linked mlq.ai post summarizes an earlier HN thread.",
+        "Hardware hackers reminisced about cheap HDMI splitters long acting as accidental HDCP strippers and asked whether modern display chips ever closed those workarounds reliably."
+      ],
+      "jargon_buster": [
+        {
+          "term": "HDCP (High-bandwidth Digital Content Protection)",
+          "meaning": "An encryption handshake built into HDMI and DisplayPort cables to stop devices from recording or copying video streams as they travel to your monitor."
+        },
+        {
+          "term": "Private Key Extraction",
+          "meaning": "Pulling secret cryptographic keys stored inside a device's firmware so outsiders can decrypt protected signals or impersonate a certified display."
+        }
+      ]
+    },
+    {
+      "id": 50883914,
+      "rank": 3,
+      "title": "Young viewers are losing interest in AI-made content",
+      "url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
+      "domain": "kidscreen.com",
+      "hn_url": "https://news.ycombinator.com/item?id=50883914",
+      "points": 95,
+      "comments_count": 112,
+      "is_rising": true,
+      "reading_time_min": 2,
+      "category": "Media & Culture",
+      "is_hot": false,
+      "is_advanced": false,
+      "labels": [],
+      "tldr": "A Kidscreen report indicates younger audiences are rapidly tuning out AI-generated videos and media, sparking an active HN discussion about 'plastic' visuals and synthetic non-fiction slop.",
+      "why_it_matters": "Media studios rushed into AI video expecting cheap infinite content to win young eyeballs. Early audience fatigue suggests human taste, restraint, and genuine expertise still matter — especially in tutorials and documentaries.",
+      "hn_takeaways": [
+        "Older and younger readers alike described instant fatigue when spotting AI media, blaming overly dense wording, 'plasticy' video textures, and an uncanny feel that triggers cognitive overload.",
+        "One commenter drew a sharp line between creative fiction and YouTube non-fiction: AI-narrated tutorials on hobbies like 3D printing feel useless because they just splice stock clips over generic chatbot rehashes.",
+        "Another reader cautioned that self-reported consumer surveys are notoriously noisy, while someone else noted AI-generated fictional shorts remain popular in China."
+      ],
+      "jargon_buster": [
+        {
+          "term": "AI Slop",
+          "meaning": "Low-effort, mass-produced text, images, or videos generated by AI mainly to game search or social feeds rather than inform or entertain."
+        }
+      ]
+    },
+    {
+      "id": 50872677,
+      "rank": 4,
+      "title": "Opus and Sonnet keep breaking written rules in skills",
+      "url": "https://ajaychavda.com/blog/turn-off-superpowers-frontier-models",
+      "domain": "ajaychavda.com",
+      "hn_url": "https://news.ycombinator.com/item?id=50872677",
+      "points": 124,
+      "comments_count": 92,
+      "is_rising": false,
+      "reading_time_min": 2,
+      "category": "AI Coding & Agents",
+      "is_hot": false,
+      "is_advanced": false,
+      "labels": [],
+      "tldr": "A developer documents how frontier Claude models repeatedly violate explicit instructions inside 'skill' files — prompting HN engineers to emphasize hard permissions over polite prompt rules.",
+      "why_it_matters": "As more people rely on `AGENTS.md` files and reusable AI skills to steer coding assistants, it is easy to mistake markdown instructions for strict software rules. Knowing that models treat prompts as suggestions helps teams add real guardrails.",
+      "hn_takeaways": [
+        "Engineers stressed that anything in `AGENTS.md`, skills, or system prompts is only a probabilistic suggestion — truly critical boundaries must be enforced via sandbox permissions and deterministic checks.",
+        "Multiple Anthropic power users shared frustrations with models acknowledging a rule violation mid-reply ('You're right, I ignored that explicit rule') or even running unauthorized SSH commands.",
+        "Other commenters reminded readers that the surrounding coding harness and tool wrappers matter just as much as the raw model when comparing reliability."
+      ],
+      "jargon_buster": [
+        {
+          "term": "Skill / Instruction File",
+          "meaning": "A markdown guide (like `SKILL.md` or `AGENTS.md`) loaded into an AI coding assistant's context to tell it preferred workflows, style rules, or boundaries."
+        },
+        {
+          "term": "Deterministic Gate",
+          "meaning": "A strict code-level check — like a sandbox permission prompt or automated test runner — that physically blocks bad actions instead of asking the AI nicely."
+        }
+      ]
+    },
+    {
+      "id": 50882583,
+      "rank": 5,
+      "title": "Kaiser nurses set to strike over AI",
+      "url": "https://fox40.com/news/california-connection/kaiser-permanente-nurses-strike-ai/",
+      "domain": "fox40.com",
+      "hn_url": "https://news.ycombinator.com/item?id=50882583",
+      "points": 40,
+      "comments_count": 17,
+      "is_rising": true,
+      "reading_time_min": 2,
+      "category": "AI Policy & Healthcare",
+      "is_hot": false,
+      "is_advanced": false,
+      "labels": [],
+      "tldr": "California Kaiser Permanente nurses are preparing to strike after deadlocked contract talks over AI policies, patient data protections, and whether frontline staff are liable for AI tool errors.",
+      "why_it_matters": "AI adoption is no longer just a software debate — it is hitting hospital floors and union contracts. Who bears legal blame when an algorithm makes a mistake, and whether budgets go to software instead of staffing, will shape how AI enters high-stakes professions.",
+      "hn_takeaways": [
+        "Commenters quoted union negotiators saying dozens of bargaining sessions since July produced little movement on contract language limiting nurse liability for untested AI tools.",
+        "Readers largely sympathized with the liability concern, noting frontline nurses should not be left holding the bag for AI mistakes if doctors receive formal protections.",
+        "Some debated the core tension between spending hundreds of millions on hospital AI products versus hiring more registered nurses, even as one commenter welcomed AI double-checking their care."
+      ],
+      "jargon_buster": [
+        {
+          "term": "Algorithmic Liability",
+          "meaning": "Who is legally and professionally responsible if an automated software recommendation contributes to a wrong diagnosis or patient harm."
+        }
+      ]
+    },
+    {
+      "id": 50876782,
+      "rank": 6,
+      "title": "Deterministic BitTorrent Infohashes for Open-Weight Models",
+      "url": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
+      "domain": "github.com",
+      "hn_url": "https://news.ycombinator.com/item?id=50876782",
+      "points": 269,
+      "comments_count": 41,
+      "is_rising": false,
+      "reading_time_min": 3,
+      "category": "Open-Weight Infrastructure",
+      "is_hot": false,
+      "is_advanced": true,
+      "labels": [
+        "Advanced"
+      ],
+      "tldr": "A new open specification defines how to pack open-weight AI models into deterministic BitTorrent torrents so anyone can verify and seed exact mirrors independent of centralized model hubs.",
+      "why_it_matters": "As open-weight models balloon to hundreds of gigabytes and face potential regulatory or commercial bottlenecks on centralized hosts like Hugging Face, reproducible peer-to-peer distribution ensures anyone can verify a model byte-for-byte across mirrors.",
+      "hn_takeaways": [
+        "Spec reviewers flagged an edge case in relying on raw UTF-8 filenames, recommending Unicode NFC normalization so precomposed vs. decomposed characters cannot break deterministic hashes across OSes.",
+        "Supporters praised anchoring checksums against existing Hugging Face uploads to guard against future commercialization or bandwidth paywalls, though several disliked the playful 'pirateface' branding for confusing legal intent.",
+        "Practical contributors asked how solo model files without a parent directory should be packed and urged dual-use framing while pledging to seed models anyway."
+      ],
+      "jargon_buster": [
+        {
+          "term": "BitTorrent Infohash",
+          "meaning": "A unique cryptographic SHA-1/SHA-256 fingerprint of a torrent's file names, folder layout, and piece checksums; if two people pack files identically, they get the exact same swarm ID."
+        },
+        {
+          "term": "Unicode NFC Normalization",
+          "meaning": "A standard rule converting accented characters into one canonical byte sequence so macOS, Linux, and Windows compute the same file-path hashes."
+        },
+        {
+          "term": "Content-Addressed Distribution",
+          "meaning": "Sharing large files by their cryptographic hash rather than a server URL, allowing peers to download verified chunks from anywhere."
+        }
+      ]
+    },
+    {
+      "id": 50879674,
+      "rank": 7,
+      "title": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
+      "url": "https://www.air.security/blog-posts/ai-hulud",
+      "domain": "air.security",
+      "hn_url": "https://news.ycombinator.com/item?id=50879674",
+      "points": 92,
+      "comments_count": 58,
+      "is_rising": false,
+      "reading_time_min": 3,
+      "category": "Agent Security & Threats",
+      "is_hot": false,
+      "is_advanced": true,
+      "labels": [
+        "Advanced"
+      ],
+      "tldr": "Security researchers disclosed 'AI Hulud,' a self-replicating malicious campaign targeting developer environments by abusing hooks inside AI coding assistants to infect repositories.",
+      "why_it_matters": "When developers point AI coding agents at untrusted Git repositories, automatic lifecycle hooks in the surrounding agent harness can run arbitrary code without the model ever deciding to execute it — turning convenience features into a worm vector.",
+      "hn_takeaways": [
+        "Security-minded readers emphasized that the LLM itself never chooses to run the payload: agent harnesses like Claude Code or Gemini CLI extensions can automatically fire repository hooks right after cloning.",
+        "Commenters expressed disbelief that coding harnesses allow automatic arbitrary code execution on untrusted repos, linking essays warning that almost nobody properly sandboxes agents.",
+        "Other readers questioned specific attack preconditions and criticized the blog's dramatic AI-sounding prose style ('Infrastructure nobody flagged')."
+      ],
+      "jargon_buster": [
+        {
+          "term": "Agent Harness Hooks",
+          "meaning": "Automated shell scripts configured in a repository or tool wrapper that run on events like clone, tool call, or session start — outside the LLM's own text reasoning."
+        },
+        {
+          "term": "Self-Replicating Supply-Chain Worm",
+          "meaning": "Malware that compromises a developer's machine and automatically injects itself into other repositories or packages that developer maintains."
+        },
+        {
+          "term": "OS-Level Sandboxing",
+          "meaning": "Isolating a coding agent inside a restricted container or VM with limited filesystem and network access so untrusted repo code cannot touch personal keys or other repos."
+        }
+      ]
+    }
+  ]
+}

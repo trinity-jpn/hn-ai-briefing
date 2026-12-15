@@ -1,0 +1,1380 @@
+{
+  "mode": "overall",
+  "fetched_at_utc": "2026-12-15T05:21:10.878619+00:00",
+  "system_clock_utc": "2026-12-15T05:21:21.845435+00:00",
+  "clock_skew_adjusted": false,
+  "window_hours": 48,
+  "sources": [
+    "hn_firebase_topstories",
+    "hn_firebase_beststories",
+    "hn_algolia_search"
+  ],
+  "total_recent_stories_scanned": 216,
+  "total_matched": 216,
+  "excluded_seen_count": 11,
+  "rising_slots_requested": 5,
+  "rising_count": 5,
+  "candidate_count": 25,
+  "candidates": [
+    {
+      "id": 50895017,
+      "title": "Skydive",
+      "url": "https://openai.com/index/meet-skydive/",
+      "domain": "openai.com",
+      "hn_url": "https://news.ycombinator.com/item?id=50895017",
+      "points": 1232,
+      "comments_count": 1087,
+      "author": "amima",
+      "created_at_iso": "2026-12-14T19:02:44+00:00",
+      "age_hours": 10.31,
+      "already_seen": false,
+      "rank_score": 1052.701,
+      "velocity_per_hour": 261.83,
+      "is_rising": false,
+      "sources": [
+        "algolia_popular",
+        "algolia_recent_top",
+        "beststories",
+        "topstories"
+      ],
+      "matched_keywords": [],
+      "top_comments": [
+        {
+          "id": 50895628,
+          "author": "hbn",
+          "text": "I know it's a cliché to reference at this point but that demo really looks like how people use computers in the film Her. The guy pushes his keyboard aside and docks his laptop closed cause he's using his desktop completely handsfree (the computers in the film had no mouse or keyboard at all) I'm still not entirely sold that this is how I want to use a computer because I'm much more precise...",
+          "created_at_iso": "2026-12-14T19:34:52+00:00"
+        },
+        {
+          "id": 50896722,
+          "author": "mrluckysmith",
+          "text": "What's missing from the demo is the hesitation and doubt which always accompanies any creative process. The character in the video is fully confident what he needs to do and how. This is not how it works in real life. We explore, click around, type - we use our computers through keyboard and mouse as extension of our bodies, almost in the mcluhanian sense: the physicality of tools allows to...",
+          "created_at_iso": "2026-12-14T20:38:21+00:00"
+        },
+        {
+          "id": 50896056,
+          "author": "delillos",
+          "text": "I get the strangest sense of performance anxiety when I'm speaking to an AI. Maybe it comes from knowing that my usage is running out, or feeling like I can't slip up lest it interpret it the wrong way. I suppose the most unsettling part is that my thinking shifts to be entirely verbal. I feel like when I can sit back and chew on a problem, I'm not necessarily thinking in words, but in a...",
+          "created_at_iso": "2026-12-14T19:56:38+00:00"
+        },
+        {
+          "id": 50899646,
+          "author": "skdotdan",
+          "text": "I think HN’ers are missing the bigger picture. Even if you don’t want to interact with a computer this way (some people want to, what about people with accessibility needs?), the key breakthrough is that the input is a video stream rather than a screenshot, and GPT acts much faster than before. With a bit of imagination, what happens when you apply this to robotics?",
+          "created_at_iso": "2026-12-15T01:10:23+00:00"
+        },
+        {
+          "id": 50895621,
+          "author": "dinga",
+          "text": "This is crazy. This is what Siri promised to be but never achieved. Still, for some reason I am skeptical about handing so much control over my machine to openAI (or any other private company for that matter)… Nobody worried about the kind of dependence that occurs with these technologies?",
+          "created_at_iso": "2026-12-14T19:34:38+00:00"
+        }
+      ]
+    },
+    {
+      "id": 50889013,
+      "title": "DeepSeek-v4.1-Flash-1214",
+      "url": "https://api-docs.deepseek.com/zh-cn/updates/",
+      "domain": "api-docs.deepseek.com",
+      "hn_url": "https://news.ycombinator.com/item?id=50889013",
+      "points": 1996,
+      "comments_count": 860,
+      "author": "dares2573",
+      "created_at_iso": "2026-12-14T12:40:17+00:00",
+      "age_hours": 16.68,
+      "already_seen": false,
+      "rank_score": 1032.46,
+      "velocity_per_hour": 189.27,
+      "is_rising": false,
+      "sources": [
+        "algolia_popular",
+        "algolia_recent_top",
+        "beststories",
+        "topstories"
+      ],
+      "matched_keywords": [],
+      "top_comments": [
+        {
+          "id": 50889145,
+          "author": "abybaddi009",
+          "text": "Amazing! This is Dario's nightmare coming to fruition. Deepseek should keep releasing models like this. It has been nothing short of amazing to use Deepseek Flash V4.1 1017 since it launched. Edit: I have been using openrouter and Claude code but I have gotten significantly much more bang for my buck since October. Can't wait to try the new model. Here's my openrouter activity, notice how the...",
+          "created_at_iso": "2026-12-14T12:52:36+00:00"
+        },
+        {
+          "id": 50889227,
+          "author": "irthomasthomas",
+          "text": "SWE-sweep DeepSeek-V4.1-Flash-1214 13.1% GPT-6.2 Sol 11.6% MiniMax M4 3.9% Claude Opus 5.5 3.6% Claude Sonnet 5.5 3.1% Kimi K3.1 Pro 2.9% Terminal-Bench 4.1 Kimi K3.1 Pro 68.2% GPT-6.3 Astra 66.7% (xhigh) Claude Opus 5.5 65.8% Claude Fable 5.2 65.8% Claude Sonnet 5.5 63.9% GPT-6.2 Sol 61.5% DeepSeek-V4.1-Flash-1214 61.1% MiniMax M4 56.6% Terminal-Bench Science 0.1 GPT-6.3 Astra 78.9% Claude...",
+          "created_at_iso": "2026-12-14T12:58:31+00:00"
+        },
+        {
+          "id": 50896933,
+          "author": "wildcatqz",
+          "text": "It has similar scores as Gemini-4-Neon, so I gave the same medicinal chemistry tasks to both models. Here are the tasks and results: 1. Extract hundreds of chemical structures from a patent and compile them with activities data. (Both models completed the task accurately) 2. Perform structure-activity relationship analysis and made publication quality figures. (Both models completed the...",
+          "created_at_iso": "2026-12-14T20:53:09+00:00"
+        },
+        {
+          "id": 50893886,
+          "author": "seizethecheese",
+          "text": "Competent flash models like DeepSeek Flash are systematically underserved by benchmarks. There are three things that matter in an agent response: quality, cost and speed. Benchmarks move the goalpost on quality, to keep it calibrated, but this throws cost and speed out of whack. Real users actually have a lot of tasks where they really just want a minimum quality bar, but the funny thing is...",
+          "created_at_iso": "2026-12-14T17:55:36+00:00"
+        },
+        {
+          "id": 50889518,
+          "author": "small_model",
+          "text": "This is pretty big, I tested a sample prompt on both Astra 6.3 and DS 1214 and DS as 2x as fast and 32x cheaper with similar quality (code analysis task). I think i'm switching to Deepseek and cancelling my sub the price/speed is too insane now.",
+          "created_at_iso": "2026-12-14T13:21:24+00:00"
+        }
+      ]
+    },
+    {
+      "id": 50888574,
+      "title": "GitHub Sponsors is still not paying thousands of dollars to open source devs",
+      "url": "https://tadhglewis.dev/github-sponsors-not-paid/",
+      "domain": "tadhglewis.dev",
+      "hn_url": "https://news.ycombinator.com/item?id=50888574",
+      "points": 1683,
+      "comments_count": 264,
+      "author": "tadhglewis",
+      "created_at_iso": "2026-12-14T11:52:31+00:00",
+      "age_hours": 17.48,
+      "already_seen": false,
+      "rank_score": 655.11,
+      "velocity_per_hour": 116.67,
+      "is_rising": false,
+      "sources": [
+        "algolia_popular",
+        "algolia_recent_top",
+        "beststories",
+        "topstories"
+      ],
+      "matched_keywords": [],
+      "top_comments": [
+        {
+          "id": 50888908,
+          "author": "daveliepmann",
+          "text": "People deserve interest on those late payouts. Money delayed is stolen in proportion to what you could have made investing it.",
+          "created_at_iso": "2026-12-14T12:29:58+00:00"
+        },
+        {
+          "id": 50896370,
+          "author": "cassidoo",
+          "text": "Hey everyone, Cassidy on the GitHub team here. We understand how important timely payouts are to maintainers and appreciate everyone who has taken time to report a delay. We use manual reviews to help protect sponsors and maintainers, and found that a backlog in those reviews delayed some GitHub Sponsors payouts. This is unrelated to last week's issue with one-time sponsorship amounts. We're...",
+          "created_at_iso": "2026-12-14T20:14:37+00:00"
+        },
+        {
+          "id": 50891963,
+          "author": "yumraj",
+          "text": "I wonder if there were any open source projects which closed down or the maintainer stopped working on because of these missing payments. The real cost of these missing payments is much larger than just the missing amount even with any interest due on them.",
+          "created_at_iso": "2026-12-14T16:04:57+00:00"
+        },
+        {
+          "id": 50889848,
+          "author": "stuaxo",
+          "text": "When they immediately came back with a very low number of people affected it was a bit suspiciously quick.",
+          "created_at_iso": "2026-12-14T13:45:10+00:00"
+        },
+        {
+          "id": 50893595,
+          "author": "motbus3",
+          "text": "The level of \"I don't care\" we get as customers nowadays are incredible. We were really put out of the system",
+          "created_at_iso": "2026-12-14T17:36:38+00:00"
+        }
+      ]
+    },
+    {
+      "id": 50890747,
+      "title": "Ask HN: How do you deal with AI anxiety?",
+      "url": "https://news.ycombinator.com/item?id=50890747",
+      "domain": "news.ycombinator.com",
+      "hn_url": "https://news.ycombinator.com/item?id=50890747",
+      "points": 603,
+      "comments_count": 682,
+      "author": "JacquesLRB",
+      "created_at_iso": "2026-12-14T14:50:12+00:00",
+      "age_hours": 14.52,
+      "already_seen": false,
+      "rank_score": 525.072,
+      "velocity_per_hour": 104.94,
+      "is_rising": false,
+      "sources": [
+        "algolia_popular",
+        "algolia_recent_top",
+        "beststories",
+        "topstories"
+      ],
+      "matched_keywords": [],
+      "top_comments": [
+        {
+          "id": 50891060,
+          "author": "zwischenzug",
+          "text": "The world will adjust. It always has. I went through a real dark night of the soul about 6 months ago, but the apocalypse has not arrived. One thing engineers always overestimate is non-engineers lack of interest in building and maintaining things themselves. Just as I could (in theory) watch youtube videos to figure out how to paint and decorate my house, I still prefer to pay (and blame)...",
+          "created_at_iso": "2026-12-14T15:11:46+00:00"
+        },
+        {
+          "id": 50891979,
+          "author": "scruple",
+          "text": "Been in the same headspace for a while now. It's been hard to separate the very real economic uncertainty from the loop I get stuck in where my brain wants to resolve it. I understand that when our brains can't verify a threat we keep running predictive models over it to try to grab a sense of control. With AI, you're trapped in a game of ping pong between \"it's not going to take my job\" and...",
+          "created_at_iso": "2026-12-14T16:05:55+00:00"
+        },
+        {
+          "id": 50900355,
+          "author": "vermilingua",
+          "text": "I’m feeling entirely adrift at the moment. I lost my job in July, and decided to stop looking for the rest of the year in October, just to preserve some shred of sanity. I have no idea what the job hunt is going to look like in the new year, but my gut feel is that it will be bad. On top of that, my appetite for working in tech and around AI-zealots is rapidly declining. At this stage, I’m...",
+          "created_at_iso": "2026-12-15T02:58:02+00:00"
+        },
+        {
+          "id": 50891631,
+          "author": "acureau",
+          "text": "If you're a software engineer work on soft skills and architecture. Don't just grind out the backlog. Learn how your work fits into the company. Learn the domain well. Learn to use AI as a tool, blindly trusting AI output and decisions is how you'll lose your job. If used properly, AI will make you even more valuable. Even if software engineering as we know it dies, will it really matter? You...",
+          "created_at_iso": "2026-12-14T15:45:31+00:00"
+        },
+        {
+          "id": 50891069,
+          "author": "weinzierl",
+          "text": "Try as hard as you can to let AI solve all your problems. If it succeeds, you have no problems. If it doesn't, congratulations, you've found a niche where you're still needed. Collect these niches and choose the ones you want to exploit wisely. Maybe it's not that simple but doing that gives me peace of mind.",
+          "created_at_iso": "2026-12-14T15:12:12+00:00"
+        }
+      ],
+      "story_text": "The last couple of years have been exhausting for me as I've been split between trying to convince myself that a big part of the AI hype is partly manufactured (a lot of astroturfing, lying by omission etc), since the investments are too big to fail and there's a lot of incentive to farm interactions online with it, and feeling like there's an actual massive job apocalypse coming soon as models become much and much better. It feels awful since I feel like there's nothing I can do about it...."
+    },
+    {
+      "id": 50880426,
+      "title": "Ask HN: What are you working on? (December 2026)",
+      "url": "https://news.ycombinator.com/item?id=50880426",
+      "domain": "news.ycombinator.com",
+      "hn_url": "https://news.ycombinator.com/item?id=50880426",
+      "points": 371,
+      "comments_count": 1243,
+      "author": "david927",
+      "created_at_iso": "2026-12-13T19:58:37+00:00",
+      "age_hours": 33.38,
+      "already_seen": false,
+      "rank_score": 508.246,
+      "velocity_per_hour": 61.39,
+      "is_rising": false,
+      "sources": [
+        "algolia_popular",
+        "algolia_recent_top",
+        "beststories",
+        "topstories"
+      ],
+      "matched_keywords": [],
+      "top_comments": [
+        {
+          "id": 50881858,
+          "author": "quinito",
+          "text": "I'm working on World Watcher (https://worldwatcher.live). It's an interactive world map of live webcam streams from YouTube. The idea is to offer a high-quality and fun experience of simply watching life happen around the world. On World Watcher, every camera is correctly geolocated, videos play directly on the map, and offline streams are automatically removed or replaced a few times a day....",
+          "created_at_iso": "2026-12-13T21:54:40+00:00"
+        },
+        {
+          "id": 50886073,
+          "author": "davedx",
+          "text": "I am developing a LLM for the Netherlands. The 350M param version is currently training on my Mac Studio and should be ready for post training around Wednesday. We need more frontier AI labs in Europe! Note: Some interesting open source has emerged as a result of my research: Fused Metal 4 NAX FlashAttention-2 forward + backward kernel: https://github.com/davedx/mlx-photon Faster matrix...",
+          "created_at_iso": "2026-12-14T06:15:43+00:00"
+        },
+        {
+          "id": 50881318,
+          "author": "tim-fan",
+          "text": "Creating maps of the Christmas lights in my area. I put a 360 camera on my car and drive around for several hours. Post process images with a festivity scoring model to show on a map where the most festive houses are. Technical directions I'm exploring - better festivity ranking, improving spatial accuracy, 3D point cloud maps. To date I've covered over 12k homes in about 13 hours driving. I'm...",
+          "created_at_iso": "2026-12-13T21:10:24+00:00"
+        },
+        {
+          "id": 50882078,
+          "author": "acheong08",
+          "text": "I am a developer. My right index finger got crushed 2 days ago and I can no longer type easily. Recovery is estimated to take 6 months. I'm building a harness that lets me efficiently use my computer with a single hand + voice. Specifically for Linux since that's what I use. Starting with app aware speech to text: Imagine whisper flow but when in my terminal, voice gets transcribed and...",
+          "created_at_iso": "2026-12-13T22:13:23+00:00"
+        },
+        {
+          "id": 50881236,
+          "author": "dimitricole",
+          "text": "At work and among my friends, I've watched people build incredibly helpful things with Claude, then hit a wall getting them to anyone else. I wanted to give them an easy way to share those apps with the people who'd benefit, so I built Ovenlight. With Ovenlight, your coding agent can put your app on your phone, while it's hosted from your own computer, off the public internet (and away from...",
+          "created_at_iso": "2026-12-13T21:04:41+00:00"
+        }
+      ],
+      "story_text": "What are you working on? What have you been curious about lately?"
+    },
+    {
+      "id": 50889233,
+      "title": "HashiCorp HCP Terraform is still down after the weekend",
+      "url": "https://status.hashicorp.com",
+      "domain": "status.hashicorp.com",
+      "hn_url": "https://news.ycombinator.com/item?id=50889233",
+      "points": 597,
+      "comments_count": 369,
+      "author": "Atreiden",
+      "created_at_iso": "2026-12-14T12:58:59+00:00",
+      "age_hours": 16.37,
+      "already_seen": false,
+      "rank_score": 360.724,
+      "velocity_per_hour": 66.9,
+      "is_rising": false,
+      "sources": [
+        "algolia_popular",
+        "algolia_recent_top",
+        "beststories",
+        "topstories"
+      ],
+      "matched_keywords": [],
+      "top_comments": [
+        {
+          "id": 50894889,
+          "author": "hinkley",
+          "text": "There’s a lesson that I think has been missed for the rest of us in this whole ordeal/drama (depending on if you’re a spectator or trapped in the mud). My end goal for any deployment process is that we still have a way to deploy even if CI is down. Ultimately I have more esoteric reasons for doing this that involve feedback loops and learned helplessness, but the CI should be mandatory until...",
+          "created_at_iso": "2026-12-14T18:54:51+00:00"
+        },
+        {
+          "id": 50890042,
+          "author": "dangoodmanUT",
+          "text": "This seems pretty existential to an infra company. It must be _really, really bad_ for this to happen, I'm sure leadership is aware of the bleeding their causing. I hope that companies are still not locked up because of this and have been able to move off as needed (i've heard reports on X that people can't get off it because they can't get on to change configs/DNS/whatever)",
+          "created_at_iso": "2026-12-14T13:59:12+00:00"
+        },
+        {
+          "id": 50895829,
+          "author": "ashtronaut",
+          "text": "Hi, current employee here. There is a struggle inside the company where employees want to communicate, but we are being held back. It hurts to see this outcome given all the hard work that we put into the tool and Arvind's decision making.",
+          "created_at_iso": "2026-12-14T19:44:16+00:00"
+        },
+        {
+          "id": 50896523,
+          "author": "dvgrn",
+          "text": "It seems that there's suddenly a bit of new news at that link -- restoration by 8pm EST today (Monday), with a customer re-enable step. Very odd. I remember clicking the \"Subscribe to updates\" button at the top of that page, but so far I haven't seen any notification emails about this. The page now says: We are providing an update on the HCP Terraform environment (previously known as Terraform...",
+          "created_at_iso": "2026-12-14T20:24:35+00:00"
+        },
+        {
+          "id": 50892933,
+          "author": "tommyvan",
+          "text": "I found out over the weekend while watching a Fireship YT that one of the multiple paths the attacker used for exfil was my service. Being mentioned in the same sentences as ec2 and GH themselves would be something i'd normally be happy about, but not on an incident report about transports used in an attack that has the entire internet pissed. Before anyone get's angry at me for wrecking their...",
+          "created_at_iso": "2026-12-14T16:59:34+00:00"
+        }
+      ]
+    },
+    {
+      "id": 50894458,
+      "title": "Permission received from Arm to keep running this site",
+      "url": "https://arm.jonpalmisc.com/?date=20261214",
+      "domain": "arm.jonpalmisc.com",
+      "hn_url": "https://news.ycombinator.com/item?id=50894458",
+      "points": 752,
+      "comments_count": 88,
+      "author": "tech234a",
+      "created_at_iso": "2026-12-14T18:28:49+00:00",
+      "age_hours": 10.87,
+      "already_seen": false,
+      "rank_score": 333.345,
+      "velocity_per_hour": 80.11,
+      "is_rising": false,
+      "sources": [
+        "algolia_popular",
+        "algolia_recent_top",
+        "beststories",
+        "topstories"
+      ],
+      "matched_keywords": [],
+      "top_comments": [
+        {
+          "id": 50895976,
+          "author": "dare944",
+          "text": "In case the folks at ARM happen to be reading this: thank you for working through the issue to arrive at an amicable resolution. With so many reports of companies acting with impunity toward their users, it's nice to see a story like this end on a positive note.",
+          "created_at_iso": "2026-12-14T19:51:04+00:00"
+        },
+        {
+          "id": 50894835,
+          "author": "conkeisterdoor",
+          "text": "I don't write ARM ASM, but I'm very glad to see this got resolved after the reading that post from last month. Looking at the Wayback Machine snapshot from the August 8th, looks like the verbiage on the landing page was just updated to add some reasonable copyright details, plus an explicit call-out that the page is a community resource.",
+          "created_at_iso": "2026-12-14T18:51:44+00:00"
+        },
+        {
+          "id": 50894900,
+          "author": "kv85s",
+          "text": "This is not the first time ARM has been heavy-handed: https://x.com/Fox0x01/status/1691774253014618222 https://www.theregister.com/software/2023/08/31/arm-wrestles...",
+          "created_at_iso": "2026-12-14T18:55:51+00:00"
+        },
+        {
+          "id": 50895600,
+          "author": "dang",
+          "text": "Recent and related: Per Arm's request, this site will be discontinued on 4 December 2026 :( - https://news.ycombinator.com/item?id=50617499 - Nov 2026 (296 comments)",
+          "created_at_iso": "2026-12-14T19:33:45+00:00"
+        },
+        {
+          "id": 50894692,
+          "author": "cwillu",
+          "text": "https://news.ycombinator.com/item?id=50618435 > There are no laws that require a company to issue copyright and trademark takedowns; they could have easily granted permission instead. And wouldn't you know it, it turns out that a low-touch solution was possible!",
+          "created_at_iso": "2026-12-14T18:43:27+00:00"
+        }
+      ]
+    },
+    {
+      "id": 50893169,
+      "title": "Gemini Agent",
+      "url": "https://gemini.google/overview/agent/",
+      "domain": "gemini.google",
+      "hn_url": "https://news.ycombinator.com/item?id=50893169",
+      "points": 477,
+      "comments_count": 234,
+      "author": "asdfologist",
+      "created_at_iso": "2026-12-14T17:12:31+00:00",
+      "age_hours": 12.14,
+      "already_seen": false,
+      "rank_score": 291.791,
+      "velocity_per_hour": 65.31,
+      "is_rising": false,
+      "sources": [
+        "algolia_popular",
+        "algolia_recent_top",
+        "beststories",
+        "topstories"
+      ],
+      "matched_keywords": [],
+      "top_comments": [
+        {
+          "id": 50894355,
+          "author": "AnonC",
+          "text": "You’ll see a generic Google Gemini page on this link if you’re not in the launch countries list (emphasis mine): > Where is the Gemini agent available? > The new Gemini agent is rolling out free of charge for users 18 and older with personal Google accounts in the United States, Canada, Australia, and South Korea across mobile, web, and desktop.",
+          "created_at_iso": "2026-12-14T18:21:17+00:00"
+        },
+        {
+          "id": 50895114,
+          "author": "bushbaba",
+          "text": "Google, if you (or your agents) are reading HN. Please for the love of G-d stop re-branding your products every 6months. These re-brands are hurting adoption. It comes off as you killing the old thing and building yet a new thing that us mortals need to relearn, re-understand, and move work processes around. Its to the point I've stopped adopting and advocating for google products at work. I'm...",
+          "created_at_iso": "2026-12-14T19:08:32+00:00"
+        },
+        {
+          "id": 50894501,
+          "author": "kevinsf90",
+          "text": "Unlike Claude Duet, a single account can't support multiple gmail inboxes, google calendar accounts, google drive, etc... I would love to use Gemini given that I have a Pixel... but multi-account access for Google is why I'm sticking with Claude.",
+          "created_at_iso": "2026-12-14T18:31:47+00:00"
+        },
+        {
+          "id": 50897804,
+          "author": "plaidfuji",
+          "text": "I’m just not sure when I will trust any AI company enough to let their agent do autonomous activities in my name. The things that are actual value-add are also the things that require the most sensitive info and access. Digital tasks just aren’t a big enough part of my life for these to be problems worth outsourcing, or at least not with a continuous background agent with broad access...",
+          "created_at_iso": "2026-12-14T21:58:46+00:00"
+        },
+        {
+          "id": 50894484,
+          "author": "brandon272",
+          "text": "Has Google fixed the issue yet where you can be locked out of your long standing Gmail account for vague reasons? It’s the #1 thing preventing me from using Google’s AI products.",
+          "created_at_iso": "2026-12-14T18:30:24+00:00"
+        }
+      ]
+    },
+    {
+      "id": 50899404,
+      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+      "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+      "domain": "simonwillison.net",
+      "hn_url": "https://news.ycombinator.com/item?id=50899404",
+      "points": 344,
+      "comments_count": 152,
+      "author": "bigwheels",
+      "created_at_iso": "2026-12-15T00:41:50+00:00",
+      "age_hours": 4.66,
+      "already_seen": false,
+      "rank_score": 274.623,
+      "velocity_per_hour": 117.85,
+      "is_rising": true,
+      "sources": [
+        "algolia_popular",
+        "algolia_recent_top",
+        "algolia_rising",
+        "beststories",
+        "topstories"
+      ],
+      "matched_keywords": [],
+      "top_comments": [
+        {
+          "id": 50901134,
+          "author": "aenis",
+          "text": "For some simple comparison, here is one of my benchmarks -- basically a \"design a car crash simulation engine, renderer and physics, put an AI-related joke in it, and pour syrup on the wreck\". I thought Fable 5.2 saturated the benchmark for good: https://youtu.be/9A37neVJfa4, but then Astra 6.3 proved me very, very wrong: https://youtu.be/n1AnyiGE48o. For reference, Astra 6.2...",
+          "created_at_iso": "2026-12-15T04:57:57+00:00"
+        },
+        {
+          "id": 50899945,
+          "author": "primitivesuave",
+          "text": "I've been working on 3D modeling for WW2 industrial engineering designs [1][2][3]. Previously Claude Opus 5.5 was the clear winner on producing 3D designs, now it is (by far) Astra 6.3. Also, I used to expend a full week's worth of token allowance on these designs with Claude at the $200/month plan, now with Astra it is around 20-30% of a $200/month allowance for the same effort. 1....",
+          "created_at_iso": "2026-12-15T01:56:33+00:00"
+        },
+        {
+          "id": 50899537,
+          "author": "dabinat",
+          "text": "> I generated six images, then wrote a custom animation engine in C++ specifically for this 30-second video. It fascinates me that because code is now cheap and disposable, code is now the solution to every problem, even when that would ordinarily make no sense or be considered a waste.",
+          "created_at_iso": "2026-12-15T00:57:30+00:00"
+        },
+        {
+          "id": 50901230,
+          "author": "thordenmark",
+          "text": "I fed it some concept art of a spaceship. There were some complex shapes that were sort of Art Nouveau inspired, but nothing too crazy. GPT-6.3 Astra did a pretty mediocre job of it. It only kind of resembles the design. The color and textures are close though.",
+          "created_at_iso": "2026-12-15T05:16:21+00:00"
+        },
+        {
+          "id": 50899863,
+          "author": "XenophileJKO",
+          "text": "Ok.. so I spent much of my weekend making a 20 minute 2D/3D animated movie for my friends with GPT-6.3 Astra and I've formed an opinion on it. 1. The model is so far the strongest with modeling. 2. Without some kind of meta structure (critics, etc) the model does not try very hard. Even when you specify maximal effort and quality, it just \"reaches low\". Example: Let's say you ask for a space...",
+          "created_at_iso": "2026-12-15T01:43:35+00:00"
+        }
+      ]
+    },
+    {
+      "id": 50876124,
+      "title": "Ask HN: Best podcasts of 2026?",
+      "url": "https://news.ycombinator.com/item?id=50876124",
+      "domain": "news.ycombinator.com",
+      "hn_url": "https://news.ycombinator.com/item?id=50876124",
+      "points": 460,
+      "comments_count": 509,
+      "author": "adriancooney",
+      "created_at_iso": "2026-12-13T13:22:22+00:00",
+      "age_hours": 39.98,
+      "already_seen": false,
+      "rank_score": 263.974,
+      "velocity_per_hour": 28.69,
+      "is_rising": false,
+      "sources": [
+        "algolia_popular",
+        "beststories",
+        "topstories"
+      ],
+      "matched_keywords": [],
+      "top_comments": [
+        {
+          "id": 50882526,
+          "author": "DamnInteresting",
+          "text": "Speaking as a long-time podcaster myself (est. 2012): Consider going to Apple Podcasts and/or wherever you subscribe to podcasts, and leave positive reviews for the shows you really like, especially if they are niche. Positive reviews help a show to gain traction, and it helps prevent burnout on the part of the creators. Pretty much every show asks for reviews these days, so much so that it's...",
+          "created_at_iso": "2026-12-13T22:52:33+00:00"
+        },
+        {
+          "id": 50879991,
+          "author": "justAnotherHero",
+          "text": "Signals and Threads from Jane Street. I listened to the episode they did with Will Wilson from Antithesis and this resulted in me doing a deep dive on FoundationDB, what antithesis is doing today property testing, deterministic simulation testing and all that fun stuff. I've had dreams of working on a team like fdb, today's antithesis and jane street due to that one episode alone. The rest of...",
+          "created_at_iso": "2026-12-13T19:18:48+00:00"
+        },
+        {
+          "id": 50889374,
+          "author": "mFixman",
+          "text": "This year, Robin Pearson finished his 1000-year long epoch The History of Byzantium: https://thehistoryofbyzantium.com/ The entire podcast is extremely detailed and well narrated, and unlike its older sister The History of Rome it does not peter out towards the end. The outstanding narrative arcs are the ones with the first bout of the Justinianic Plague, the last Romano-Persian war, the...",
+          "created_at_iso": "2026-12-14T13:09:07+00:00"
+        },
+        {
+          "id": 50880473,
+          "author": "dmschulman",
+          "text": "Maybe I'm late to the party but my favorite discovery this year was Darknet Diaries, great storytelling that reminds me of Search Engine but deeper on a technical/geek level. And the host is a security researcher so I feel I can trust the perspective. As someone who grew up with 80s/90s hacker culture it has been both nostalgic and informative. I'm also a long time listener of Panic World...",
+          "created_at_iso": "2026-12-13T20:03:24+00:00"
+        },
+        {
+          "id": 50880996,
+          "author": "samhclark",
+          "text": "I discovered and have really enjoyed Volts[1] this year. It's been really refreshing to hear about what's actually happening with the clean energy transition. A few that stand out to me from this last year are the episode about Greenlight America [2], the one about Zero Homes [3], and the interview with Jane Flegal about the IRA/national policy [4]. Found this podcast maybe halfway through the...",
+          "created_at_iso": "2026-12-13T20:47:53+00:00"
+        }
+      ],
+      "story_text": "For me: - TBPN - World War II with Tom Hanks - Bear Hunt - Prof G Markets - Philosphize This! - Stratechery - Sean Carroll’s Mindscape - Cheeky Pint"
+    },
+    {
+      "id": 50888073,
+      "title": "Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log",
+      "url": "https://github.com/google-antigravity/antigravity-cli/issues/1641",
+      "domain": "github.com",
+      "hn_url": "https://news.ycombinator.com/item?id=50888073",
+      "points": 521,
+      "comments_count": 215,
+      "author": "paulgdp",
+      "created_at_iso": "2026-12-14T10:40:24+00:00",
+      "age_hours": 18.68,
+      "already_seen": false,
+      "rank_score": 254.003,
+      "velocity_per_hour": 43.43,
+      "is_rising": false,
+      "sources": [
+        "algolia_popular",
+        "algolia_recent_top",
+        "beststories",
+        "topstories"
+      ],
+      "matched_keywords": [],
+      "top_comments": [
+        {
+          "id": 50889601,
+          "author": "lost-tty",
+          "text": "It’s crazy. I still try to review all the output of agents. When I got into opensource I learned to love code reviews. They always allowed me to grow by reading other people’s coding styles, data structures, abstractions, memory management and much more. For vibe-coded output that felt right at first a while ago. I treated the LLM like a beginner that could implement the boring parts quickly....",
+          "created_at_iso": "2026-12-14T13:26:47+00:00"
+        },
+        {
+          "id": 50889677,
+          "author": "punty",
+          "text": "Once upon a time in 2023 I was looking down at my desktop while composing an email and realized that every keystroke caused the HDD indicator light to blink. Holding down a key would cause it to pulse rapidly. I obviously freaked out that some sort of keylogger had gotten onto my system. After doing some exploration with iotop, strace, and looking through /proc/ I was able to determine that...",
+          "created_at_iso": "2026-12-14T13:32:13+00:00"
+        },
+        {
+          "id": 50888848,
+          "author": "vanschelven",
+          "text": "Par for the course unfortunately. Here's Codex: https://github.com/openai/codex/issues/28224 Note the calculations about SSD wear",
+          "created_at_iso": "2026-12-14T12:21:52+00:00"
+        },
+        {
+          "id": 50889424,
+          "author": "itissid",
+          "text": "For a great workflow with agents locally using pi with herdr app has been a game changer. If you are someone who's a long time tmux user and likes using terminals, herdr is the one of the few that seem to fully reproduce the exact terminal experience so all your TUI key bindings, UX behaviors from pi extension that you love from terminal are preserved. This is why it wins over most other pi...",
+          "created_at_iso": "2026-12-14T13:13:55+00:00"
+        },
+        {
+          "id": 50889122,
+          "author": "mrtksn",
+          "text": "This can be very damaging for SSD, I had something like that on a Wine clone and had a few TB written when trying to install Steam and my Macbook Air SSD life dropped by couple of percentages. I'm now using a disk clicker to simulate a HDD clicking to catch issues like that. Actually, I just uploaded the repo if anyone wants to use it: https://news.ycombinator.com/item?id=50889349",
+          "created_at_iso": "2026-12-14T12:50:49+00:00"
+        }
+      ]
+    },
+    {
+      "id": 50876802,
+      "title": "First steps on a new server",
+      "url": "https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/",
+      "domain": "david.alvarezrosa.com",
+      "hn_url": "https://news.ycombinator.com/item?id=50876802",
+      "points": 624,
+      "comments_count": 301,
+      "author": "dalvrosa",
+      "created_at_iso": "2026-12-13T14:28:14+00:00",
+      "age_hours": 38.88,
+      "already_seen": false,
+      "rank_score": 239.879,
+      "velocity_per_hour": 26.5,
+      "is_rising": false,
+      "sources": [
+        "algolia_popular",
+        "beststories",
+        "topstories"
+      ],
+      "matched_keywords": [],
+      "top_comments": [
+        {
+          "id": 50877532,
+          "author": "harshreality",
+          "text": "Leave off the timezone changing. UTC for system time is fine and recommended in general. If you think it's not, you're very likely mistaken. Applications that need to display user-meaningful times will have timezone as a configuration setting, and that's the correct place to tweak it, not system-wide where it may affect arbitrary things including logging and event timestamps, which then become...",
+          "created_at_iso": "2026-12-13T15:26:47+00:00"
+        },
+        {
+          "id": 50877035,
+          "author": "cube00",
+          "text": "I've found Ansible better then a sheet of commands to run for this. Run `ansible-playbook` and the new server is ready to go. AI makes it easier then ever to put together the playbooks. It also gives you the flexibility to use something newer then Debian because re-installs are not such a big event anymore. I can drop a Fedora Cloud image, cloud-init to get the initial updates, SSH keys set...",
+          "created_at_iso": "2026-12-13T14:48:44+00:00"
+        },
+        {
+          "id": 50878760,
+          "author": "BoppreH",
+          "text": "And if it fits your needs, enable Wireguard (or Tailscale). I've even put SSH behind Wireguard, so that any machine that is not one of mine can't even try to brute force a session, or exploit any future flaws in OpenSSH. Same for Immich, LanguageTools, and other self-hosted software. If things go wrong, my cloud provider gives me a recovery console from the web UI. And one of the cool...",
+          "created_at_iso": "2026-12-13T17:09:58+00:00"
+        },
+        {
+          "id": 50885129,
+          "author": "bastawhiz",
+          "text": "Skip certbot and nginx and just use caddy. I was a curmudgeonly skeptic for a long time, and it just worked on a sizable setup on the first try. I've completely rethought all the nonsense I've used nginx for in the past, and it's completely gone from my stacks these days. Nginx is a valuable tool, but not one you should reach for every time.",
+          "created_at_iso": "2026-12-14T04:14:56+00:00"
+        },
+        {
+          "id": 50880704,
+          "author": "tokenping",
+          "text": "My current employer's \"Hardening Linux Servers\" doc runs to about 150 pages. (Obviously I can't share it...) I spent a while reading it (it's not really relevant to this particular day-to-day job) but I've certainly taken away some things from it that I will do in the future on my own systems or if a future job takes me in that direction again. Mostly comes down to removing everything you...",
+          "created_at_iso": "2026-12-13T20:24:28+00:00"
+        }
+      ]
+    },
+    {
+      "id": 50892409,
+      "title": "Tell Congress: No ID Checks for Open Models",
+      "url": "https://osaidefense.org/campaigns/stop-the-trace-act/",
+      "domain": "osaidefense.org",
+      "hn_url": "https://news.ycombinator.com/item?id=50892409",
+      "points": 463,
+      "comments_count": 94,
+      "author": "bilsbie",
+      "created_at_iso": "2026-12-14T16:32:17+00:00",
+      "age_hours": 12.81,
+      "already_seen": false,
+      "rank_score": 212.897,
+      "velocity_per_hour": 46.05,
+      "is_rising": false,
+      "sources": [
+        "algolia_popular",
+        "algolia_recent_top",
+        "beststories",
+        "topstories"
+      ],
+      "matched_keywords": [],
+      "top_comments": [
+        {
+          "id": 50896624,
+          "author": "i_v",
+          "text": "I think American lawmakers are fundamentally misunderstanding how AI attacks are being conducted in the first place. Just like with infrastructure, no attackers are operating it themselves or paying out of pocket. They're stealing credentials and using inference and infrastructure on someone else's dime. Look at all of the supply chain attacks that consist of exfiltrating API keys. If you've...",
+          "created_at_iso": "2026-12-14T20:31:16+00:00"
+        },
+        {
+          "id": 50894512,
+          "author": "odyssey7",
+          "text": "Isn’t it weird in general how suddenly it’s mandatory to upload a scan of your face for an increasing number of sites, or, if not literally mandatory, the business will make it very difficult for you to have access if you refuse? — Sites that have nothing to do with adult content, by the way. And how, at the same time, so many services expect you to be okay handing all of your bank account...",
+          "created_at_iso": "2026-12-14T18:32:52+00:00"
+        },
+        {
+          "id": 50897160,
+          "author": "zealous1",
+          "text": "I pulled the full text of bill H.R. 11301 [0] (and OSAI summary [1]) and the part that breaks regular development work is this definition of \"derived from\": > (8) Derived from.--The term \"derived from\", with regard to a foundation model, means anything created by fine-tuning, distilling, merging, quantizing, or otherwise modifying the weights of a foundation model. An increasing number of us...",
+          "created_at_iso": "2026-12-14T21:08:50+00:00"
+        },
+        {
+          "id": 50895817,
+          "author": "bobajeff",
+          "text": "This is so very important I wonder if the Electronic Frontier Foundation is paying attention to this.",
+          "created_at_iso": "2026-12-14T19:43:34+00:00"
+        },
+        {
+          "id": 50897921,
+          "author": "wolvoleo",
+          "text": "Couldn't hugging face simply relocate out of the US? Or the Chinese could set up their own alternative site, hugging panda or something :) most open models come from there now anyway. I'm in the EU so this law shouldn't cover me if I download a model straight from China.",
+          "created_at_iso": "2026-12-14T22:07:15+00:00"
+        }
+      ]
+    },
+    {
+      "id": 50894248,
+      "title": "No home",
+      "url": "https://ethanmarcotte.com/wrote/no-home/",
+      "domain": "ethanmarcotte.com",
+      "hn_url": "https://news.ycombinator.com/item?id=50894248",
+      "points": 376,
+      "comments_count": 132,
+      "author": "mikhael",
+      "created_at_iso": "2026-12-14T18:15:13+00:00",
+      "age_hours": 11.1,
+      "already_seen": false,
+      "rank_score": 210.585,
+      "velocity_per_hour": 49.93,
+      "is_rising": false,
+      "sources": [
+        "algolia_popular",
+        "algolia_recent_top",
+        "beststories",
+        "topstories"
+      ],
+      "matched_keywords": [],
+      "top_comments": [
+        {
+          "id": 50895864,
+          "author": "antiloper",
+          "text": "> I’m not trying to single out any specific application here Bad behaviors ought to be called out. It's Figma. Edited to add a link to a video demonstrating this \"feature\", with the blue mic: https://youtu.be/ZjnmbxmmfPM?t=581 (and to get the pop up on the canvas itself click on the \"generic AI sparkle\" button on the top-right of a frame)",
+          "created_at_iso": "2026-12-14T19:46:14+00:00"
+        },
+        {
+          "id": 50897677,
+          "author": "makmanalp",
+          "text": "> Every product feature is a story about the organization that shipped it. It’s a story about the priorities they set for themselves, and how they allocated time, money, and people. Amen. > I couldn’t help but wonder: did anyone on this product team raise any objections when they were asked to build a feature that would surveil their users? Were those questions discussed, or even heard...",
+          "created_at_iso": "2026-12-14T21:48:17+00:00"
+        },
+        {
+          "id": 50898501,
+          "author": "zefhous",
+          "text": "Only tangentially related, but this made me think of a bad experience I had after a recent iOS update. I was listening to Music, and I felt a surprisingly strong sense of being violated when I unexpectedly heard my music transition between songs. Apparently they decided to turn on their new Song Transitions feature by default so people would learn about it. Music can be so personal and...",
+          "created_at_iso": "2026-12-14T23:01:14+00:00"
+        },
+        {
+          "id": 50898577,
+          "author": "andai",
+          "text": ">Just to state the obvious: I don’t want to encounter literal, actual audio surveillance while I’m moving rectangles around on a screen. But even more than that, I want a tech industry that wouldn’t even consider that as an option. Fortunately, there is such an industry! It is called Free Software. Free Software is about Freedom, freedom from such horrors, first and foremost....",
+          "created_at_iso": "2026-12-14T23:08:21+00:00"
+        },
+        {
+          "id": 50895484,
+          "author": "cryptopian",
+          "text": "I know he's literally a web designer, but I love his site design. Simple, bold, but not intrusive",
+          "created_at_iso": "2026-12-14T19:28:19+00:00"
+        }
+      ]
+    },
+    {
+      "id": 50893962,
+      "title": "I cut GTA Online loading times by 70% (2021)",
+      "url": "https://nee.lv/2021/02/28/How-I-cut-GTA-Online-loading-times-by-70/",
+      "domain": "nee.lv",
+      "hn_url": "https://news.ycombinator.com/item?id=50893962",
+      "points": 310,
+      "comments_count": 124,
+      "author": "ohy",
+      "created_at_iso": "2026-12-14T18:00:33+00:00",
+      "age_hours": 11.34,
+      "already_seen": false,
+      "rank_score": 180.03,
+      "velocity_per_hour": 42.1,
+      "is_rising": false,
+      "sources": [
+        "algolia_popular",
+        "algolia_recent_top",
+        "beststories",
+        "topstories"
+      ],
+      "matched_keywords": [],
+      "top_comments": [
+        {
+          "id": 50899591,
+          "author": "laserDinosaur",
+          "text": "Guilty Gear Strive has a similar issue - on launch day people noticed that the game took FOREVER to boot and connect to the server. Around 3 minutes just to get to the main menu (which was made worse due to the frequent game crashes due to the lobby system). It was such a long wait I remember people saying there HAS to be a day 1 patch on the way. Well someone figured out they were making...",
+          "created_at_iso": "2026-12-15T01:02:56+00:00"
+        },
+        {
+          "id": 50896729,
+          "author": "eBombzor",
+          "text": "Melancholy for the pre AI times where random geniuses would post fun stuff like this.",
+          "created_at_iso": "2026-12-14T20:38:52+00:00"
+        },
+        {
+          "id": 50895514,
+          "author": "karim79",
+          "text": "I remember this as well. incredible work and worthy of recognition. It reminds me of when I was a budding software engineer decades ago and I was using PHP's serialize function, which was extremely slow for what I needed it to do. So I basically created an alternative which was to get PHP to write #include files with exported variables and read those in instead. Happy days.",
+          "created_at_iso": "2026-12-14T19:29:23+00:00"
+        },
+        {
+          "id": 50896354,
+          "author": "hinkley",
+          "text": "Frog boiling is a particularly pernicious form of performance issue. Some companies are set up to catch it and some are not. My last project, the biggest reduction in average response time was a frog-boiling incident. I worked on a raft of changes less than half time for 3-4 months. We'd had initiatives that consumed more than 3 man-years of effort to deliver half of what I did in under 8...",
+          "created_at_iso": "2026-12-14T20:13:38+00:00"
+        },
+        {
+          "id": 50894743,
+          "author": "HelloUsername",
+          "text": "One of the highest amount of upvotes and comments: 28.feb2021 https://news.ycombinator.com/item?id=26296339 3883 points 699 comments",
+          "created_at_iso": "2026-12-14T18:46:05+00:00"
+        }
+      ]
+    },
+    {
+      "id": 50875702,
+      "title": "Apple's password reset was offline with error 503",
+      "url": "https://iforgot.apple.com/",
+      "domain": "iforgot.apple.com",
+      "hn_url": "https://news.ycombinator.com/item?id=50875702",
+      "points": 392,
+      "comments_count": 236,
+      "author": "sandebert",
+      "created_at_iso": "2026-12-13T12:37:27+00:00",
+      "age_hours": 40.73,
+      "already_seen": false,
+      "rank_score": 162.25,
+      "velocity_per_hour": 17.45,
+      "is_rising": false,
+      "sources": [
+        "algolia_popular",
+        "beststories",
+        "topstories"
+      ],
+      "matched_keywords": [],
+      "top_comments": [
+        {
+          "id": 50877694,
+          "author": "mrbuttons454",
+          "text": "Someone I work with had a family member fall for a phishing scam. Someone called, claiming to be from Apple Card support. They gave a story about fraudulent charges, claimed it was urgent (I know...), and requested a code via email to verify identity. They sent a password reset request, and the user gave that code over to the caller. I get it, the user was obviously at fault, the email even...",
+          "created_at_iso": "2026-12-13T15:41:48+00:00"
+        },
+        {
+          "id": 50876588,
+          "author": "dj68k",
+          "text": "I understand the necessity of verification , but iCloud's authentication flow is occasionally difficult and if you need to verify your account, reset your password, or do some other \"out of the ordinary things\" to your account, it's one of the most user-hostile experiences I can think of: very strange error messages, reliance on its devices, and sometimes multi-hour waits between steps. I...",
+          "created_at_iso": "2026-12-13T14:10:00+00:00"
+        },
+        {
+          "id": 50879174,
+          "author": "hmokiguess",
+          "text": "Identity and authorization has, for a long time, become an essential service. Just like your passport has government offices to deal with that, so should email and phone by now. Our whole lives are tightly coupled to digital identities and we have zero government offices and departments in place for this. Curious to where these things are headed now that some providers are starting to allow...",
+          "created_at_iso": "2026-12-13T17:55:34+00:00"
+        },
+        {
+          "id": 50877333,
+          "author": "newswangerd",
+          "text": "I was having trouble with this on appstoreconnect last week. Their page kept returning a 500 with a temporarily unavailable error. Frustratingly, instead of telling me in the UI that their service was down, the web page told me that my password was wrong. After their services came back online I couldn't log in because my account had been locked, presumably for making too many requests on their...",
+          "created_at_iso": "2026-12-13T15:12:11+00:00"
+        },
+        {
+          "id": 50877664,
+          "author": "randerson",
+          "text": "I encountered the 503 a couple days ago as part of the Unlock Account flow. My account is always getting locked. Each time I access iCloud from the web I have to go through a lengthy unlock process. I guess due to constant attempts from bots at guessing my password. I often can't go 24 hours without it being locked. I'm confident that there are no old devices with old credentials stored. Does...",
+          "created_at_iso": "2026-12-13T15:38:26+00:00"
+        }
+      ]
+    },
+    {
+      "id": 50891230,
+      "title": "Algorithmic wage experiments destabilize nursing",
+      "url": "https://ainowinstitute.org/publications/research/same-gig-different-pay",
+      "domain": "ainowinstitute.org",
+      "hn_url": "https://news.ycombinator.com/item?id=50891230",
+      "points": 190,
+      "comments_count": 200,
+      "author": "50kIters",
+      "created_at_iso": "2026-12-14T15:22:01+00:00",
+      "age_hours": 13.99,
+      "already_seen": false,
+      "rank_score": 160.724,
+      "velocity_per_hour": 32.88,
+      "is_rising": false,
+      "sources": [
+        "algolia_popular",
+        "algolia_recent_top",
+        "beststories",
+        "topstories"
+      ],
+      "matched_keywords": [],
+      "top_comments": [
+        {
+          "id": 50892582,
+          "author": "DrScientist",
+          "text": "There is an old time union man in the Uk who likes to tell the story of working in the docks before unionisiation. You'd queue up early in the morning and the bosses would hand out tokens that represented that days work, sometimes they would just throw them in the air and let people fight for it. Sure the gig economy suits some people - here in the UK you can be a locum nurse typically getting...",
+          "created_at_iso": "2026-12-14T16:42:59+00:00"
+        },
+        {
+          "id": 50892412,
+          "author": "zetazzed",
+          "text": "In every software job I’ve ever worked, there has been more than a 3.93% gap between wages of people doing the same job.",
+          "created_at_iso": "2026-12-14T16:32:25+00:00"
+        },
+        {
+          "id": 50891819,
+          "author": "dwedge",
+          "text": "This is screwed up but unless I'm reading it wrong, I was expecting much more than a 3.93% drift between highest and lowest paid",
+          "created_at_iso": "2026-12-14T15:56:36+00:00"
+        },
+        {
+          "id": 50892049,
+          "author": "nullorempty",
+          "text": "Where is the beekeeper? On a more serious and sobering note: we all allow this to go on with our silence. Unions is definitely a good way to go.",
+          "created_at_iso": "2026-12-14T16:10:12+00:00"
+        },
+        {
+          "id": 50899406,
+          "author": "throwitaway222",
+          "text": "I think it's becoming very clear humans won't be in charge of things soon. Maybe the wealthy, but humans, no AI will be in charge. At some point even wealthy people will not be.",
+          "created_at_iso": "2026-12-15T00:41:58+00:00"
+        }
+      ]
+    },
+    {
+      "id": 50895419,
+      "title": "Technical Review at Oxide",
+      "url": "https://rfd.shared.oxide.computer/rfd/0801",
+      "domain": "rfd.shared.oxide.computer",
+      "hn_url": "https://news.ycombinator.com/item?id=50895419",
+      "points": 290,
+      "comments_count": 85,
+      "author": "steveklabnik",
+      "created_at_iso": "2026-12-14T19:25:33+00:00",
+      "age_hours": 9.93,
+      "already_seen": false,
+      "rank_score": 159.911,
+      "velocity_per_hour": 40.76,
+      "is_rising": false,
+      "sources": [
+        "algolia_popular",
+        "algolia_recent_top",
+        "beststories",
+        "topstories"
+      ],
+      "matched_keywords": [],
+      "top_comments": [
+        {
+          "id": 50899123,
+          "author": "NobodyNada",
+          "text": "I really like section 4.2, \"LLM-authored code comments\": > Writing prose forces us to test our own thinking — and this is especially true with respect to artifact comments: writing the narrative around code constitutes the first and most fundamental form of self-review. Using an LLM to write code comments deprives us of that self-review, while also making the code harder for others to review...",
+          "created_at_iso": "2026-12-15T00:08:41+00:00"
+        },
+        {
+          "id": 50898366,
+          "author": "Manuel_D",
+          "text": "My company made similar moves a couple months ago. We have Greptile review PRs, and if it's 5/5 we won't require a human reviewer (subject to code owners restrictions on critical modules, which always require human review). More broadly, I think the human review is being pushed up to a higher level of abstractions. In the same vein that nobody really reads compiled machine code outside of a...",
+          "created_at_iso": "2026-12-14T22:48:08+00:00"
+        },
+        {
+          "id": 50897450,
+          "author": "bcantrill",
+          "text": "To give a little context for this, this RFD came out of some of the (well-meaning!) tension that we have observed internally at Oxide, and (to a lesser degree) some of the I-have-never-seen-the-code madness that seems to be today's dominant paradigm in online software engineering discourse. But I would not that other organizations are grappling with the same questions[0] -- and I would be...",
+          "created_at_iso": "2026-12-14T21:32:00+00:00"
+        },
+        {
+          "id": 50897947,
+          "author": "f3408fh",
+          "text": "I haven't had a chance to read the article yet, but this has also been a point of contention where I work. We've settled on having Claude assess the risk level of each PR, which determines whether an additional human review is required or if the author and an automated AI review are sufficient. With this system, an additional human review is never required for dev but may be required for prod...",
+          "created_at_iso": "2026-12-14T22:09:20+00:00"
+        },
+        {
+          "id": 50898606,
+          "author": "memjay",
+          "text": "Sadly my company goes the exact opposite way. Reviews are frowned upon and reading code is the worst sin. Everything needs to be automated. PR descriptions, review comments, fixing review comments, answering review comments. Everything generated, nothing read. I hate it. This rigor you can get from thinking deeply about systems and building them nicely is such an awesome thing. Would love to...",
+          "created_at_iso": "2026-12-14T23:11:09+00:00"
+        }
+      ]
+    },
+    {
+      "id": 50891222,
+      "title": "Service Degradation on Microsoft 365",
+      "url": "https://status.cloud.microsoft/#2026-12-14",
+      "domain": "status.cloud.microsoft",
+      "hn_url": "https://news.ycombinator.com/item?id=50891222",
+      "points": 274,
+      "comments_count": 118,
+      "author": "rmedaer",
+      "created_at_iso": "2026-12-14T15:21:29+00:00",
+      "age_hours": 13.99,
+      "already_seen": false,
+      "rank_score": 151.395,
+      "velocity_per_hour": 30.97,
+      "is_rising": false,
+      "sources": [
+        "algolia_popular",
+        "algolia_recent_top",
+        "beststories",
+        "topstories"
+      ],
+      "matched_keywords": [],
+      "top_comments": [
+        {
+          "id": 50891293,
+          "author": "rmedaer",
+          "text": "Status Update on Monday, December 14, 2026 at 3:15:33 PM UTC We’ve identified a network-level issue in West Europe impacting multiple Microsoft 365 services. We’re reviewing diagnostics to isolate the root cause, and in parallel, we’re reviewing failover options to mitigate impact. Scope of impact: The majority of reports have been from the Europe region, however, the scope of the issue is...",
+          "created_at_iso": "2026-12-14T15:25:05+00:00"
+        },
+        {
+          "id": 50893354,
+          "author": "anon01010101",
+          "text": "They were having Azure DNS partial outage earlier - https://azure.status.microsoft/en-us/status - but they are claiming that it has recovered. We saw Azure Frontdoor 5xx for clients in EMEA between 12:00 and 14:00 UTC.",
+          "created_at_iso": "2026-12-14T17:22:31+00:00"
+        },
+        {
+          "id": 50894730,
+          "author": "guybedo",
+          "text": "time for a shameless plug here: I've built https://leworkspace.fr, it's an ambitious project to replace microsoft 365 (email, teams, drive, office docs, pdf, tasks, etc...). Built and hosted in France, launching soon",
+          "created_at_iso": "2026-12-14T18:45:27+00:00"
+        },
+        {
+          "id": 50893054,
+          "author": "quietmetric",
+          "text": "First thing I did was to roll our ingress pods (we run in an AKS cluster) to rule out that it was our issue. No change. We were seeing error rates of ~40% for 50 minutes on our West Europe endpoints. We have the same workloads in North Europe, and there was zero change in error rates during this period. This makes it pretty clear that the issue was in the AFD routing layer and not in anything...",
+          "created_at_iso": "2026-12-14T17:05:49+00:00"
+        },
+        {
+          "id": 50895647,
+          "author": "Procrastes",
+          "text": "Possibly related? ~ Dropbox is not working as expected for some users as part of Microsoft365 integration. New incident: Investigating We are currently investigating this issue. Time posted Dec 13, 09:17 UTC Components affected Operational Website Operational Desktop Application Operational Mobile Application",
+          "created_at_iso": "2026-12-14T19:35:52+00:00"
+        }
+      ]
+    },
+    {
+      "id": 50876644,
+      "title": "I turned my hometown into a 144 km² open world by talking to an old Echo Dot",
+      "url": "https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/",
+      "domain": "quesma.com",
+      "hn_url": "https://news.ycombinator.com/item?id=50876644",
+      "points": 418,
+      "comments_count": 161,
+      "author": "kotrys_bartas",
+      "created_at_iso": "2026-12-13T14:14:38+00:00",
+      "age_hours": 39.11,
+      "already_seen": false,
+      "rank_score": 147.554,
+      "velocity_per_hour": 16.25,
+      "is_rising": false,
+      "sources": [
+        "algolia_popular",
+        "beststories",
+        "topstories"
+      ],
+      "matched_keywords": [],
+      "top_comments": [
+        {
+          "id": 50877953,
+          "author": "zellyn",
+          "text": "This is fantastic. I see lots of negative comments about the quality, but the fact that real neighbors have enjoyed it pretty much speaks for itself! Are you thinking about allowing other people to contribute improvements? On the one hand, it would be fun for everyone to be able to constantly improve it. On the other, you’d be in the business of content moderation and combating the inevitable...",
+          "created_at_iso": "2026-12-13T16:03:52+00:00"
+        },
+        {
+          "id": 50876980,
+          "author": "post-it",
+          "text": "Interesting, I've been working on something similar with my hometown. I've been finding the process a lot more expensive: Sonnet builds decent buildings if there's good photos, for around $0.50/building. Opus does a better job for up to around $10/building. Even with ~$1000/week in usage on my Claude Ultra plan, it would take a long time to build out the whole city. OP is doing this on a...",
+          "created_at_iso": "2026-12-13T14:45:16+00:00"
+        },
+        {
+          "id": 50877488,
+          "author": "yellow_lead",
+          "text": "Still haven't seen a good quality vibe coded game.",
+          "created_at_iso": "2026-12-13T15:23:44+00:00"
+        },
+        {
+          "id": 50879485,
+          "author": "syntaxing",
+          "text": "Very cool project! That being said, there’s a ton on options in between Amazon echo and the Reachy Mini. You can even get home assistants voice PE and self host the TTS and STT all on the studio. I do the same now on puny 8GB Orin Nano.",
+          "created_at_iso": "2026-12-13T18:28:14+00:00"
+        },
+        {
+          "id": 50881932,
+          "author": "TrisEck",
+          "text": "> It is hard to see the limits of AI. Maybe our imagination is the bottleneck? I agree, but it’s not the whole picture. The second most important part is actually using the capabilities of AI. In my personal experience even many smart friends of mine are struggling to accept and leverage the exponentially increasing potential of LLMs.",
+          "created_at_iso": "2026-12-13T22:00:51+00:00"
+        }
+      ]
+    },
+    {
+      "id": 50896804,
+      "title": "MacBooks can feel what you type: read keystrokes from the built-in motion sensor",
+      "url": "https://github.com/ds-kimi/keytremor",
+      "domain": "github.com",
+      "hn_url": "https://news.ycombinator.com/item?id=50896804",
+      "points": 244,
+      "comments_count": 76,
+      "author": "daRealDodo",
+      "created_at_iso": "2026-12-14T20:43:21+00:00",
+      "age_hours": 8.63,
+      "already_seen": false,
+      "rank_score": 143.624,
+      "velocity_per_hour": 40.16,
+      "is_rising": false,
+      "sources": [
+        "algolia_popular",
+        "algolia_recent_top",
+        "beststories",
+        "topstories"
+      ],
+      "matched_keywords": [],
+      "top_comments": [
+        {
+          "id": 50901234,
+          "author": "fchicken",
+          "text": "Also the microphone to triangulate sound. The israelis did that research....",
+          "created_at_iso": "2026-12-15T05:17:17+00:00"
+        },
+        {
+          "id": 50900749,
+          "author": "1e1a",
+          "text": "Hah, I tried the exactly the same thing early this year! I believe my model had very similar performance. I very much hope apple doesn't completely lock down access to this IMU, as there are plenty of actually useful applications for it. Another interesting direction to take this in, would be to use the vibration after key presses to characterize the surface the laptop is placed on.",
+          "created_at_iso": "2026-12-15T03:55:58+00:00"
+        },
+        {
+          "id": 50897304,
+          "author": "teravor",
+          "text": "you can do so much better using a microphone. here is one of the first ancient showcases of this: https://github.com/shoyo/acoustic-keylogger one way how you could actually do it these days would be to develop a model which isolates individual acoustic key-actions and clusters them. then you end up with a trivial substitution cipher (because you don't have the key -> cluster mapping) which you...",
+          "created_at_iso": "2026-12-14T21:20:46+00:00"
+        },
+        {
+          "id": 50897176,
+          "author": "0l",
+          "text": "Original paper on which this is based: https://arxiv.org/abs/2609.21569",
+          "created_at_iso": "2026-12-14T21:10:14+00:00"
+        },
+        {
+          "id": 50898653,
+          "author": "wiretrace",
+          "text": "fun prior art: (sp)iPhone, CCS 2011. a phone just lying on the desk beside a keyboard recovered typed words using its 100 Hz accelerometer.",
+          "created_at_iso": "2026-12-14T23:15:05+00:00"
+        }
+      ]
+    },
+    {
+      "id": 50899093,
+      "title": "Verification of the Alpöge–Anonymous–Claude Lean Proofs",
+      "url": "https://math.mit.edu/~drew/alpoge-anon-claude/index.html",
+      "domain": "math.mit.edu",
+      "hn_url": "https://news.ycombinator.com/item?id=50899093",
+      "points": 67,
+      "comments_count": 58,
+      "author": "slopinthebag",
+      "created_at_iso": "2026-12-15T00:05:28+00:00",
+      "age_hours": 5.26,
+      "already_seen": false,
+      "rank_score": 70.232,
+      "velocity_per_hour": 27.62,
+      "is_rising": true,
+      "sources": [
+        "algolia_popular",
+        "algolia_recent_top",
+        "algolia_rising",
+        "beststories",
+        "topstories"
+      ],
+      "matched_keywords": [],
+      "top_comments": [
+        {
+          "id": 50899094,
+          "author": "slopinthebag",
+          "text": "Apparently the lean proofs have been obfuscated. For example: theorem w072955.w765667 : AbcInequalityRationals.Statement := W439130.W398142 and theorem w143389 {y : F} (hy : V P : v921748 k F, 0≤P.v121985x→0≤P.v121985y） the obfuscation is systemic and goes well beyond theorem names.",
+          "created_at_iso": "2026-12-15T00:05:28+00:00"
+        },
+        {
+          "id": 50900774,
+          "author": "ChrisArchitect",
+          "text": "Earlier: https://news.ycombinator.com/item?id=50897003",
+          "created_at_iso": "2026-12-15T04:00:00+00:00"
+        },
+        {
+          "id": 50899709,
+          "author": "hannofcart",
+          "text": "As a mathematics know-nothing, could someone in the know pls shed light on whether this is 14 million lines of genuinely complex logic in Lean, or is it the case that the proof is very long because it includes a lot of code that is actually data? Or to put it another way, if I were to randomly sample 10 consecutive lines in the 14M lines of proof would I be much more likely to land on part of...",
+          "created_at_iso": "2026-12-15T01:19:39+00:00"
+        },
+        {
+          "id": 50899895,
+          "author": "bhouston",
+          "text": "I guess we just have to target a few hundred agents at the obfuscated code now right? It should be possible to brute force fix this obfustication? Just adds some cost + time.",
+          "created_at_iso": "2026-12-15T01:48:33+00:00"
+        },
+        {
+          "id": 50899556,
+          "author": "tristanj",
+          "text": "First, people complained that the Riemann hypothesis proof was Lean slop. It was 17 million lines long, had irrelevant subproofs that that simply returned True, and the cleaned up version is 99.5% shorter. The poor quality of the Lean proof caused a lot of drama, and led many people to accuse the proof of being fake. So when Levent solved more problems, he decided to just announce the results...",
+          "created_at_iso": "2026-12-15T00:59:36+00:00"
+        }
+      ]
+    },
+    {
+      "id": 50899866,
+      "title": "Kill Your Darlings: Your Network Edge Needs to Go",
+      "url": "https://taggart-tech.com/edge/",
+      "domain": "taggart-tech.com",
+      "hn_url": "https://news.ycombinator.com/item?id=50899866",
+      "points": 50,
+      "comments_count": 16,
+      "author": "renehsz",
+      "created_at_iso": "2026-12-15T01:44:10+00:00",
+      "age_hours": 3.62,
+      "already_seen": false,
+      "rank_score": 38.233,
+      "velocity_per_hour": 19.78,
+      "is_rising": true,
+      "sources": [
+        "algolia_popular",
+        "algolia_recent_top",
+        "algolia_rising",
+        "beststories",
+        "topstories"
+      ],
+      "matched_keywords": [],
+      "top_comments": [
+        {
+          "id": 50901247,
+          "author": "10111001",
+          "text": "> These threats are not advanced; the automated attack frameworks operate at roughly the skill equivalent of a first-year pentester. Existing endpoint detection and network detection tools—even free ones—can detect and stop these attackers' activities. Any references to one of the free tools that can do this?",
+          "created_at_iso": "2026-12-15T05:19:05+00:00"
+        },
+        {
+          "id": 50900765,
+          "author": "hannofcart",
+          "text": "> The attackers now move less like a thief in the night and more like a torrential downpour: both are trying to get into your house, but the thief is a slow, singular actor. I use a similar analogy at work: - Imagine there were wolves at the door - These wolves don’t sleep, they don’t tire - They relentlessly sniff and paw at every nook and gap, till they get an opening - They only need to get...",
+          "created_at_iso": "2026-12-15T03:57:47+00:00"
+        },
+        {
+          "id": 50901114,
+          "author": "goblinux",
+          "text": "What do we do about the networked industrial edge? There continues to be no budget for upgrades there, and patching is truly not an option given the specialization and age of the hardware frequently down there. This is scarier to me than email or financial infrastructure going down. Power, water, food, medicine are all relying on such brittle systems. This is the part I struggle with as a...",
+          "created_at_iso": "2026-12-15T04:55:18+00:00"
+        },
+        {
+          "id": 50901161,
+          "author": "frostbyte64",
+          "text": "Why are we downplaying the offensive frameworks here? No, it's definitely not equivalent to a first-year pentester. That's a joke. It helps you move at light speed and sure, you can wire up the same harness yourself but that takes time. Every decent OSS offensive framework is months of initial work.",
+          "created_at_iso": "2026-12-15T05:02:18+00:00"
+        },
+        {
+          "id": 50900153,
+          "author": "nemothekid",
+          "text": ">Instead, every group of assets, every service—especially the remotely-accessed ones—is gated behind access control rules based on identity. When you sign into the WireGuard network with your OAuth 2.0 or OIDC claims, your access is determined based on the verified identity. \"Verified\" here means strong credentials such as hardware keys, MFA, etc. Authentication then leads naturally to...",
+          "created_at_iso": "2026-12-15T02:28:22+00:00"
+        }
+      ]
+    },
+    {
+      "id": 50899849,
+      "title": "Haiku Activity and Contract Report, November 2026",
+      "url": "https://www.haiku-os.org/blog/waddlesplash/2026-12-14-haiku_activity_contract_report_november_2026",
+      "domain": "haiku-os.org",
+      "hn_url": "https://news.ycombinator.com/item?id=50899849",
+      "points": 50,
+      "comments_count": 16,
+      "author": "renehsz",
+      "created_at_iso": "2026-12-15T01:41:33+00:00",
+      "age_hours": 3.66,
+      "already_seen": false,
+      "rank_score": 38.129,
+      "velocity_per_hour": 19.56,
+      "is_rising": true,
+      "sources": [
+        "algolia_popular",
+        "algolia_recent_top",
+        "algolia_rising",
+        "beststories",
+        "topstories"
+      ],
+      "matched_keywords": [],
+      "top_comments": [
+        {
+          "id": 50900114,
+          "author": "snvzz",
+          "text": "Haiku has enacted a full ban on AI[0]. The community seems to have coalesced into RenkuOS[1], led by Coldfirex (Alan Shearer) who's a long-time Haiku contributor. Forked back in September, it has been accelerating. From 3-12 PR/week back then to 390 last 7d. Currently at 964 merged, 339 open. kallisti5 (Alexander von Gluck IV), a former Haiku board member and long-time core developer, has made...",
+          "created_at_iso": "2026-12-15T02:23:23+00:00"
+        },
+        {
+          "id": 50900672,
+          "author": "colesantiago",
+          "text": "Trying to stop any project from using AI is pointless. No amount of trying to enforce LICENSE.md would help at all. Coles law: Any OSS project that doesn't use AI will eventually be forked, copied and accelerated with a competing fork. It is like trying to stand in the middle of a train track with a 'Stop' sign towards an incoming high speed rail train. The same thing happened with Asahi Linux...",
+          "created_at_iso": "2026-12-15T03:44:01+00:00"
+        }
+      ]
+    },
+    {
+      "id": 50899701,
+      "title": "Young adults are poor despite every metric which suggests otherwise",
+      "url": "https://twitter.com/JohannKurtz/status/2077113148524417439",
+      "domain": "twitter.com",
+      "hn_url": "https://news.ycombinator.com/item?id=50899701",
+      "points": 29,
+      "comments_count": 12,
+      "author": "ParentiSoundSys",
+      "created_at_iso": "2026-12-15T01:18:24+00:00",
+      "age_hours": 4.05,
+      "already_seen": false,
+      "rank_score": 23.462,
+      "velocity_per_hour": 11.16,
+      "is_rising": true,
+      "sources": [
+        "algolia_recent_top",
+        "algolia_rising",
+        "beststories",
+        "topstories"
+      ],
+      "matched_keywords": [],
+      "top_comments": [
+        {
+          "id": 50899984,
+          "author": "ggm",
+          "text": "The component of take home pay required to cover rent or mortgage is significantly higher than for the parents generation at the same age. Other things being equal food is probably within scale and in some instances (protein) cheaper, and the end of smoking got rid of a huge cash outlay. Young people drink less so there's that too, and clothes are cheaper. Streaming, Internet and associated...",
+          "created_at_iso": "2026-12-15T02:02:33+00:00"
+        },
+        {
+          "id": 50900886,
+          "author": "Shitty-kitty",
+          "text": "Housing is a huge issue. People love to blame NIMBY, but people being selfish is as old as humanity. The way they got around the problem in previous generations was by extending the suburbs, well now they are at the limits of what can be considered a tolerable commute.",
+          "created_at_iso": "2026-12-15T04:18:04+00:00"
+        },
+        {
+          "id": 50900800,
+          "author": "ChrisArchitect",
+          "text": "Article from July; Some discussion at the time: https://news.ycombinator.com/item?id=48959473",
+          "created_at_iso": "2026-12-15T04:03:15+00:00"
+        },
+        {
+          "id": 50900936,
+          "author": "N_Lens",
+          "text": "We’re draining the commons of the essentials that support life in exchange for empty paper wealth and meaningless yet deleterious luxuries like fast food and social media.",
+          "created_at_iso": "2026-12-15T04:24:55+00:00"
+        },
+        {
+          "id": 50899891,
+          "author": "nukanse",
+          "text": "OECD countries spend 50% of GDP. That means wages are 50% smaller than the productivity. Even worse, the state lies about GDP with tricks like hedonics, so public spending id even larger. That's why young's life is harder than their parents.",
+          "created_at_iso": "2026-12-15T01:48:06+00:00"
+        }
+      ]
+    }
+  ]
+}

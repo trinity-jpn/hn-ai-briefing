@@ -1,0 +1,76 @@
+name: Daily HN Briefing
+
+on:
+  schedule:
+    # 22:30 UTC == 07:30 Asia/Tokyo every day (JST has no DST)
+    - cron: "30 22 * * *"
+  workflow_dispatch:
+    inputs:
+      force_weekly:
+        description: "Also synthesize Weekly Conclusion today"
+        required: false
+        default: false
+        type: boolean
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-hn-briefing
+  cancel-in-progress: false
+
+jobs:
+  update-briefing:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: "pip"
+
+      - name: Install dependencies
+        run: python -m pip install --upgrade pip && pip install -r requirements.txt
+
+      - name: Fetch live Hacker News AI and Overall candidates
+        run: |
+          python fetch_hn_ai.py --mode ai --out data/raw_candidates.json --history history.json --limit 25
+          python fetch_hn_ai.py --mode overall --out data/raw_overall_candidates.json --history history.json --limit 25
+
+      - name: Curate briefings via Gemini API
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: |
+          if [ "${{ inputs.force_weekly }}" = "true" ]; then
+            python curate_with_gemini.py --force-weekly
+          else
+            python curate_with_gemini.py
+          fi
+
+      - name: Render Markdown archives
+        run: |
+          python render_markdown.py
+          python render_markdown.py --overall
+          if ls data/weekly/*.json >/dev/null 2>&1; then
+            python render_markdown.py --weekly
+          fi
+
+      - name: Render Antigravity and standalone GitHub Pages UI
+        run: |
+          python render_ui.py --read-state data/read_state.json --output digests/ios_briefing.html
+          python render_ui.py --standalone --read-state data/read_state.json --output docs/index.html
+
+      - name: Commit and push updated briefings
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/ digests/ docs/ history.json latest*.md
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: update daily HN briefing ($(TZ=Asia/Tokyo date +%Y-%m-%d))"
+            git push
+          else
+            echo "No changes to commit."
+          fi

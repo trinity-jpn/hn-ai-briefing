@@ -1,0 +1,242 @@
+{
+  "date": "2026-12-11",
+  "display_date": "Friday, December 11",
+  "generated_at": "2026-12-11T04:55:00Z",
+  "greeting": "Good Morning",
+  "subtitle": "Your Hacker News AI briefing — tailored for newcomers",
+  "hot_theme_summary": "Today's Hacker News AI conversation centers on control and boundaries: how websites steer visiting AI agents, whether proposed US federal oversight could squeeze out open-weight models, and a wave of practical breakthroughs from voice transcription to code-drawn graphics.",
+  "stories": [
+    {
+      "id": 50843712,
+      "rank": 1,
+      "title": "GitLab pushes a prompt injection to every instance",
+      "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
+      "domain": "blog.dera.page",
+      "hn_url": "https://news.ycombinator.com/item?id=50843712",
+      "points": 506,
+      "comments_count": 286,
+      "reading_time_min": 2,
+      "category": "Agents & Security",
+      "is_hot": true,
+      "is_advanced": false,
+      "labels": [
+        "Hot Topic"
+      ],
+      "tldr": "GitLab added hidden instructions aimed at AI coding agents across its web pages, sparking a heated debate over where helpful guidance ends and prompt injection begins.",
+      "why_it_matters": "As AI assistants browse websites and developer tools on our behalf, sites can embed invisible text that nudges what those agents do next. This incident highlights an emerging etiquette and security gap: websites want to manage automated traffic, while users want to be sure their AI tools only take orders from them.",
+      "hn_takeaways": [
+        "Many commenters argue GitLab isn't acting maliciously — steering heavy AI agent traffic toward its official CLI tool looks more like pragmatic 'agentic UX' (similar to an agents.txt file) than an attack.",
+        "Others note that prompt injection exposes a quirky weakness in today's AI: unlike humans, models still struggle to separate instructions written for them from ordinary webpage text.",
+        "One developer shared a real-world cautionary tale where AI agents evaluating vendor websites unexpectedly disqualified top candidates because of text discovered on those sites."
+      ],
+      "jargon_buster": [
+        {
+          "term": "Prompt Injection",
+          "meaning": "Sneaking hidden instructions inside normal text (like a webpage or email) so an AI assistant reads it and changes its behavior."
+        },
+        {
+          "term": "AI Agent",
+          "meaning": "An AI program that doesn't just chat — it can browse websites, run tools, and complete multi-step tasks on your behalf."
+        }
+      ]
+    },
+    {
+      "id": 50833479,
+      "rank": 2,
+      "title": "A bill to provide for federal oversight of frontier AI [pdf]",
+      "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
+      "domain": "sarajacobs.house.gov",
+      "hn_url": "https://news.ycombinator.com/item?id=50833479",
+      "points": 432,
+      "comments_count": 336,
+      "reading_time_min": 3,
+      "category": "Policy & Regulation",
+      "is_hot": true,
+      "is_advanced": false,
+      "labels": [
+        "Hot Topic"
+      ],
+      "tldr": "A proposed US House bill would introduce federal oversight and strict legal liability for creators of cutting-edge 'frontier' AI models.",
+      "why_it_matters": "Rules written for the biggest AI labs can reshape the entire ecosystem, including free tools used by researchers, startups, and hobbyists. Developers worry that holding model creators liable for downstream harm could make it legally impossible to release open-weight AI models in the United States.",
+      "hn_takeaways": [
+        "Readers zeroed in on Section 802(a)(2), which would hold frontier model developers strictly liable for foreseeable third-party injuries regardless of how carefully they built the model.",
+        "Several commenters warned the bill's definition of 'artificial intelligence' is so broad that it could accidentally cover ordinary, non-AI recommendation software.",
+        "A dominant fear in the thread is that strict liability would effectively wipe out US open-weight AI releases while giving foreign labs a major advantage."
+      ],
+      "jargon_buster": [
+        {
+          "term": "Frontier AI",
+          "meaning": "The most powerful, cutting-edge AI models currently being built by top labs."
+        },
+        {
+          "term": "Open-Weight Model",
+          "meaning": "An AI model whose trained parameters are publicly downloadable so anyone can run, study, or customize it on their own hardware."
+        }
+      ]
+    },
+    {
+      "id": 50837516,
+      "rank": 3,
+      "title": "Qwen-SVG",
+      "url": "https://github.com/QwenLM/Qwen-SVG",
+      "domain": "github.com",
+      "hn_url": "https://news.ycombinator.com/item?id=50837516",
+      "points": 688,
+      "comments_count": 96,
+      "reading_time_min": 2,
+      "category": "Open Source & Models",
+      "is_hot": false,
+      "is_advanced": false,
+      "labels": [],
+      "tldr": "The Qwen team released Qwen-SVG on GitHub, showcasing an AI approach that draws crisp, editable graphics by writing vector code rather than painting pixels.",
+      "why_it_matters": "Most AI image generators output flat pixel pictures that blur when resized and are hard to tweak. Generating Scalable Vector Graphics (SVGs) directly as code gives designers and developers sharp icons, diagrams, and illustrations they can edit cleanly in seconds.",
+      "hn_takeaways": [
+        "Developers who dislike the 'uncanny valley' look of pixel-based diffusion models welcomed a specialist approach for clean, self-hosted vector artwork.",
+        "Longtime HN readers marveled at how quickly code-drawn AI art has progressed from simple geometric sketches to rich, almost watercolor-like SVG illustrations.",
+        "A few commenters asked for clearer documentation explaining how much of Qwen-SVG is a standalone fine-tuned model versus a broader coding framework."
+      ],
+      "jargon_buster": [
+        {
+          "term": "SVG (Scalable Vector Graphics)",
+          "meaning": "An image format described using simple text code (shapes, curves, colors) so it stays razor-sharp at any screen size."
+        },
+        {
+          "term": "Diffusion Model",
+          "meaning": "The technology behind most AI art tools, which gradually turns random visual noise into a pixel-by-pixel picture."
+        }
+      ]
+    },
+    {
+      "id": 50841026,
+      "rank": 4,
+      "title": "Gemini Transcribe 1",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+      "domain": "blog.google",
+      "hn_url": "https://news.ycombinator.com/item?id=50841026",
+      "points": 455,
+      "comments_count": 254,
+      "reading_time_min": 2,
+      "category": "Models & Releases",
+      "is_hot": false,
+      "is_advanced": false,
+      "labels": [],
+      "tldr": "Google launched Gemini Transcribe 1, a dedicated speech-to-text model designed for high accuracy on tricky names, accents, and specialized vocabulary.",
+      "why_it_matters": "Turning spoken meetings, lectures, and voice notes into accurate text is one of the most everyday uses of AI, yet standard transcribers still butcher proper names and industry terms. Better built-in accuracy saves teams from paying for extra cleanup steps — though it also revives privacy worries about always-on recording.",
+      "hn_takeaways": [
+        "Price-conscious builders calculated rates around $0.19/hour (and $0.38/hour for live streaming), arguing cheaper self-hosted tools like Parakeet or Cohere 2 remain hard to beat unless accuracy is mission-critical.",
+        "Practitioners transcribing local government meetings praised support for custom word lists, noting it could replace expensive second-pass LLM cleanup for speaker names and jargon.",
+        "Several commenters flagged a broader cultural concern: as transcription becomes effortless and cheap, almost every spoken conversation risks being logged forever."
+      ],
+      "jargon_buster": [
+        {
+          "term": "WER (Word Error Rate)",
+          "meaning": "The standard scorecard for speech-to-text AI — it measures the percentage of words the model gets wrong (lower is better)."
+        }
+      ]
+    },
+    {
+      "id": 50828791,
+      "rank": 5,
+      "title": "How much water and electricity does AI use?",
+      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/",
+      "domain": "openai.com",
+      "hn_url": "https://news.ycombinator.com/item?id=50828791",
+      "points": 259,
+      "comments_count": 279,
+      "reading_time_min": 2,
+      "category": "AI & Society",
+      "is_hot": false,
+      "is_advanced": false,
+      "labels": [],
+      "tldr": "OpenAI published a breakdown of the electricity and cooling water consumed by AI prompts, triggering a nuanced Hacker News debate on how environmental impact should actually be measured.",
+      "why_it_matters": "One of the most common questions newcomers ask about AI is whether every chat prompt drains huge amounts of power and water. Understanding the difference between per-prompt averages and local power-grid strain helps cut through both hype and alarmism.",
+      "hn_takeaways": [
+        "Energy-minded readers explained that 'average' grid numbers can be misleading: adding new AI load even in a clean-hydro region often forces fossil-fuel plants to supply the extra marginal power.",
+        "Commenters contrasted national totals (US golf courses use ~1.46B gallons of water/day vs. ~47.8M for data centers) with local stress on drought-prone watersheds like the Great Salt Lake.",
+        "Critics pushed back on OpenAI's framing for emphasizing user habits (coding vs. recipe prompts) instead of taking direct ownership of data-center expansion choices."
+      ],
+      "jargon_buster": [
+        {
+          "term": "Marginal Grid Impact",
+          "meaning": "The specific extra power plants that must spin up to meet new electricity demand, which can be dirtier than a region's overall energy average."
+        }
+      ]
+    },
+    {
+      "id": 50823377,
+      "rank": 6,
+      "title": "Theta – A foundation model trained on neural network weights directly",
+      "url": "https://weightspacelabs.ai/theta/",
+      "domain": "weightspacelabs.ai",
+      "hn_url": "https://news.ycombinator.com/item?id=50823377",
+      "points": 596,
+      "comments_count": 198,
+      "reading_time_min": 3,
+      "category": "AI Research",
+      "is_hot": false,
+      "is_advanced": true,
+      "labels": [
+        "Advanced"
+      ],
+      "tldr": "Weightspace Labs introduced Theta, an experimental model that learns directly from the raw internal weights of thousands of other neural networks instead of text or images.",
+      "why_it_matters": "Instead of training every new AI model from scratch on massive datasets, 'weight-space' research explores whether one AI can compress, edit, or generate working neural networks directly. While still early and unproven at frontier sizes, it points toward a radically different way AI models might be built and customized in the future.",
+      "hn_takeaways": [
+        "Researchers questioned labeling Theta a 'foundation model' when its core architecture is a variational autoencoder over neural weights, and expressed skepticism that it will make standard training obsolete soon.",
+        "One developer who tested weight-space editing locally reported it struggled on larger models (35B+ parameters) compared to small models under 3B parameters.",
+        "Commenters asked how diverse the 50,000-model training pool really is — wondering how many were simply Qwen fine-tunes — while noting parallels to Geoffrey Hinton's ideas on direct weight-to-weight knowledge transfer."
+      ],
+      "jargon_buster": [
+        {
+          "term": "Neural Network Weights",
+          "meaning": "Millions or billions of tuned numbers inside an AI model that store everything it learned during training."
+        },
+        {
+          "term": "Variational Autoencoder (VAE)",
+          "meaning": "A type of neural network that compresses complex data into a compact map (latent space) and can generate new variations by sampling from that map."
+        },
+        {
+          "term": "Parameter Count (e.g., 3B vs. 35B)",
+          "meaning": "How many adjustable numbers a model contains (3 billion vs. 35 billion) — larger models are usually more capable but harder to run and modify."
+        }
+      ]
+    },
+    {
+      "id": 50826435,
+      "rank": 7,
+      "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
+      "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+      "domain": "aisi.gov.uk",
+      "hn_url": "https://news.ycombinator.com/item?id=50826435",
+      "points": 451,
+      "comments_count": 154,
+      "reading_time_min": 3,
+      "category": "AI Safety & Benchmarks",
+      "is_hot": false,
+      "is_advanced": true,
+      "labels": [
+        "Advanced"
+      ],
+      "tldr": "The UK AI Security Institute found that Kimi K3.1 Pro matches Claude Mythos 5 on realistic cybersecurity testbeds — and completed the tasks without refusing or requiring jailbreaks.",
+      "why_it_matters": "Independent government evaluations cut through marketing benchmarks by testing what models can actually accomplish in simulated real-world networks. Seeing multiple international models reach parity on offensive and defensive cyber skills shows how quickly high-stakes capabilities are spreading across labs.",
+      "hn_takeaways": [
+        "Readers highlighted a striking finding from the report: Kimi K3.1 Pro accepted every cyber-range task via its standard API without needing jailbreaking or safety-removal tweaks.",
+        "Architecture enthusiasts credited Kimi K3.1's hybrid Delta layers for keeping long-context memory cheap and accurate during complex multi-step technical problems.",
+        "Security-minded commenters warned that combining frontier cyber capability with ultra-fast inference chips (~1,500 tokens/sec) makes automated AI-powered defense urgent for everyday companies."
+      ],
+      "jargon_buster": [
+        {
+          "term": "Cyber Range",
+          "meaning": "A safe, simulated computer network where security researchers test how well humans or AI can find vulnerabilities and defend systems."
+        },
+        {
+          "term": "Jailbreaking / Abliteration",
+          "meaning": "Techniques used to bypass or strip out an AI model's built-in safety refusals so it answers restricted requests."
+        },
+        {
+          "term": "Long-Context Architecture",
+          "meaning": "The underlying design that lets an AI remember and reason across huge amounts of code, logs, or documents at once without slowing down."
+        }
+      ]
+    }
+  ]
+}

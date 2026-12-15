@@ -1,0 +1,245 @@
+{
+  "date": "2026-12-13",
+  "display_date": "Sunday, December 13",
+  "generated_at": "2026-12-13T07:05:00Z",
+  "greeting": "Good Morning",
+  "subtitle": "Top stories across every Hacker News topic today",
+  "hot_theme_summary": "Today's broader Hacker News front page blends scientific detective work, breaking hardware crunches, and deep security craft — from a GPU audit exposing reused images in Alzheimer's papers and Seagate selling out next year's hard drive supply, to Apple Store subscription quotas, an inside look at career diplomats, 400+ niche book picks, critical MediaTek Wi-Fi router flaws, and how P-256 cryptography works inside your passport.",
+  "stories": [
+    {
+      "id": 50870018,
+      "rank": 1,
+      "title": "I found re-used images in Alzheimer's papers",
+      "url": "https://science.caseyhandmer.com/alzheimers/",
+      "domain": "science.caseyhandmer.com",
+      "hn_url": "https://news.ycombinator.com/item?id=50870018",
+      "points": 462,
+      "comments_count": 212,
+      "is_rising": false,
+      "reading_time_min": 3,
+      "category": "Science & Research Integrity",
+      "is_hot": true,
+      "is_advanced": false,
+      "labels": [
+        "Hot Topic"
+      ],
+      "tldr": "Scientist Casey Handmer ran a GPU-powered visual scan across Alzheimer's research papers and uncovered reused, cropped, and altered microscopy images — igniting a major debate over scientific auditing.",
+      "why_it_matters": "Medical research builds layer by layer on published papers, so duplicated or manipulated figures can waste years of funding and erode public trust. Automated GPU image audits show that checking decades of literature at scale is suddenly feasible.",
+      "hn_takeaways": [
+        "A PhD Alzheimer's researcher with an h-index of 35 stepped in with vital context: while calling the audit valuable, they pushed back on the common misconception that a few falsified papers single-handedly misled the entire field down the amyloid path.",
+        "Technical readers praised the GPU matching method — checking rotated, mirrored, rescaled, and recolored image crops — and wondered whether all published scientific images could soon be cross-checked across every author globally.",
+        "Several commenters applauded the push for formal integrity records and accountability, though a few felt parts of the writeup read like AI-assisted prose and were harder to wade through."
+      ],
+      "jargon_buster": [
+        {
+          "term": "Amyloid Hypothesis",
+          "meaning": "A leading medical theory proposing that sticky protein clumps (amyloid plaques) building up in the brain play a central role in triggering Alzheimer's disease."
+        },
+        {
+          "term": "Image Duplication Audit",
+          "meaning": "Using software to scan thousands of scientific figures for recycled photos — even when cropped, flipped, or recolored to look like a new experiment."
+        }
+      ]
+    },
+    {
+      "id": 50871734,
+      "rank": 2,
+      "title": "Seagate has sold out all of next years HDD supply, raising prices to test demand",
+      "url": "https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage",
+      "domain": "tomshardware.com",
+      "hn_url": "https://news.ycombinator.com/item?id=50871734",
+      "points": 147,
+      "comments_count": 100,
+      "is_rising": true,
+      "reading_time_min": 2,
+      "category": "Hardware & Storage Markets",
+      "is_hot": true,
+      "is_advanced": false,
+      "labels": [
+        "Hot Topic"
+      ],
+      "tldr": "Tom's Hardware reports Seagate has sold out its entire next-year hard drive supply amid a 14-quarter storage shortage, pushing profit margins from 20% to 60% as it tests higher prices.",
+      "why_it_matters": "Even in an SSD era, spinning hard drives remain the backbone of cloud backups, home media servers, and massive data centers. When a tiny oligopoly sells out a full year ahead, everyday consumers and small developers feel the squeeze immediately.",
+      "hn_takeaways": [
+        "Skeptical readers asked how much of the sellout represents real end-user data center expansion versus distributors and resellers stockpiling drives ahead of anticipated shortages.",
+        "Frustrated home builders lamented painful upgrade costs across both SSDs and memory, while savvy buyers recommended refurbished enterprise SAS drives as a far better price-per-terabyte value.",
+        "Several commenters bemoaned the lack of real competition left in the hard-drive industry and swapped war stories about drive reliability and avoiding single-vendor risk."
+      ],
+      "jargon_buster": [
+        {
+          "term": "SAS Drive (Serial Attached SCSI)",
+          "meaning": "Heavy-duty enterprise hard drives built for 24/7 data center servers; retired or refurbished units are often cheaper and more durable than new consumer drives."
+        },
+        {
+          "term": "Gross Margin",
+          "meaning": "The percentage of each sale a manufacturer keeps after paying direct production costs — a jump from 20% to 60% signals intense pricing power during a shortage."
+        }
+      ]
+    },
+    {
+      "id": 50864336,
+      "rank": 3,
+      "title": "Apple Store subscription trial sign-ups",
+      "url": "https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups",
+      "domain": "consumerrights.wiki",
+      "hn_url": "https://news.ycombinator.com/item?id=50864336",
+      "points": 475,
+      "comments_count": 282,
+      "is_rising": false,
+      "reading_time_min": 2,
+      "category": "Consumer Rights & Retail",
+      "is_hot": false,
+      "is_advanced": false,
+      "labels": [],
+      "tldr": "A Consumer Rights Wiki entry spotlighting Apple Store subscription trial quotas — where some US staff faced a 40% attachment target before Apple reversed course — drew candid stories from customers and former employees.",
+      "why_it_matters": "When retail stores judge staff on how many recurring subscriptions they attach to every hardware sale, helpful service quickly turns into pushy upselling — and even non-consensual sign-ups.",
+      "hn_takeaways": [
+        "A 16-year Apple retail veteran joined the thread, explaining that store quality suffered as Apple grew too fast to preserve one-on-one help — especially after rolling out a 'one-to-many' policy asking staff to juggle multiple customers at once.",
+        "Readers noted MacRumors reported Apple dropped the 40% subscription-attachment target in US stores and issued a consent reminder memo days after right-to-repair advocate Louis Rossmann publicized the issue.",
+        "Longtime shoppers contrasted early Apple Stores staffed by enthusiastic tech nerds with recent visits where associates pushed unrelated business accounts and trials."
+      ],
+      "jargon_buster": [
+        {
+          "term": "Attachment Rate Quota",
+          "meaning": "A retail sales target requiring employees to bundle add-on services (like warranties or recurring subscriptions) onto a set percentage of product purchases."
+        }
+      ]
+    },
+    {
+      "id": 50861500,
+      "rank": 4,
+      "title": "How Diplomats See the World",
+      "url": "https://asteriskmag.com/issues/15/how-diplomats-see-the-world",
+      "domain": "asteriskmag.com",
+      "hn_url": "https://news.ycombinator.com/item?id=50861500",
+      "points": 722,
+      "comments_count": 180,
+      "is_rising": false,
+      "reading_time_min": 3,
+      "category": "World Affairs & Institutions",
+      "is_hot": false,
+      "is_advanced": false,
+      "labels": [],
+      "tldr": "An insider Asterisk Magazine essay demystifying how career diplomats actually operate — from rigorous selection filters to two-year global rotations — earned over 700 points on Hacker News.",
+      "why_it_matters": "Foreign policy is easy to caricature from headlines, yet embassies quietly manage trade, crisis response, and international relationships every day. Understanding how career civil servants are trained to stay apolitical clarifies why institutional stability matters.",
+      "hn_takeaways": [
+        "Readers were surprised to learn the Foreign Service rotates diplomats across totally different countries and roles every two to three years to prevent entrenchment — debating the trade-off against building deep local expertise.",
+        "A commenter who worked in embassies abroad confirmed the piece rang true, noting diplomats and their families sacrifice a great deal overseas while often being unfairly lumped into 'deep state' caricatures.",
+        "Others praised the essay's candid economic nuance — such as comparing local wages in Kenya against local living costs rather than American benchmarks — and shared the author's companion piece on apolitical civil service."
+      ],
+      "jargon_buster": [
+        {
+          "term": "Foreign Service Rotation",
+          "meaning": "A deliberate policy of moving diplomats to a new country and assignment every 2–3 years so they stay aligned with national policy rather than becoming entrenched in one posting."
+        }
+      ]
+    },
+    {
+      "id": 50865757,
+      "rank": 5,
+      "title": "Ask HN: What are your favorite niche books?",
+      "url": "https://news.ycombinator.com/item?id=50865757",
+      "domain": "news.ycombinator.com",
+      "hn_url": "https://news.ycombinator.com/item?id=50865757",
+      "points": 344,
+      "comments_count": 410,
+      "is_rising": false,
+      "reading_time_min": 2,
+      "category": "Books & Culture",
+      "is_hot": false,
+      "is_advanced": false,
+      "labels": [],
+      "tldr": "A weekend Ask HN thread asking for overlooked, deeply fascinating niche books exploded past 400 comments, turning into a goldmine of cross-disciplinary reading recommendations.",
+      "why_it_matters": "In a feed dominated by breaking tech news, community-curated book lists surface timeless ideas from cooking science, architecture, biology, and experimental history that broaden how engineers think.",
+      "hn_takeaways": [
+        "A former Michelin-star restaurant chef credited Harold McGee's 'On Food and Cooking' with saving their mousses and souffles early in their career by explaining the exact chemistry behind egg whites.",
+        "Design-minded readers championed Christopher Alexander's 1970s classic 'A Pattern Language' for zooming from city planning down to cozy room details, alongside Phillip Ball's 'Beautiful Experiments' for showcasing clever hands-on science.",
+        "Curious lifelong learners recommended 'The Tree of Knowledge' by Chilean biologists Maturana and Varela and praised the Oxford Handbook series as a shortcut to getting 50 top researchers' 10-page summaries of any field."
+      ],
+      "jargon_buster": [
+        {
+          "term": "Pattern Language",
+          "meaning": "A structured vocabulary of proven design solutions (originally coined for architecture) that later heavily inspired software engineering design patterns."
+        }
+      ]
+    },
+    {
+      "id": 50867581,
+      "rank": 6,
+      "title": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/12/5",
+      "domain": "openwall.com",
+      "hn_url": "https://news.ycombinator.com/item?id=50867581",
+      "points": 322,
+      "comments_count": 93,
+      "is_rising": false,
+      "reading_time_min": 3,
+      "category": "Wi-Fi & Networking Security",
+      "is_hot": false,
+      "is_advanced": true,
+      "labels": [
+        "Advanced"
+      ],
+      "tldr": "A security advisory on oss-security disclosed multiple severe bugs in MediaTek's ubiquitous Wi-Fi access point driver — including WPA2/WPA3 authentication bypasses, SAE key recovery, and pre-auth denial-of-service.",
+      "why_it_matters": "MediaTek chips power a huge share of consumer and prosumer Wi-Fi routers worldwide. Low-level driver bugs that bypass wireless logins or crash access points before authentication put home and office networks directly at risk.",
+      "hn_takeaways": [
+        "Network veterans were dismayed to see a WPS authentication bypass that still triggers even when WPS is switched off in router settings — echoing a notorious router flaw from 15 years ago.",
+        "Commenters stressed the blast radius: MediaTek SoCs are practically a default supplier across global routers and a favorite in the OpenWrt ecosystem, prompting urgent questions over whether UniFi, TP-Link Omada, and MikroTik gear are affected.",
+        "Security watchers linked both the researcher's deeper 'saenguine' technical writeup and a recent parallel Broadcom router Wi-Fi parser exploit, underscoring how fragile proprietary wireless stacks remain."
+      ],
+      "jargon_buster": [
+        {
+          "term": "WPA3 SAE (Simultaneous Authentication of Equals)",
+          "meaning": "The modern password-handshake protocol in WPA3 designed to prevent attackers from capturing Wi-Fi traffic and cracking your network password offline."
+        },
+        {
+          "term": "Pre-Auth DoS (Denial of Service)",
+          "meaning": "An attack where someone within Wi-Fi range can crash or freeze a router without ever knowing the Wi-Fi password."
+        },
+        {
+          "term": "WPS (Wi-Fi Protected Setup)",
+          "meaning": "A convenience feature (like push-button or PIN pairing) on routers that has a long history of security bugs — dangerous when driver code still processes WPS packets even while disabled."
+        }
+      ]
+    },
+    {
+      "id": 50872367,
+      "rank": 7,
+      "title": "Where does P-256 live in a passport?",
+      "url": "https://unmitigatedrisk.com/2026/12/where-does-p-256-live-in-a-passport/",
+      "domain": "unmitigatedrisk.com",
+      "hn_url": "https://news.ycombinator.com/item?id=50872367",
+      "points": 40,
+      "comments_count": 10,
+      "is_rising": true,
+      "reading_time_min": 3,
+      "category": "Cryptography & Identity",
+      "is_hot": false,
+      "is_advanced": true,
+      "labels": [
+        "Advanced"
+      ],
+      "tldr": "A crisp cryptographic deep dive traces exactly where the P-256 elliptic curve lives inside modern electronic passports — mapping the up to five key-based checks performed during a border inspection.",
+      "why_it_matters": "Following yesterday's headlines on border-system breaches and post-quantum cryptography debates, seeing how real e-passports verify signatures, clone-proof chips, and expiration dates shows which cryptographic pieces actually matter in the field.",
+      "hn_takeaways": [
+        "Security pragmatists noted that real-world threat modeling beats pure math: even if someone wanted forged travel papers, bribing corrupt officials for genuine black-market passports costs far less than mounting a cryptographic attack on P-256.",
+        "Another commenter pushed that point further — if an adversary actually possessed a working break against P-256, they would use it to compromise a country's foreign ministry infrastructure and issue official valid passports directly.",
+        "Readers also poked playful fun at the essay's vivid phrasing ('a passport that hasn't met a recent reader believes it's earlier than it is'), referencing how offline e-passport chips track time via signed inspection certificates."
+      ],
+      "jargon_buster": [
+        {
+          "term": "P-256 (NIST Elliptic Curve)",
+          "meaning": "A widely used public-key cryptography standard used to create and verify compact digital signatures — including inside government e-passport chips and HTTPS websites."
+        },
+        {
+          "term": "Passive vs. Active Authentication",
+          "meaning": "e-Passport checks that first verify the country's digital signature on your data (passive), then challenge the chip to prove it holds a private key that cannot simply be copied onto a fake chip (active)."
+        },
+        {
+          "term": "Threat Modeling",
+          "meaning": "Evaluating how an attacker would realistically break a system — comparing theoretical cryptographic breaks against cheaper human or operational weak links."
+        }
+      ]
+    }
+  ]
+}
