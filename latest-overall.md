@@ -2,155 +2,202 @@
 
 *Top stories across every Hacker News topic today*
 
-**Date:** `2026-12-16` · **5 stories** · ~22 min read · 🔥 1 Hot · ✨ 3 Beginner-Friendly · 🎓 2 Advanced
+**Date:** `2026-12-16` · **7 stories** · ~31 min read · 🔥 2 Hot · ✨ 5 Beginner-Friendly · 🎓 2 Advanced
 
 ## Today's Pulse
 
-> The community is engaged in a deep debate regarding the impact of AI-assisted development on engineering quality, the security risks of exposed zero-days, and the tension between automated efficiency and technical craftsmanship.
+> Today's Hacker News front page spans how developers protect their craft in an era of heavy automation, alongside major debates on autonomous driving safety, open-source policy, algorithmic labor, government cybersecurity, and software bloat.
 
 ## At a Glance
 
-1. `Hot Topic` `Rising` `Advanced` **[Researcher releases iOS zero-day after no response from Apple](https://github.com/lostfnm/hotd0g)** — ▲ 611 pts · 💬 249 comments
-2. `Rising` `Advanced` **[Fibmalloc, the new fastest general-purpose memory allocator](https://github.com/rfgplk/fibmalloc)** — ▲ 25 pts · 💬 6 comments
-3. `Beginner-Friendly` **[Technical Review at Oxide](https://rfd.shared.oxide.computer/rfd/0801)** — ▲ 481 pts · 💬 160 comments
-4. `Beginner-Friendly` **[I cut GTA Online loading times by 70% (2021)](https://nee.lv/2021/02/28/How-I-cut-GTA-Online-loading-times-by-70/)** — ▲ 401 pts · 💬 176 comments
-5. `Beginner-Friendly` **[I got hacked and now treat local security with more care](https://mrlokans.work/posts/towards-a-more-secure-local-environment/)** — ▲ 401 pts · 💬 189 comments
+1. `Hot Topic` `Beginner-Friendly` **[Ask HN: How do I stop getting dumber](https://news.ycombinator.com/item?id=50906074)** — ▲ 531 pts · 💬 392 comments
+2. `Hot Topic` `Rising` `Beginner-Friendly` **[OpenPilot 1.0](https://blog.comma.ai/openpilot1.0/)** — ▲ 474 pts · 💬 171 comments
+3. `Beginner-Friendly` **[Tell Congress: No ID Checks for Open Models](https://osaidefense.org/campaigns/stop-the-trace-act/)** — ▲ 540 pts · 💬 117 comments
+4. `Beginner-Friendly` **[Algorithmic wage experiments destabilize nursing](https://ainowinstitute.org/publications/research/same-gig-different-pay)** — ▲ 221 pts · 💬 242 comments
+5. `Beginner-Friendly` **[NIH director says "Havana syndrome" research was manipulated, unethical](https://arstechnica.com/health/2026/12/nih-director-says-havana-syndrome-research-was-manipulated-unethical/)** — ▲ 260 pts · 💬 230 comments
+6. `Advanced` **[US cybersecurity firm Kryptos Logic provided code which powered Predator spyware](https://www.lighthousereports.com/investigation/hidden-exploits/)** — ▲ 297 pts · 💬 30 comments
+7. `Advanced` **[The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB](https://jo3-l.dev/posts/chonky-sdk/)** — ▲ 148 pts · 💬 90 comments
 
 ---
 
-## 1. Researcher releases iOS zero-day after no response from Apple
+## 1. Ask HN: How do I stop getting dumber
 
-**🔥 Hot Topic** · **⚡ Rising** · **🎓 Advanced** · *Security*
+**🔥 Hot Topic** · **✨ Beginner-Friendly** · *Career & Culture*
 
-Source: [github.com](https://github.com/lostfnm/hotd0g) · ▲ 611 points · 💬 [249 comments](https://news.ycombinator.com/item?id=50906571) · ⏱️ 5 min read
+Source: [news.ycombinator.com](https://news.ycombinator.com/item?id=50906074) · ▲ 531 points · 💬 [392 comments](https://news.ycombinator.com/item?id=50906074) · ⏱️ 5 min read
 
-> **TL;DR:** A security researcher publicly released an iOS zero-day exploit after Apple failed to address the vulnerability for five months.
+> **TL;DR:** A junior developer asks how to keep building real engineering intuition when automated coding tools do most of the typing.
 
 **Why it matters**
 
-The disclosure highlights growing friction between independent security researchers and Apple's bug bounty and patch management responsiveness. It also raises concerns about the potential for combining this vulnerability with others to create weaponized exploits.
+As software teams lean harder on code-generation agents, early-career engineers risk becoming passive reviewers who struggle to debug complex failures. Finding ways to stay hands-on is becoming a defining career challenge for the next generation of programmers.
 
 **What Hacker News is saying**
 
-- Users expressed frustration with Apple's perceived resource mismanagement in their software division.
-- There is a debate about whether the researcher should have waited longer or if five months without progress justifies public disclosure.
-- The exploit appears dangerous because it could potentially be triggered via malicious web content, bypassing user interaction requirements.
+- Veteran engineers recommend learning lower layers of the computing stack and building small personal projects manually without assistance.
+- Several commenters note that staying in the loop requires actively architecting, reviewing, and documenting generated code rather than skimming logs.
 
 **Jargon Buster**
 
-- **Zero-day:** A security vulnerability known to vendors but for which no official patch or fix has been released.
-- **WebKit:** The browser engine used by Safari and all iOS browsers, frequently targeted by exploits due to its complexity.
+- **Lower layers of the stack:** Foundational software and hardware details like operating systems, memory management, and disk storage that sit beneath high-level application code.
 
-[Read Original Article ↗](https://github.com/lostfnm/hotd0g) | [Hacker News Discussion](https://news.ycombinator.com/item?id=50906571)
+[Read Original Article ↗](https://news.ycombinator.com/item?id=50906074) | [View on Hacker News](https://news.ycombinator.com/item?id=50906074)
 
 ---
 
-## 2. Fibmalloc, the new fastest general-purpose memory allocator
+## 2. OpenPilot 1.0
 
-**⚡ Rising** · **🎓 Advanced** · *Systems/Hardware*
+**🔥 Hot Topic** · **⚡ Rising** · **✨ Beginner-Friendly** · *Systems & Hardware*
 
-Source: [github.com](https://github.com/rfgplk/fibmalloc) · ▲ 25 points · 💬 [6 comments](https://news.ycombinator.com/item?id=50907779) · ⏱️ 3 min read
+Source: [blog.comma.ai](https://blog.comma.ai/openpilot1.0/) · ▲ 474 points · 💬 [171 comments](https://news.ycombinator.com/item?id=50909348) · ⏱️ 4 min read
 
-> **TL;DR:** Fibmalloc is a new C++ memory allocator utilizing Fibonacci forest data structures to claim significantly faster allocation and deallocation performance.
+> **TL;DR:** Comma.ai released OpenPilot 1.0, its open-source driver-assistance system trained end-to-end on 10 million minutes of human driving.
 
 **Why it matters**
 
-Memory allocation is a critical bottleneck in high-performance computing; an allocator that provides low p99 latency under heavy multithreaded load is a significant advancement. This release offers a potential alternative to industry standards like jemalloc or TCMalloc.
+OpenPilot brings aftermarket lane-keeping and adaptive cruise control to hundreds of everyday car models without waiting for automaker software updates. The 1.0 milestone also renews scrutiny over how much real-world data is enough to handle rare road hazards safely.
 
 **What Hacker News is saying**
 
-- Community members are scrutinizing the performance claims against established benchmarks like TCMalloc.
-- Engineers noted that raw speed often trades off with memory fragmentation, a critical metric for long-running production systems.
-- The project is notable for being built as a pure C++23 implementation, emphasizing minimal AI-generated code.
+- Longtime users praise the hardware as a major quality-of-life upgrade for stop-and-go highway commutes compared to stock automaker systems.
+- Critics point to federal safety investigations involving past crashes and question whether 10 million minutes of training data covers enough rare edge cases.
 
 **Jargon Buster**
 
-- **Memory Allocator:** A program component responsible for managing a process's memory by assigning blocks to data structures and reclaiming them when unused.
-- **p99 latency:** The 99th percentile of response time, used to measure performance consistency and identify worst-case behavior.
+- **End-to-end learning:** A training approach where a single model maps raw camera inputs directly to steering and speed commands instead of relying on separate hand-coded rules.
+- **Edge cases:** Unusual or rare real-world scenarios, such as odd construction zones or sudden obstacles, that are hard for automated systems to predict.
 
-[Read Original Article ↗](https://github.com/rfgplk/fibmalloc) | [Hacker News Discussion](https://news.ycombinator.com/item?id=50907779)
+[Read Original Article ↗](https://blog.comma.ai/openpilot1.0/) | [Hacker News Discussion](https://news.ycombinator.com/item?id=50909348)
 
 ---
 
-## 3. Technical Review at Oxide
+## 3. Tell Congress: No ID Checks for Open Models
 
-**✨ Beginner-Friendly** · *Software/Dev*
+**✨ Beginner-Friendly** · *Policy*
 
-Source: [rfd.shared.oxide.computer](https://rfd.shared.oxide.computer/rfd/0801) · ▲ 481 points · 💬 [160 comments](https://news.ycombinator.com/item?id=50895419) · ⏱️ 6 min read
+Source: [osaidefense.org](https://osaidefense.org/campaigns/stop-the-trace-act/) · ▲ 540 points · 💬 [117 comments](https://news.ycombinator.com/item?id=50892409) · ⏱️ 4 min read
 
-> **TL;DR:** Oxide Computer's internal policy guide addresses the risks of over-reliance on LLMs for writing code comments and reviewing software changes.
+> **TL;DR:** Open-source advocates are urging Congress to reject a bill that would mandate identity checks for open-weight model developers and users.
 
 **Why it matters**
 
-As AI-assisted coding becomes standard, organizations are realizing that delegating documentation to AI shortcuts the essential human process of critical thinking and self-review. The document provides a framework for balancing automation with human accountability.
+Proposed legislation like H.R. 11301 could subject anyone who fine-tunes, quantizes, or modifies open models to strict verification rules. Critics warn this would chill independent research and everyday software development without stopping malicious actors.
 
 **What Hacker News is saying**
 
-- Human review is being abstracted, with AI increasingly acting as the first pass or risk assessor for pull requests.
-- There is a consensus that writing comments is a vital form of self-review that, when automated, results in less maintainable code for human teams.
-- The industry is currently struggling with 'the madness of not seeing the code,' where developers rely on AI agents to handle logic without deep comprehension.
+- Commenters highlight that attackers typically steal existing cloud credentials and API keys rather than paying for compute under their own names.
+- Developers point out that the bill's broad definition of derived models would sweep in routine techniques like quantization and fine-tuning.
 
 **Jargon Buster**
 
-- **Artifact comments:** Prose documentation attached to code files that explains the 'why' behind architectural decisions.
-- **RFD:** Request for Discussion; a formal document format used for consensus-building within technical organizations.
+- **Quantizing:** Compressing a model's numerical weights into smaller formats so it uses less memory and runs faster on consumer hardware.
 
-[Read Original Article ↗](https://rfd.shared.oxide.computer/rfd/0801) | [Hacker News Discussion](https://news.ycombinator.com/item?id=50895419)
+[Read Original Article ↗](https://osaidefense.org/campaigns/stop-the-trace-act/) | [Hacker News Discussion](https://news.ycombinator.com/item?id=50892409)
 
 ---
 
-## 4. I cut GTA Online loading times by 70% (2021)
+## 4. Algorithmic wage experiments destabilize nursing
 
-**✨ Beginner-Friendly** · *Software/Dev*
+**✨ Beginner-Friendly** · *Business & Economy*
 
-Source: [nee.lv](https://nee.lv/2021/02/28/How-I-cut-GTA-Online-loading-times-by-70/) · ▲ 401 points · 💬 [176 comments](https://news.ycombinator.com/item?id=50893962) · ⏱️ 4 min read
+Source: [ainowinstitute.org](https://ainowinstitute.org/publications/research/same-gig-different-pay) · ▲ 221 points · 💬 [242 comments](https://news.ycombinator.com/item?id=50891230) · ⏱️ 4 min read
 
-> **TL;DR:** A developer famously diagnosed and fixed a massive performance bottleneck in GTA Online, reducing loading times by 70%.
+> **TL;DR:** A new report details how healthcare staffing platforms use algorithmic dynamic pricing to vary wages for nurses doing identical shifts.
 
 **Why it matters**
 
-It serves as a classic case study in software engineering: a complex system that 'boiled the frog' over years with performance degradation that went unnoticed by the original developers. It reminds the community that deep-dive debugging is a distinct and valuable skill compared to high-level automation.
+Dynamic wage experiments shift gig-economy unpredictability into critical healthcare roles, making it harder for nurses to forecast income. The findings add fuel to ongoing debates over labor protections, pay transparency, and unionization.
 
 **What Hacker News is saying**
 
-- The story is viewed with nostalgia as a 'pre-AI' era achievement where human intuition and persistence solved intractable performance problems.
-- Performance issues often accumulate silently; constant monitoring and profiling are necessary to keep 'frog-boiling' scenarios in check.
-- Simple fixes—like optimizing data serialization—can sometimes produce dramatic results in massive legacy codebases.
+- Some readers compare algorithmic shift bidding to pre-union dockworker hiring, arguing collective bargaining is needed to stabilize pay.
+- Others question the magnitude of the reported 3.93% wage drift, noting that traditional salaried roles like software engineering often have wider pay gaps.
 
 **Jargon Buster**
 
-- **Frog-boiling:** The phenomenon where a system degrades in performance so slowly that engineers don't notice it until it becomes a crisis.
-- **Serialization:** The process of converting an object into a format (like JSON or binary) for storage or transmission.
+- **Algorithmic wage pricing:** Using automated software to adjust hourly pay rates in real time based on worker supply, demand, and individual acceptance patterns.
 
-[Read Original Article ↗](https://nee.lv/2021/02/28/How-I-cut-GTA-Online-loading-times-by-70/) | [Hacker News Discussion](https://news.ycombinator.com/item?id=50893962)
+[Read Original Article ↗](https://ainowinstitute.org/publications/research/same-gig-different-pay) | [Hacker News Discussion](https://news.ycombinator.com/item?id=50891230)
 
 ---
 
-## 5. I got hacked and now treat local security with more care
+## 5. NIH director says "Havana syndrome" research was manipulated, unethical
 
-**✨ Beginner-Friendly** · *Security*
+**✨ Beginner-Friendly** · *Science & Health*
 
-Source: [mrlokans.work](https://mrlokans.work/posts/towards-a-more-secure-local-environment/) · ▲ 401 points · 💬 [189 comments](https://news.ycombinator.com/item?id=50895210) · ⏱️ 4 min read
+Source: [arstechnica.com](https://arstechnica.com/health/2026/12/nih-director-says-havana-syndrome-research-was-manipulated-unethical/) · ▲ 260 points · 💬 [230 comments](https://news.ycombinator.com/item?id=50892557) · ⏱️ 4 min read
 
-> **TL;DR:** A developer shares lessons learned after their AI agent accidentally leaked environment secrets, leading to a system compromise.
+> **TL;DR:** The NIH director stated that prior government-backed research into Havana syndrome was manipulated and conducted unethically.
 
 **Why it matters**
 
-Many developers treat AI agents as black boxes without enforcing proper OS-level sandboxing, creating a massive security hole. It highlights the urgent need to apply traditional security practices—like privilege separation—to modern AI workflows.
+The admission deepens public skepticism around years of conflicting intelligence assessments and medical studies on the mysterious diplomatic illnesses. It raises fresh questions about scientific integrity inside sensitive national security investigations.
 
 **What Hacker News is saying**
 
-- Running AI agents with full system access is a 'high-risk' activity; they should be strictly sandboxed.
-- The common practice of keeping sensitive API keys in unprotected `.env` files is a major vulnerability when agents have read access to the local filesystem.
-- Users recommend running agent workloads under dedicated, limited-permission OS users to minimize impact if an agent misbehaves.
+- Commenters express confusion over how official narratives keep shifting while real diplomats continue to report debilitating symptoms.
+- Discussion centers on whether external directed-energy weapons were involved or if internal institutional cover-ups distorted the medical record.
 
 **Jargon Buster**
 
-- **Sandbox:** An isolated computing environment where programs can run without access to the host system's sensitive files or network resources.
-- **.env files:** Standard configuration files used to store environment-specific variables like API keys and database passwords.
+- **Havana syndrome:** A set of unexplained neurological symptoms, including dizziness and hearing loss, first reported by US diplomats in Cuba in 2016.
 
-[Read Original Article ↗](https://mrlokans.work/posts/towards-a-more-secure-local-environment/) | [Hacker News Discussion](https://news.ycombinator.com/item?id=50895210)
+[Read Original Article ↗](https://arstechnica.com/health/2026/12/nih-director-says-havana-syndrome-research-was-manipulated-unethical/) | [Hacker News Discussion](https://news.ycombinator.com/item?id=50892557)
 
 ---
 
-*Curated from Hacker News top discussions for 2026-12-16. Generated at `2026-12-15T17:54:56Z`.*
+## 6. US cybersecurity firm Kryptos Logic provided code which powered Predator spyware
+
+**🎓 Advanced** · *Security*
+
+Source: [lighthousereports.com](https://www.lighthousereports.com/investigation/hidden-exploits/) · ▲ 297 points · 💬 [30 comments](https://news.ycombinator.com/item?id=50893491) · ⏱️ 5 min read
+
+> **TL;DR:** Investigative reporting reveals that US cybersecurity firm Kryptos Logic supplied exploit code used to power Intellexa's Predator commercial spyware.
+
+**Why it matters**
+
+The findings expose how vulnerabilities discovered by Western security firms can end up in mercenary surveillance tools sold to governments worldwide. It underscores major gaps in US export controls governing the trade of nonpublic software exploits.
+
+**What Hacker News is saying**
+
+- Readers debate how US export laws regulate the sale of zero-day vulnerabilities compared to traditional defense hardware.
+- Commenters point to Amnesty International's technical analysis of the exploit chains and argue that a lack of software liability fuels the zero-day market.
+
+**Jargon Buster**
+
+- **Zero-day vulnerability:** A previously unknown software flaw that attackers can exploit before the vendor has created or released a security patch.
+- **Commercial spyware:** Surveillance software built and sold by private companies to infect devices and extract messages, location data, or audio.
+- **Export controls:** Government regulations that restrict selling sensitive technologies, including certain cybersecurity tools, to foreign entities.
+
+[Read Original Article ↗](https://www.lighthousereports.com/investigation/hidden-exploits/) | [Hacker News Discussion](https://news.ycombinator.com/item?id=50893491)
+
+---
+
+## 7. The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB
+
+**🎓 Advanced** · *Software & Dev*
+
+Source: [jo3-l.dev](https://jo3-l.dev/posts/chonky-sdk/) · ▲ 148 points · 💬 [90 comments](https://news.ycombinator.com/item?id=50906767) · ⏱️ 5 min read
+
+> **TL;DR:** A developer traced a massive 75 MB jump in Go binary size to bloated official SDK dependencies from OpenAI and Anthropic.
+
+**Why it matters**
+
+Large compiled binaries slow down container builds, deployments, and desktop app downloads for no functional benefit. The write-up shows how seemingly minor language imports can silently defeat compiler optimizations across an entire project.
+
+**What Hacker News is saying**
+
+- An OpenAI API engineer responded in the thread, noting the team used the findings to immediately trim 20% off their Go SDK binary size.
+- Experienced Go developers recommend calling HTTP streaming APIs directly instead of importing heavy vendor SDKs, saving tens of megabytes.
+
+**Jargon Buster**
+
+- **Binary size:** The final file size of a compiled executable program after bundling its code and all required libraries.
+- **SDK (Software Development Kit):** A pre-packaged collection of code libraries and tools provided by a service to make calling its APIs easier.
+- **Dead code elimination:** A compiler optimization that strips out unused functions and packages to keep the final executable small.
+
+[Read Original Article ↗](https://jo3-l.dev/posts/chonky-sdk/) | [Hacker News Discussion](https://news.ycombinator.com/item?id=50906767)
+
+---
+
+*Curated from Hacker News top discussions for 2026-12-16. Generated at `2026-12-15T23:44:49Z`.*
