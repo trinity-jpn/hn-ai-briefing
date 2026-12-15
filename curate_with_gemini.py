@@ -20,7 +20,7 @@ from typing import Any
 
 JST = dt.timezone(dt.timedelta(hours=9))
 DEFAULT_MODEL = "gemini-4-hydrogen"
-FALLBACK_MODELS = ("gemini-4-hydrogen", "gemini-4-neon", "gemini-3.5-flash-lite")
+FALLBACK_MODELS = ("gemini-4-hydrogen", "gemini-3.5-flash-lite", "gemini-4-neon")
 
 
 DAILY_CURATION_SCHEMA: dict[str, Any] = {
@@ -520,9 +520,11 @@ def call_gemini_structured(
     system_prompt: str,
     user_prompt: str,
     schema: dict[str, Any],
+    active_model_ref: list[str] | None = None,
 ) -> dict[str, Any]:
-    """Call Gemini Interactions API with structured JSON output, retries, and model fallback."""
-    candidate_models = list(dict.fromkeys([model, *FALLBACK_MODELS]))
+    """Call Gemini Interactions API with structured JSON output, fast failover, and sticky fallback."""
+    preferred = active_model_ref[0] if active_model_ref else model
+    candidate_models = list(dict.fromkeys([preferred, model, *FALLBACK_MODELS]))
     last_err: Exception | None = None
 
     for candidate_model in candidate_models:
@@ -547,8 +549,10 @@ def call_gemini_structured(
             parsed = json.loads(raw_text)
             if not isinstance(parsed, dict):
                 raise RuntimeError("Gemini structured response did not decode to a JSON object.")
-            if candidate_model != model:
-                print(f"[info] Fallback model '{candidate_model}' succeeded after '{model}' was unavailable.")
+            if active_model_ref is not None:
+                active_model_ref[0] = candidate_model
+            if candidate_model != preferred:
+                print(f"[info] Fallback model '{candidate_model}' succeeded after '{preferred}' was unavailable.")
             return parsed
         except Exception as exc:
             last_err = exc
@@ -558,7 +562,7 @@ def call_gemini_structured(
                 f"[warn] Model '{candidate_model}' transient error, trying fallback: {exc}",
                 file=sys.stderr,
             )
-            time.sleep(2)
+            time.sleep(1)
 
     raise RuntimeError(f"All Gemini models failed ({candidate_models}): {last_err}") from last_err
 
@@ -570,6 +574,7 @@ def curate_daily_feeds(
     generated_at_iso: str,
     ai_raw_path: pathlib.Path,
     overall_raw_path: pathlib.Path,
+    active_model_ref: list[str] | None = None,
 ) -> tuple[dict[str, Any], dict[str, Any]]:
     """Curate both AI Briefing and Overall feeds from today's raw HN candidates."""
     ai_raw = load_json(ai_raw_path)
@@ -599,6 +604,7 @@ def curate_daily_feeds(
         system_prompt=ai_system,
         user_prompt=ai_prompt,
         schema=DAILY_CURATION_SCHEMA,
+        active_model_ref=active_model_ref,
     )
     ai_digest = build_daily_digest_payload(
         feed="ai",
@@ -630,6 +636,7 @@ def curate_daily_feeds(
         system_prompt=overall_system,
         user_prompt=overall_prompt,
         schema=DAILY_CURATION_SCHEMA,
+        active_model_ref=active_model_ref,
     )
     overall_digest = build_daily_digest_payload(
         feed="overall",
@@ -647,6 +654,7 @@ def synthesize_weekly_conclusion(
     model: str,
     target_date: dt.date,
     archive_dir: pathlib.Path,
+    active_model_ref: list[str] | None = None,
 ) -> dict[str, Any]:
     """Generate the Weekly Conclusion JSON from up to the last 7 archived days."""
     archive_days = load_recent_archive_for_weekly(archive_dir, target_date=target_date, max_days=7)
@@ -700,6 +708,7 @@ def synthesize_weekly_conclusion(
         system_prompt=weekly_system,
         user_prompt=weekly_prompt,
         schema=WEEKLY_CONCLUSION_SCHEMA,
+        active_model_ref=active_model_ref,
     )
     must_reads = canonicalize_weekly_must_reads(
         raw_weekly.get("must_reads") or [],
@@ -873,7 +882,13 @@ def main(argv: list[str] | None = None) -> int:
     target_date = dt.date.fromisoformat(args.date) if args.date else now_jst.date()
     generated_at_iso = dt.datetime.now(tz=dt.timezone.utc).replace(microsecond=0).isoformat().replace("+00:00", "Z")
 
-    client = genai.Client()
+    client = genai.Client(
+        http_options={
+            "timeout": 45_000,
+            "retry_options": {"attempts": 2},
+        }
+    )
+    active_model_ref = [args.model]
     ai_digest, overall_digest = curate_daily_feeds(
         client=client,
         model=args.model,
@@ -881,6 +896,7 @@ def main(argv: list[str] | None = None) -> int:
         generated_at_iso=generated_at_iso,
         ai_raw_path=args.ai_raw,
         overall_raw_path=args.overall_raw,
+        active_model_ref=active_model_ref,
     )
 
     date_slug = target_date.isoformat()
@@ -911,6 +927,7 @@ def main(argv: list[str] | None = None) -> int:
             model=args.model,
             target_date=target_date,
             archive_dir=args.archive_dir,
+            active_model_ref=active_model_ref,
         )
         weekly_path = args.weekly_dir / f"{weekly_payload['week_id']}.json"
         write_json(weekly_path, weekly_payload)
