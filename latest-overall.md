@@ -1,203 +1,183 @@
-# Good Morning — Overall Briefing (Wednesday, December 16)
+# Good Morning — Overall Briefing (Thursday, December 17)
 
 *Top stories across every Hacker News topic today*
 
-**Date:** `2026-12-16` · **7 stories** · ~31 min read · 🔥 2 Hot · ✨ 5 Beginner-Friendly · 🎓 2 Advanced
+**Date:** `2026-12-17` · **6 stories** · ~22 min read · 🔥 2 Hot · ✨ 4 Beginner-Friendly · 🎓 2 Advanced
 
 ## Today's Pulse
 
-> Today's Hacker News front page spans how developers protect their craft in an era of heavy automation, alongside major debates on autonomous driving safety, open-source policy, algorithmic labor, government cybersecurity, and software bloat.
+> Today's Hacker News discussions span major shifts in information access, corporate overreach, hardware control, and escalating security threats ranging from massive open-source library shutdowns to hardware-level surveillance vulnerabilities.
 
 ## At a Glance
 
-1. `Hot Topic` `Beginner-Friendly` **[Ask HN: How do I stop getting dumber](https://news.ycombinator.com/item?id=50906074)** — ▲ 531 pts · 💬 392 comments
-2. `Hot Topic` `Rising` `Beginner-Friendly` **[OpenPilot 1.0](https://blog.comma.ai/openpilot1.0/)** — ▲ 474 pts · 💬 171 comments
-3. `Beginner-Friendly` **[Tell Congress: No ID Checks for Open Models](https://osaidefense.org/campaigns/stop-the-trace-act/)** — ▲ 540 pts · 💬 117 comments
-4. `Beginner-Friendly` **[Algorithmic wage experiments destabilize nursing](https://ainowinstitute.org/publications/research/same-gig-different-pay)** — ▲ 221 pts · 💬 242 comments
-5. `Beginner-Friendly` **[NIH director says "Havana syndrome" research was manipulated, unethical](https://arstechnica.com/health/2026/12/nih-director-says-havana-syndrome-research-was-manipulated-unethical/)** — ▲ 260 pts · 💬 230 comments
-6. `Advanced` **[US cybersecurity firm Kryptos Logic provided code which powered Predator spyware](https://www.lighthousereports.com/investigation/hidden-exploits/)** — ▲ 297 pts · 💬 30 comments
-7. `Advanced` **[The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB](https://jo3-l.dev/posts/chonky-sdk/)** — ▲ 148 pts · 💬 90 comments
+1. `Hot Topic` `Rising` `Beginner-Friendly` **[The end of Anna's Archive](https://annas-archive.gl/)** — ▲ 1789 pts · 💬 398 comments
+2. `Hot Topic` `Rising` `Beginner-Friendly` **[Own Your Phone Initiative](https://www.ownyourphone.org/)** — ▲ 439 pts · 💬 148 comments
+3. `Rising` `Advanced` **[Tapping Don't Allow did not stop an app from accessing camera in iOS](https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/)** — ▲ 248 pts · 💬 67 comments
+4. `Rising` `Advanced` **[Redis confirms breach: 8.4 MB of backups from 26 customer databases taken](https://redis.io/blog/security-incident-redis-development-systems-122026/)** — ▲ 193 pts · 💬 55 comments
+5. `Beginner-Friendly` **[Rtings discovers TV firmware mentioning their name, used to cheat during testing \[video\]](https://www.youtube.com/watch?v=1Lka-hNXP74)** — ▲ 988 pts · 💬 315 comments
+6. `Beginner-Friendly` **[I figured out how to handle cell phones in my classroom](https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved)** — ▲ 617 pts · 💬 488 comments
 
 ---
 
-## 1. Ask HN: How do I stop getting dumber
+## 1. The end of Anna's Archive
 
-**🔥 Hot Topic** · **✨ Beginner-Friendly** · *Career & Culture*
+**🔥 Hot Topic** · **⚡ Rising** · **✨ Beginner-Friendly** · *Culture*
 
-Source: [news.ycombinator.com](https://news.ycombinator.com/item?id=50906074) · ▲ 531 points · 💬 [392 comments](https://news.ycombinator.com/item?id=50906074) · ⏱️ 5 min read
+Source: [annas-archive.gl](https://annas-archive.gl/) · ▲ 1789 points · 💬 [398 comments](https://news.ycombinator.com/item?id=50924202) · ⏱️ 5 min read
 
-> **TL;DR:** A junior developer asks how to keep building real engineering intuition when automated coding tools do most of the typing.
+> **TL;DR:** Anna's Archive has permanently shut down, marking the end of one of the internet's largest shadow libraries for books and scholarly articles.
 
 **Why it matters**
 
-As software teams lean harder on code-generation agents, early-career engineers risk becoming passive reviewers who struggle to debug complex failures. Finding ways to stay hands-on is becoming a defining career challenge for the next generation of programmers.
+The closure of Anna's Archive strikes a massive blow to researchers, students, and the general public in developing regions who rely on underground aggregators to access paywalled scientific and literary works. It highlights the perpetual friction between open digital access movements and strict international copyright enforcement.
 
 **What Hacker News is saying**
 
-- Veteran engineers recommend learning lower layers of the computing stack and building small personal projects manually without assistance.
-- Several commenters note that staying in the loop requires actively architecting, reviewing, and documenting generated code rather than skimming logs.
+- Users noted that while the main site is down, alternative repositories like Z-Library and Libgen still hold significant portions of the decentralized literature.
+- Commenters emphasized how underground systems naturally emerge to serve populations excluded or underserved by formal institutional policies.
+- Some dedicated archivists invested heavily in personal server hardware to seed and preserve massive torrents of scientific literature.
 
 **Jargon Buster**
 
-- **Lower layers of the stack:** Foundational software and hardware details like operating systems, memory management, and disk storage that sit beneath high-level application code.
+- **Shadow Library:** An online database that bypasses paywalls and copyright restrictions to provide free, public access to books, academic papers, and articles.
+- **Seeding:** Uploading file data to a peer-to-peer torrent network so that other users can download pieces of the file from your computer.
 
-[Read Original Article ↗](https://news.ycombinator.com/item?id=50906074) | [View on Hacker News](https://news.ycombinator.com/item?id=50906074)
+[Read Original Article ↗](https://annas-archive.gl/) | [Hacker News Discussion](https://news.ycombinator.com/item?id=50924202)
 
 ---
 
-## 2. OpenPilot 1.0
+## 2. Own Your Phone Initiative
 
-**🔥 Hot Topic** · **⚡ Rising** · **✨ Beginner-Friendly** · *Systems & Hardware*
+**🔥 Hot Topic** · **⚡ Rising** · **✨ Beginner-Friendly** · *Software/Dev*
 
-Source: [blog.comma.ai](https://blog.comma.ai/openpilot1.0/) · ▲ 474 points · 💬 [171 comments](https://news.ycombinator.com/item?id=50909348) · ⏱️ 4 min read
+Source: [ownyourphone.org](https://www.ownyourphone.org/) · ▲ 439 points · 💬 [148 comments](https://news.ycombinator.com/item?id=50925154) · ⏱️ 4 min read
 
-> **TL;DR:** Comma.ai released OpenPilot 1.0, its open-source driver-assistance system trained end-to-end on 10 million minutes of human driving.
+> **TL;DR:** The newly launched 'Own Your Phone Initiative' advocates for unconditional bootloader unlocking and user control over mobile hardware post-sale.
 
 **Why it matters**
 
-OpenPilot brings aftermarket lane-keeping and adaptive cruise control to hundreds of everyday car models without waiting for automaker software updates. The 1.0 milestone also renews scrutiny over how much real-world data is enough to handle rare road hazards safely.
+As smartphones increasingly become locked ecosystems controlled by corporate vendors, this initiative pushes for legal and technical frameworks guaranteeing true hardware ownership and software freedom. It addresses the growing frustration of device obsolescence and vendor lock-in.
 
 **What Hacker News is saying**
 
-- Longtime users praise the hardware as a major quality-of-life upgrade for stop-and-go highway commutes compared to stock automaker systems.
-- Critics point to federal safety investigations involving past crashes and question whether 10 million minutes of training data covers enough rare edge cases.
+- Proponents argue that end-users should always retain equal or superior control over code execution post-sale compared to the original manufacturer.
+- Some critics point out that absolute unconditional unlocking could blur warranty lines if users flash malicious software that physically damages the hardware.
+- Many in the community dream of leveraging on-device machine learning models directly via open hardware to filter out unwanted algorithmic clutter and ads.
 
 **Jargon Buster**
 
-- **End-to-end learning:** A training approach where a single model maps raw camera inputs directly to steering and speed commands instead of relying on separate hand-coded rules.
-- **Edge cases:** Unusual or rare real-world scenarios, such as odd construction zones or sudden obstacles, that are hard for automated systems to predict.
+- **Bootloader:** A low-level piece of code that executes when a device is powered on to load the primary operating system kernel.
+- **Vendor Lock-In:** A situation where a customer is dependent on a vendor for products and services, and cannot easily switch to another vendor without substantial costs.
 
-[Read Original Article ↗](https://blog.comma.ai/openpilot1.0/) | [Hacker News Discussion](https://news.ycombinator.com/item?id=50909348)
+[Read Original Article ↗](https://www.ownyourphone.org/) | [Hacker News Discussion](https://news.ycombinator.com/item?id=50925154)
 
 ---
 
-## 3. Tell Congress: No ID Checks for Open Models
+## 3. Tapping Don't Allow did not stop an app from accessing camera in iOS
 
-**✨ Beginner-Friendly** · *Policy*
+**⚡ Rising** · **🎓 Advanced** · *Security*
 
-Source: [osaidefense.org](https://osaidefense.org/campaigns/stop-the-trace-act/) · ▲ 540 points · 💬 [117 comments](https://news.ycombinator.com/item?id=50892409) · ⏱️ 4 min read
+Source: [dbg.re](https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/) · ▲ 248 points · 💬 [67 comments](https://news.ycombinator.com/item?id=50924548) · ⏱️ 3 min read
 
-> **TL;DR:** Open-source advocates are urging Congress to reject a bill that would mandate identity checks for open-weight model developers and users.
+> **TL;DR:** A newly disclosed vulnerability revealed that tapping 'Don't Allow' on iOS permission prompts failed to stop certain apps from accessing the camera.
 
 **Why it matters**
 
-Proposed legislation like H.R. 11301 could subject anyone who fine-tunes, quantizes, or modifies open models to strict verification rules. Critics warn this would chill independent research and everyday software development without stopping malicious actors.
+This critical security flaw undermines the core privacy guarantees of mobile operating systems, proving that software-enforced permission gates can sometimes fail silently. It highlights why security researchers increasingly demand hardware-backed indicators and isolated security enclaves.
 
 **What Hacker News is saying**
 
-- Commenters highlight that attackers typically steal existing cloud credentials and API keys rather than paying for compute under their own names.
-- Developers point out that the bill's broad definition of derived models would sweep in routine techniques like quantization and fine-tuning.
+- Commenters pointed out that the green indicator light on many older phones was historically controlled by the app process itself rather than being strictly hardware-driven.
+- Engineers noted that modern hardware security features, like secure exclaves in newer device generations, are necessary to truly enforce hardware-level permission boundaries.
+- Apple patched the vulnerability across multiple operating systems in late October, urging users to update promptly.
 
 **Jargon Buster**
 
-- **Quantizing:** Compressing a model's numerical weights into smaller formats so it uses less memory and runs faster on consumer hardware.
+- **Secure Exclave:** A secure hardware subsystem physically isolated from the main application processor used to handle sensitive cryptographic and biometric tasks.
+- **CVE:** Common Vulnerabilities and Exposures, a standardized dictionary of publicly known cybersecurity vulnerabilities.
 
-[Read Original Article ↗](https://osaidefense.org/campaigns/stop-the-trace-act/) | [Hacker News Discussion](https://news.ycombinator.com/item?id=50892409)
+[Read Original Article ↗](https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/) | [Hacker News Discussion](https://news.ycombinator.com/item?id=50924548)
 
 ---
 
-## 4. Algorithmic wage experiments destabilize nursing
+## 4. Redis confirms breach: 8.4 MB of backups from 26 customer databases taken
 
-**✨ Beginner-Friendly** · *Business & Economy*
+**⚡ Rising** · **🎓 Advanced** · *Security*
 
-Source: [ainowinstitute.org](https://ainowinstitute.org/publications/research/same-gig-different-pay) · ▲ 221 points · 💬 [242 comments](https://news.ycombinator.com/item?id=50891230) · ⏱️ 4 min read
+Source: [redis.io](https://redis.io/blog/security-incident-redis-development-systems-122026/) · ▲ 193 points · 💬 [55 comments](https://news.ycombinator.com/item?id=50923985) · ⏱️ 3 min read
 
-> **TL;DR:** A new report details how healthcare staffing platforms use algorithmic dynamic pricing to vary wages for nurses doing identical shifts.
+> **TL;DR:** Redis confirmed a security breach where attackers exfiltrated 8.4 MB of backups originating from 26 customer databases.
 
 **Why it matters**
 
-Dynamic wage experiments shift gig-economy unpredictability into critical healthcare roles, making it harder for nurses to forecast income. The findings add fuel to ongoing debates over labor protections, pay transparency, and unionization.
+Even though the data volume leaked was relatively small, the incident underscores the continuous targeting of cloud infrastructure management tokens and backup layers. It prompts a critical industry discussion regarding fine-grained permissions and quantitative limits on access keys.
 
 **What Hacker News is saying**
 
-- Some readers compare algorithmic shift bidding to pre-union dockworker hiring, arguing collective bargaining is needed to stabilize pay.
-- Others question the magnitude of the reported 3.93% wage drift, noting that traditional salaried roles like software engineering often have wider pay gaps.
+- Many users expressed shock at how small the exfiltrated size was, sparking debates about introducing 'quantity' dimensions to API access tokens.
+- The community praised Redis for providing a high level of clarity and transparent communication during the security incident response.
+- Some participants reiterated standard self-hosting advice as a mitigation strategy against third-party managed cloud database risks.
 
 **Jargon Buster**
 
-- **Algorithmic wage pricing:** Using automated software to adjust hourly pay rates in real time based on worker supply, demand, and individual acceptance patterns.
+- **Exfiltration:** The unauthorized transfer or theft of data from a computer system or network.
+- **Access Token:** A credential used in token-based authentication to grant an application or user access to an API or database resource.
 
-[Read Original Article ↗](https://ainowinstitute.org/publications/research/same-gig-different-pay) | [Hacker News Discussion](https://news.ycombinator.com/item?id=50891230)
+[Read Original Article ↗](https://redis.io/blog/security-incident-redis-development-systems-122026/) | [Hacker News Discussion](https://news.ycombinator.com/item?id=50923985)
 
 ---
 
-## 5. NIH director says "Havana syndrome" research was manipulated, unethical
+## 5. Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]
 
-**✨ Beginner-Friendly** · *Science & Health*
+**✨ Beginner-Friendly** · *Systems/Hardware*
 
-Source: [arstechnica.com](https://arstechnica.com/health/2026/12/nih-director-says-havana-syndrome-research-was-manipulated-unethical/) · ▲ 260 points · 💬 [230 comments](https://news.ycombinator.com/item?id=50892557) · ⏱️ 4 min read
+Source: [youtube.com](https://www.youtube.com/watch?v=1Lka-hNXP74) · ▲ 988 points · 💬 [315 comments](https://news.ycombinator.com/item?id=50912948) · ⏱️ 3 min read
 
-> **TL;DR:** The NIH director stated that prior government-backed research into Havana syndrome was manipulated and conducted unethically.
+> **TL;DR:** Review site Rtings discovered television firmware explicitly referencing their name to alter behavior and artificially boost performance during benchmark tests.
 
 **Why it matters**
 
-The admission deepens public skepticism around years of conflicting intelligence assessments and medical studies on the mysterious diplomatic illnesses. It raises fresh questions about scientific integrity inside sensitive national security investigations.
+This discovery mirrors the historical automotive emissions cheating scandals, proving that consumer electronics manufacturers frequently optimize hardware specifically to pass third-party lab evaluations. It erodes consumer trust in standard benchmark metrics used to guide purchasing decisions.
 
 **What Hacker News is saying**
 
-- Commenters express confusion over how official narratives keep shifting while real diplomats continue to report debilitating symptoms.
-- Discussion centers on whether external directed-energy weapons were involved or if internal institutional cover-ups distorted the medical record.
+- LG subsequently released a firmware update removing the specific Rtings references and fixing real-world content playback judder.
+- Commenters debated whether manufacturers cheat because standard benchmark tests measure unrealistic or poorly conceived metrics.
+- The incident leaves many wondering how many other industry benchmarks and metrics have been secretly gamed over the years.
 
 **Jargon Buster**
 
-- **Havana syndrome:** A set of unexplained neurological symptoms, including dizziness and hearing loss, first reported by US diplomats in Cuba in 2016.
+- **Firmware:** Permanent software programmed into a read-only memory chip that provides low-level control for a device's specific hardware.
+- **Judder:** A visual stutter or jitter resulting from a mismatch between the frame rate of video content and the refresh rate of a display screen.
 
-[Read Original Article ↗](https://arstechnica.com/health/2026/12/nih-director-says-havana-syndrome-research-was-manipulated-unethical/) | [Hacker News Discussion](https://news.ycombinator.com/item?id=50892557)
+[Read Original Article ↗](https://www.youtube.com/watch?v=1Lka-hNXP74) | [Hacker News Discussion](https://news.ycombinator.com/item?id=50912948)
 
 ---
 
-## 6. US cybersecurity firm Kryptos Logic provided code which powered Predator spyware
+## 6. I figured out how to handle cell phones in my classroom
 
-**🎓 Advanced** · *Security*
+**✨ Beginner-Friendly** · *Culture*
 
-Source: [lighthousereports.com](https://www.lighthousereports.com/investigation/hidden-exploits/) · ▲ 297 points · 💬 [30 comments](https://news.ycombinator.com/item?id=50893491) · ⏱️ 5 min read
+Source: [jaywamsted.substack.com](https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved) · ▲ 617 points · 💬 [488 comments](https://news.ycombinator.com/item?id=50915069) · ⏱️ 4 min read
 
-> **TL;DR:** Investigative reporting reveals that US cybersecurity firm Kryptos Logic supplied exploit code used to power Intellexa's Predator commercial spyware.
+> **TL;DR:** A high school teacher shared a practical, student-buy-in-driven approach to managing cell phone distraction inside the classroom.
 
 **Why it matters**
 
-The findings expose how vulnerabilities discovered by Western security firms can end up in mercenary surveillance tools sold to governments worldwide. It underscores major gaps in US export controls governing the trade of nonpublic software exploits.
+Classroom smartphone distraction remains one of the most contentious modern educational hurdles, balancing between totalitarian bans and nuanced student self-regulation. Finding workable classroom management solutions is vital as schools worldwide grapple with dwindling attention spans.
 
 **What Hacker News is saying**
 
-- Readers debate how US export laws regulate the sale of zero-day vulnerabilities compared to traditional defense hardware.
-- Commenters point to Amnesty International's technical analysis of the exploit chains and argue that a lack of software liability fuels the zero-day market.
+- Readers highlighted that gaining genuine behavioral buy-in from students by modeling behavior rather than just dictating rules proved surprisingly powerful.
+- Many commenters argued that administrative or government-wide outright bans remain the only reliable and stress-free solution for teachers.
+- Discussions naturally expanded into how parental habits and early smartphone purchases fuel the underlying attention crisis in children.
 
 **Jargon Buster**
 
-- **Zero-day vulnerability:** A previously unknown software flaw that attackers can exploit before the vendor has created or released a security patch.
-- **Commercial spyware:** Surveillance software built and sold by private companies to infect devices and extract messages, location data, or audio.
-- **Export controls:** Government regulations that restrict selling sensitive technologies, including certain cybersecurity tools, to foreign entities.
+- **Student Buy-In:** The psychological commitment and acceptance by students of classroom rules or methods achieved through collaborative reasoning rather than coercion.
 
-[Read Original Article ↗](https://www.lighthousereports.com/investigation/hidden-exploits/) | [Hacker News Discussion](https://news.ycombinator.com/item?id=50893491)
+[Read Original Article ↗](https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved) | [Hacker News Discussion](https://news.ycombinator.com/item?id=50915069)
 
 ---
 
-## 7. The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB
-
-**🎓 Advanced** · *Software & Dev*
-
-Source: [jo3-l.dev](https://jo3-l.dev/posts/chonky-sdk/) · ▲ 148 points · 💬 [90 comments](https://news.ycombinator.com/item?id=50906767) · ⏱️ 5 min read
-
-> **TL;DR:** A developer traced a massive 75 MB jump in Go binary size to bloated official SDK dependencies from OpenAI and Anthropic.
-
-**Why it matters**
-
-Large compiled binaries slow down container builds, deployments, and desktop app downloads for no functional benefit. The write-up shows how seemingly minor language imports can silently defeat compiler optimizations across an entire project.
-
-**What Hacker News is saying**
-
-- An OpenAI API engineer responded in the thread, noting the team used the findings to immediately trim 20% off their Go SDK binary size.
-- Experienced Go developers recommend calling HTTP streaming APIs directly instead of importing heavy vendor SDKs, saving tens of megabytes.
-
-**Jargon Buster**
-
-- **Binary size:** The final file size of a compiled executable program after bundling its code and all required libraries.
-- **SDK (Software Development Kit):** A pre-packaged collection of code libraries and tools provided by a service to make calling its APIs easier.
-- **Dead code elimination:** A compiler optimization that strips out unused functions and packages to keep the final executable small.
-
-[Read Original Article ↗](https://jo3-l.dev/posts/chonky-sdk/) | [Hacker News Discussion](https://news.ycombinator.com/item?id=50906767)
-
----
-
-*Curated from Hacker News top discussions for 2026-12-16. Generated at `2026-12-15T23:44:49Z`.*
+*Curated from Hacker News top discussions for 2026-12-17. Generated at `2026-12-16T22:58:15Z`.*

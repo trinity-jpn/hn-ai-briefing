@@ -1,205 +1,178 @@
-# Good Morning — AI Briefing (Wednesday, December 16)
+# Good Morning — AI Briefing (Thursday, December 17)
 
 *Your Hacker News AI briefing — tailored for newcomers*
 
-**Date:** `2026-12-16` · **7 stories** · ~27 min read · 🔥 2 Hot · ✨ 5 Beginner-Friendly · 🎓 2 Advanced
+**Date:** `2026-12-17` · **6 stories** · ~21 min read · 🔥 2 Hot · ✨ 3 Beginner-Friendly · 🎓 3 Advanced
 
 ## Today's Pulse
 
-> Today's Hacker News AI conversation spans major consumer shifts and deep technical breakthroughs: from backlash over CVS's health-data AI policy and OpenAI's unified ChatGPT usage limits, to OpenAI solving a famous math conjecture and developers building leaner GPU software and open-source AI rules.
+> AI security vulnerabilities, automated agentic attacks, and the shifting economics of code generation are dominating engineering and policy discussions.
 
 ## At a Glance
 
-1. `Hot Topic` `Rising` `Beginner-Friendly` **[CVS's Mandatory Prescription App Trains AI/sells ads based on your health info](https://www.health100.com/phr_privacy_policy)** — ▲ 223 pts · 💬 72 comments
-2. `Beginner-Friendly` **[Go Contributions in the LLM Era](https://go.dev/blog/llm-era)** — ▲ 287 pts · 💬 93 comments
-3. `Beginner-Friendly` **[ChatGPT: Chat, Work and Codex now share usage limits](https://help.openai.com/en/articles/6825453-chatgpt-release-notes)** — ▲ 135 pts · 💬 92 comments
-4. `Beginner-Friendly` **[Wait till AI turns its attention to papers in the humanities and social sciences](https://twitter.com/paulg/status/2132515722815316160)** — ▲ 325 pts · 💬 541 comments
-5. `Rising` `Beginner-Friendly` **[Lyria 4: Evolving music generation into co-production](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/)** — ▲ 62 pts · 💬 47 comments
-6. `Hot Topic` `Advanced` **[Beal's Conjecture has been solved by OpenAI \[pdf\]](https://raw.githubusercontent.com/openai/math/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf)** — ▲ 88 pts · 💬 50 comments
-7. `Advanced` **[Show HN: AMDA – Run CUDA Binaries on AMD GPUs Without ROCm (10 MB, Pure Rust)](https://github.com/cleett/amda)** — ▲ 57 pts · 💬 12 comments
+1. `Hot Topic` `Beginner-Friendly` **[Gemini Titanium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/)** — ▲ 600 pts · 💬 287 comments
+2. `Beginner-Friendly` **[Google to pay $1B, let schools opt out of AI mode in FTC settlement](https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/)** — ▲ 523 pts · 💬 210 comments
+3. `Advanced` **[10 years after "stop training radiologists", AI fails 81-93% of full CT reports](https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/)** — ▲ 557 pts · 💬 335 comments
+4. `Hot Topic` `Advanced` **[AI attack tools are making margin calls on tech debt](https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/)** — ▲ 497 pts · 💬 285 comments
+5. `Advanced` **[Way faster lossless compression with LLMs](https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/)** — ▲ 190 pts · 💬 100 comments
+6. `Beginner-Friendly` **[AI undermines decades of research on effective problem solving](https://www.fast.ai/posts/2026-12-09-problem-finding/)** — ▲ 312 pts · 💬 128 comments
 
 ---
 
-## 1. CVS's Mandatory Prescription App Trains AI/sells ads based on your health info
+## 1. Gemini Titanium
 
-**🔥 Hot Topic** · **⚡ Rising** · **✨ Beginner-Friendly** · *AI & Privacy*
+**🔥 Hot Topic** · **✨ Beginner-Friendly** · *Artificial Intelligence*
 
-Source: [health100.com](https://www.health100.com/phr_privacy_policy) · ▲ 223 points · 💬 [72 comments](https://news.ycombinator.com/item?id=50910525) · ⏱️ 3 min read
+Source: [blog.google](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/) · ▲ 600 points · 💬 [287 comments](https://news.ycombinator.com/item?id=50921547) · ⏱️ 4 min read
 
-> **TL;DR:** CVS's new Health100 prescription app is drawing scrutiny over terms that allow using patient health information to train AI and target ads.
+> **TL;DR:** Google introduced Gemini Titanium, a specialized model tailored for cybersecurity tasks with heavy access gating.
 
 **Why it matters**
 
-As everyday companies add AI features, sensitive personal data like medical prescriptions is increasingly treated as fuel for AI models and advertising. This story highlights the growing tension between convenient digital healthcare tools and patient privacy.
+Cybersecurity models are becoming powerful enough to automate tasks like reverse engineering. However, strictly gating access behind enterprise approvals raises serious concerns about how smaller developers and startups can defend themselves against increasingly automated threats.
 
 **What Hacker News is saying**
 
-- Commenters clarify the app is not strictly mandatory for walk-in customers, who can still use in-store kiosks, though existing CVS Health app users are being forced onto the new Health100 app.
-- Readers criticize the move as a breach of trust, questioning how a major pharmacy chain can justify potential health privacy violations.
+- Commenters note that reverse engineering is crucial for defenders to quickly decode malware, making strict gating counterproductive.
+- Smaller teams wonder if they are being left behind as frontier cybersecurity tools remain locked inside enterprise walls.
 
 **New to AI? Jargon Buster**
 
-- **PHI (Protected Health Information):** Any personal medical data—like prescriptions, diagnoses, or birthdays—that healthcare companies are normally legally required to keep private.
-- **AI Training:** The process of feeding large amounts of data into an AI system so it can learn patterns and make predictions.
+- **Penetration Testing:** Authorized simulated cyberattacks on a computer system to evaluate its security vulnerabilities.
+- **Model Gating:** Restricting public availability of an AI model, requiring special applications or vetting to gain access.
 
-[Read Original Article ↗](https://www.health100.com/phr_privacy_policy) | [Hacker News Discussion](https://news.ycombinator.com/item?id=50910525)
+[Read Original Article ↗](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/) | [Hacker News Discussion](https://news.ycombinator.com/item?id=50921547)
 
 ---
 
-## 2. Go Contributions in the LLM Era
+## 2. Google to pay $1B, let schools opt out of AI mode in FTC settlement
 
-**✨ Beginner-Friendly** · *Software & Open Source*
+**✨ Beginner-Friendly** · *Policy & Law*
 
-Source: [go.dev](https://go.dev/blog/llm-era) · ▲ 287 points · 💬 [93 comments](https://news.ycombinator.com/item?id=50905666) · ⏱️ 4 min read
+Source: [reuters.com](https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/) · ▲ 523 points · 💬 [210 comments](https://news.ycombinator.com/item?id=50921426) · ⏱️ 3 min read
 
-> **TL;DR:** The Go programming language team outlined new rules for AI-assisted code contributions, requiring human authors to fully understand and defend every line they submit.
+> **TL;DR:** Google agreed to a $1 billion settlement and must allow schools to opt out of AI search features due to children's data privacy violations.
 
 **Why it matters**
 
-AI coding tools make it effortless to generate software, flooding open-source projects with low-quality or unverified submissions. Rather than banning AI outright, major software communities are shifting toward strict human accountability.
+This massive penalty underscores the regulatory backlash against rolling out aggressive AI features to minors without proper consent. It sets a heavy precedent for how tech giants handle user data and default AI toggles in educational environments.
 
 **What Hacker News is saying**
 
-- Developers agree that banning AI tools is unenforceable, making human review and accountability the only practical filter.
-- Commenters note that while AI generates code quickly, it tends to cut corners, which is especially risky for foundational security and infrastructure software.
+- Readers highlight that the core issue was deploying the Gemini chatbot to under-13 users without parental consent rather than pure antitrust concerns.
+- There is a growing debate on how Google's intense push to embed AI into search is reshaping the next generation's habits.
 
 **New to AI? Jargon Buster**
 
-- **LLM (Large Language Model):** An AI system trained on vast amounts of text and code that can generate human-like writing or computer programs.
-- **Maintainer:** A volunteer or core developer responsible for reviewing, approving, and managing updates to an open-source software project.
+- **Default Opt-In:** A practice where a feature (like an AI chatbot) is automatically turned on for users unless they explicitly take action to turn it off.
 
-[Read Original Article ↗](https://go.dev/blog/llm-era) | [Hacker News Discussion](https://news.ycombinator.com/item?id=50905666)
+[Read Original Article ↗](https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/) | [Hacker News Discussion](https://news.ycombinator.com/item?id=50921426)
 
 ---
 
-## 3. ChatGPT: Chat, Work and Codex now share usage limits
+## 3. 10 years after "stop training radiologists", AI fails 81-93% of full CT reports
 
-**✨ Beginner-Friendly** · *AI Products*
+**🎓 Advanced** · *Healthcare AI*
 
-Source: [help.openai.com](https://help.openai.com/en/articles/6825453-chatgpt-release-notes) · ▲ 135 points · 💬 [92 comments](https://news.ycombinator.com/item?id=50906936) · ⏱️ 3 min read
+Source: [radaibench.org](https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/) · ▲ 557 points · 💬 [335 comments](https://news.ycombinator.com/item?id=50917761) · ⏱️ 4 min read
 
-> **TL;DR:** OpenAI has combined usage limits across ChatGPT's web chat, Work tools, and Codex coding assistant into a single shared pool.
+> **TL;DR:** A new benchmark shows frontier AI models fail on the vast majority of full CT scan medical reports.
 
 **Why it matters**
 
-People who rely on ChatGPT for both everyday research and heavy software development now have to budget their usage across both. This change reflects how expensive it is for AI companies to run coding agents alongside regular chat.
+Despite impressive hype around AI in medicine, unspecialized general models still make dangerous, clinically actionable errors when analyzing complex medical documents. This reveals a massive gap between flashy tech demos and safe clinical deployment.
 
 **What Hacker News is saying**
 
-- Users understand OpenAI wants to stop people from abusing the web interface for heavy automated tasks, but say it disrupts workflows where ChatGPT replaced web search.
-- Several commenters say shared limits will push them to use rival tools like Gemini for casual questions so they can save their quota for coding in Codex.
+- Practicing radiologists point out that the tests can be unfair because human doctors rely heavily on prior patient history and context that these raw prompts lacked.
+- Commenters note that while raw error rates are high, the steady improvement between model generations shows undeniable technical progress.
 
 **New to AI? Jargon Buster**
 
-- **Tokens:** The small chunks of words or characters that AI models read and generate, which companies use to measure and bill usage.
-- **Agent Harness:** A software wrapper around an AI model that lets it autonomously run tasks, edit files, and use tools over multiple steps.
+- **DICOM:** Digital Imaging and Communications in Medicine, the international standard for medical images and related data.
+- **Frontier Models:** The absolute most advanced, powerful AI models currently available from leading research labs.
+- **Clinically Actionable Error:** A mistake in diagnosis or reporting that would directly cause a doctor to make the wrong medical decision for a patient.
 
-[Read Original Article ↗](https://help.openai.com/en/articles/6825453-chatgpt-release-notes) | [Hacker News Discussion](https://news.ycombinator.com/item?id=50906936)
+[Read Original Article ↗](https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/) | [Hacker News Discussion](https://news.ycombinator.com/item?id=50917761)
 
 ---
 
-## 4. Wait till AI turns its attention to papers in the humanities and social sciences
+## 4. AI attack tools are making margin calls on tech debt
 
-**✨ Beginner-Friendly** · *AI & Society*
+**🔥 Hot Topic** · **🎓 Advanced** · *Cybersecurity*
 
-Source: [twitter.com](https://twitter.com/paulg/status/2132515722815316160) · ▲ 325 points · 💬 [541 comments](https://news.ycombinator.com/item?id=50894420) · ⏱️ 5 min read
+Source: [krebsonsecurity.com](https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/) · ▲ 497 points · 💬 [285 comments](https://news.ycombinator.com/item?id=50914441) · ⏱️ 4 min read
 
-> **TL;DR:** A viral debate on Hacker News explores how AI will disrupt academic research in the humanities and social sciences.
+> **TL;DR:** Automated AI attack tools are rapidly exploiting legacy software vulnerabilities faster than human teams can patch them.
 
 **Why it matters**
 
-Much of the early AI focus has been on coding and math, but AI is now capable of synthesizing literature and drafting full research papers. This raises big questions about academic integrity, plagiarism, and what human scholarship brings to the table.
+Organizations have long tolerated messy codebases as technical debt. Now that AI can autonomously discover and exploit security holes, that accumulated debt is transforming into an immediate, existential operational crisis.
 
 **What Hacker News is saying**
 
-- Many commenters push back against dismissing the humanities, noting that quantitative sciences have also faced replication crises and that academic fields evolve through exploring ideas.
-- A semiretired academic shared that AI models can already carry out entire research projects, while others welcome AI as a way to catch plagiarism in published papers.
+- Engineers point out that while attackers are fully automated, defenders are still largely fighting fires manually, creating an unsustainable imbalance.
+- There are serious long-term discussions about whether companies will need to completely air-gap sensitive systems or retreat from the open internet to stay safe.
 
 **New to AI? Jargon Buster**
 
-- **Replication Crisis:** An ongoing issue in science where researchers find that many published study results cannot be reproduced when tested again.
+- **Technical Debt:** The implied cost of extra work caused by choosing an easy, quick software solution now instead of a better approach that would take longer.
+- **Air-Gapped:** A security measure where a computer or network is physically isolated from unsecured networks like the internet.
 
-[Read Original Article ↗](https://twitter.com/paulg/status/2132515722815316160) | [Hacker News Discussion](https://news.ycombinator.com/item?id=50894420)
+[Read Original Article ↗](https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/) | [Hacker News Discussion](https://news.ycombinator.com/item?id=50914441)
 
 ---
 
-## 5. Lyria 4: Evolving music generation into co-production
+## 5. Way faster lossless compression with LLMs
 
-**⚡ Rising** · **✨ Beginner-Friendly** · *Creative AI*
+**🎓 Advanced** · *Systems & Engineering*
 
-Source: [blog.google](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/) · ▲ 62 points · 💬 [47 comments](https://news.ycombinator.com/item?id=50908817) · ⏱️ 3 min read
+Source: [blog.voyageai.com](https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/) · ▲ 190 points · 💬 [100 comments](https://news.ycombinator.com/item?id=50913660) · ⏱️ 3 min read
 
-> **TL;DR:** Google introduced Lyria 4, a new version of its AI music model designed to act as a co-production tool rather than just a one-click song generator.
+> **TL;DR:** Researchers demonstrate significantly faster lossless data compression by leveraging the probability distributions of open-weight LLMs.
 
 **Why it matters**
 
-AI companies are trying to win over musicians by framing generative audio as a collaborative studio instrument instead of a replacement for artists. Still, listeners and creators remain divided on whether AI music has real artistic value.
+Language models inherently predict the likelihood of the next word, which closely mirrors how data compression works. Utilizing these massive internal statistical engines opens up novel, highly efficient ways to squeeze large files without losing a single bit of data.
 
 **What Hacker News is saying**
 
-- Skeptical commenters argue that while AI music can sound technically good, it lacks the human intention, struggle, and lived experience that make art meaningful.
-- Some musicians say they enjoy using AI generators privately to brainstorm and improvise, but would never feel comfortable releasing the output as their own art.
+- Commenters clarify that this approach uses an LLM's next-token probability distribution directly for entropy coding rather than just prompting the model to write a script.
+- Several users point to educational videos by creators like 3Blue1Brown for intuitive breakdowns of how prediction equals compression.
 
 **New to AI? Jargon Buster**
 
-- **Compression Artifacts:** Subtle audio distortions or robotic-sounding flaws often left behind when AI models generate sound files.
+- **Lossless Compression:** A class of data compression algorithms that allows the original data to be perfectly reconstructed from the compressed data.
+- **Probability Distribution:** A mathematical function that calculates the probabilities of different possible outcomes for a next word or token.
+- **Entropy:** In information theory, a measure of the unpredictability or information content contained within data.
 
-[Read Original Article ↗](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/) | [Hacker News Discussion](https://news.ycombinator.com/item?id=50908817)
+[Read Original Article ↗](https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/) | [Hacker News Discussion](https://news.ycombinator.com/item?id=50913660)
 
 ---
 
-## 6. Beal's Conjecture has been solved by OpenAI [pdf]
+## 6. AI undermines decades of research on effective problem solving
 
-**🔥 Hot Topic** · **🎓 Advanced** · *AI Research & Math*
+**✨ Beginner-Friendly** · *AI Research*
 
-Source: [raw.githubusercontent.com](https://raw.githubusercontent.com/openai/math/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf) · ▲ 88 points · 💬 [50 comments](https://news.ycombinator.com/item?id=50905945) · ⏱️ 5 min read
+Source: [fast.ai](https://www.fast.ai/posts/2026-12-09-problem-finding/) · ▲ 312 points · 💬 [128 comments](https://news.ycombinator.com/item?id=50921804) · ⏱️ 3 min read
 
-> **TL;DR:** OpenAI has reportedly solved Beal's Conjecture, a famous unsolved number theory problem related to Fermat's Last Theorem.
+> **TL;DR:** An essay argues that current AI development methods are neglecting decades of established cognitive research on human problem solving.
 
 **Why it matters**
 
-Solving a long-standing mathematical conjecture shows that AI systems are moving beyond pattern matching into genuine scientific and mathematical discovery. For researchers, it signals a future where AI acts as a powerful partner for formal proof and complex problem-solving.
+Treating AI purely as an autonomous replacement rather than a collaborative tool misses fundamental insights on how humans actually frame and solve complex problems. Understanding this mismatch is vital for building tools that genuinely amplify human intelligence instead of short-circuiting critical thinking.
 
 **What Hacker News is saying**
 
-- Commenters highlight that Fermat's Last Theorem is a special case of Beal's Conjecture, and note the proof pairs mathematical reasoning with exhaustive computer searching up to 2^57.
-- Some mathematically inclined readers express mixed feelings, marveling at the achievement while admitting it makes human mathematicians feel less useful.
+- Readers note that while AI can execute tasks independently, identifying the *right* problem to solve still heavily requires human guidance and intent.
+- Commenters draw parallels to autonomous driving, contrasting automation-first approaches with systems designed for human collaboration.
 
 **New to AI? Jargon Buster**
 
-- **Conjecture:** A mathematical statement that appears to be true based on examples, but has not yet been formally proven.
-- **Exhaustive Search:** Checking every single possible number or combination within a set range using a computer to verify a rule.
-- **Formal Proof:** A step-by-step logical argument that guarantees a mathematical claim is 100% true without exception.
+- **Problem Framing:** The process of defining and structuring a problem before attempting to find a solution.
 
-[Read Original Article ↗](https://raw.githubusercontent.com/openai/math/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf) | [Hacker News Discussion](https://news.ycombinator.com/item?id=50905945)
+[Read Original Article ↗](https://www.fast.ai/posts/2026-12-09-problem-finding/) | [Hacker News Discussion](https://news.ycombinator.com/item?id=50921804)
 
 ---
 
-## 7. Show HN: AMDA – Run CUDA Binaries on AMD GPUs Without ROCm (10 MB, Pure Rust)
-
-**🎓 Advanced** · *AI Hardware & Systems*
-
-Source: [github.com](https://github.com/cleett/amda) · ▲ 57 points · 💬 [12 comments](https://news.ycombinator.com/item?id=50906026) · ⏱️ 4 min read
-
-> **TL;DR:** A developer built AMDA, a lightweight 10 MB Rust tool that lets AMD graphics cards run Nvidia CUDA software directly without installing AMD's massive ROCm suite.
-
-**Why it matters**
-
-Nvidia dominates AI hardware largely because its CUDA software ecosystem is the standard, while AMD's alternative (ROCm) is notoriously bulky and hard to set up. Clean, lightweight translation layers like AMDA could make it much easier to run AI workloads on non-Nvidia hardware.
-
-**What Hacker News is saying**
-
-- The creator explains that AMDA skips AMD's 10–25 GB software stack entirely, talking directly to Linux GPU drivers in pure Rust.
-- Hardware enthusiasts praise the cleverness of the project while asking how it bridges fundamental differences in how Nvidia and AMD chips schedule parallel tasks.
-
-**New to AI? Jargon Buster**
-
-- **CUDA:** Nvidia's proprietary software platform that lets developers use graphics cards for heavy AI math instead of just video games.
-- **ROCm:** AMD's open-source software alternative to CUDA, which is often criticized for being large and complex to install.
-- **Rust:** A modern programming language known for high speed and memory safety, popular for building low-level system tools.
-
-[Read Original Article ↗](https://github.com/cleett/amda) | [Hacker News Discussion](https://news.ycombinator.com/item?id=50906026)
-
----
-
-*Curated from Hacker News AI discussions for 2026-12-16. Generated at `2026-12-15T23:44:49Z`.*
+*Curated from Hacker News AI discussions for 2026-12-17. Generated at `2026-12-16T22:58:15Z`.*
