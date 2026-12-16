@@ -29,6 +29,398 @@ from urllib.parse import urlparse
 
 ALLOWLISTED_TAILWIND_SRC = "https://www.gstatic.com/antigravity/web/dev/tailwindcss.min.js"
 STANDALONE_TAILWIND_SRC = "https://cdn.tailwindcss.com"
+
+# Private GitHub Gist auto-sync client (standalone build only; never emitted in the side-pane build).
+# Plain (non-f) string: JS braces are literal. Token lives only in the browser's localStorage.
+STANDALONE_GIST_JS = r"""
+      // Private GitHub Gist Cloud Sync (standalone only)
+      (function initGistSync() {
+        var GIST_FILENAME = "hn-ai-briefing-read-state.json";
+        var TOKEN_KEY = "hn_briefing_gist_token";
+        var GIST_ID_KEY = "hn_briefing_gist_id";
+        var LAST_SYNC_KEY = "hn_briefing_gist_last_synced";
+        var API = "https://api.github.com";
+
+        var syncBtn = document.getElementById("gist-sync-btn");
+        var syncLabel = document.getElementById("gist-sync-label");
+        var syncDot = document.getElementById("gist-sync-dot");
+        var modal = document.getElementById("gist-sync-modal");
+        var backdrop = document.getElementById("gist-sync-backdrop");
+        var closeBtn = document.getElementById("gist-sync-close-btn");
+        var tokenInput = document.getElementById("gist-token-input");
+        var connectBtn = document.getElementById("gist-connect-btn");
+        var connectPanel = document.getElementById("gist-connect-panel");
+        var connectedPanel = document.getElementById("gist-connected-panel");
+        var lastSyncedEl = document.getElementById("gist-last-synced");
+        var syncNowBtn = document.getElementById("gist-sync-now-btn");
+        var disconnectBtn = document.getElementById("gist-disconnect-btn");
+        var feedback = document.getElementById("gist-sync-feedback");
+        if (!syncBtn || !modal) return;
+
+        var pending = [];
+        var flushTimer = null;
+        var flushing = false;
+        var lastPullAt = 0;
+        var pulling = false;
+        var syncState = "idle";
+
+        function lsGet(k) { try { return window.localStorage.getItem(k); } catch (_) { return null; } }
+        function lsSet(k, v) { try { window.localStorage.setItem(k, v); } catch (_) {} }
+        function lsDel(k) { try { window.localStorage.removeItem(k); } catch (_) {} }
+        function getToken() { return lsGet(TOKEN_KEY) || ""; }
+        function isConnected() { return Boolean(getToken()); }
+
+        function ghError(status, message) {
+          var err = new Error(message || ("GitHub error " + status));
+          err.status = status;
+          return err;
+        }
+
+        function headers(token, withBody) {
+          var h = {
+            "Authorization": "Bearer " + token,
+            "Accept": "application/vnd.github+json",
+            "X-GitHub-Api-Version": "2022-11-28"
+          };
+          if (withBody) h["Content-Type"] = "application/json";
+          return h;
+        }
+
+        function friendlyError(err) {
+          if (err && (err.status === 401 || err.status === 403)) {
+            return { state: "error", text: "GitHub rejected the token (" + err.status + "). Check it is valid, not expired, and has Account permissions \u2192 Gists: Read and write." };
+          }
+          if (err && err.status) {
+            return { state: "error", text: "GitHub returned an error (" + err.status + "). Your local marks are kept; try again later." };
+          }
+          return { state: "offline", text: "Offline or GitHub unreachable. Your local marks are kept and will sync when you reconnect." };
+        }
+
+        function setFeedback(kind, text) {
+          if (!feedback) return;
+          feedback.className = "gist-feedback-" + kind + " text-xs leading-snug";
+          feedback.textContent = text || "";
+        }
+
+        function formatLast() {
+          var v = lsGet(LAST_SYNC_KEY);
+          if (!v) return "never";
+          var d = new Date(v);
+          if (isNaN(d.getTime())) return "never";
+          try { return d.toLocaleString(); } catch (_) { return v; }
+        }
+
+        function setState(state, message) {
+          syncState = state;
+          var connected = isConnected();
+          var label = "Sync";
+          if (connected) {
+            if (state === "syncing") label = "Syncing\u2026";
+            else if (state === "error" || state === "offline") label = "Sync Error";
+            else label = "Synced";
+          }
+          if (syncLabel) syncLabel.textContent = label;
+          if (syncDot) {
+            if (connected) {
+              syncDot.classList.remove("hidden");
+              var color = "var(--success)";
+              if (state === "error") color = "var(--error)";
+              else if (state === "offline") color = "var(--warning)";
+              else if (state === "syncing") color = "var(--primary)";
+              syncDot.style.backgroundColor = color;
+            } else {
+              syncDot.classList.add("hidden");
+            }
+          }
+          if (connectPanel) connectPanel.classList.toggle("hidden", connected);
+          if (connectedPanel) connectedPanel.classList.toggle("hidden", !connected);
+          if (lastSyncedEl) lastSyncedEl.textContent = formatLast();
+          if (connected && storageStatusText) {
+            if (state === "synced" || state === "idle") {
+              storageStatusText.textContent = "Synced via private GitHub Gist";
+            } else if (state === "syncing") {
+              storageStatusText.textContent = "Syncing via private GitHub Gist\u2026";
+            } else {
+              storageStatusText.textContent = "Saved locally \u00b7 Gist sync paused";
+            }
+          } else if (!connected) {
+            updateStorageStatusUI();
+          }
+          if (message !== undefined) {
+            var kind = state === "synced" ? "ok" : state === "error" ? "error" : state === "offline" ? "warn" : "info";
+            setFeedback(kind, message);
+          }
+        }
+
+        function markSynced() {
+          lsSet(LAST_SYNC_KEY, new Date().toISOString());
+        }
+
+        function currentByKey() {
+          var out = {};
+          Object.keys(readSetsByStorageKey).sort().forEach(function (k) {
+            var s = readSetsByStorageKey[k];
+            if (s && s.size > 0) out[k] = Array.from(s);
+          });
+          return out;
+        }
+
+        function sanitizeRemote(obj) {
+          var out = {};
+          var src = obj && typeof obj === "object" ? (obj.by_storage_key && typeof obj.by_storage_key === "object" ? obj.by_storage_key : {}) : {};
+          Object.keys(src).forEach(function (k) {
+            if (!Array.isArray(src[k])) return;
+            var seen = {};
+            var list = [];
+            src[k].forEach(function (id) {
+              var s = id === null || id === undefined ? "" : String(id).trim();
+              if (s && !seen[s]) { seen[s] = true; list.push(s); }
+            });
+            if (list.length) out[k] = list;
+          });
+          return out;
+        }
+
+        function buildContent(byKey) {
+          return JSON.stringify({ updated_at: new Date().toISOString(), by_storage_key: byKey }, null, 2);
+        }
+
+        function applyDelta(byKey, d) {
+          if (d.op === "clear") {
+            delete byKey[d.key];
+            return;
+          }
+          var list = byKey[d.key] ? byKey[d.key].slice() : [];
+          var idx = list.indexOf(d.id);
+          if (d.op === "add" && idx === -1) list.push(d.id);
+          if (d.op === "remove" && idx !== -1) list.splice(idx, 1);
+          if (list.length) byKey[d.key] = list; else delete byKey[d.key];
+        }
+
+        function request(url, opts) {
+          return fetch(url, opts).then(function (res) {
+            if (!res.ok) throw ghError(res.status);
+            return res.json();
+          });
+        }
+
+        function ensureGistId(token) {
+          var cached = lsGet(GIST_ID_KEY);
+          if (cached) return Promise.resolve(cached);
+          return request(API + "/gists?per_page=100", { headers: headers(token, false), cache: "no-store" }).then(function (list) {
+            var found = null;
+            if (Array.isArray(list)) {
+              for (var i = 0; i < list.length; i += 1) {
+                if (list[i] && list[i].files && list[i].files[GIST_FILENAME]) { found = list[i]; break; }
+              }
+            }
+            if (found && found.id) {
+              lsSet(GIST_ID_KEY, found.id);
+              return found.id;
+            }
+            var files = {};
+            files[GIST_FILENAME] = { content: buildContent(currentByKey()) };
+            return request(API + "/gists", {
+              method: "POST",
+              headers: headers(token, true),
+              body: JSON.stringify({ description: "HN AI Briefing cross-device read state", public: false, files: files })
+            }).then(function (created) {
+              lsSet(GIST_ID_KEY, created.id);
+              return created.id;
+            });
+          });
+        }
+
+        function fetchRemote(token, retried) {
+          return ensureGistId(token).then(function (id) {
+            return fetch(API + "/gists/" + id, { headers: headers(token, false), cache: "no-store" }).then(function (res) {
+              if (res.status === 404 && !retried) {
+                lsDel(GIST_ID_KEY);
+                return fetchRemote(token, true);
+              }
+              if (!res.ok) throw ghError(res.status);
+              return res.json().then(function (gist) {
+                var f = gist && gist.files ? gist.files[GIST_FILENAME] : null;
+                var parsed = {};
+                if (f && typeof f.content === "string" && f.content.trim()) {
+                  try { parsed = JSON.parse(f.content); } catch (_) { parsed = {}; }
+                }
+                return { id: id, byKey: sanitizeRemote(parsed) };
+              });
+            });
+          });
+        }
+
+        function replaceLocal(byKey) {
+          var keys = {};
+          Object.keys(readSetsByStorageKey).forEach(function (k) { keys[k] = true; });
+          Object.keys(byKey).forEach(function (k) { keys[k] = true; });
+          Object.keys(keys).forEach(function (k) {
+            var set = getReadSet(k);
+            set.clear();
+            (byKey[k] || []).forEach(function (id) { set.add(String(id)); });
+            saveReadSet(k);
+          });
+        }
+
+        function pullFromGist(firstSync) {
+          var token = getToken();
+          if (!token || pulling) return Promise.resolve();
+          pulling = true;
+          lastPullAt = Date.now();
+          setState("syncing", "Syncing\u2026");
+          return fetchRemote(token, false).then(function (remote) {
+            var merged = {};
+            Object.keys(remote.byKey).forEach(function (k) { merged[k] = remote.byKey[k].slice(); });
+            if (firstSync) {
+              // First connect on this device: keep local-only marks by pushing them up.
+              var local = currentByKey();
+              Object.keys(local).forEach(function (k) {
+                local[k].forEach(function (id) {
+                  var d = { key: k, op: "add", id: id };
+                  applyDelta(merged, d);
+                  if ((remote.byKey[k] || []).indexOf(id) === -1) pending.push(d);
+                });
+              });
+            }
+            // Preserve unsent local deltas on top of the remote source of truth.
+            pending.forEach(function (d) { applyDelta(merged, d); });
+            replaceLocal(merged);
+            updateProgressUI();
+            applyFilters();
+            renderDateMenu();
+            markSynced();
+            setState("synced", "Synced just now.");
+            if (pending.length) scheduleFlush(0);
+          }).catch(function (err) {
+            var fe = friendlyError(err);
+            setState(fe.state, fe.text);
+          }).then(function () { pulling = false; });
+        }
+
+        function flushNow() {
+          var token = getToken();
+          if (!token || !pending.length) return Promise.resolve();
+          if (flushing) return Promise.resolve();
+          flushing = true;
+          var batch = pending.splice(0, pending.length);
+          setState("syncing", "Syncing\u2026");
+          return fetchRemote(token, false).then(function (remote) {
+            var byKey = remote.byKey;
+            batch.forEach(function (d) { applyDelta(byKey, d); });
+            var files = {};
+            files[GIST_FILENAME] = { content: buildContent(byKey) };
+            return request(API + "/gists/" + remote.id, {
+              method: "PATCH",
+              headers: headers(token, true),
+              body: JSON.stringify({ files: files })
+            });
+          }).then(function () {
+            markSynced();
+            setState("synced", "Synced just now.");
+          }).catch(function (err) {
+            pending = batch.concat(pending);
+            var fe = friendlyError(err);
+            setState(fe.state, fe.text);
+          }).then(function () {
+            flushing = false;
+            if (pending.length && (syncState === "synced" || syncState === "syncing")) scheduleFlush(0);
+          });
+        }
+
+        function scheduleFlush(delay) {
+          if (flushTimer) window.clearTimeout(flushTimer);
+          flushTimer = window.setTimeout(function () {
+            flushTimer = null;
+            flushNow();
+          }, delay);
+        }
+
+        // Called by mark-read / reset handlers after local UI + localStorage are already updated.
+        window.queueGistDelta = function (storageKey, op, storyId) {
+          if (!isConnected()) return;
+          pending.push({ key: storageKey, op: op, id: storyId === null || storyId === undefined ? null : String(storyId) });
+          scheduleFlush(500);
+        };
+
+        function openModal() {
+          setState(syncState);
+          modal.classList.remove("hidden");
+          window.setTimeout(function () {
+            var target = isConnected() ? syncNowBtn : tokenInput;
+            if (target) target.focus();
+          }, 0);
+        }
+
+        function closeModal() {
+          modal.classList.add("hidden");
+          if (syncBtn) syncBtn.focus();
+        }
+
+        syncBtn.addEventListener("click", openModal);
+        if (closeBtn) closeBtn.addEventListener("click", closeModal);
+        if (backdrop) backdrop.addEventListener("click", closeModal);
+        document.addEventListener("keydown", function (event) {
+          if (event.key === "Escape" && !modal.classList.contains("hidden")) closeModal();
+        });
+
+        if (connectBtn) {
+          connectBtn.addEventListener("click", function () {
+            var token = tokenInput ? tokenInput.value.trim() : "";
+            if (!token) {
+              setFeedback("warn", "Paste a GitHub token first.");
+              return;
+            }
+            lsSet(TOKEN_KEY, token);
+            lsDel(GIST_ID_KEY);
+            if (tokenInput) tokenInput.value = "";
+            connectBtn.disabled = true;
+            pullFromGist(true).then(function () {
+              connectBtn.disabled = false;
+              if (syncState === "error" && lsGet(TOKEN_KEY) === token) {
+                // Bad token: do not keep it around.
+                lsDel(TOKEN_KEY);
+                lsDel(GIST_ID_KEY);
+                var keepMsg = feedback ? feedback.textContent : "";
+                setState("idle");
+                setFeedback("error", keepMsg);
+              }
+            });
+          });
+        }
+        if (tokenInput) {
+          tokenInput.addEventListener("keydown", function (event) {
+            if (event.key === "Enter" && connectBtn) connectBtn.click();
+          });
+        }
+        if (syncNowBtn) {
+          syncNowBtn.addEventListener("click", function () {
+            var p = pending.length ? flushNow() : Promise.resolve();
+            p.then(function () { return pullFromGist(false); });
+          });
+        }
+        if (disconnectBtn) {
+          disconnectBtn.addEventListener("click", function () {
+            lsDel(TOKEN_KEY);
+            lsDel(GIST_ID_KEY);
+            lsDel(LAST_SYNC_KEY);
+            pending = [];
+            if (flushTimer) { window.clearTimeout(flushTimer); flushTimer = null; }
+            setState("idle", "Disconnected. Read marks stay on this device only.");
+          });
+        }
+
+        document.addEventListener("visibilitychange", function () {
+          if (document.visibilityState !== "visible" || !isConnected()) return;
+          if (Date.now() - lastPullAt < 15000) return;
+          if (pending.length) { flushNow().then(function () { return pullFromGist(false); }); }
+          else pullFromGist(false);
+        });
+
+        setState("idle");
+        if (isConnected()) pullFromGist(false);
+      })();
+"""
 DATE_DIR_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 
 # Crisp inline SVGs used in static chrome and shared JS templates (no external icon CDNs)
@@ -806,8 +1198,19 @@ def build_html(
     standalone_body_pad = ""
     standalone_theme_btn = ""
     standalone_theme_js = ""
+    standalone_gist_modal = ""
+    gist_hook_toggle = ""
+    gist_hook_clear = ""
 
     if standalone:
+        gist_hook_toggle = (
+            'if (typeof queueGistDelta === "function") '
+            '{ queueGistDelta(feedObj.storage_key, readSet.has(storyId) ? "add" : "remove", storyId); }'
+        )
+        gist_hook_clear = (
+            'if (typeof queueGistDelta === "function") '
+            '{ queueGistDelta(feedObj.storage_key, "clear", null); }'
+        )
         standalone_head_tags = """
   <link rel="manifest" href="manifest.webmanifest" />
   <link rel="icon" type="image/svg+xml" href="icon.svg" />
@@ -886,6 +1289,50 @@ def build_html(
       padding-left: env(safe-area-inset-left);
       padding-right: env(safe-area-inset-right);
     }
+
+    /* Cloud Sync (private GitHub Gist) modal */
+    .gist-backdrop {
+      background-color: color-mix(in srgb, var(--foreground) 38%, transparent);
+      -webkit-backdrop-filter: blur(6px);
+      backdrop-filter: blur(6px);
+    }
+    .gist-card {
+      background-color: var(--card);
+      border: 1px solid var(--card-border);
+      color: var(--foreground);
+      box-shadow: 0 -8px 40px color-mix(in srgb, var(--foreground) 22%, transparent);
+      max-height: calc(100vh - 2rem);
+      overflow-y: auto;
+    }
+    .gist-input {
+      background-color: var(--content);
+      border: 1px solid var(--border);
+      color: var(--foreground);
+    }
+    .gist-input:focus {
+      outline: none;
+      border-color: var(--primary);
+      box-shadow: 0 0 0 3px color-mix(in srgb, var(--primary) 25%, transparent);
+    }
+    .gist-primary-btn {
+      background-color: var(--primary);
+      color: var(--primary-foreground);
+    }
+    .gist-primary-btn:disabled { opacity: 0.55; cursor: default; }
+    .gist-secondary-btn {
+      background-color: var(--content);
+      border: 1px solid var(--border);
+      color: var(--foreground);
+    }
+    .gist-danger-btn {
+      background-color: color-mix(in srgb, var(--error) 12%, transparent);
+      border: 1px solid color-mix(in srgb, var(--error) 35%, transparent);
+      color: var(--error);
+    }
+    .gist-feedback-ok { color: var(--success); }
+    .gist-feedback-error { color: var(--error); }
+    .gist-feedback-warn { color: var(--warning); }
+    .gist-feedback-info { color: var(--muted-foreground); }
 """
 
         standalone_theme_btn = """
@@ -894,7 +1341,53 @@ def build_html(
                   aria-label="Toggle Light or Dark theme"
                   class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-[var(--card)] border border-[var(--border)] text-xs font-semibold text-[var(--muted-foreground)] hover:text-[var(--foreground)] hover:border-[var(--primary)] transition-colors cursor-pointer shrink-0 focus:outline-none focus-visible:ring-2 focus-visible:ring-[var(--primary)]">
             <span id="theme-toggle-label">Theme</span>
+          </button>
+          <button id="gist-sync-btn"
+                  type="button"
+                  aria-haspopup="dialog"
+                  aria-controls="gist-sync-modal"
+                  aria-label="Cloud Sync via private GitHub Gist"
+                  class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-[var(--card)] border border-[var(--border)] text-xs font-semibold text-[var(--muted-foreground)] hover:text-[var(--foreground)] hover:border-[var(--primary)] transition-colors cursor-pointer shrink-0 focus:outline-none focus-visible:ring-2 focus-visible:ring-[var(--primary)]">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17.5 19H7a5 5 0 1 1 .9-9.92A6 6 0 0 1 19.4 11 4 4 0 0 1 17.5 19z"/></svg>
+            <span id="gist-sync-dot" class="hidden w-2 h-2 rounded-full bg-[var(--success)] shrink-0" aria-hidden="true"></span>
+            <span id="gist-sync-label">Sync</span>
           </button>"""
+
+        standalone_gist_modal = """
+  <!-- Cloud Sync modal (standalone only) -->
+  <div id="gist-sync-modal"
+       role="dialog"
+       aria-modal="true"
+       aria-labelledby="gist-sync-modal-title"
+       class="hidden fixed inset-0 z-50 flex items-end sm:items-center justify-center p-4">
+    <div id="gist-sync-backdrop" class="gist-backdrop absolute inset-0"></div>
+    <div class="gist-card relative w-full max-w-md rounded-3xl p-5 space-y-4">
+      <div class="flex items-center justify-between gap-3">
+        <h2 id="gist-sync-modal-title" class="text-lg font-bold tracking-tight">Cloud Sync</h2>
+        <button id="gist-sync-close-btn" type="button" class="gist-secondary-btn px-3 py-1.5 rounded-full text-xs font-semibold cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-[var(--primary)]">Close</button>
+      </div>
+      <p class="text-sm leading-snug text-[var(--muted-foreground)]">Your read marks sync automatically across PC &amp; phone via a private GitHub Gist (hn-ai-briefing-read-state.json). Your token is stored only in this device's browser (localStorage) and never uploaded to the repo.</p>
+      <p class="text-xs leading-snug text-[var(--muted-foreground)]">Create a fine-grained token at <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener noreferrer" class="text-[var(--link)] hover:underline font-semibold">github.com/settings/personal-access-tokens/new</a> and set <strong>Account permissions &rarr; Gists: Read and write</strong> (no repository permissions needed).</p>
+      <div id="gist-connect-panel" class="space-y-2">
+        <label for="gist-token-input" class="text-xs font-semibold text-[var(--muted-foreground)]">GitHub token</label>
+        <input id="gist-token-input" type="password" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="github_pat_... or ghp_..." class="gist-input w-full rounded-xl px-3 py-2.5 text-sm" />
+        <button id="gist-connect-btn" type="button" class="gist-primary-btn w-full rounded-xl px-4 py-2.5 text-sm font-semibold cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-[var(--primary)]">Connect &amp; Sync</button>
+      </div>
+      <div id="gist-connected-panel" class="hidden space-y-3">
+        <div class="flex items-center gap-2 text-sm font-semibold">
+          <span class="w-2 h-2 rounded-full bg-[var(--success)] shrink-0" aria-hidden="true"></span>
+          <span>Connected &middot; private Gist</span>
+        </div>
+        <p class="text-xs text-[var(--muted-foreground)]">Last synced: <span id="gist-last-synced">never</span></p>
+        <div class="flex flex-wrap gap-2">
+          <button id="gist-sync-now-btn" type="button" class="gist-primary-btn flex-1 rounded-xl px-4 py-2.5 text-sm font-semibold cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-[var(--primary)]">Sync Now</button>
+          <button id="gist-disconnect-btn" type="button" class="gist-danger-btn flex-1 rounded-xl px-4 py-2.5 text-sm font-semibold cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-[var(--primary)]">Disconnect</button>
+        </div>
+      </div>
+      <p id="gist-sync-feedback" role="status" aria-live="polite" class="gist-feedback-info text-xs leading-snug"></p>
+    </div>
+  </div>
+"""
 
         standalone_theme_js = """
       // Standalone Light/Dark theme persistence (hn_briefing_theme)
@@ -951,6 +1444,7 @@ def build_html(
         }
       })();
 """
+        standalone_theme_js += STANDALONE_GIST_JS
 
     return f"""<!DOCTYPE html>
 <html lang="en">
@@ -1423,7 +1917,7 @@ def build_html(
     </footer>
   </div>
 
-  <!-- Single Sanitized Archive & Weekly Payload -->
+  {standalone_gist_modal}<!-- Single Sanitized Archive & Weekly Payload -->
   <script id="briefing-data" type="application/json">{payload_json}</script>
 
   <script>
@@ -2639,6 +3133,7 @@ def build_html(
               readSet.add(storyId);
             }}
             saveReadSet(feedObj.storage_key);
+            {gist_hook_toggle}
             updateProgressUI();
             applyFilters();
           }}
@@ -2691,6 +3186,7 @@ def build_html(
           if (!feedObj) return;
           getReadSet(feedObj.storage_key).clear();
           saveReadSet(feedObj.storage_key);
+          {gist_hook_clear}
           updateProgressUI();
           applyFilters();
         }});

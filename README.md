@@ -42,6 +42,22 @@ Using **GitHub Desktop** (recommended on Windows):
 
 ---
 
+## Cross-Device Auto-Sync (Optional — PC & Phone)
+
+Keep your read/unread articles synced automatically between your PC and phone using a private GitHub Gist:
+
+1. **Create a Gist-only GitHub Token:**
+   - Go to [GitHub Fine-Grained Personal Access Tokens](https://github.com/settings/personal-access-tokens/new).
+   - Under **Account permissions**, set **Gists** to **Read and write** (no repository access needed).
+   - *(Alternatively, create a Classic token with only the `gist` scope.)*
+2. **Connect Each Device:**
+   - Open your GitHub Pages URL (`https://trinity-jpn.github.io/hn-ai-briefing/`) on your PC and phone.
+   - Tap **Cloud Sync**, paste your token once, and tap **Connect & Sync**.
+3. **Privacy Note:**
+   - Your token stays strictly in each device's local browser storage (`localStorage`) and is never stored in the public repository.
+
+---
+
 ## Local Commands (Optional)
 ```bash
 pip install -r requirements.txt

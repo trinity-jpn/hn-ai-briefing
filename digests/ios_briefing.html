@@ -1704,6 +1704,7 @@
               readSet.add(storyId);
             }
             saveReadSet(feedObj.storage_key);
+            
             updateProgressUI();
             applyFilters();
           }
@@ -1756,6 +1757,7 @@
           if (!feedObj) return;
           getReadSet(feedObj.storage_key).clear();
           saveReadSet(feedObj.storage_key);
+          
           updateProgressUI();
           applyFilters();
         });
