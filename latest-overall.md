@@ -1,183 +1,180 @@
-# Good Morning — Overall Briefing (Thursday, December 17)
+# Good Morning — Overall Briefing (Friday, December 18)
 
 *Top stories across every Hacker News topic today*
 
-**Date:** `2026-12-17` · **6 stories** · ~22 min read · 🔥 2 Hot · ✨ 4 Beginner-Friendly · 🎓 2 Advanced
+**Date:** `2026-12-18` · **6 stories** · ~25 min read · 🔥 2 Hot · ✨ 4 Beginner-Friendly · 🎓 2 Advanced
 
 ## Today's Pulse
 
-> Today's Hacker News discussions span major shifts in information access, corporate overreach, hardware control, and escalating security threats ranging from massive open-source library shutdowns to hardware-level surveillance vulnerabilities.
+> Geopolitical privacy pushbacks, critical software vulnerabilities, and industry shifts dominate Hacker News today.
 
 ## At a Glance
 
-1. `Hot Topic` `Rising` `Beginner-Friendly` **[The end of Anna's Archive](https://annas-archive.gl/)** — ▲ 1789 pts · 💬 398 comments
-2. `Hot Topic` `Rising` `Beginner-Friendly` **[Own Your Phone Initiative](https://www.ownyourphone.org/)** — ▲ 439 pts · 💬 148 comments
-3. `Rising` `Advanced` **[Tapping Don't Allow did not stop an app from accessing camera in iOS](https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/)** — ▲ 248 pts · 💬 67 comments
-4. `Rising` `Advanced` **[Redis confirms breach: 8.4 MB of backups from 26 customer databases taken](https://redis.io/blog/security-incident-redis-development-systems-122026/)** — ▲ 193 pts · 💬 55 comments
-5. `Beginner-Friendly` **[Rtings discovers TV firmware mentioning their name, used to cheat during testing \[video\]](https://www.youtube.com/watch?v=1Lka-hNXP74)** — ▲ 988 pts · 💬 315 comments
-6. `Beginner-Friendly` **[I figured out how to handle cell phones in my classroom](https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved)** — ▲ 617 pts · 💬 488 comments
+1. `Hot Topic` `Beginner-Friendly` **[Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving](https://news.ycombinator.com/item?id=50927980)** — ▲ 2422 pts · 💬 997 comments
+2. `Hot Topic` `Advanced` **[Linux privilege escalation on every kernel from v4.20](https://seclists.org/oss-sec/2026/q4/1214)** — ▲ 633 pts · 💬 275 comments
+3. `Beginner-Friendly` **[Goodbye Electron: Native desktop and web on Rune](https://opencode.ai/changelog/v2.6.0)** — ▲ 742 pts · 💬 419 comments
+4. `Rising` `Advanced` **[Keycloak authentication bypass/account takeover vulnerability (CVE-2026-127227)](https://nvd.nist.gov/vuln/detail/cve-2026-127227)** — ▲ 180 pts · 💬 40 comments
+5. `Beginner-Friendly` **[Internet Friends](https://xkcd.com/3338/)** — ▲ 1460 pts · 💬 304 comments
+6. `Beginner-Friendly` **[Micron and Apple expand partnership with American-made memory](https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/)** — ▲ 517 pts · 💬 254 comments
 
 ---
 
-## 1. The end of Anna's Archive
+## 1. Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving
 
-**🔥 Hot Topic** · **⚡ Rising** · **✨ Beginner-Friendly** · *Culture*
+**🔥 Hot Topic** · **✨ Beginner-Friendly** · *Policy*
 
-Source: [annas-archive.gl](https://annas-archive.gl/) · ▲ 1789 points · 💬 [398 comments](https://news.ycombinator.com/item?id=50924202) · ⏱️ 5 min read
+Source: [news.ycombinator.com](https://news.ycombinator.com/item?id=50927980) · ▲ 2422 points · 💬 [997 comments](https://news.ycombinator.com/item?id=50927980) · ⏱️ 6 min read
 
-> **TL;DR:** Anna's Archive has permanently shut down, marking the end of one of the internet's largest shadow libraries for books and scholarly articles.
+> **TL;DR:** Canada's newly passed Bill C-22 grants authorities sweeping powers to compel digital platforms and device makers to build silent surveillance capabilities.
 
 **Why it matters**
 
-The closure of Anna's Archive strikes a massive blow to researchers, students, and the general public in developing regions who rely on underground aggregators to access paywalled scientific and literary works. It highlights the perpetual friction between open digital access movements and strict international copyright enforcement.
+The legislation compromises individual privacy rights on a national scale, prompting tech companies and privacy-focused services like Windscribe to pull operations out of Canada.
 
 **What Hacker News is saying**
 
-- Users noted that while the main site is down, alternative repositories like Z-Library and Libgen still hold significant portions of the decentralized literature.
-- Commenters emphasized how underground systems naturally emerge to serve populations excluded or underserved by formal institutional policies.
-- Some dedicated archivists invested heavily in personal server hardware to seed and preserve massive torrents of scientific literature.
+- Citizens expressed frustration over how quickly and quietly the bill slipped through the parliamentary process without mainstream public notice.
+- Commenters note that mandated backdoors create catastrophic attack surfaces, drawing direct parallels to state-sponsored compromises like Salt Typhoon.
+- Many believe the law will ultimately face major constitutional challenges under Section 8 of the Canadian Charter of Rights and Freedoms.
 
 **Jargon Buster**
 
-- **Shadow Library:** An online database that bypasses paywalls and copyright restrictions to provide free, public access to books, academic papers, and articles.
-- **Seeding:** Uploading file data to a peer-to-peer torrent network so that other users can download pieces of the file from your computer.
+- **CALEA:** Communications Assistance for Law Enforcement Act, a US law requiring telecommunications equipment to be modified for easy wiretapping.
 
-[Read Original Article ↗](https://annas-archive.gl/) | [Hacker News Discussion](https://news.ycombinator.com/item?id=50924202)
+[Read Original Article ↗](https://news.ycombinator.com/item?id=50927980) | [View on Hacker News](https://news.ycombinator.com/item?id=50927980)
 
 ---
 
-## 2. Own Your Phone Initiative
+## 2. Linux privilege escalation on every kernel from v4.20
 
-**🔥 Hot Topic** · **⚡ Rising** · **✨ Beginner-Friendly** · *Software/Dev*
+**🔥 Hot Topic** · **🎓 Advanced** · *Security*
 
-Source: [ownyourphone.org](https://www.ownyourphone.org/) · ▲ 439 points · 💬 [148 comments](https://news.ycombinator.com/item?id=50925154) · ⏱️ 4 min read
+Source: [seclists.org](https://seclists.org/oss-sec/2026/q4/1214) · ▲ 633 points · 💬 [275 comments](https://news.ycombinator.com/item?id=50928210) · ⏱️ 5 min read
 
-> **TL;DR:** The newly launched 'Own Your Phone Initiative' advocates for unconditional bootloader unlocking and user control over mobile hardware post-sale.
+> **TL;DR:** A serious Linux privilege escalation vulnerability dubbed DirtyWrap affects every kernel version from v4.20 onward.
 
 **Why it matters**
 
-As smartphones increasingly become locked ecosystems controlled by corporate vendors, this initiative pushes for legal and technical frameworks guaranteeing true hardware ownership and software freedom. It addresses the growing frustration of device obsolescence and vendor lock-in.
+Because the bug allows attackers to break out of default container environments like Docker and escalate to root privileges on the host, it poses an immediate risk to virtually all recent Linux deployments.
 
 **What Hacker News is saying**
 
-- Proponents argue that end-users should always retain equal or superior control over code execution post-sale compared to the original manufacturer.
-- Some critics point out that absolute unconditional unlocking could blur warranty lines if users flash malicious software that physically damages the hardware.
-- Many in the community dream of leveraging on-device machine learning models directly via open hardware to filter out unwanted algorithmic clutter and ads.
+- Proof-of-concept exploits are working out of the box, pushing administrators to patch or check if the vulnerable network modules are loaded.
+- Several contributors argued that tightly coupling complex network protocols inside kernel space creates persistent, avoidable attack surfaces.
+- Users noted that while standard Linux distributions are heavily impacted, mobile environments like Android require separate analysis due to differing kernel configurations.
 
 **Jargon Buster**
 
-- **Bootloader:** A low-level piece of code that executes when a device is powered on to load the primary operating system kernel.
-- **Vendor Lock-In:** A situation where a customer is dependent on a vendor for products and services, and cannot easily switch to another vendor without substantial costs.
+- **Privilege Escalation:** An exploit technique where a malicious actor gains higher-level permissions than intended, often moving from a restricted user or container to system administrator (root).
+- **Page Cache:** A disk cache used by the operating system to cache pages of files in main memory for faster access.
 
-[Read Original Article ↗](https://www.ownyourphone.org/) | [Hacker News Discussion](https://news.ycombinator.com/item?id=50925154)
+[Read Original Article ↗](https://seclists.org/oss-sec/2026/q4/1214) | [Hacker News Discussion](https://news.ycombinator.com/item?id=50928210)
 
 ---
 
-## 3. Tapping Don't Allow did not stop an app from accessing camera in iOS
+## 3. Goodbye Electron: Native desktop and web on Rune
+
+**✨ Beginner-Friendly** · *Software/Dev*
+
+Source: [opencode.ai](https://opencode.ai/changelog/v2.6.0) · ▲ 742 points · 💬 [419 comments](https://news.ycombinator.com/item?id=50936753) · ⏱️ 4 min read
+
+> **TL;DR:** OpenCode has ditched Electron in favor of a native Rune implementation, achieving dramatic startup and rendering speedups.
+
+**Why it matters**
+
+It reflects a growing developer pushback against resource-heavy web wrappers, prioritizing performance and lower RAM consumption for desktop applications.
+
+**What Hacker News is saying**
+
+- Rising memory costs and bloated software footprints are driving a resurgence in optimizing desktop performance.
+- While benchmarks show enormous improvements in first paint and input responsiveness, critics warn that rolling custom non-standard interfaces can compromise accessibility.
+- Developers debate whether Rust is always ideal for fast-moving multi-agent projects given compilation bottlenecks.
+
+**Jargon Buster**
+
+- **Electron:** A framework for building cross-platform desktop apps using Node.js and Chromium.
+
+[Read Original Article ↗](https://opencode.ai/changelog/v2.6.0) | [Hacker News Discussion](https://news.ycombinator.com/item?id=50936753)
+
+---
+
+## 4. Keycloak authentication bypass/account takeover vulnerability (CVE-2026-127227)
 
 **⚡ Rising** · **🎓 Advanced** · *Security*
 
-Source: [dbg.re](https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/) · ▲ 248 points · 💬 [67 comments](https://news.ycombinator.com/item?id=50924548) · ⏱️ 3 min read
+Source: [nvd.nist.gov](https://nvd.nist.gov/vuln/detail/cve-2026-127227) · ▲ 180 points · 💬 [40 comments](https://news.ycombinator.com/item?id=50942394) · ⏱️ 3 min read
 
-> **TL;DR:** A newly disclosed vulnerability revealed that tapping 'Don't Allow' on iOS permission prompts failed to stop certain apps from accessing the camera.
-
-**Why it matters**
-
-This critical security flaw undermines the core privacy guarantees of mobile operating systems, proving that software-enforced permission gates can sometimes fail silently. It highlights why security researchers increasingly demand hardware-backed indicators and isolated security enclaves.
-
-**What Hacker News is saying**
-
-- Commenters pointed out that the green indicator light on many older phones was historically controlled by the app process itself rather than being strictly hardware-driven.
-- Engineers noted that modern hardware security features, like secure exclaves in newer device generations, are necessary to truly enforce hardware-level permission boundaries.
-- Apple patched the vulnerability across multiple operating systems in late October, urging users to update promptly.
-
-**Jargon Buster**
-
-- **Secure Exclave:** A secure hardware subsystem physically isolated from the main application processor used to handle sensitive cryptographic and biometric tasks.
-- **CVE:** Common Vulnerabilities and Exposures, a standardized dictionary of publicly known cybersecurity vulnerabilities.
-
-[Read Original Article ↗](https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/) | [Hacker News Discussion](https://news.ycombinator.com/item?id=50924548)
-
----
-
-## 4. Redis confirms breach: 8.4 MB of backups from 26 customer databases taken
-
-**⚡ Rising** · **🎓 Advanced** · *Security*
-
-Source: [redis.io](https://redis.io/blog/security-incident-redis-development-systems-122026/) · ▲ 193 points · 💬 [55 comments](https://news.ycombinator.com/item?id=50923985) · ⏱️ 3 min read
-
-> **TL;DR:** Redis confirmed a security breach where attackers exfiltrated 8.4 MB of backups originating from 26 customer databases.
+> **TL;DR:** A critical authentication bypass and account takeover vulnerability has been reported in Keycloak (CVE-2026-127227).
 
 **Why it matters**
 
-Even though the data volume leaked was relatively small, the incident underscores the continuous targeting of cloud infrastructure management tokens and backup layers. It prompts a critical industry discussion regarding fine-grained permissions and quantitative limits on access keys.
+Keycloak is widely deployed as an open-source identity and access management solution, meaning a flaw in its auth flow threatens the security of enterprise applications downstream.
 
 **What Hacker News is saying**
 
-- Many users expressed shock at how small the exfiltrated size was, sparking debates about introducing 'quantity' dimensions to API access tokens.
-- The community praised Redis for providing a high level of clarity and transparent communication during the security incident response.
-- Some participants reiterated standard self-hosting advice as a mitigation strategy against third-party managed cloud database risks.
+- The vulnerability reportedly impacts external identity flows like Sign in with Apple or Google, making compromise particularly severe.
+- Administrators are urged to immediately update to Keycloak 26.8.3 or apply backported patches.
+- Discussions highlighted the ongoing fragility of complex identity federation layers compared to simpler authentication paradigms.
 
 **Jargon Buster**
 
-- **Exfiltration:** The unauthorized transfer or theft of data from a computer system or network.
-- **Access Token:** A credential used in token-based authentication to grant an application or user access to an API or database resource.
+- **Authentication Bypass:** A security flaw that lets an unauthorized user skip login verification and gain access to protected systems.
+- **Identity Federation:** A system linking a user’s identity across multiple distinct security domains or organizations.
 
-[Read Original Article ↗](https://redis.io/blog/security-incident-redis-development-systems-122026/) | [Hacker News Discussion](https://news.ycombinator.com/item?id=50923985)
-
----
-
-## 5. Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]
-
-**✨ Beginner-Friendly** · *Systems/Hardware*
-
-Source: [youtube.com](https://www.youtube.com/watch?v=1Lka-hNXP74) · ▲ 988 points · 💬 [315 comments](https://news.ycombinator.com/item?id=50912948) · ⏱️ 3 min read
-
-> **TL;DR:** Review site Rtings discovered television firmware explicitly referencing their name to alter behavior and artificially boost performance during benchmark tests.
-
-**Why it matters**
-
-This discovery mirrors the historical automotive emissions cheating scandals, proving that consumer electronics manufacturers frequently optimize hardware specifically to pass third-party lab evaluations. It erodes consumer trust in standard benchmark metrics used to guide purchasing decisions.
-
-**What Hacker News is saying**
-
-- LG subsequently released a firmware update removing the specific Rtings references and fixing real-world content playback judder.
-- Commenters debated whether manufacturers cheat because standard benchmark tests measure unrealistic or poorly conceived metrics.
-- The incident leaves many wondering how many other industry benchmarks and metrics have been secretly gamed over the years.
-
-**Jargon Buster**
-
-- **Firmware:** Permanent software programmed into a read-only memory chip that provides low-level control for a device's specific hardware.
-- **Judder:** A visual stutter or jitter resulting from a mismatch between the frame rate of video content and the refresh rate of a display screen.
-
-[Read Original Article ↗](https://www.youtube.com/watch?v=1Lka-hNXP74) | [Hacker News Discussion](https://news.ycombinator.com/item?id=50912948)
+[Read Original Article ↗](https://nvd.nist.gov/vuln/detail/cve-2026-127227) | [Hacker News Discussion](https://news.ycombinator.com/item?id=50942394)
 
 ---
 
-## 6. I figured out how to handle cell phones in my classroom
+## 5. Internet Friends
 
 **✨ Beginner-Friendly** · *Culture*
 
-Source: [jaywamsted.substack.com](https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved) · ▲ 617 points · 💬 [488 comments](https://news.ycombinator.com/item?id=50915069) · ⏱️ 4 min read
+Source: [xkcd.com](https://xkcd.com/3338/) · ▲ 1460 points · 💬 [304 comments](https://news.ycombinator.com/item?id=50924121) · ⏱️ 3 min read
 
-> **TL;DR:** A high school teacher shared a practical, student-buy-in-driven approach to managing cell phone distraction inside the classroom.
+> **TL;DR:** Randall Munroe's latest xkcd comic, "Internet Friends," captures decades of online subcultures and digital history in a single sweeping panel.
 
 **Why it matters**
 
-Classroom smartphone distraction remains one of the most contentious modern educational hurdles, balancing between totalitarian bans and nuanced student self-regulation. Finding workable classroom management solutions is vital as schools worldwide grapple with dwindling attention spans.
+It serves as a massive cultural touchstone that triggers deep nostalgia while prompting reflections on how digital communication and communities have transformed over the years.
 
 **What Hacker News is saying**
 
-- Readers highlighted that gaining genuine behavioral buy-in from students by modeling behavior rather than just dictating rules proved surprisingly powerful.
-- Many commenters argued that administrative or government-wide outright bans remain the only reliable and stress-free solution for teachers.
-- Discussions naturally expanded into how parental habits and early smartphone purchases fuel the underlying attention crisis in children.
+- Readers shared personal anecdotes of growing up on early forums, bulletin boards, and 56k dial-up connections.
+- Many users praised the comic for highlighting how the early web fostered genuine brain-to-brain text communication compared to modern automated or synthetic content.
+- Discussions contrasted the intimate, niche nature of early forums with today's massive, corporate-dominated walled gardens.
 
 **Jargon Buster**
 
-- **Student Buy-In:** The psychological commitment and acceptance by students of classroom rules or methods achieved through collaborative reasoning rather than coercion.
+- **Walled Garden:** A closed software ecosystem where the provider controls or restricts access to applications, content, and services.
 
-[Read Original Article ↗](https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved) | [Hacker News Discussion](https://news.ycombinator.com/item?id=50915069)
+[Read Original Article ↗](https://xkcd.com/3338/) | [Hacker News Discussion](https://news.ycombinator.com/item?id=50924121)
 
 ---
 
-*Curated from Hacker News top discussions for 2026-12-17. Generated at `2026-12-16T22:58:15Z`.*
+## 6. Micron and Apple expand partnership with American-made memory
+
+**✨ Beginner-Friendly** · *Business/Economy*
+
+Source: [apple.com](https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/) · ▲ 517 points · 💬 [254 comments](https://news.ycombinator.com/item?id=50920167) · ⏱️ 4 min read
+
+> **TL;DR:** Micron and Apple are expanding their domestic partnership to manufacture advanced mobile memory chips inside the United States.
+
+**Why it matters**
+
+The multi-year initiative represents a major push toward building localized end-to-end silicon supply chains for critical components like low-power DRAM.
+
+**What Hacker News is saying**
+
+- Commenters welcomed the move toward domestic redundancy following pandemic-era supply chain vulnerabilities.
+- Skeptics noted that the manufacturing ramp-up timeline stretches out to 2028, highlighting how difficult it is to spin up advanced fabrication overnight.
+- Discussions emphasized that national security concerns are increasingly overriding pure cost-optimization models in semiconductor manufacturing.
+
+**Jargon Buster**
+
+- **LPDDR5X:** A type of low-power double data rate synchronous dynamic random-access memory optimized for mobile devices.
+
+[Read Original Article ↗](https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/) | [Hacker News Discussion](https://news.ycombinator.com/item?id=50920167)
+
+---
+
+*Curated from Hacker News top discussions for 2026-12-18. Generated at `2026-12-17T22:57:09Z`.*

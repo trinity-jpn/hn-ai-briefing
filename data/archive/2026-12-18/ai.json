@@ -1,0 +1,183 @@
+{
+  "date": "2026-12-18",
+  "display_date": "Friday, December 18",
+  "generated_at": "2026-12-17T22:57:09Z",
+  "greeting": "Good Morning",
+  "subtitle": "Your Hacker News AI briefing — tailored for newcomers",
+  "hot_theme_summary": "The AI community is intensely debating the growing social friction of automated LLM communication, paired with massive new model releases like Mistral 5 and ongoing controversies over strict frontier model guardrails and safety bans.",
+  "stories": [
+    {
+      "id": 50927814,
+      "rank": 1,
+      "title": "I don't want your Claude output",
+      "url": "https://news.ycombinator.com/item?id=50927814",
+      "domain": "news.ycombinator.com",
+      "hn_url": "https://news.ycombinator.com/item?id=50927814",
+      "points": 1795,
+      "comments_count": 795,
+      "is_rising": false,
+      "reading_time_min": 3,
+      "category": "Culture & Etiquette",
+      "is_hot": true,
+      "is_advanced": false,
+      "labels": [
+        "Hot Topic"
+      ],
+      "tldr": "People are getting fatigued and frustrated by colleagues flooding chat channels with raw, unedited AI-generated walls of text.",
+      "why_it_matters": "When coworkers substitute their own communication with direct AI outputs, it communicates profound disrespect and creates a heavy 'asymmetry of effort' burden for the reader. It risks chilling human workplace collaboration as people stop trying to interact meaningfully.",
+      "hn_takeaways": [
+        "Many users report that colleagues connecting AI agents to Slack or messaging apps has created a chilling, alienating environment in the workplace.",
+        "A popular proposed etiquette rule is that AI-generated text should be read by another AI model, not forced onto human colleagues.",
+        "Readers emphasize the asymmetry of effort: if someone cannot be bothered to write or explain something themselves, why should anyone else invest the effort to read it?"
+      ],
+      "jargon_buster": [
+        {
+          "term": "LLM Output",
+          "meaning": "Raw text generated directly by a large language model without human editing."
+        },
+        {
+          "term": "Asymmetry of Effort",
+          "meaning": "The imbalance where one person spends zero effort generating a massive block of text, forcing another person to spend disproportionate mental energy reading and decoding it."
+        }
+      ]
+    },
+    {
+      "id": 50940325,
+      "rank": 2,
+      "title": "Mistral 5 Nano and Flash",
+      "url": "https://mistral.ai/news/mistral-5/",
+      "domain": "mistral.ai",
+      "hn_url": "https://news.ycombinator.com/item?id=50940325",
+      "points": 739,
+      "comments_count": 213,
+      "is_rising": true,
+      "reading_time_min": 4,
+      "category": "Models & Releases",
+      "is_hot": true,
+      "is_advanced": false,
+      "labels": [
+        "Hot Topic"
+      ],
+      "tldr": "Mistral has dropped its new '5 Nano and Flash' models, scoring impressively high on coding, data analytics, and cybersecurity benchmarks.",
+      "why_it_matters": "Fast, cheap, and lightweight models that can run locally on modest consumer or developer hardware make advanced AI features much more accessible and practical for everyday software engineering tasks without relying entirely on massive cloud services.",
+      "hn_takeaways": [
+        "Users note that the new Nano model scores remarkably high on cybersecurity benchmarks, making it useful for cheap, always-on security scanning.",
+        "Data analytics evaluations show that Mistral 5 Flash has landed right on the pareto frontier, performing on par with or better than established rivals in its price class.",
+        "The release marks a massive quality bounce for Mistral, which users felt had been lagging behind competitors in recent generations."
+      ],
+      "jargon_buster": [
+        {
+          "term": "Nano and Flash",
+          "meaning": "Lighter, smaller, and significantly faster versions of AI models designed for high-speed, low-cost tasks."
+        },
+        {
+          "term": "Benchmarks",
+          "meaning": "Standardized tests used to measure and compare the intelligence, speed, and capability of different AI models."
+        }
+      ]
+    },
+    {
+      "id": 50933107,
+      "rank": 3,
+      "title": "Tell HN: Opus5.5 safeguards trigger when asking about Huawei GPU, local models",
+      "url": "https://news.ycombinator.com/item?id=50933107",
+      "domain": "news.ycombinator.com",
+      "hn_url": "https://news.ycombinator.com/item?id=50933107",
+      "points": 673,
+      "comments_count": 313,
+      "is_rising": false,
+      "reading_time_min": 3,
+      "category": "Safety & Guardrails",
+      "is_hot": false,
+      "is_advanced": false,
+      "labels": [],
+      "tldr": "Users are growing increasingly frustrated as strict AI safety guardrails mistakenly flag harmless technical queries, such as researching local hardware setups.",
+      "why_it_matters": "Overly aggressive safety filters hinder legitimate software development, cybersecurity research, and hardware troubleshooting, alienating paying users who feel treated like adversaries by frontier AI labs.",
+      "hn_takeaways": [
+        "Subscribers express deep regret over annual commitments due to sudden mid-subscription policy changes and aggressive automated downgrades.",
+        "Researchers note that even routine development or security patching tasks frequently trip false positives, severely hampering professional workflows.",
+        "Users report that internal AI memory features carrying past educational or technical projects can unexpectedly trigger safety blocks."
+      ],
+      "jargon_buster": [
+        {
+          "term": "Guardrails",
+          "meaning": "Built-in safety rules and filters designed to prevent an AI from generating harmful, dangerous, or restricted information."
+        },
+        {
+          "term": "Frontier AI",
+          "meaning": "The absolute most advanced, powerful class of AI models currently developed by leading labs."
+        }
+      ]
+    },
+    {
+      "id": 50938539,
+      "rank": 4,
+      "title": "Google suspended our whole GCP project on a suspected Gemini terms violation",
+      "url": "https://canarics.com/blog/google-suspended-our-gcp-project",
+      "domain": "canarics.com",
+      "hn_url": "https://news.ycombinator.com/item?id=50938539",
+      "points": 375,
+      "comments_count": 180,
+      "is_rising": false,
+      "reading_time_min": 3,
+      "category": "Cloud & Infrastructure",
+      "is_hot": false,
+      "is_advanced": true,
+      "labels": [
+        "Advanced"
+      ],
+      "tldr": "Google temporarily suspended an entire enterprise cloud project over a suspected Gemini terms violation, highlighting the risks of automated moderation.",
+      "why_it_matters": "Automated security and safety take-downs can instantly cripple a business if critical production infrastructure is shut down without human review, causing widespread anxiety among developers relying on major cloud ecosystems.",
+      "hn_takeaways": [
+        "Engineers express major anxiety that third-party user input could accidentally trip automated filters and lock them out of mission-critical accounts.",
+        "The incident sparked intense discussion about decoupling AI model vendors from core infrastructure to minimize single points of catastrophic failure.",
+        "Developers emphasize that automated moderation systems capable of shutting down businesses must require mandatory human intervention before execution."
+      ],
+      "jargon_buster": [
+        {
+          "term": "GCP Project",
+          "meaning": "Google Cloud Platform project, representing a collection of cloud computing resources and databases managed by a developer."
+        },
+        {
+          "term": "Automated Take-down",
+          "meaning": "An algorithmic system that automatically disables access or services upon detecting a suspected rules violation without human oversight."
+        }
+      ]
+    },
+    {
+      "id": 50921788,
+      "rank": 5,
+      "title": "Allstate has been attacked almost continuously by AI tools",
+      "url": "https://www.allstate.com/serviceupdate",
+      "domain": "allstate.com",
+      "hn_url": "https://news.ycombinator.com/item?id=50921788",
+      "points": 548,
+      "comments_count": 401,
+      "is_rising": false,
+      "reading_time_min": 3,
+      "category": "Cybersecurity",
+      "is_hot": false,
+      "is_advanced": true,
+      "labels": [
+        "Advanced"
+      ],
+      "tldr": "Allstate revealed it has been under near-constant attack by automated AI tools, underscoring a broader industry-wide security crisis.",
+      "why_it_matters": "As malicious actors deploy autonomous AI agents to dynamically discover and exploit vulnerabilities at scale, traditional edge firewalls are increasingly strained, threatening the stability of public digital services.",
+      "hn_takeaways": [
+        "Commenters note that major enterprises everywhere are quietly dealing with the exact same automated bot onslaught.",
+        "Bots are increasingly sophisticated, capable of bypassing standard enterprise edge firewalls and discovering vulnerabilities dynamically.",
+        "Users worry that this escalation will trigger severe disruptions and force a fundamental rethinking of open internet security."
+      ],
+      "jargon_buster": [
+        {
+          "term": "Edge Firewalls",
+          "meaning": "Security systems that sit at the perimeter of a corporate network to filter and block incoming malicious web traffic."
+        },
+        {
+          "term": "Vulnerability",
+          "meaning": "A software flaw or weakness that an attacker can exploit to gain unauthorized access to a system."
+        }
+      ]
+    }
+  ]
+}
