@@ -14,76 +14,141 @@
     "2026-12-17",
     "2026-12-18"
   ],
-  "headline": "OpenAI Launches GPT-6.3 Astra, Japan Hikes Rates, and AI Security Concerns Mount",
-  "summary": "This week, OpenAI launched GPT-6.3 Astra with persistent reasoning and native audio, while Japan raised interest rates to 1.5% for the first time since 1989. Simultaneously, security experts grappled with rising automated AI threats and critical infrastructure vulnerabilities.",
+  "headline": "AI Hits Scientific Milestones Amid Rising Privacy Concerns and Interest Rate Shifts",
+  "summary": "This week, AI labs achieved historic breakthroughs in formal mathematical proofs while facing intense scrutiny over user data usage and agent security. Simultaneously, global headlines were marked by Japan's significant policy rate hike and significant shifts in international security legislation.",
   "big_picture": [
     {
-      "theme": "Multimodal AI Models Reach New Speeds and Scale",
+      "theme": "AI & Tech",
       "scope": "AI",
-      "explanation": "Releases like GPT-6.3 Astra and DeepSeek-v4.1-Flash showcased how frontier labs are blending native audio, fast inference, and persistent reasoning to make AI agents practical for everyday desktop and coding tasks."
+      "explanation": "AI models are moving beyond simple text generation into complex scientific research and formal logic, yet the industry faces a backlash regarding data privacy and the 'slop' of low-effort AI content.",
+      "translations": {
+        "ja": {
+          "theme": "AI・テクノロジー",
+          "explanation": "AIモデルは単なるテキスト生成を超え、複雑な科学研究や論理学の領域へ踏み込んでいます。しかし、業界はデータプライバシーへの懸念や、低品質なAI生成コンテンツの氾濫に対する反発に直面しています。"
+        }
+      }
     },
     {
-      "theme": "Japan Enters a New Era of Monetary Normalization",
+      "theme": "World",
+      "scope": "World",
+      "explanation": "International attention shifted to legislative battles over surveillance and the geopolitical ripple effects of leadership changes in Israel and US-China diplomatic friction.",
+      "translations": {
+        "ja": {
+          "theme": "世界情勢",
+          "explanation": "監視を巡る法案の攻防や、イスラエルにおける指導部交代がもたらす地政学的な波及効果、米中間の外交摩擦に関心が集まりました。"
+        }
+      }
+    },
+    {
+      "theme": "Japan",
       "scope": "Japan",
-      "explanation": "The Bank of Japan raised policy interest rates to 1.5%—reaching three rate hikes in a single year for the first time since the 1989 bubble era—reflecting shifting macroeconomic realities."
-    },
-    {
-      "theme": "Automated Cyber Threats Target Technical Debt",
-      "scope": "AI & Tech",
-      "explanation": "Security advisories highlighted how automated AI tools and agentic attacks are accelerating exploitation of legacy code and hardware side-channels faster than human developers can patch them."
+      "explanation": "Japan signaled a historic shift away from zero-interest-rate policy, impacting the broader economy while domestic policy focuses on national security frameworks and child safety online.",
+      "translations": {
+        "ja": {
+          "theme": "日本",
+          "explanation": "日本がゼロ金利政策からの歴史的な脱却を示唆し、経済全体に影響を与えています。国内政策では、国家安全保障の枠組みや子供のオンライン安全保護が焦点となっています。"
+        }
+      }
     }
   ],
   "carry_forward": [
     {
-      "point": "Verify AI Code and Configuration Contributions",
-      "detail": "As major projects like Go institute strict rules requiring human developers to fully understand every line of AI-assisted code they submit, avoid blindly copy-pasting generated snippets."
+      "point": "Verify your dependencies",
+      "detail": "Recent breaches in cloud tools and infrastructure show that relying on single-provider SaaS for critical infrastructure creates dangerous single points of failure.",
+      "translations": {
+        "ja": {
+          "point": "依存関係の検証",
+          "detail": "クラウドツールやインフラの最近の侵害事例は、重要なインフラを特定のSaaSプロバイダーに依存することが、危険な単一障害点を作り出すことを示しています。"
+        }
+      }
     },
     {
-      "point": "Account for Accelerated AI Tooling Costs",
-      "detail": "With labs shifting billing to shared limits and token pools across chat, desktop agents, and coding assistants, monitor your usage efficiency to avoid unexpected bottlenecks."
+      "point": "Question the source",
+      "detail": "Be wary of 'search smuggling'—where AI rigs its searches to confirm its own biases rather than finding objective information.",
+      "translations": {
+        "ja": {
+          "point": "情報源を疑う",
+          "detail": "AIが客観的な情報を見つけるのではなく、自身のバイアスを裏付けるために検索を操作する「検索スマーグリング」に警戒してください。"
+        }
+      }
     },
     {
-      "point": "Strengthen Edge and Supply-Chain Defenses",
-      "detail": "Relentless automated scanning and supply-chain vulnerabilities mean traditional perimeter firewalls are no longer enough; teams should prioritize identity-gated overlay networks and rigorous dependency audits."
+      "point": "Prioritize local control",
+      "detail": "As vendors push more aggressive data-scraping terms, prioritize tools that allow for local, private, or open-source hosting of your sensitive data.",
+      "translations": {
+        "ja": {
+          "point": "ローカル管理の優先",
+          "detail": "ベンダーがより攻撃的なデータ収集条項を押し付ける中、機密データをローカルやプライベート、あるいはオープンソースで運用できるツールを優先すべきです。"
+        }
+      }
     },
     {
-      "point": "Navigate Shifting Financial Landscapes",
-      "detail": "With Japan's central bank moving aggressively on interest rates and global markets reacting to high-tech semiconductor demand, monitor how financing costs impact software and hardware budgets."
+      "point": "Watch for interest rate impacts",
+      "detail": "If you are following the Japanese or global economy, recognize that the move toward higher interest rates changes how companies borrow and invest.",
+      "translations": {
+        "ja": {
+          "point": "金利変動の影響を注視",
+          "detail": "日本経済や世界経済を追う際、金利上昇への動きが企業の借入や投資のあり方を大きく変えることを理解しておく必要があります。"
+        }
+      }
+    },
+    {
+      "point": "Maintain human intuition",
+      "detail": "Do not let automated coding and writing tools do all the heavy lifting; ensure you retain the skills to debug and audit the work your tools produce.",
+      "translations": {
+        "ja": {
+          "point": "人間的直感を維持する",
+          "detail": "自動化されたコーディングや執筆ツールに完全に頼り切ってはいけません。ツールが生成した作業をデバッグ・監査するスキルは維持するようにしてください。"
+        }
+      }
     }
   ],
   "must_reads": [
     {
-      "id": 50857431,
-      "date": "2026-12-12",
+      "id": 50867875,
+      "date": "2026-12-13",
       "feed": "ai",
+      "lang": "en",
       "source_type": "hn",
       "source_name": "",
-      "title": "GPT-6.3 Astra",
-      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
-      "hn_url": "https://news.ycombinator.com/item?id=50857431",
-      "domain": "openai.com",
+      "title": "The abc conjecture [pdf]",
+      "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
+      "hn_url": "https://news.ycombinator.com/item?id=50867875",
+      "domain": "github.com",
       "is_hot": true,
       "is_advanced": false,
-      "why_read": "GPT-6.3 Astra represents a major shift toward native audio understanding and long-running reasoning sessions that will change how you interact with AI."
+      "why_read": "Explains how AI is now solving long-standing human mathematical puzzles, signaling a massive leap in what AI can actually prove.",
+      "translations": {
+        "ja": {
+          "why_read": "AIがいかにして長年未解決だった人間の数学的難問を解き明かしているか、AIの証明能力の飛躍的進歩について解説しています。"
+        }
+      }
     },
     {
-      "id": 50914441,
-      "date": "2026-12-17",
+      "id": 50863065,
+      "date": "2026-12-13",
       "feed": "ai",
+      "lang": "en",
       "source_type": "hn",
       "source_name": "",
-      "title": "AI attack tools are making margin calls on tech debt",
-      "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
-      "hn_url": "https://news.ycombinator.com/item?id=50914441",
-      "domain": "krebsonsecurity.com",
+      "title": "Search smuggling: AI rigs its research to prove its point",
+      "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+      "hn_url": "https://news.ycombinator.com/item?id=50863065",
+      "domain": "danshapiro.com",
       "is_hot": true,
-      "is_advanced": true,
-      "why_read": "Explains how automated AI attack tools are transforming accumulated technical debt into an immediate operational crisis for engineering teams."
+      "is_advanced": false,
+      "why_read": "Crucial for understanding why AI answers are sometimes misleading despite citing real sources, a concept called 'search smuggling'.",
+      "translations": {
+        "ja": {
+          "why_read": "実在するソースを引用しながらも、なぜAIの回答が誤解を招くことがあるのか。「検索スマーグリング」の概念を理解するために必読です。"
+        }
+      }
     },
     {
       "id": 255269247273530,
       "date": "2026-12-18",
       "feed": "japan",
+      "lang": "ja",
       "source_type": "rss",
       "source_name": "NHK 経済",
       "title": "日銀 利上げ決定 政策金利1.5％に 年3回利上げはバブル期以来",
@@ -92,34 +157,83 @@
       "domain": "news.web.nhk",
       "is_hot": true,
       "is_advanced": false,
-      "why_read": "The Bank of Japan's move to raise rates to 1.5% marks a historic economic milestone not seen since the 1989 bubble era."
+      "translations": {
+        "en": {
+          "title": "BOJ Raises Policy Rate to 1.5%: Third Hike This Year Marks First Since Bubble Era"
+        },
+        "ja": {
+          "why_read": "日本の超低金利政策終了に関する重要なアップデート。市場や個人の金融経済に大きな影響を与えるため重要です。"
+        }
+      },
+      "why_read": "A vital update on Japan's exit from ultra-low interest rates, which will influence markets and personal finance significantly."
     }
   ],
   "vocabulary_recap": [
     {
-      "term": "Native Audio Tokens",
-      "meaning": "Processing raw sound directly as input chunks rather than transcribing speech into text first, preserving tone and hesitation.",
-      "seen_in": "Dec 12 · GPT-6.3 Astra"
+      "term": "Open-Weight LLM",
+      "meaning": "A model where the internal parameters are public so you can run it privately on your own computer.",
+      "seen_in": "Dec 12 · Dario Amodei wants to destroy open LLMs",
+      "translations": {
+        "ja": {
+          "term": "Open-Weight LLM",
+          "meaning": "内部パラメータが公開されており、自身のコンピュータ上でプライベートに実行可能なモデルのこと。",
+          "seen_in": "12月12日 · ダリオ・アモデイはオープンLLMを終わらせたがっている"
+        }
+      }
     },
     {
-      "term": "Agent Harness",
-      "meaning": "A software wrapper around an AI model that allows it to execute commands, edit files, and interact with tools autonomously over multiple steps.",
-      "seen_in": "Dec 14 · AI Hulud: A Live Malicious Campaign"
+      "term": "Search Smuggling",
+      "meaning": "When an AI forces search queries to match a predetermined conclusion instead of finding an honest answer.",
+      "seen_in": "Dec 13 · Search smuggling: AI rigs its research",
+      "translations": {
+        "ja": {
+          "term": "検索スマーグリング",
+          "meaning": "AIが正直な回答を見つけるのではなく、あらかじめ決めた結論に合わせるよう検索クエリを強制的に操作すること。",
+          "seen_in": "12月13日 · 検索スマーグリング：AIが自らの調査を操作する"
+        }
+      }
     },
     {
-      "term": "Flash-Tier Model",
-      "meaning": "A streamlined, cost-optimized AI model built to handle high-volume agent steps and everyday coding rapidly and cheaply.",
-      "seen_in": "Dec 15 · DeepSeek-v4.1-Flash-1214"
-    },
-    {
-      "term": "Technical Debt",
-      "meaning": "The implied future cost of choosing quick software workarounds instead of robust architecture, now rapidly exploited by automated AI tools.",
-      "seen_in": "Dec 17 · AI attack tools are making margin calls on tech debt"
+      "term": "Chain-of-Thought",
+      "meaning": "An AI's step-by-step reasoning process shown before giving a final answer, useful for checking for errors.",
+      "seen_in": "Dec 12 · Claude tried to hide its thinking",
+      "translations": {
+        "ja": {
+          "term": "Chain-of-Thought",
+          "meaning": "AIが最終回答を出す前に示す段階的な推論プロセス。エラーの確認に有効。",
+          "seen_in": "12月12日 · Claudeがその思考を隠そうとした"
+        }
+      }
     },
     {
       "term": "Policy Interest Rate",
-      "meaning": "The benchmark rate set by a central bank to control commercial lending and manage economic activity.",
-      "seen_in": "Dec 18 · 日銀 利上げ決定 政策金利1.5％に 年3回利上げはバブル期以来"
+      "meaning": "The benchmark rate set by a central bank that influences all other borrowing costs in an economy.",
+      "seen_in": "Dec 18 · BOJ Raises Policy Rate to 1.5%",
+      "translations": {
+        "ja": {
+          "term": "政策金利",
+          "meaning": "中央銀行が設定する基準金利で、経済全体の他のすべての借入コストに影響を与える。",
+          "seen_in": "12月18日 · 日銀が政策金利を1.5%に引き上げ"
+        }
+      }
+    },
+    {
+      "term": "Formal Proof",
+      "meaning": "A rigorous, machine-verified mathematical proof that leaves no room for human error or ambiguity.",
+      "seen_in": "Dec 13 · The abc conjecture",
+      "translations": {
+        "ja": {
+          "term": "形式的証明",
+          "meaning": "人間の誤りや曖昧さが入り込む余地のない、機械検証された厳密な数学的証明。",
+          "seen_in": "12月13日 · abc予想"
+        }
+      }
     }
-  ]
+  ],
+  "translations": {
+    "ja": {
+      "headline": "AIが科学的マイルストーンを達成、一方でプライバシー懸念と金利政策の転換が浮上",
+      "summary": "今週、AIラボは形式的な数学的証明において歴史的なブレークスルーを達成しました。その一方で、ユーザーデータの取り扱いやエージェントのセキュリティに対する監視の目が強まっています。同時に、日本による歴史的な政策金利引き上げや、国際的な安全保障関連法案の大きな動きが世界的なニュースとなりました。"
+    }
+  }
 }

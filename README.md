@@ -3,6 +3,7 @@
 Automated daily Hacker News briefing tailored for AI newcomers, featuring:
 - **AI Briefing** (5–7 curated stories with `Hot Topic`, `Advanced`, `Beginner-Friendly`, `Rising`, plain-English summaries, HN community takeaways, and Jargon Busters)
 - **World** (5–7 top international stories from RSS, in English) and **Japan** (5–7 top domestic NHK stories, written natively in Japanese)
+- **Site-Wide `EN / 日本語` Toggle** with one-way native translation (`AI`, `World`, and `Weekly Conclusion` translated `EN → JA`; `Japan` translated `JA → EN`)
 - **7-Day Date Switcher** + **Sunday Weekly Conclusion**
 - **iOS-Style Web & PWA Reader** (`docs/index.html`) for PC and smartphone, plus native Antigravity side-pane UI (`digests/ios_briefing.html`)
 
@@ -64,7 +65,7 @@ pip install -r requirements.txt
 python fetch_hn_ai.py --mode ai --out data/raw_candidates.json --history history.json --limit 25
 python fetch_news_rss.py --mode world --out data/raw_world_candidates.json --history history.json --limit 25
 python fetch_news_rss.py --mode japan --out data/raw_japan_candidates.json --history history.json --limit 25
-python curate_with_gemini.py
+python curate_with_gemini.py            # Add --skip-translation for fast local debugging without translations
 python render_markdown.py && python render_markdown.py --world && python render_markdown.py --japan
 python render_ui.py --read-state data/read_state.json --output digests/ios_briefing.html
 python render_ui.py --standalone --read-state data/read_state.json --output docs/index.html

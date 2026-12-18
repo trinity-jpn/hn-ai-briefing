@@ -1,12 +1,12 @@
 {
   "date": "2026-12-18",
   "display_date": "Friday, December 18",
-  "generated_at": "2026-12-18T04:01:01Z",
+  "generated_at": "2026-12-18T04:52:08Z",
   "lang": "en",
   "source_type": "rss",
   "greeting": "Good Morning",
   "subtitle": "Top international news today",
-  "hot_theme_summary": "US President Donald Trump faces heavy resistance from Congress as lawmakers override his veto on an Epstein files bill, while a diplomatic dispute arises over Taiwan and high-stakes congressional hearings test his cabinet.",
+  "hot_theme_summary": "US political battles escalate as Congress successfully overrides Donald Trump's veto on an Epstein files bill, while diplomatic tensions rise over US-China discussions regarding Taiwan.",
   "stories": [
     {
       "id": 162129876867476,
@@ -25,17 +25,30 @@
       "labels": [
         "Hot Topic"
       ],
-      "tldr": "The US Congress successfully overrode Donald Trump's veto to pass a new bill regarding Jeffrey Epstein records.",
-      "why_it_matters": "This marks a major bipartisan rebuke of the White House and signals a more adversarial relationship between the executive branch and Congress. The legislation will force the accelerated release of additional documents held by the administration.",
+      "tldr": "The US Congress successfully overrode Donald Trump's veto to enact a new law accelerating the release of additional Epstein files.",
+      "why_it_matters": "This rare bipartisan rebuke demonstrates a stark legislative pushback against the executive branch. It sets a contentious tone for future governance and highlights tensions between the White House and Capitol Hill.",
       "hn_takeaways": [
-        "Trump vetoed the bill hours before the override, arguing it threatened victims' privacy and exposed officials to legal attacks.",
-        "Congress bypassed the president to make the bill law, demonstrating rare unity on the issue."
+        "Congress overrode Donald Trump's veto hours after it was issued.",
+        "Trump had argued the bill risked victims' privacy and exposed officials to legal attacks."
       ],
       "jargon_buster": [],
       "lang": "en",
       "source_type": "rss",
       "source_name": "BBC World",
-      "published_at_iso": "2026-12-17T23:57:19+00:00"
+      "published_at_iso": "2026-12-17T23:57:19+00:00",
+      "translations": {
+        "ja": {
+          "title": "米議会がトランプ氏の拒否権を覆し、エプスタイン関連文書法案が成立",
+          "category": "政治",
+          "tldr": "米議会は、ドナルド・トランプ氏が発動した拒否権を無効化し、エプスタイン関連の未公開文書の開示を加速させる新法を成立させた。",
+          "why_it_matters": "この異例の超党派による拒否権無効化は、行政権に対する議会の強い反発を示すものだ。今後の統治のあり方に波紋を広げ、ホワイトハウスと議会の間の緊張関係を浮き彫りにした。",
+          "hn_takeaways": [
+            "議会はトランプ氏の拒否権行使から数時間のうちに無効化を決定した。",
+            "トランプ氏は法案が被害者のプライバシーを侵害し、当局者を法的攻撃にさらすリスクがあると主張していた。"
+          ],
+          "jargon_buster": []
+        }
+      }
     },
     {
       "id": 65005702544881,
@@ -54,75 +67,34 @@
       "labels": [
         "Hot Topic"
       ],
-      "tldr": "The US stated that China's description of a conversation between Donald Trump and Xi Jinping regarding Taiwan was inaccurate.",
-      "why_it_matters": "Disputes over diplomatic summaries between superpowers risk escalating regional tensions, particularly concerning Taiwan's sovereignty and leadership. The public contradiction from Washington highlights ongoing friction over how US policy is communicated to Beijing.",
+      "tldr": "The US stated that China inaccurately quoted Donald Trump regarding Taiwan following a presidential dinner in Miami.",
+      "why_it_matters": "Disputes over diplomatic phrasing regarding Taiwan can heavily rattle international relations and upset regional allies. Clarifications from Washington are critical to maintaining official stances on sovereignty.",
       "hn_takeaways": [
-        "China's foreign ministry claimed Trump told Xi that the US does not support the views and actions of Taiwan's leader.",
-        "The remarks triggered immediate outrage and concern in Taiwan before the US officially disputed Beijing's characterization."
+        "China's foreign ministry claimed Trump said the US does not support Taiwan's leader.",
+        "The US swiftly described Beijing's characterisation of the conversation as inaccurate."
       ],
       "jargon_buster": [],
       "lang": "en",
       "source_type": "rss",
       "source_name": "The Guardian",
-      "published_at_iso": "2026-12-18T03:33:59+00:00"
-    },
-    {
-      "id": 220964465809060,
-      "rank": 3,
-      "title": "Two Iranian men jailed for spying on UK-based journalists",
-      "url": "https://www.theguardian.com/world/2026/dec/18/two-iranian-men-sentenced-jailed-for-spying-on-uk-based-journalists",
-      "domain": "theguardian.com",
-      "hn_url": "",
-      "points": 0,
-      "comments_count": 0,
-      "is_rising": false,
-      "reading_time_min": 1,
-      "category": "Conflict",
-      "is_hot": false,
-      "is_advanced": false,
-      "labels": [],
-      "tldr": "Two Iranian men were sentenced to prison in the UK for spying on London-based Persian-language journalists.",
-      "why_it_matters": "The case highlights transnational repression and foreign intelligence operations targeting dissident journalists on British soil, raising serious security concerns for media workers operating abroad.",
-      "hn_takeaways": [
-        "Mostafa Sepahvand and Farhad Javadi Manesh received sentences of nine and four years, respectively.",
-        "The men were convicted of conducting surveillance on behalf of Iran's Revolutionary Guards against staff at Iran International."
-      ],
-      "jargon_buster": [],
-      "lang": "en",
-      "source_type": "rss",
-      "source_name": "The Guardian",
-      "published_at_iso": "2026-12-18T01:34:24+00:00"
-    },
-    {
-      "id": 68776979501274,
-      "rank": 4,
-      "title": "Woman accused of shooting at Rihanna’s home sought advice from ChatGPT, court records show",
-      "url": "https://www.theguardian.com/music/2026/dec/17/rihanna-asap-rocky-home-shooting-chatgpt",
-      "domain": "theguardian.com",
-      "hn_url": "",
-      "points": 0,
-      "comments_count": 0,
-      "is_rising": false,
-      "reading_time_min": 1,
-      "category": "Technology",
-      "is_hot": false,
-      "is_advanced": false,
-      "labels": [],
-      "tldr": "Court records show that a woman accused of shooting at Rihanna's home consulted ChatGPT for advice beforehand.",
-      "why_it_matters": "This incident highlights growing questions around how generative AI chatbots handle harmful prompts, as the suspect allegedly sought guidance on survival strategies and locations during the planning phase.",
-      "hn_takeaways": [
-        "The defendant, Ivanna Ortiz, was deemed mentally competent to stand trial for the March shooting.",
-        "Court documents revealed the chatbot advised her on hiding spots in her vehicle, though it declined to provide the celebrity's address."
-      ],
-      "jargon_buster": [],
-      "lang": "en",
-      "source_type": "rss",
-      "source_name": "The Guardian",
-      "published_at_iso": "2026-12-18T02:19:12+00:00"
+      "published_at_iso": "2026-12-18T03:33:59+00:00",
+      "translations": {
+        "ja": {
+          "title": "台湾に関する発言で波紋、中国側によるトランプ氏の引用は「不正確」と米国が反論",
+          "category": "政治",
+          "tldr": "マイアミでの夕食会後の発言について、中国側がドナルド・トランプ氏の言葉を不正確に引用したとして、米国が反論した。",
+          "why_it_matters": "台湾に関する外交的な言葉の解釈をめぐる論争は、国際関係を大きく揺るがし、地域の同盟国を不安にさせる可能性がある。ワシントンからの明確な説明は、主権に関する公式見解を維持するために不可欠である。",
+          "hn_takeaways": [
+            "中国外務省は、トランプ氏が「米国は台湾の指導者を支持しない」と述べたと主張した。",
+            "米国は北京側の会話内容の描写を即座に「不正確」と否定した。"
+          ],
+          "jargon_buster": []
+        }
+      }
     },
     {
       "id": 226798272136136,
-      "rank": 5,
+      "rank": 3,
       "title": "Board of Peace and Cairo sign deal to train new Gaza police force in Egypt",
       "url": "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go",
       "domain": "bbc.co.uk",
@@ -135,17 +107,115 @@
       "is_hot": false,
       "is_advanced": false,
       "labels": [],
-      "tldr": "A new agreement signed in Cairo will train a civilian Gaza police force in Egypt as part of a post-Hamas governance plan.",
-      "why_it_matters": "Establishing alternative civil security forces is a critical step in international frameworks aimed at transitioning administrative control away from Hamas and stabilizing the region.",
+      "tldr": "The Board of Peace and Cairo agreed on a plan to train a new Gaza police force in Egypt.",
+      "why_it_matters": "Establishing local security forces is a crucial step for governing Gaza and executing a planned transfer of rule away from Hamas.",
       "hn_takeaways": [
-        "The plan involves the Board of Peace and Cairo establishing training programs on Egyptian soil.",
-        "The newly formed civilian force is intended to help govern Gaza following a transfer of rule."
+        "The new force will be a civilian police entity.",
+        "Training will take place in Egypt under a structured transition framework."
       ],
       "jargon_buster": [],
       "lang": "en",
       "source_type": "rss",
       "source_name": "BBC World",
-      "published_at_iso": "2026-12-18T02:02:10+00:00"
+      "published_at_iso": "2026-12-18T02:02:10+00:00",
+      "translations": {
+        "ja": {
+          "title": "「平和委員会」とカイロ、エジプトでのガザ新警察部隊の訓練で合意",
+          "category": "紛争",
+          "tldr": "「平和委員会」とカイロ当局は、ガザ地区の新しい警察部隊をエジプトで訓練する計画に合意した。",
+          "why_it_matters": "現地の治安部隊を構築することは、ガザを統治し、ハマスから権力を移行させるための重要なステップとなる。",
+          "hn_takeaways": [
+            "新部隊は文民警察組織となる予定。",
+            "訓練は構造化された移行枠組みのもと、エジプトで実施される。"
+          ],
+          "jargon_buster": []
+        }
+      }
+    },
+    {
+      "id": 165139028821999,
+      "rank": 4,
+      "title": "What’s the latest update on the Woolworths cyber-attack? And is Coles going to cope with a Christmas rush?",
+      "url": "https://www.theguardian.com/technology/2026/dec/18/woolworths-cyber-attack-hack-coles-supermarkets-online-shopping-update-latest",
+      "domain": "theguardian.com",
+      "hn_url": "",
+      "points": 0,
+      "comments_count": 0,
+      "is_rising": false,
+      "reading_time_min": 1,
+      "category": "Economy",
+      "is_hot": false,
+      "is_advanced": false,
+      "labels": [],
+      "tldr": "Woolworths remains offline for over a week following a cyber-attack, prompting retailers like Coles to urge early Christmas shopping.",
+      "why_it_matters": "A wave of cyber-attacks affecting dozens of Australian firms during the busy holiday season exposes vulnerabilities in critical commercial supply lines.",
+      "hn_takeaways": [
+        "Woolworths is the only major victim to keep services down for an extended period.",
+        "Over 60 companies and government agencies have reported cyber-incidents in December."
+      ],
+      "jargon_buster": [],
+      "lang": "en",
+      "source_type": "rss",
+      "source_name": "The Guardian",
+      "published_at_iso": "2026-12-18T03:04:53+00:00",
+      "translations": {
+        "ja": {
+          "title": "ウールワースのサイバー攻撃の現状とコールズの年末商戦への影響",
+          "category": "経済",
+          "tldr": "サイバー攻撃を受けたウールワースが1週間以上オフラインのままであり、コールズなど他の小売業者は早期のクリスマス買い物を呼びかけている。",
+          "why_it_matters": "繁忙期にオーストラリアの数十社がサイバー攻撃の波に襲われたことは、重要な商業サプライラインの脆弱性を露呈している。",
+          "hn_takeaways": [
+            "ウールワースは長期サービス停止を余儀なくされている唯一の大手被害企業である。",
+            "12月に入り、60以上の企業や政府機関がサイバーインシデントを報告している。"
+          ],
+          "jargon_buster": []
+        }
+      }
+    },
+    {
+      "id": 220964465809060,
+      "rank": 5,
+      "title": "Two Iranian men jailed for spying on UK-based journalists",
+      "url": "https://www.theguardian.com/world/2026/dec/18/two-iranian-men-sentenced-jailed-for-spying-on-uk-based-journalists",
+      "domain": "theguardian.com",
+      "hn_url": "",
+      "points": 0,
+      "comments_count": 0,
+      "is_rising": false,
+      "reading_time_min": 1,
+      "category": "Conflict",
+      "is_hot": false,
+      "is_advanced": false,
+      "labels": [],
+      "tldr": "Two Iranian men were sentenced to prison in the UK for spying on journalists working for a Persian-language TV station.",
+      "why_it_matters": "Foreign intelligence operations targeting dissidents and media personnel on domestic soil raise major national security concerns for Western governments.",
+      "hn_takeaways": [
+        "Mostafa Sepahvand and Farhad Manesh received nine-year and four-year sentences.",
+        "The pair carried out surveillance on staff from London-based Iran International."
+      ],
+      "jargon_buster": [],
+      "lang": "en",
+      "source_type": "rss",
+      "source_name": "The Guardian",
+      "published_at_iso": "2026-12-18T01:34:24+00:00",
+      "translations": {
+        "ja": {
+          "title": "英国内のジャーナリストをスパイした疑いでイラン人2名に実刑判決",
+          "category": "紛争",
+          "tldr": "ペルシャ語のテレビ局で働くジャーナリストをスパイしたとして、イラン人の男2名が英国で実刑判決を受けた。",
+          "why_it_matters": "自国領土内で反体制派や報道関係者を標的とした外国の諜報活動は、西側諸国にとって重大な安全保障上の懸念事項となっている。",
+          "hn_takeaways": [
+            "モスタファ・セパフヴァンドとファルハド・マネシュの2名に対し、それぞれ禁錮9年と4年の判決が言い渡された。",
+            "2名はロンドンを拠点とする「イラン・インターナショナル」のスタッフを監視していた。"
+          ],
+          "jargon_buster": []
+        }
+      }
     }
-  ]
+  ],
+  "translations": {
+    "ja": {
+      "hot_theme_summary": "米国議会がドナルド・トランプ氏によるエプスタイン関連文書法案への拒否権を無効化したことで米国内の政治的対立が激化。また、台湾をめぐる米中間の協議内容を巡り、外交上の緊張が高まっています。"
+    }
+  }
 }

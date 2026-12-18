@@ -136,6 +136,117 @@ WEEKLY_CONCLUSION_SCHEMA: dict[str, Any] = {
 }
 
 
+DAILY_TRANSLATION_SCHEMA: dict[str, Any] = {
+    "type": "object",
+    "properties": {
+        "hot_theme_summary": {"type": "string"},
+        "stories": {
+            "type": "array",
+            "items": {
+                "type": "object",
+                "properties": {
+                    "idx": {"type": "integer"},
+                    "title": {"type": "string"},
+                    "category": {"type": "string"},
+                    "tldr": {"type": "string"},
+                    "why_it_matters": {"type": "string"},
+                    "hn_takeaways": {
+                        "type": "array",
+                        "items": {"type": "string"},
+                    },
+                    "jargon_buster": {
+                        "type": "array",
+                        "items": {
+                            "type": "object",
+                            "properties": {
+                                "term": {"type": "string"},
+                                "meaning": {"type": "string"},
+                            },
+                            "required": ["term", "meaning"],
+                        },
+                    },
+                },
+                "required": [
+                    "idx",
+                    "title",
+                    "category",
+                    "tldr",
+                    "why_it_matters",
+                    "hn_takeaways",
+                    "jargon_buster",
+                ],
+            },
+        },
+    },
+    "required": ["hot_theme_summary", "stories"],
+}
+
+
+WEEKLY_TRANSLATION_SCHEMA: dict[str, Any] = {
+    "type": "object",
+    "properties": {
+        "headline": {"type": "string"},
+        "summary": {"type": "string"},
+        "big_picture": {
+            "type": "array",
+            "items": {
+                "type": "object",
+                "properties": {
+                    "idx": {"type": "integer"},
+                    "theme": {"type": "string"},
+                    "explanation": {"type": "string"},
+                },
+                "required": ["idx", "theme", "explanation"],
+            },
+        },
+        "carry_forward": {
+            "type": "array",
+            "items": {
+                "type": "object",
+                "properties": {
+                    "idx": {"type": "integer"},
+                    "point": {"type": "string"},
+                    "detail": {"type": "string"},
+                },
+                "required": ["idx", "point", "detail"],
+            },
+        },
+        "must_reads": {
+            "type": "array",
+            "items": {
+                "type": "object",
+                "properties": {
+                    "idx": {"type": "integer"},
+                    "why_read": {"type": "string"},
+                },
+                "required": ["idx", "why_read"],
+            },
+        },
+        "vocabulary_recap": {
+            "type": "array",
+            "items": {
+                "type": "object",
+                "properties": {
+                    "idx": {"type": "integer"},
+                    "term": {"type": "string"},
+                    "meaning": {"type": "string"},
+                    "seen_in": {"type": "string"},
+                },
+                "required": ["idx", "term", "meaning", "seen_in"],
+            },
+        },
+    },
+    "required": [
+        "headline",
+        "summary",
+        "big_picture",
+        "carry_forward",
+        "must_reads",
+        "vocabulary_recap",
+    ],
+}
+
+
 def load_json(path: pathlib.Path) -> dict[str, Any]:
     """Read and parse a JSON object from disk."""
     data = json.loads(path.read_text(encoding="utf-8"))
@@ -479,10 +590,21 @@ def canonicalize_weekly_must_reads(
                 sid = st.get("id")
                 if isinstance(sid, int) and sid not in story_index:
                     is_rss = st.get("source_type") == "rss" or feed_key in RSS_FEEDS
-                    story_index[sid] = {
+                    story_lang = "ja" if (feed_key == "japan" or st.get("lang") == "ja") else "en"
+                    copied_translations: dict[str, dict[str, str]] = {}
+                    src_translations = st.get("translations")
+                    if isinstance(src_translations, dict):
+                        for tlang in ("en", "ja"):
+                            tdata = src_translations.get(tlang)
+                            if isinstance(tdata, dict):
+                                t_title = str(tdata.get("title") or "").strip()
+                                if t_title:
+                                    copied_translations[tlang] = {"title": t_title}
+                    must_read_entry: dict[str, Any] = {
                         "id": sid,
                         "date": date_str,
                         "feed": feed_key,
+                        "lang": story_lang,
                         "source_type": "rss" if is_rss else "hn",
                         "source_name": str(st.get("source_name") or ""),
                         "title": st["title"],
@@ -492,6 +614,9 @@ def canonicalize_weekly_must_reads(
                         "is_hot": bool(st.get("is_hot", False)),
                         "is_advanced": False if is_rss else bool(st.get("is_advanced", False)),
                     }
+                    if copied_translations:
+                        must_read_entry["translations"] = copied_translations
+                    story_index[sid] = must_read_entry
 
     seen_ids: set[int] = set()
     must_reads: list[dict[str, Any]] = []
@@ -813,17 +938,25 @@ def build_weekly_prompt_days(
                     pid = len(id_map) + 1
                     id_map[pid] = sid
                     canon_to_prompt[sid] = pid
+                en_trans = (
+                    (st.get("translations") or {}).get("en")
+                    if (feed_key == "japan" or st.get("lang") == "ja")
+                    and isinstance(st.get("translations"), dict)
+                    else None
+                )
+                if not isinstance(en_trans, dict):
+                    en_trans = {}
                 items.append(
                     {
                         "id": canon_to_prompt[sid],
-                        "title": st.get("title"),
+                        "title": en_trans.get("title") or st.get("title"),
                         "source_name": st.get("source_name") or st.get("domain"),
-                        "category": st.get("category"),
+                        "category": en_trans.get("category") or st.get("category"),
                         "is_hot": st.get("is_hot"),
                         "is_advanced": st.get("is_advanced"),
-                        "tldr": st.get("tldr"),
-                        "why_it_matters": st.get("why_it_matters"),
-                        "jargon_buster": st.get("jargon_buster", []),
+                        "tldr": en_trans.get("tldr") or st.get("tldr"),
+                        "why_it_matters": en_trans.get("why_it_matters") or st.get("why_it_matters"),
+                        "jargon_buster": en_trans.get("jargon_buster") or st.get("jargon_buster", []),
                     }
                 )
             if items:
@@ -898,6 +1031,246 @@ def synthesize_weekly_conclusion(
         "must_reads": must_reads,
         "vocabulary_recap": raw_weekly.get("vocabulary_recap") or [],
     }
+
+
+def _iter_matched_idx_items(
+    raw_items: Any,
+    target_list: list[dict[str, Any]],
+):
+    """Yield (target_item, raw_item) pairs matched by 1-based integer `idx`, rejecting bools/dupes."""
+    if not isinstance(raw_items, list):
+        return
+    seen_indices: set[int] = set()
+    limit = len(target_list)
+    for item in raw_items:
+        if not isinstance(item, dict):
+            continue
+        idx = item.get("idx")
+        if isinstance(idx, bool) or not isinstance(idx, int):
+            continue
+        if idx < 1 or idx > limit or idx in seen_indices:
+            continue
+        seen_indices.add(idx)
+        yield target_list[idx - 1], item
+
+
+def merge_daily_translation(
+    digest: dict[str, Any],
+    raw_translation: dict[str, Any],
+    target_lang: str,
+) -> dict[str, Any]:
+    """Attach translated text fields onto a daily digest and its stories without mutating IDs/URLs/flags."""
+    if not isinstance(raw_translation, dict):
+        return digest
+
+    hot_theme = str(raw_translation.get("hot_theme_summary") or "").strip()
+    if hot_theme:
+        digest.setdefault("translations", {})[target_lang] = {"hot_theme_summary": hot_theme}
+
+    stories = digest.get("stories") or []
+    for story, tr_item in _iter_matched_idx_items(raw_translation.get("stories"), stories):
+        takeaways = [
+            str(t).strip()
+            for t in (tr_item.get("hn_takeaways") or [])
+            if isinstance(t, str) and t.strip()
+        ][:4]
+        src_jargon = story.get("jargon_buster") or []
+        if not src_jargon:
+            jargon: list[dict[str, str]] = []
+        else:
+            jargon = []
+            for jb in tr_item.get("jargon_buster") or []:
+                if not isinstance(jb, dict):
+                    continue
+                term = str(jb.get("term") or "").strip()
+                meaning = str(jb.get("meaning") or "").strip()
+                if term and meaning:
+                    jargon.append({"term": term, "meaning": meaning})
+            jargon = jargon[:4]
+
+        story.setdefault("translations", {})[target_lang] = {
+            "title": str(tr_item.get("title") or "").strip(),
+            "category": str(tr_item.get("category") or "").strip(),
+            "tldr": str(tr_item.get("tldr") or "").strip(),
+            "why_it_matters": str(tr_item.get("why_it_matters") or "").strip(),
+            "hn_takeaways": takeaways,
+            "jargon_buster": jargon,
+        }
+
+    return digest
+
+
+def translate_daily_digest(
+    client: Any,
+    model: str,
+    digest: dict[str, Any],
+    target_lang: str,
+    active_model_ref: list[str] | None = None,
+) -> dict[str, Any]:
+    """Translate a curated daily digest one-way (`en -> ja` or `ja -> en`) with graceful fallback."""
+    stories = digest.get("stories") or []
+    if not stories:
+        return digest
+
+    compact_stories = [
+        {
+            "idx": idx,
+            "title": st.get("title", ""),
+            "category": st.get("category", ""),
+            "tldr": st.get("tldr", ""),
+            "why_it_matters": st.get("why_it_matters", ""),
+            "hn_takeaways": st.get("hn_takeaways", []),
+            "jargon_buster": st.get("jargon_buster", []),
+        }
+        for idx, st in enumerate(stories, start=1)
+    ]
+    payload = {
+        "hot_theme_summary": digest.get("hot_theme_summary", ""),
+        "stories": compact_stories,
+    }
+    if target_lang == "ja":
+        system_prompt = (
+            "You are a bilingual news editor translating a curated daily briefing from English into crisp, natural editorial Japanese.\n"
+            "Rules:\n"
+            "- Return `idx` verbatim (1..N) for every story.\n"
+            "- Keep well-known AI/tech acronyms and product names recognizable (e.g., LLM, RAG, Claude, LoRA, or `KVキャッシュ (KV Cache)` in `jargon_buster`).\n"
+            "- Preserve structure strictly: if a story's `jargon_buster` is `[]`, return `[]`.\n"
+            "- Never invent facts, numbers, or quotes."
+        )
+    else:
+        system_prompt = (
+            "You are a bilingual news editor translating a curated daily Japan briefing from Japanese into clear, natural news English.\n"
+            "Rules:\n"
+            "- Return `idx` verbatim (1..N) for every story.\n"
+            "- Render domestic Japanese institutions/concepts clearly (e.g., Bank of Japan (BOJ), Diet, Ministry of Finance).\n"
+            "- Preserve structure strictly: if a story's `jargon_buster` is `[]`, return `[]`.\n"
+            "- Never invent facts, numbers, or quotes."
+        )
+
+    try:
+        raw_translation = call_gemini_structured(
+            client=client,
+            model=model,
+            system_prompt=system_prompt,
+            user_prompt=f"Translate to '{target_lang}':\n{json.dumps(payload, ensure_ascii=False)}",
+            schema=DAILY_TRANSLATION_SCHEMA,
+            active_model_ref=active_model_ref,
+        )
+        return merge_daily_translation(digest, raw_translation, target_lang)
+    except Exception as exc:
+        print(
+            f"[warn] Daily translation to '{target_lang}' failed; keeping native digest unmodified: {exc}",
+            file=sys.stderr,
+        )
+        return digest
+
+
+def merge_weekly_translation(
+    weekly_payload: dict[str, Any],
+    raw_translation: dict[str, Any],
+) -> dict[str, Any]:
+    """Attach Japanese (`ja`) translations directly onto weekly_payload and each matched item by `idx`."""
+    if not isinstance(raw_translation, dict):
+        return weekly_payload
+
+    headline = str(raw_translation.get("headline") or "").strip()
+    summary = str(raw_translation.get("summary") or "").strip()
+    if headline or summary:
+        weekly_payload.setdefault("translations", {})["ja"] = {
+            "headline": headline,
+            "summary": summary,
+        }
+
+    for bp_item, tr_item in _iter_matched_idx_items(
+        raw_translation.get("big_picture"), weekly_payload.get("big_picture") or []
+    ):
+        bp_item.setdefault("translations", {})["ja"] = {
+            "theme": str(tr_item.get("theme") or "").strip(),
+            "explanation": str(tr_item.get("explanation") or "").strip(),
+        }
+
+    for cf_item, tr_item in _iter_matched_idx_items(
+        raw_translation.get("carry_forward"), weekly_payload.get("carry_forward") or []
+    ):
+        cf_item.setdefault("translations", {})["ja"] = {
+            "point": str(tr_item.get("point") or "").strip(),
+            "detail": str(tr_item.get("detail") or "").strip(),
+        }
+
+    for vr_item, tr_item in _iter_matched_idx_items(
+        raw_translation.get("vocabulary_recap"), weekly_payload.get("vocabulary_recap") or []
+    ):
+        vr_item.setdefault("translations", {})["ja"] = {
+            "term": str(tr_item.get("term") or "").strip(),
+            "meaning": str(tr_item.get("meaning") or "").strip(),
+            "seen_in": str(tr_item.get("seen_in") or "").strip(),
+        }
+
+    for mr_item, tr_item in _iter_matched_idx_items(
+        raw_translation.get("must_reads"), weekly_payload.get("must_reads") or []
+    ):
+        why_read = str(tr_item.get("why_read") or "").strip()
+        if why_read:
+            mr_item.setdefault("translations", {}).setdefault("ja", {})["why_read"] = why_read
+
+    return weekly_payload
+
+
+def translate_weekly_conclusion(
+    client: Any,
+    model: str,
+    weekly_payload: dict[str, Any],
+    active_model_ref: list[str] | None = None,
+) -> dict[str, Any]:
+    """Translate Weekly Conclusion text (`en -> ja`) via WEEKLY_TRANSLATION_SCHEMA with graceful fallback."""
+    compact_payload = {
+        "headline": weekly_payload.get("headline", ""),
+        "summary": weekly_payload.get("summary", ""),
+        "big_picture": [
+            {"idx": idx, "theme": item.get("theme", ""), "explanation": item.get("explanation", "")}
+            for idx, item in enumerate(weekly_payload.get("big_picture") or [], start=1)
+        ],
+        "carry_forward": [
+            {"idx": idx, "point": item.get("point", ""), "detail": item.get("detail", "")}
+            for idx, item in enumerate(weekly_payload.get("carry_forward") or [], start=1)
+        ],
+        "must_reads": [
+            {"idx": idx, "why_read": item.get("why_read", "")}
+            for idx, item in enumerate(weekly_payload.get("must_reads") or [], start=1)
+        ],
+        "vocabulary_recap": [
+            {
+                "idx": idx,
+                "term": item.get("term", ""),
+                "meaning": item.get("meaning", ""),
+                "seen_in": item.get("seen_in", ""),
+            }
+            for idx, item in enumerate(weekly_payload.get("vocabulary_recap") or [], start=1)
+        ],
+    }
+    system_prompt = (
+        "You are a bilingual editor translating a Weekly Conclusion from English into crisp, natural editorial Japanese.\n"
+        "Rules:\n"
+        "- Return `idx` verbatim (1..N) for every list item.\n"
+        "- Keep well-known AI/tech acronyms and product names recognizable (e.g., LLM, RAG, Claude, LoRA).\n"
+        "- Never invent facts or alter the meaning of `why_read`."
+    )
+    try:
+        raw_translation = call_gemini_structured(
+            client=client,
+            model=model,
+            system_prompt=system_prompt,
+            user_prompt=f"Translate Weekly Conclusion to 'ja':\n{json.dumps(compact_payload, ensure_ascii=False)}",
+            schema=WEEKLY_TRANSLATION_SCHEMA,
+            active_model_ref=active_model_ref,
+        )
+        return merge_weekly_translation(weekly_payload, raw_translation)
+    except Exception as exc:
+        print(
+            f"[warn] Weekly translation to 'ja' failed; keeping English weekly payload unmodified: {exc}",
+            file=sys.stderr,
+        )
+        return weekly_payload
 
 
 def run_validation_only(
@@ -1043,6 +1416,134 @@ def run_validation_only(
     assert weekly_must[0]["hn_url"] == "" and weekly_must[0]["source_type"] == "rss"
     assert weekly_must[0]["source_name"] == "NHK \u653f\u6cbb" and weekly_must[0]["feed"] == "japan"
     assert weekly_must[0]["is_advanced"] is False
+    assert weekly_must[0]["lang"] == "ja"
+
+    # --- Phase 2: merge_daily_translation, merge_weekly_translation, zero double-translation ---
+    tr_digest = {
+        "hot_theme_summary": "English theme",
+        "stories": [
+            {
+                "id": 101,
+                "url": "https://example.com/101",
+                "title": "First Title",
+                "is_hot": True,
+                "jargon_buster": [],
+            },
+            {
+                "id": 102,
+                "url": "https://example.com/102",
+                "title": "Second Title",
+                "is_hot": False,
+                "jargon_buster": [{"term": "RAG", "meaning": "Retrieval-Augmented Generation"}],
+            },
+        ],
+    }
+    merge_daily_translation(
+        tr_digest,
+        {
+            "hot_theme_summary": "\u65e5\u672c\u8a9e\u30c6\u30fc\u30de",
+            "stories": [
+                {
+                    "idx": 1,
+                    "title": "\u7b2c1\u306e\u8a18\u4e8b",
+                    "category": "AI",
+                    "tldr": "\u8981\u7d041",
+                    "why_it_matters": "\u7406\u75311",
+                    "hn_takeaways": ["\u89b3\u70b91"],
+                    "jargon_buster": [{"term": "Hallucinated", "meaning": "Should be stripped"}],
+                },
+                # idx 2 intentionally omitted; invalid/bool/out-of-range/duplicate indices must be ignored
+                {"idx": True, "title": "Bool"},
+                {"idx": 99, "title": "OOB"},
+                {"idx": 1, "title": "Duplicate"},
+            ],
+        },
+        "ja",
+    )
+    assert tr_digest["translations"]["ja"]["hot_theme_summary"] == "\u65e5\u672c\u8a9e\u30c6\u30fc\u30de"
+    s1_tr = tr_digest["stories"][0]["translations"]["ja"]
+    assert s1_tr["title"] == "\u7b2c1\u306e\u8a18\u4e8b"
+    assert s1_tr["jargon_buster"] == [], "Empty source jargon_buster must force empty translated jargon_buster"
+    assert tr_digest["stories"][0]["id"] == 101 and tr_digest["stories"][0]["url"] == "https://example.com/101"
+    assert "translations" not in tr_digest["stories"][1], "Omitted idx 2 should be safely skipped"
+
+    # Zero double-translation in build_weekly_prompt_days & canonicalize_weekly_must_reads
+    ja_story = {
+        "id": 223456789012345,
+        "title": "\u65e5\u672c\u8a9e\u30bf\u30a4\u30c8\u30eb",
+        "url": "https://www3.nhk.or.jp/news/b.html",
+        "domain": "www3.nhk.or.jp",
+        "source_name": "NHK \u653f\u6cbb",
+        "lang": "ja",
+        "source_type": "rss",
+        "category": "\u653f\u6cbb",
+        "tldr": "\u65e5\u672c\u8a9eTLDR",
+        "why_it_matters": "\u65e5\u672c\u8a9e\u7406\u7531",
+        "jargon_buster": [],
+        "translations": {
+            "en": {
+                "title": "English Title",
+                "category": "Politics",
+                "tldr": "English TLDR",
+                "why_it_matters": "English Why",
+                "jargon_buster": [],
+            }
+        },
+    }
+    en_story = {
+        "id": 333001,
+        "title": "AI Release",
+        "url": "https://example.com/ai",
+        "domain": "example.com",
+        "lang": "en",
+        "source_type": "hn",
+        "hn_url": "https://news.ycombinator.com/item?id=333001",
+        "category": "AI",
+        "tldr": "AI TLDR",
+        "why_it_matters": "AI Why",
+        "jargon_buster": [],
+        "translations": {"ja": {"title": "AI\u30ea\u30ea\u30fc\u30b9"}},
+    }
+    p2_days = [{"date": "2026-12-18", "ai": {"stories": [en_story]}, "world": None, "japan": {"stories": [ja_story]}, "overall": None}]
+    p2_prompt_days, p2_map = build_weekly_prompt_days(p2_days)
+    assert p2_prompt_days[0]["japan"][0]["title"] == "English Title", "Weekly prompt should prefer translations.en for japan stories"
+    assert p2_prompt_days[0]["japan"][0]["tldr"] == "English TLDR"
+    p2_must = canonicalize_weekly_must_reads(
+        [{"id": 223456789012345, "why_read": "Key policy shift."}, {"id": 333001, "why_read": "Major AI milestone."}],
+        p2_days,
+    )
+    assert p2_must[0]["lang"] == "ja" and p2_must[0]["translations"] == {"en": {"title": "English Title"}}
+    assert p2_must[1]["lang"] == "en" and p2_must[1]["translations"] == {"ja": {"title": "AI\u30ea\u30ea\u30fc\u30b9"}}
+
+    weekly_sample = {
+        "headline": "Big Week",
+        "summary": "Summary.",
+        "big_picture": [{"theme": "T1", "scope": "Japan", "explanation": "E1"}],
+        "carry_forward": [{"point": "P1", "detail": "D1"}],
+        "must_reads": p2_must,
+        "vocabulary_recap": [{"term": "LLM", "meaning": "Large Language Model", "seen_in": "Dec 18"}],
+    }
+    merge_weekly_translation(
+        weekly_sample,
+        {
+            "headline": "\u91cd\u8981\u306a1\u9031\u9593",
+            "summary": "\u8981\u7d04\u3002",
+            "big_picture": [{"idx": 1, "theme": "\u30c6\u30fc\u30de1", "explanation": "\u8aac\u660e1"}],
+            "carry_forward": [{"idx": 1, "point": "\u30dd\u30a4\u30f3\u30c81", "detail": "\u8a73\u7d301"}],
+            "must_reads": [
+                {"idx": 1, "why_read": "\u653f\u7b56\u8ee2\u63db\u3060\u304b\u3089\u3002"},
+                {"idx": 2, "why_read": "\u4e3b\u8981\u306aAI\u30ea\u30ea\u30fc\u30b9\u3002"},
+            ],
+            "vocabulary_recap": [{"idx": 1, "term": "LLM", "meaning": "\u5927\u898f\u6a21\u8a00\u8a9e\u30e2\u30c7\u30eb", "seen_in": "12\u670818\u65e5"}],
+        },
+    )
+    assert weekly_sample["translations"]["ja"]["headline"] == "\u91cd\u8981\u306a1\u9031\u9593"
+    assert weekly_sample["big_picture"][0]["scope"] == "Japan"
+    assert weekly_sample["big_picture"][0]["translations"]["ja"]["theme"] == "\u30c6\u30fc\u30de1"
+    assert weekly_sample["must_reads"][0]["translations"]["en"]["title"] == "English Title"
+    assert weekly_sample["must_reads"][0]["translations"]["ja"]["why_read"] == "\u653f\u7b56\u8ee2\u63db\u3060\u304b\u3089\u3002"
+    assert weekly_sample["must_reads"][1]["translations"]["ja"]["title"] == "AI\u30ea\u30ea\u30fc\u30b9"
+    assert weekly_sample["must_reads"][1]["translations"]["ja"]["why_read"] == "\u4e3b\u8981\u306aAI\u30ea\u30ea\u30fc\u30b9\u3002"
 
     # --- History records all three feeds ---
     import tempfile
@@ -1135,6 +1636,11 @@ def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
         help="Generate Weekly Conclusion even if target date is not Sunday",
     )
     parser.add_argument(
+        "--skip-translation",
+        action="store_true",
+        help="Skip one-way EN<->JA translations (for fast local debugging)",
+    )
+    parser.add_argument(
         "--validate-only",
         action="store_true",
         help="Validate schemas and canonicalization logic locally without calling the Gemini API",
@@ -1179,6 +1685,11 @@ def main(argv: list[str] | None = None) -> int:
         active_model_ref=active_model_ref,
     )
 
+    if not args.skip_translation:
+        ai_digest = translate_daily_digest(client, args.model, ai_digest, "ja", active_model_ref)
+        world_digest = translate_daily_digest(client, args.model, world_digest, "ja", active_model_ref)
+        japan_digest = translate_daily_digest(client, args.model, japan_digest, "en", active_model_ref)
+
     date_slug = target_date.isoformat()
     outputs = (
         ("ai", ai_digest, "data/curated_digest.json"),
@@ -1213,6 +1724,13 @@ def main(argv: list[str] | None = None) -> int:
             archive_dir=args.archive_dir,
             active_model_ref=active_model_ref,
         )
+        if not args.skip_translation:
+            weekly_payload = translate_weekly_conclusion(
+                client=client,
+                model=args.model,
+                weekly_payload=weekly_payload,
+                active_model_ref=active_model_ref,
+            )
         weekly_path = args.weekly_dir / f"{weekly_payload['week_id']}.json"
         write_json(weekly_path, weekly_payload)
         print(f"Synthesized Weekly Conclusion ({weekly_payload['week_id']}) -> {weekly_path}")

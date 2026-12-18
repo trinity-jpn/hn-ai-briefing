@@ -63,6 +63,9 @@ STANDALONE_GIST_JS = r"""
         var lastPullAt = 0;
         var pulling = false;
         var syncState = "idle";
+        var lastFeedbackKind = "info";
+        var lastFeedbackKey = "";
+        var lastFeedbackVars = null;
 
         function lsGet(k) { try { return window.localStorage.getItem(k); } catch (_) { return null; } }
         function lsSet(k, v) { try { window.localStorage.setItem(k, v); } catch (_) {} }
@@ -88,36 +91,44 @@ STANDALONE_GIST_JS = r"""
 
         function friendlyError(err) {
           if (err && (err.status === 401 || err.status === 403)) {
-            return { state: "error", text: "GitHub rejected the token (" + err.status + "). Check it is valid, not expired, and has Account permissions \u2192 Gists: Read and write." };
+            return { state: "error", key: "gistErrAuth", vars: { status: err.status } };
           }
           if (err && err.status) {
-            return { state: "error", text: "GitHub returned an error (" + err.status + "). Your local marks are kept; try again later." };
+            return { state: "error", key: "gistErrHttp", vars: { status: err.status } };
           }
-          return { state: "offline", text: "Offline or GitHub unreachable. Your local marks are kept and will sync when you reconnect." };
+          return { state: "offline", key: "gistErrOffline", vars: null };
         }
 
-        function setFeedback(kind, text) {
+        function setFeedback(kind, keyOrText, vars, isKey) {
           if (!feedback) return;
+          lastFeedbackKind = kind;
+          if (isKey) {
+            lastFeedbackKey = keyOrText || "";
+            lastFeedbackVars = vars || null;
+          } else {
+            lastFeedbackKey = "";
+            lastFeedbackVars = null;
+          }
           feedback.className = "gist-feedback-" + kind + " text-xs leading-snug";
-          feedback.textContent = text || "";
+          feedback.textContent = isKey ? (keyOrText ? t(keyOrText, vars) : "") : (keyOrText || "");
         }
 
         function formatLast() {
           var v = lsGet(LAST_SYNC_KEY);
-          if (!v) return "never";
+          if (!v) return t("gistNever");
           var d = new Date(v);
-          if (isNaN(d.getTime())) return "never";
-          try { return d.toLocaleString(); } catch (_) { return v; }
+          if (isNaN(d.getTime())) return t("gistNever");
+          try { return d.toLocaleString(activeLang === "ja" ? "ja-JP" : "en-US"); } catch (_) { return v; }
         }
 
-        function setState(state, message) {
+        function setState(state, messageKey, messageVars) {
           syncState = state;
           var connected = isConnected();
-          var label = "Sync";
+          var label = t("gistSync");
           if (connected) {
-            if (state === "syncing") label = "Syncing\u2026";
-            else if (state === "error" || state === "offline") label = "Sync Error";
-            else label = "Synced";
+            if (state === "syncing") label = t("gistSyncing");
+            else if (state === "error" || state === "offline") label = t("gistSyncError");
+            else label = t("gistSynced");
           }
           if (syncLabel) syncLabel.textContent = label;
           if (syncDot) {
@@ -137,18 +148,18 @@ STANDALONE_GIST_JS = r"""
           if (lastSyncedEl) lastSyncedEl.textContent = formatLast();
           if (connected && storageStatusText) {
             if (state === "synced" || state === "idle") {
-              storageStatusText.textContent = "Synced via private GitHub Gist";
+              storageStatusText.textContent = t("gistStorageSynced");
             } else if (state === "syncing") {
-              storageStatusText.textContent = "Syncing via private GitHub Gist\u2026";
+              storageStatusText.textContent = t("gistStorageSyncing");
             } else {
-              storageStatusText.textContent = "Saved locally \u00b7 Gist sync paused";
+              storageStatusText.textContent = t("gistStoragePaused");
             }
           } else if (!connected) {
             updateStorageStatusUI();
           }
-          if (message !== undefined) {
+          if (messageKey !== undefined) {
             var kind = state === "synced" ? "ok" : state === "error" ? "error" : state === "offline" ? "warn" : "info";
-            setFeedback(kind, message);
+            setFeedback(kind, messageKey, messageVars, true);
           }
         }
 
@@ -268,7 +279,7 @@ STANDALONE_GIST_JS = r"""
           if (!token || pulling) return Promise.resolve();
           pulling = true;
           lastPullAt = Date.now();
-          setState("syncing", "Syncing\u2026");
+          setState("syncing", "gistSyncing");
           return fetchRemote(token, false).then(function (remote) {
             var merged = {};
             Object.keys(remote.byKey).forEach(function (k) { merged[k] = remote.byKey[k].slice(); });
@@ -290,11 +301,11 @@ STANDALONE_GIST_JS = r"""
             applyFilters();
             renderDateMenu();
             markSynced();
-            setState("synced", "Synced just now.");
+            setState("synced", "gistSyncedNow");
             if (pending.length) scheduleFlush(0);
           }).catch(function (err) {
             var fe = friendlyError(err);
-            setState(fe.state, fe.text);
+            setState(fe.state, fe.key, fe.vars);
           }).then(function () { pulling = false; });
         }
 
@@ -304,7 +315,7 @@ STANDALONE_GIST_JS = r"""
           if (flushing) return Promise.resolve();
           flushing = true;
           var batch = pending.splice(0, pending.length);
-          setState("syncing", "Syncing\u2026");
+          setState("syncing", "gistSyncing");
           return fetchRemote(token, false).then(function (remote) {
             var byKey = remote.byKey;
             batch.forEach(function (d) { applyDelta(byKey, d); });
@@ -317,11 +328,11 @@ STANDALONE_GIST_JS = r"""
             });
           }).then(function () {
             markSynced();
-            setState("synced", "Synced just now.");
+            setState("synced", "gistSyncedNow");
           }).catch(function (err) {
             pending = batch.concat(pending);
             var fe = friendlyError(err);
-            setState(fe.state, fe.text);
+            setState(fe.state, fe.key, fe.vars);
           }).then(function () {
             flushing = false;
             if (pending.length && (syncState === "synced" || syncState === "syncing")) scheduleFlush(0);
@@ -368,7 +379,7 @@ STANDALONE_GIST_JS = r"""
           connectBtn.addEventListener("click", function () {
             var token = tokenInput ? tokenInput.value.trim() : "";
             if (!token) {
-              setFeedback("warn", "Paste a GitHub token first.");
+              setFeedback("warn", "gistPasteToken", null, true);
               return;
             }
             lsSet(TOKEN_KEY, token);
@@ -381,9 +392,12 @@ STANDALONE_GIST_JS = r"""
                 // Bad token: do not keep it around.
                 lsDel(TOKEN_KEY);
                 lsDel(GIST_ID_KEY);
+                var keepKey = lastFeedbackKey;
+                var keepVars = lastFeedbackVars;
                 var keepMsg = feedback ? feedback.textContent : "";
                 setState("idle");
-                setFeedback("error", keepMsg);
+                if (keepKey) setFeedback("error", keepKey, keepVars, true);
+                else setFeedback("error", keepMsg, null, false);
               }
             });
           });
@@ -406,7 +420,7 @@ STANDALONE_GIST_JS = r"""
             lsDel(LAST_SYNC_KEY);
             pending = [];
             if (flushTimer) { window.clearTimeout(flushTimer); flushTimer = null; }
-            setState("idle", "Disconnected. Read marks stay on this device only.");
+            setState("idle", "gistDisconnected");
           });
         }
 
@@ -416,6 +430,13 @@ STANDALONE_GIST_JS = r"""
           if (pending.length) { flushNow().then(function () { return pullFromGist(false); }); }
           else pullFromGist(false);
         });
+
+        refreshGistUI = function () {
+          setState(syncState);
+          if (lastFeedbackKey) {
+            setFeedback(lastFeedbackKind, lastFeedbackKey, lastFeedbackVars, true);
+          }
+        };
 
         setState("idle");
         if (isConnected()) pullFromGist(false);
@@ -722,6 +743,35 @@ def sanitize_story(story: dict[str, Any], index: int, feed_key: str) -> dict[str
                 if term and meaning:
                     jargon_items.append({"term": term, "meaning": meaning})
 
+    raw_translations = story.get("translations")
+    story_translations: dict[str, dict[str, Any]] = {}
+    if isinstance(raw_translations, dict):
+        for t_lang in ("en", "ja"):
+            t_entry = raw_translations.get(t_lang)
+            if not isinstance(t_entry, dict):
+                continue
+            t_obj: dict[str, Any] = {}
+            for fld in ("title", "category", "tldr", "why_it_matters"):
+                val = str(t_entry.get(fld) or "").strip()
+                if val:
+                    t_obj[fld] = val
+            if isinstance(t_entry.get("hn_takeaways"), list):
+                t_tk = [str(item).strip() for item in t_entry["hn_takeaways"] if str(item).strip()]
+                if t_tk:
+                    t_obj["hn_takeaways"] = t_tk
+            if isinstance(t_entry.get("jargon_buster"), list):
+                t_jg: list[dict[str, str]] = []
+                for j_entry in t_entry["jargon_buster"]:
+                    if isinstance(j_entry, dict):
+                        jt = str(j_entry.get("term") or "").strip()
+                        jm = str(j_entry.get("meaning") or "").strip()
+                        if jt and jm:
+                            t_jg.append({"term": jt, "meaning": jm})
+                if t_jg:
+                    t_obj["jargon_buster"] = t_jg
+            if t_obj:
+                story_translations[t_lang] = t_obj
+
     return {
         "id": story_id,
         "rank": rank,
@@ -744,6 +794,7 @@ def sanitize_story(story: dict[str, Any], index: int, feed_key: str) -> dict[str
         "why_it_matters": why_it_matters,
         "hn_takeaways": takeaways,
         "jargon_buster": jargon_items,
+        "translations": story_translations,
     }
 
 
@@ -770,8 +821,19 @@ def sanitize_feed(
     feed_lang = "ja" if feed_lang == "ja" else "en"
     subtitle = str(data.get("subtitle") or default_subtitle).strip()
     hot_theme_summary = str(data.get("hot_theme_summary") or "").strip()
-    generated_label = format_generated_at(data.get("generated_at"))
+    generated_at_iso = str(data.get("generated_at") or "").strip()
+    generated_label = format_generated_at(generated_at_iso)
     footer_meta = f"Updated {generated_label} \u00b7 " if generated_label else ""
+
+    raw_feed_trans = data.get("translations")
+    feed_translations: dict[str, dict[str, str]] = {}
+    if isinstance(raw_feed_trans, dict):
+        for t_lang in ("en", "ja"):
+            t_entry = raw_feed_trans.get(t_lang)
+            if isinstance(t_entry, dict):
+                hts = str(t_entry.get("hot_theme_summary") or "").strip()
+                if hts:
+                    feed_translations[t_lang] = {"hot_theme_summary": hts}
 
     raw_stories = data.get("stories") or []
     stories = [
@@ -803,6 +865,8 @@ def sanitize_feed(
         "greeting": greeting,
         "subtitle": subtitle,
         "hot_theme_summary": hot_theme_summary,
+        "generated_at": generated_at_iso,
+        "translations": feed_translations,
         "footer_meta": footer_meta,
         "storage_key": f"{storage_prefix}_{date_slug}",
         "total_stories": total_stories,
@@ -888,22 +952,55 @@ def sanitize_weekly(weekly: dict[str, Any] | None) -> dict[str, Any] | None:
     headline = str(weekly.get("headline") or "").strip()
     summary = str(weekly.get("summary") or "").strip()
 
-    big_picture: list[dict[str, str]] = []
+    raw_w_trans = weekly.get("translations")
+    weekly_translations: dict[str, dict[str, str]] = {}
+    if isinstance(raw_w_trans, dict):
+        ja_w = raw_w_trans.get("ja")
+        if isinstance(ja_w, dict):
+            ja_obj: dict[str, str] = {}
+            for fld in ("headline", "summary"):
+                val = str(ja_w.get(fld) or "").strip()
+                if val:
+                    ja_obj[fld] = val
+            if ja_obj:
+                weekly_translations["ja"] = ja_obj
+
+    big_picture: list[dict[str, Any]] = []
     for item in weekly.get("big_picture") or []:
         if isinstance(item, dict):
             theme = str(item.get("theme") or "").strip()
             scope = str(item.get("scope") or "AI & Tech").strip()
             explanation = str(item.get("explanation") or "").strip()
+            bp_trans: dict[str, dict[str, str]] = {}
+            raw_t = item.get("translations")
+            if isinstance(raw_t, dict) and isinstance(raw_t.get("ja"), dict):
+                ja_t: dict[str, str] = {}
+                for fld in ("theme", "explanation"):
+                    val = str(raw_t["ja"].get(fld) or "").strip()
+                    if val:
+                        ja_t[fld] = val
+                if ja_t:
+                    bp_trans["ja"] = ja_t
             if theme or explanation:
-                big_picture.append({"theme": theme, "scope": scope, "explanation": explanation})
+                big_picture.append({"theme": theme, "scope": scope, "explanation": explanation, "translations": bp_trans})
 
-    carry_forward: list[dict[str, str]] = []
+    carry_forward: list[dict[str, Any]] = []
     for item in weekly.get("carry_forward") or []:
         if isinstance(item, dict):
             point = str(item.get("point") or "").strip()
             detail = str(item.get("detail") or "").strip()
+            cf_trans: dict[str, dict[str, str]] = {}
+            raw_t = item.get("translations")
+            if isinstance(raw_t, dict) and isinstance(raw_t.get("ja"), dict):
+                ja_t = {}
+                for fld in ("point", "detail"):
+                    val = str(raw_t["ja"].get(fld) or "").strip()
+                    if val:
+                        ja_t[fld] = val
+                if ja_t:
+                    cf_trans["ja"] = ja_t
             if point or detail:
-                carry_forward.append({"point": point, "detail": detail})
+                carry_forward.append({"point": point, "detail": detail, "translations": cf_trans})
 
     must_reads: list[dict[str, Any]] = []
     for idx, item in enumerate(weekly.get("must_reads") or []):
@@ -912,17 +1009,33 @@ def sanitize_weekly(weekly: dict[str, Any] | None) -> dict[str, Any] | None:
             feed_norm = feed_raw if feed_raw in ("ai", "world", "japan", "overall") else "ai"
             st_raw = str(item.get("source_type") or "").strip().lower()
             source_type = "rss" if (st_raw == "rss" or feed_norm in ("world", "japan")) else "hn"
+            mr_lang_raw = str(item.get("lang") or "").strip().lower()
+            mr_lang = "ja" if (feed_norm == "japan" or mr_lang_raw == "ja") else "en"
             if source_type == "rss":
                 hn_url = safe_http_url(item.get("hn_url"), "")
             else:
                 hn_url = safe_http_url(item.get("hn_url"), "https://news.ycombinator.com")
             article_url = safe_http_url(item.get("url"), hn_url or "#")
             domain = extract_domain(article_url, item.get("domain"))
+            mr_trans: dict[str, dict[str, str]] = {}
+            raw_t = item.get("translations")
+            if isinstance(raw_t, dict):
+                for t_lang in ("en", "ja"):
+                    t_entry = raw_t.get(t_lang)
+                    if isinstance(t_entry, dict):
+                        t_obj: dict[str, str] = {}
+                        for fld in ("title", "why_read"):
+                            val = str(t_entry.get(fld) or "").strip()
+                            if val:
+                                t_obj[fld] = val
+                        if t_obj:
+                            mr_trans[t_lang] = t_obj
             must_reads.append(
                 {
                     "id": str(item.get("id", f"must-read-{idx + 1}")),
                     "date": str(item.get("date") or "").strip(),
                     "feed": feed_norm,
+                    "lang": mr_lang,
                     "title": str(item.get("title") or "Untitled Story").strip(),
                     "url": article_url,
                     "hn_url": hn_url,
@@ -933,17 +1046,28 @@ def sanitize_weekly(weekly: dict[str, Any] | None) -> dict[str, Any] | None:
                     "is_advanced": bool(item.get("is_advanced", False)),
                     "is_rising": bool(item.get("is_rising", False)),
                     "why_read": str(item.get("why_read") or "").strip(),
+                    "translations": mr_trans,
                 }
             )
 
-    vocabulary_recap: list[dict[str, str]] = []
+    vocabulary_recap: list[dict[str, Any]] = []
     for item in weekly.get("vocabulary_recap") or []:
         if isinstance(item, dict):
             term = str(item.get("term") or "").strip()
             meaning = str(item.get("meaning") or "").strip()
             seen_in = str(item.get("seen_in") or "").strip()
+            vr_trans: dict[str, dict[str, str]] = {}
+            raw_t = item.get("translations")
+            if isinstance(raw_t, dict) and isinstance(raw_t.get("ja"), dict):
+                ja_t = {}
+                for fld in ("term", "meaning", "seen_in"):
+                    val = str(raw_t["ja"].get(fld) or "").strip()
+                    if val:
+                        ja_t[fld] = val
+                if ja_t:
+                    vr_trans["ja"] = ja_t
             if term and meaning:
-                vocabulary_recap.append({"term": term, "meaning": meaning, "seen_in": seen_in})
+                vocabulary_recap.append({"term": term, "meaning": meaning, "seen_in": seen_in, "translations": vr_trans})
 
     if not (headline or summary or big_picture or carry_forward or must_reads or vocabulary_recap):
         return None
@@ -958,6 +1082,7 @@ def sanitize_weekly(weekly: dict[str, Any] | None) -> dict[str, Any] | None:
         "days_covered": days_covered,
         "headline": headline,
         "summary": summary,
+        "translations": weekly_translations,
         "big_picture": big_picture,
         "carry_forward": carry_forward,
         "must_reads": must_reads,
@@ -1144,6 +1269,252 @@ def build_payload(
     }
 
 
+I18N_DICT: dict[str, dict[str, str]] = {
+    "en": {
+        "langToggleLabel": "\u65e5\u672c\u8a9e",
+        "langToggleAria": "Switch display language to Japanese",
+        "feedAi": "AI Briefing",
+        "feedAiDesc": "AI news tailored for newcomers",
+        "feedWorld": "World",
+        "feedWorldDesc": "Top international news today",
+        "feedJapan": "Japan",
+        "feedJapanDesc": "Top domestic news in Japan",
+        "feedWeekly": "Weekly Conclusion",
+        "feedWeeklyDesc": "What to carry forward from this week",
+        "feedOverall": "Overall",
+        "greetingDaily": "Good Morning.",
+        "greetingWeekly": "{week_id}.",
+        "subtitleAi": "Your Hacker News AI briefing \u2014 tailored for newcomers",
+        "subtitleWorld": "Top international news today",
+        "subtitleJapan": "Top domestic news in Japan",
+        "subtitleWeekly": "What to carry forward from this week across AI, World & Japan",
+        "progressRead": "{r} of {t} read",
+        "summaryStoryOne": "{n} story",
+        "summaryStoryMany": "{n} stories",
+        "readTimeMin": "~{m} min read",
+        "summaryHot": "{n} Hot",
+        "summaryAdvanced": "{n} Advanced",
+        "hideRead": "Hide read",
+        "expandDetails": "Expand details",
+        "collapseDetails": "Collapse details",
+        "filterAll": "All",
+        "filterHot": "Hot Topic",
+        "filterBeginner": "Beginner",
+        "filterAdvanced": "Advanced",
+        "pulseToday": "Today\u2019s Pulse",
+        "pulseDaily": "Daily Pulse \u00b7 {date}",
+        "weeklyBannerReady": "Weekly Conclusion ready ({range})",
+        "todaySuffix": " (Today)",
+        "dateReadBadge": "{r}/{t} read",
+        "noStoriesBadge": "No stories",
+        "badgeHot": "Hot Topic",
+        "badgeRising": "Rising",
+        "badgeAdvanced": "Advanced",
+        "badgeBeginner": "Beginner-Friendly",
+        "metaPoints": "{n} pts",
+        "metaComments": "{n} comments",
+        "fallbackNativeEn": "Original (EN)",
+        "fallbackNativeJa": "\u539f\u6587 (JA)",
+        "whyItMatters": "Why it matters",
+        "hnCommunityTakeaways": "HN Community Takeaways",
+        "keyContext": "Key Context",
+        "jargonHeadingAi": "New to AI? Jargon Buster",
+        "jargonHeadingPlain": "Plain-English Jargon Buster",
+        "keyTerms": "Key Terms",
+        "glossary": "Glossary",
+        "drawerHnTakeaways": "HN Takeaways ({n})",
+        "drawerKeyContext": "Key Context ({n})",
+        "drawerJargonBuster": "Jargon Buster ({n})",
+        "drawerKeyTerms": "Key Terms ({n})",
+        "readArticle": "Read Article",
+        "readOnHn": "Read on HN",
+        "hnDiscussion": "HN Discussion",
+        "markRead": "Mark Read",
+        "markedRead": "Read",
+        "weeklyBigPicture": "The Week\u2019s Big Picture",
+        "weeklyCarryForward": "What to Carry Forward",
+        "weeklyMustReads": "Top Must-Reads of the Week",
+        "weeklyVocabRecap": "Weekly AI Vocabulary Recap",
+        "weeklyWhyRead": "Why read it",
+        "backToDaily": "Back to Daily Briefing",
+        "scopeAi": "AI",
+        "scopeWorld": "World",
+        "scopeJapan": "Japan",
+        "scopeAiTech": "AI & Tech",
+        "scopeOverall": "Overall",
+        "daysCoveredOne": "{n} day covered",
+        "daysCoveredMany": "{n} days covered",
+        "updatedMeta": "Updated {ts} \u00b7 ",
+        "footerSourceAi": "Curated from Hacker News",
+        "footerSourceWorld": "Curated from BBC World & The Guardian",
+        "footerSourceJapan": "Curated from NHK News",
+        "footerSourceWeekly": "Curated from Hacker News, BBC, The Guardian & NHK",
+        "resetReadProgress": "Reset read progress",
+        "showAllStories": "Show All Stories",
+        "emptyCaughtUpTitle": "You\u2019re all caught up here",
+        "emptyCaughtUpDesc": "No stories match the current filter.",
+        "emptyNoArchiveTitle": "No stories loaded for this date",
+        "emptyNoArchiveDesc": "Archive not available for this feed on this date.",
+        "storageSavedLocal": "Saved locally \u00b7 Copy Read Sync",
+        "storageSessionOnly": "Session-only storage \u00b7 Click Copy Read Progress to save permanently",
+        "copyReadProgress": "Copy Read Progress",
+        "copyCopied": "Copied! Paste to Antigravity to save",
+        "copyUnavailable": "Copy unavailable",
+        "themeLight": "Light",
+        "themeDark": "Dark",
+        "gistSync": "Sync",
+        "gistSynced": "Synced",
+        "gistSyncing": "Syncing\u2026",
+        "gistSyncError": "Sync Error",
+        "gistStorageSynced": "Synced via private GitHub Gist",
+        "gistStorageSyncing": "Syncing via private GitHub Gist\u2026",
+        "gistStoragePaused": "Saved locally \u00b7 Gist sync paused",
+        "gistNever": "never",
+        "gistSyncedNow": "Synced just now.",
+        "gistPasteToken": "Paste a GitHub token first.",
+        "gistDisconnected": "Disconnected. Read marks stay on this device only.",
+        "gistErrAuth": "GitHub rejected the token ({status}). Check it is valid, not expired, and has Account permissions \u2192 Gists: Read and write.",
+        "gistErrHttp": "GitHub returned an error ({status}). Your local marks are kept; try again later.",
+        "gistErrOffline": "Offline or GitHub unreachable. Your local marks are kept and will sync when you reconnect.",
+        "gistModalTitle": "Cloud Sync",
+        "gistClose": "Close",
+        "gistModalDesc": "Your read marks sync automatically across PC & phone via a private GitHub Gist (hn-ai-briefing-read-state.json). Your token is stored only in this device's browser (localStorage) and never uploaded to the repo.",
+        "gistTokenHelpPre": "Create a fine-grained token at",
+        "gistTokenHelpMid": "and set",
+        "gistTokenHelpPerm": "Account permissions \u2192 Gists: Read and write",
+        "gistTokenHelpPost": "(no repository permissions needed).",
+        "gistTokenLabel": "GitHub token",
+        "gistTokenPlaceholder": "github_pat_... or ghp_...",
+        "gistConnectBtn": "Connect & Sync",
+        "gistConnectedLabel": "Connected \u00b7 private Gist",
+        "gistLastSyncedLabel": "Last synced:",
+        "gistSyncNow": "Sync Now",
+        "gistDisconnect": "Disconnect",
+    },
+    "ja": {
+        "langToggleLabel": "EN",
+        "langToggleAria": "表示言語を英語に切り替え",
+        "feedAi": "AIブリーフィング",
+        "feedAiDesc": "AI初心者向けの注目ニュース",
+        "feedWorld": "世界",
+        "feedWorldDesc": "今日の海外主要ニュース",
+        "feedJapan": "国内",
+        "feedJapanDesc": "今日の日本の主要ニュース",
+        "feedWeekly": "週間まとめ",
+        "feedWeeklyDesc": "今週の振り返りと重要ポイント",
+        "feedOverall": "総合",
+        "greetingDaily": "おはようございます。",
+        "greetingWeekly": "{week_id}",
+        "subtitleAi": "初心者向けに厳選したHacker NewsのAIニュース",
+        "subtitleWorld": "今日の海外主要ニュース",
+        "subtitleJapan": "今日の日本の主要ニュース",
+        "subtitleWeekly": "今週のAI・世界・国内ニュースから押さえるべきポイント",
+        "progressRead": "{r}/{t} 既読",
+        "summaryStoryOne": "{n}件",
+        "summaryStoryMany": "{n}件",
+        "readTimeMin": "約{m}分",
+        "summaryHot": "注目 {n}",
+        "summaryAdvanced": "発展 {n}",
+        "hideRead": "既読を隠す",
+        "expandDetails": "詳細を開く",
+        "collapseDetails": "詳細を閉じる",
+        "filterAll": "すべて",
+        "filterHot": "注目",
+        "filterBeginner": "基礎",
+        "filterAdvanced": "発展",
+        "pulseToday": "今日のハイライト",
+        "pulseDaily": "ハイライト \u00b7 {date}",
+        "weeklyBannerReady": "週間まとめを公開中（{range}）",
+        "todaySuffix": "（今日）",
+        "dateReadBadge": "{r}/{t} 既読",
+        "noStoriesBadge": "記事なし",
+        "badgeHot": "注目",
+        "badgeRising": "急上昇",
+        "badgeAdvanced": "発展",
+        "badgeBeginner": "入門向け",
+        "metaPoints": "{n} pt",
+        "metaComments": "{n} 件",
+        "fallbackNativeEn": "Original (EN)",
+        "fallbackNativeJa": "原文 (JA)",
+        "whyItMatters": "なぜ重要か",
+        "hnCommunityTakeaways": "HNの主な意見",
+        "keyContext": "重要ポイント",
+        "jargonHeadingAi": "用語解説",
+        "jargonHeadingPlain": "用語解説",
+        "keyTerms": "キーワード解説",
+        "glossary": "用語",
+        "drawerHnTakeaways": "HNの意見 ({n})",
+        "drawerKeyContext": "重要ポイント ({n})",
+        "drawerJargonBuster": "用語解説 ({n})",
+        "drawerKeyTerms": "キーワード解説 ({n})",
+        "readArticle": "記事を読む",
+        "readOnHn": "HNで読む",
+        "hnDiscussion": "HNの議論",
+        "markRead": "既読にする",
+        "markedRead": "既読",
+        "weeklyBigPicture": "今週の全体像",
+        "weeklyCarryForward": "来週へ活かすポイント",
+        "weeklyMustReads": "今週の必読記事",
+        "weeklyVocabRecap": "今週のAI用語まとめ",
+        "weeklyWhyRead": "読むべき理由",
+        "backToDaily": "デイリーに戻る",
+        "scopeAi": "AI",
+        "scopeWorld": "世界",
+        "scopeJapan": "国内",
+        "scopeAiTech": "AI・テック",
+        "scopeOverall": "総合",
+        "daysCoveredOne": "{n}日分を集計",
+        "daysCoveredMany": "{n}日分を集計",
+        "updatedMeta": "更新: {ts} \u00b7 ",
+        "footerSourceAi": "Hacker Newsより厳選",
+        "footerSourceWorld": "BBC World・The Guardianより厳選",
+        "footerSourceJapan": "NHKニュースより厳選",
+        "footerSourceWeekly": "Hacker News・BBC・The Guardian・NHKより厳選",
+        "resetReadProgress": "既読をリセット",
+        "showAllStories": "すべて表示",
+        "emptyCaughtUpTitle": "すべて確認済みです",
+        "emptyCaughtUpDesc": "現在のフィルターに一致する記事はありません。",
+        "emptyNoArchiveTitle": "この日の記事はありません",
+        "emptyNoArchiveDesc": "この日のアーカイブはまだありません。",
+        "storageSavedLocal": "ローカル保存済み \u00b7 既読同期コピー",
+        "storageSessionOnly": "一時保存のみ \u00b7 「既読をコピー」で保存してください",
+        "copyReadProgress": "既読をコピー",
+        "copyCopied": "コピーしました",
+        "copyUnavailable": "コピーできません",
+        "themeLight": "ライト",
+        "themeDark": "ダーク",
+        "gistSync": "同期",
+        "gistSynced": "同期済み",
+        "gistSyncing": "同期中\u2026",
+        "gistSyncError": "同期エラー",
+        "gistStorageSynced": "非公開GitHub Gistで同期済み",
+        "gistStorageSyncing": "非公開GitHub Gistと同期中\u2026",
+        "gistStoragePaused": "ローカル保存済み \u00b7 Gist同期一時停止",
+        "gistNever": "未同期",
+        "gistSyncedNow": "たった今同期しました。",
+        "gistPasteToken": "先にGitHubトークンを入力してください。",
+        "gistDisconnected": "連携を解除しました。既読状態はこの端末のみに保存されます。",
+        "gistErrAuth": "GitHubがトークンを拒否しました（{status}）。有効期限と権限（Account permissions \u2192 Gists: Read and write）を確認してください。",
+        "gistErrHttp": "GitHubエラー（{status}）。ローカルの既読は保持されています。後ほど再試行してください。",
+        "gistErrOffline": "オフラインまたはGitHubに接続できません。ローカルの既読は再接続時に同期されます。",
+        "gistModalTitle": "クラウド同期",
+        "gistClose": "閉じる",
+        "gistModalDesc": "非公開GitHub Gist（hn-ai-briefing-read-state.json）でPCとスマホの既読状態を自動同期します。トークンはこの端末のブラウザ（localStorage）のみに保存されます。",
+        "gistTokenHelpPre": "Fine-grainedトークンを",
+        "gistTokenHelpMid": "で作成し、",
+        "gistTokenHelpPerm": "Account permissions \u2192 Gists: Read and write",
+        "gistTokenHelpPost": "を設定してください（リポジトリ権限は不要）。",
+        "gistTokenLabel": "GitHubトークン",
+        "gistTokenPlaceholder": "github_pat_... または ghp_...",
+        "gistConnectBtn": "連携して同期",
+        "gistConnectedLabel": "連携済み \u00b7 非公開Gist",
+        "gistLastSyncedLabel": "最終同期:",
+        "gistSyncNow": "今すぐ同期",
+        "gistDisconnect": "連携解除",
+    },
+}
+
+
 def build_html(
     digest: dict[str, Any] | None = None,
     world_digest: dict[str, Any] | None = None,
@@ -1201,10 +1572,10 @@ def build_html(
               </span>
               <span class="flex-1 min-w-0">
                 <span class="flex items-center flex-wrap gap-2">
-                  <span class="text-sm font-semibold text-[var(--foreground)] whitespace-normal break-normal leading-snug">Weekly Conclusion</span>
+                  <span data-i18n="feedWeekly" class="text-sm font-semibold text-[var(--foreground)] whitespace-normal break-normal leading-snug">Weekly Conclusion</span>
                   <span id="menu-range-weekly" class="inline-flex items-center px-2 py-0.5 rounded-full bg-[var(--content)] border border-[var(--card-border)] text-xs font-semibold tabular-nums text-[var(--muted-foreground)] shrink-0">{esc(weekly_short_range)}</span>
                 </span>
-                <span class="block text-xs text-[var(--muted-foreground)] whitespace-normal leading-snug mt-0.5">What to carry forward from this week</span>
+                <span data-i18n="feedWeeklyDesc" class="block text-xs text-[var(--muted-foreground)] whitespace-normal leading-snug mt-0.5">What to carry forward from this week</span>
               </span>
               <span class="feed-option-check text-[var(--primary)] shrink-0 transition-opacity" aria-hidden="true">
                 {SVG_MENU_CHECK}
@@ -1235,6 +1606,7 @@ def build_html(
             "weekly": SVG_WEEKLY,
         }
     )
+    i18n_js_json = safe_json_for_script(I18N_DICT)
 
     tailwind_src = STANDALONE_TAILWIND_SRC if standalone else ALLOWLISTED_TAILWIND_SRC
     viewport_meta = (
@@ -1412,25 +1784,25 @@ def build_html(
     <div id="gist-sync-backdrop" class="gist-backdrop absolute inset-0"></div>
     <div class="gist-card relative w-full max-w-md rounded-3xl p-5 space-y-4">
       <div class="flex items-center justify-between gap-3">
-        <h2 id="gist-sync-modal-title" class="text-lg font-bold tracking-tight">Cloud Sync</h2>
-        <button id="gist-sync-close-btn" type="button" class="gist-secondary-btn px-3 py-1.5 rounded-full text-xs font-semibold cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-[var(--primary)]">Close</button>
+        <h2 id="gist-sync-modal-title" data-i18n="gistModalTitle" class="text-lg font-bold tracking-tight">Cloud Sync</h2>
+        <button id="gist-sync-close-btn" type="button" data-i18n="gistClose" class="gist-secondary-btn px-3 py-1.5 rounded-full text-xs font-semibold cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-[var(--primary)]">Close</button>
       </div>
-      <p class="text-sm leading-snug text-[var(--muted-foreground)]">Your read marks sync automatically across PC &amp; phone via a private GitHub Gist (hn-ai-briefing-read-state.json). Your token is stored only in this device's browser (localStorage) and never uploaded to the repo.</p>
-      <p class="text-xs leading-snug text-[var(--muted-foreground)]">Create a fine-grained token at <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener noreferrer" class="text-[var(--link)] hover:underline font-semibold">github.com/settings/personal-access-tokens/new</a> and set <strong>Account permissions &rarr; Gists: Read and write</strong> (no repository permissions needed).</p>
+      <p data-i18n="gistModalDesc" class="text-sm leading-snug text-[var(--muted-foreground)]">Your read marks sync automatically across PC &amp; phone via a private GitHub Gist (hn-ai-briefing-read-state.json). Your token is stored only in this device's browser (localStorage) and never uploaded to the repo.</p>
+      <p class="text-xs leading-snug text-[var(--muted-foreground)]"><span data-i18n="gistTokenHelpPre">Create a fine-grained token at</span> <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener noreferrer" class="text-[var(--link)] hover:underline font-semibold">github.com/settings/personal-access-tokens/new</a> <span data-i18n="gistTokenHelpMid">and set</span> <strong data-i18n="gistTokenHelpPerm">Account permissions &rarr; Gists: Read and write</strong> <span data-i18n="gistTokenHelpPost">(no repository permissions needed).</span></p>
       <div id="gist-connect-panel" class="space-y-2">
-        <label for="gist-token-input" class="text-xs font-semibold text-[var(--muted-foreground)]">GitHub token</label>
-        <input id="gist-token-input" type="password" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="github_pat_... or ghp_..." class="gist-input w-full rounded-xl px-3 py-2.5 text-sm" />
-        <button id="gist-connect-btn" type="button" class="gist-primary-btn w-full rounded-xl px-4 py-2.5 text-sm font-semibold cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-[var(--primary)]">Connect &amp; Sync</button>
+        <label for="gist-token-input" data-i18n="gistTokenLabel" class="text-xs font-semibold text-[var(--muted-foreground)]">GitHub token</label>
+        <input id="gist-token-input" type="password" autocomplete="off" autocapitalize="off" spellcheck="false" data-i18n-placeholder="gistTokenPlaceholder" placeholder="github_pat_... or ghp_..." class="gist-input w-full rounded-xl px-3 py-2.5 text-sm" />
+        <button id="gist-connect-btn" type="button" data-i18n="gistConnectBtn" class="gist-primary-btn w-full rounded-xl px-4 py-2.5 text-sm font-semibold cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-[var(--primary)]">Connect &amp; Sync</button>
       </div>
       <div id="gist-connected-panel" class="hidden space-y-3">
         <div class="flex items-center gap-2 text-sm font-semibold">
           <span class="w-2 h-2 rounded-full bg-[var(--success)] shrink-0" aria-hidden="true"></span>
-          <span>Connected &middot; private Gist</span>
+          <span data-i18n="gistConnectedLabel">Connected &middot; private Gist</span>
         </div>
-        <p class="text-xs text-[var(--muted-foreground)]">Last synced: <span id="gist-last-synced">never</span></p>
+        <p class="text-xs text-[var(--muted-foreground)]"><span data-i18n="gistLastSyncedLabel">Last synced:</span> <span id="gist-last-synced">never</span></p>
         <div class="flex flex-wrap gap-2">
-          <button id="gist-sync-now-btn" type="button" class="gist-primary-btn flex-1 rounded-xl px-4 py-2.5 text-sm font-semibold cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-[var(--primary)]">Sync Now</button>
-          <button id="gist-disconnect-btn" type="button" class="gist-danger-btn flex-1 rounded-xl px-4 py-2.5 text-sm font-semibold cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-[var(--primary)]">Disconnect</button>
+          <button id="gist-sync-now-btn" type="button" data-i18n="gistSyncNow" class="gist-primary-btn flex-1 rounded-xl px-4 py-2.5 text-sm font-semibold cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-[var(--primary)]">Sync Now</button>
+          <button id="gist-disconnect-btn" type="button" data-i18n="gistDisconnect" class="gist-danger-btn flex-1 rounded-xl px-4 py-2.5 text-sm font-semibold cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-[var(--primary)]">Disconnect</button>
         </div>
       </div>
       <p id="gist-sync-feedback" role="status" aria-live="polite" class="gist-feedback-info text-xs leading-snug"></p>
@@ -1470,9 +1842,13 @@ def build_html(
           }
           if (themeLabel) {
             var active = currentEffectiveTheme();
-            themeLabel.textContent = active === "dark" ? "Dark" : "Light";
+            themeLabel.textContent = active === "dark" ? t("themeDark") : t("themeLight");
           }
         }
+
+        refreshThemeUI = function () {
+          applyTheme(null, false);
+        };
 
         try {
           var saved = window.localStorage.getItem(THEME_KEY);
@@ -1775,7 +2151,14 @@ def build_html(
           <div id="weekly-coverage-pill" class="hidden inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-[var(--card)] border border-[var(--border)] text-xs font-semibold text-[var(--primary)] tabular-nums shrink-0">
             <span class="inline-flex shrink-0" aria-hidden="true">{SVG_WEEKLY}</span>
             <span id="weekly-coverage-text">{esc(weekly_short_range)}</span>
-          </div>{standalone_theme_btn}
+          </div>
+          <button id="lang-toggle-btn"
+                  type="button"
+                  data-i18n-aria-label="langToggleAria"
+                  aria-label="Switch display language"
+                  class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-[var(--card)] border border-[var(--border)] text-xs font-semibold text-[var(--muted-foreground)] hover:text-[var(--foreground)] hover:border-[var(--primary)] transition-colors cursor-pointer whitespace-nowrap shrink-0 focus:outline-none focus-visible:ring-2 focus-visible:ring-[var(--primary)]">
+            <span id="lang-toggle-label">日本語</span>
+          </button>{standalone_theme_btn}
         </div>
       </div>
 
@@ -1811,10 +2194,10 @@ def build_html(
               </span>
               <span class="flex-1 min-w-0">
                 <span class="flex items-center flex-wrap gap-2">
-                  <span class="text-sm font-semibold text-[var(--foreground)] whitespace-normal break-normal leading-snug">AI Briefing</span>
+                  <span data-i18n="feedAi" class="text-sm font-semibold text-[var(--foreground)] whitespace-normal break-normal leading-snug">AI Briefing</span>
                   <span id="menu-count-ai" class="inline-flex items-center px-2 py-0.5 rounded-full bg-[var(--content)] border border-[var(--card-border)] text-xs font-semibold tabular-nums text-[var(--muted-foreground)] shrink-0">{initial_ai["total_stories"]}</span>
                 </span>
-                <span class="block text-xs text-[var(--muted-foreground)] whitespace-normal leading-snug mt-0.5">AI news tailored for newcomers</span>
+                <span data-i18n="feedAiDesc" class="block text-xs text-[var(--muted-foreground)] whitespace-normal leading-snug mt-0.5">AI news tailored for newcomers</span>
               </span>
               <span class="feed-option-check text-[var(--primary)] shrink-0 transition-opacity" aria-hidden="true">
                 {SVG_MENU_CHECK}
@@ -1831,10 +2214,10 @@ def build_html(
               </span>
               <span class="flex-1 min-w-0">
                 <span class="flex items-center flex-wrap gap-2">
-                  <span class="text-sm font-semibold text-[var(--foreground)] whitespace-normal break-normal leading-snug">World</span>
+                  <span data-i18n="feedWorld" class="text-sm font-semibold text-[var(--foreground)] whitespace-normal break-normal leading-snug">World</span>
                   <span id="menu-count-world" class="inline-flex items-center px-2 py-0.5 rounded-full bg-[var(--content)] border border-[var(--card-border)] text-xs font-semibold tabular-nums text-[var(--muted-foreground)] shrink-0">{initial_world["total_stories"]}</span>
                 </span>
-                <span class="block text-xs text-[var(--muted-foreground)] whitespace-normal leading-snug mt-0.5">Top international news today</span>
+                <span data-i18n="feedWorldDesc" class="block text-xs text-[var(--muted-foreground)] whitespace-normal leading-snug mt-0.5">Top international news today</span>
               </span>
               <span class="feed-option-check text-[var(--primary)] shrink-0 transition-opacity" aria-hidden="true">
                 {SVG_MENU_CHECK}
@@ -1851,10 +2234,10 @@ def build_html(
               </span>
               <span class="flex-1 min-w-0">
                 <span class="flex items-center flex-wrap gap-2">
-                  <span class="text-sm font-semibold text-[var(--foreground)] whitespace-normal break-normal leading-snug">Japan</span>
+                  <span data-i18n="feedJapan" class="text-sm font-semibold text-[var(--foreground)] whitespace-normal break-normal leading-snug">Japan</span>
                   <span id="menu-count-japan" class="inline-flex items-center px-2 py-0.5 rounded-full bg-[var(--content)] border border-[var(--card-border)] text-xs font-semibold tabular-nums text-[var(--muted-foreground)] shrink-0">{initial_japan["total_stories"]}</span>
                 </span>
-                <span class="block text-xs text-[var(--muted-foreground)] whitespace-normal leading-snug mt-0.5">Top domestic news in Japan</span>
+                <span data-i18n="feedJapanDesc" class="block text-xs text-[var(--muted-foreground)] whitespace-normal leading-snug mt-0.5">Top domestic news in Japan</span>
               </span>
               <span class="feed-option-check text-[var(--primary)] shrink-0 transition-opacity" aria-hidden="true">
                 {SVG_MENU_CHECK}
@@ -1886,7 +2269,7 @@ def build_html(
             <button id="toggle-hide-read" type="button"
                     class="toggle-pill inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full border border-[var(--border)] bg-[var(--card)] text-xs font-medium text-[var(--muted-foreground)] cursor-pointer transition-colors"
                     aria-pressed="false">
-              <span>Hide read</span>
+              <span data-i18n="hideRead">Hide read</span>
             </button>
             <button id="toggle-expand-all" type="button"
                     class="toggle-pill inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full border border-[var(--border)] bg-[var(--card)] text-xs font-medium text-[var(--muted-foreground)] cursor-pointer transition-colors"
@@ -1937,25 +2320,25 @@ def build_html(
       <div class="inline-flex sm:flex items-center gap-1 p-1 rounded-2xl bg-[var(--content)] border border-[var(--border)] min-w-full sm:w-full">
         <button type="button" data-filter="all" aria-pressed="true"
                 class="segment-btn flex-1 inline-flex items-center justify-center gap-1.5 px-3.5 py-2 rounded-xl border text-xs font-semibold whitespace-nowrap transition-all cursor-pointer">
-          <span>All</span>
+          <span data-i18n="filterAll">All</span>
           <span id="filter-count-all" class="opacity-75 tabular-nums">{initial_ai["total_stories"]}</span>
         </button>
         <button type="button" data-filter="hot" aria-pressed="false"
                 class="segment-btn flex-1 inline-flex items-center justify-center gap-1.5 px-3.5 py-2 rounded-xl border text-xs font-semibold whitespace-nowrap transition-all cursor-pointer">
           <span class="text-[var(--error)] inline-flex">{SVG_FLAME}</span>
-          <span>Hot Topic</span>
+          <span data-i18n="filterHot">Hot Topic</span>
           <span id="filter-count-hot" class="opacity-75 tabular-nums">{initial_ai["hot_count"]}</span>
         </button>
         <button type="button" data-filter="beginner" aria-pressed="false"
                 class="segment-btn flex-1 inline-flex items-center justify-center gap-1.5 px-3.5 py-2 rounded-xl border text-xs font-semibold whitespace-nowrap transition-all cursor-pointer">
           <span class="text-[var(--success)] inline-flex">{SVG_SPARKLE}</span>
-          <span>Beginner</span>
+          <span data-i18n="filterBeginner">Beginner</span>
           <span id="filter-count-beginner" class="opacity-75 tabular-nums">{initial_ai["beginner_count"]}</span>
         </button>
         <button type="button" data-filter="advanced" aria-pressed="false"
                 class="segment-btn flex-1 inline-flex items-center justify-center gap-1.5 px-3.5 py-2 rounded-xl border text-xs font-semibold whitespace-nowrap transition-all cursor-pointer">
           <span class="text-[var(--primary)] inline-flex">{SVG_GRADUATION}</span>
-          <span>Advanced</span>
+          <span data-i18n="filterAdvanced">Advanced</span>
           <span id="filter-count-advanced" class="opacity-75 tabular-nums">{initial_ai["advanced_count"]}</span>
         </button>
       </div>
@@ -1972,6 +2355,7 @@ def build_html(
       <p id="empty-state-title" class="text-base font-semibold text-[var(--foreground)]">You&rsquo;re all caught up here</p>
       <p id="empty-state-desc" class="text-sm text-[var(--muted-foreground)]">No stories match the current filter.</p>
       <button id="reset-filters-btn" type="button"
+              data-i18n="showAllStories"
               class="inline-flex items-center justify-center px-4 py-2 rounded-full bg-[var(--primary)] text-[var(--primary-foreground)] text-xs font-semibold cursor-pointer hover:opacity-90 transition-opacity">
         Show All Stories
       </button>
@@ -1981,7 +2365,7 @@ def build_html(
     <footer class="pt-3 pb-4 border-t border-[var(--card-border)] space-y-3 text-xs text-[var(--muted-foreground)]">
       <div class="flex flex-wrap items-center justify-between gap-2">
         <span><span id="footer-meta">{esc(initial_ai["footer_meta"])}</span><span id="footer-source">Curated from Hacker News</span></span>
-        <button id="clear-read-btn" type="button" class="hidden text-[var(--link)] hover:underline cursor-pointer font-medium">
+        <button id="clear-read-btn" type="button" data-i18n="resetReadProgress" class="hidden text-[var(--link)] hover:underline cursor-pointer font-medium">
           Reset read progress
         </button>
       </div>
@@ -2010,7 +2394,104 @@ def build_html(
   <script>
     (function () {{
       var ICONS = {icons_js_json};
+      var I18N = {i18n_js_json};
+      var LANG_KEY = "hn_briefing_lang";
       var MONTHS_SHORT = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+      var MONTHS_FULL = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
+      var DAYS_EN = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"];
+      var DAYS_JA = ["\u65e5", "\u6708", "\u706b", "\u6c34", "\u6728", "\u91d1", "\u571f"];
+
+      var activeLang = "en";
+      try {{
+        var savedLang = window.localStorage.getItem(LANG_KEY);
+        if (savedLang === "ja" || savedLang === "en") activeLang = savedLang;
+      }} catch (_) {{}}
+      document.documentElement.lang = activeLang;
+
+      function t(key, vars) {{
+        var dict = I18N[activeLang] || I18N.en;
+        var raw = (dict && dict[key] !== undefined) ? dict[key] : ((I18N.en && I18N.en[key] !== undefined) ? I18N.en[key] : key);
+        if (!vars) return raw;
+        return String(raw).replace(/\\{{([a-zA-Z0-9_]+)\\}}/g, function (_, k) {{
+          return vars[k] !== undefined && vars[k] !== null ? String(vars[k]) : "";
+        }});
+      }}
+
+      function parseIsoYmd(isoDate) {{
+        if (typeof isoDate !== "string") return null;
+        var m = /^(\\d{{4}})-(\\d{{2}})-(\\d{{2}})$/.exec(isoDate.trim());
+        if (!m) return null;
+        var y = parseInt(m[1], 10);
+        var mo = parseInt(m[2], 10);
+        var d = parseInt(m[3], 10);
+        if (mo < 1 || mo > 12 || d < 1 || d > 31) return null;
+        var dt = new Date(Date.UTC(y, mo - 1, d));
+        return {{ y: y, m: mo, d: d, wd: dt.getUTCDay() }};
+      }}
+
+      function formatHeaderDate(isoDate) {{
+        var p = parseIsoYmd(isoDate);
+        if (!p) return String(isoDate || "").toUpperCase();
+        if (activeLang === "ja") {{
+          return p.m + "\u6708" + p.d + "\u65e5\uff08" + DAYS_JA[p.wd] + "\uff09";
+        }}
+        return (DAYS_EN[p.wd] + ", " + MONTHS_FULL[p.m - 1] + " " + p.d).toUpperCase();
+      }}
+
+      function formatMenuDate(isoDate, isLatest) {{
+        var p = parseIsoYmd(isoDate);
+        var base = "";
+        if (!p) {{
+          base = String(isoDate || "");
+        }} else if (activeLang === "ja") {{
+          base = p.m + "\u6708" + p.d + "\u65e5\uff08" + DAYS_JA[p.wd] + "\uff09";
+        }} else {{
+          base = DAYS_EN[p.wd] + ", " + MONTHS_FULL[p.m - 1] + " " + p.d;
+        }}
+        return isLatest ? (base + t("todaySuffix")) : base;
+      }}
+
+      function formatWeeklyRange(weeklyObj) {{
+        if (!weeklyObj) return "";
+        var days = Array.isArray(weeklyObj.days_covered) ? weeklyObj.days_covered.filter(Boolean).slice().sort() : [];
+        if (days.length > 0) {{
+          var first = parseIsoYmd(days[0]);
+          var last = parseIsoYmd(days[days.length - 1]);
+          if (first && last) {{
+            if (activeLang === "ja") {{
+              var a = first.m + "\u6708" + first.d + "\u65e5";
+              var b = last.m + "\u6708" + last.d + "\u65e5";
+              return a === b ? a : (a + "\u301c" + b);
+            }}
+            var ea = MONTHS_SHORT[first.m - 1] + " " + first.d;
+            var eb = MONTHS_SHORT[last.m - 1] + " " + last.d;
+            return ea === eb ? ea : (ea + " \u2013 " + eb);
+          }}
+        }}
+        return weeklyObj.short_range || weeklyObj.date_range || "";
+      }}
+
+      function formatGeneratedMeta(isoTs) {{
+        if (typeof isoTs !== "string" || !isoTs.trim()) return "";
+        var d = new Date(isoTs.trim());
+        if (isNaN(d.getTime())) return "";
+        var locale = activeLang === "ja" ? "ja-JP" : "en-US";
+        try {{
+          var formatted = d.toLocaleString(locale, {{
+            month: "short",
+            day: "numeric",
+            hour: "2-digit",
+            minute: "2-digit",
+            hour12: false
+          }});
+          return t("updatedMeta", {{ ts: formatted }});
+        }} catch (_) {{
+          return "";
+        }}
+      }}
+
+      var refreshThemeUI = null;
+      var refreshGistUI = null;
 
       var payloadEl = document.getElementById("briefing-data");
       var DATA = {{ defaultDate: "today", defaultFeed: "ai", days: [], weekly: null, persisted_read: {{}} }};
@@ -2075,13 +2556,10 @@ def build_html(
       }}
 
       function formatShortIsoDate(isoDate) {{
-        if (typeof isoDate !== "string") return "";
-        var m = /^(\\d{{4}})-(\\d{{2}})-(\\d{{2}})$/.exec(isoDate.trim());
-        if (!m) return isoDate;
-        var monthIdx = parseInt(m[2], 10) - 1;
-        var dayNum = parseInt(m[3], 10);
-        if (monthIdx < 0 || monthIdx > 11 || isNaN(dayNum)) return isoDate;
-        return MONTHS_SHORT[monthIdx] + " " + dayNum;
+        var p = parseIsoYmd(isoDate);
+        if (!p) return typeof isoDate === "string" ? isoDate : "";
+        if (activeLang === "ja") return p.m + "/" + p.d;
+        return MONTHS_SHORT[p.m - 1] + " " + p.d;
       }}
 
       function canUseLocalStorage() {{
@@ -2241,7 +2719,42 @@ def build_html(
       var storageStatusText = document.getElementById("storage-status-text");
       var copyReadSyncBtn = document.getElementById("copy-read-sync-btn");
       var copyReadSyncLabel = document.getElementById("copy-read-sync-label");
+      var langToggleBtn = document.getElementById("lang-toggle-btn");
+      var langToggleLabel = document.getElementById("lang-toggle-label");
+      var menuRangeWeekly = document.getElementById("menu-range-weekly");
+      var weeklyBannerText = document.getElementById("weekly-banner-text");
       var copyResetTimer = null;
+
+      function applyStaticI18n() {{
+        var nodes = document.querySelectorAll("[data-i18n]");
+        for (var i = 0; i < nodes.length; i += 1) {{
+          var key = nodes[i].getAttribute("data-i18n");
+          if (key) nodes[i].textContent = t(key);
+        }}
+        var phNodes = document.querySelectorAll("[data-i18n-placeholder]");
+        for (var j = 0; j < phNodes.length; j += 1) {{
+          var pKey = phNodes[j].getAttribute("data-i18n-placeholder");
+          if (pKey) phNodes[j].setAttribute("placeholder", t(pKey));
+        }}
+        var ariaNodes = document.querySelectorAll("[data-i18n-aria-label]");
+        for (var k = 0; k < ariaNodes.length; k += 1) {{
+          var aKey = ariaNodes[k].getAttribute("data-i18n-aria-label");
+          if (aKey) ariaNodes[k].setAttribute("aria-label", t(aKey));
+        }}
+        if (langToggleLabel) langToggleLabel.textContent = t("langToggleLabel");
+        if (copyReadSyncLabel && (!copyReadSyncBtn || copyReadSyncBtn.getAttribute("data-copied") !== "true")) {{
+          copyReadSyncLabel.textContent = t("copyReadProgress");
+        }}
+        if (WEEKLY) {{
+          var rangeStr = formatWeeklyRange(WEEKLY);
+          if (menuRangeWeekly) menuRangeWeekly.textContent = rangeStr;
+          if (weeklyCoverageText) weeklyCoverageText.textContent = rangeStr || t("feedWeekly");
+          if (weeklyBannerText) weeklyBannerText.textContent = t("weeklyBannerReady", {{ range: rangeStr }});
+        }}
+        if (expandAllLabel) {{
+          expandAllLabel.textContent = allExpanded ? t("collapseDetails") : t("expandDetails");
+        }}
+      }}
 
       function updateStorageStatusUI() {{
         if (!storageStatusPill || !storageStatusText) return;
@@ -2251,14 +2764,14 @@ def build_html(
           if (storageStatusDot) {{
             storageStatusDot.style.backgroundColor = "var(--success)";
           }}
-          storageStatusText.textContent = "Saved locally \u00b7 Copy Read Sync";
+          storageStatusText.textContent = t("storageSavedLocal");
         }} else {{
           storageStatusPill.classList.remove("storage-pill-ok");
           storageStatusPill.classList.add("storage-pill-warning");
           if (storageStatusDot) {{
             storageStatusDot.style.backgroundColor = "var(--warning)";
           }}
-          storageStatusText.textContent = "Session-only storage \u00b7 Click Copy Read Progress to save permanently";
+          storageStatusText.textContent = t("storageSessionOnly");
         }}
       }}
 
@@ -2305,14 +2818,14 @@ def build_html(
         }}
         if (copied) {{
           copyReadSyncBtn.setAttribute("data-copied", "true");
-          copyReadSyncLabel.textContent = "Copied! Paste to Antigravity to save";
+          copyReadSyncLabel.textContent = t("copyCopied");
         }} else {{
           copyReadSyncBtn.setAttribute("data-copied", "false");
-          copyReadSyncLabel.textContent = "Copy unavailable";
+          copyReadSyncLabel.textContent = t("copyUnavailable");
         }}
         copyResetTimer = window.setTimeout(function () {{
           if (copyReadSyncBtn) copyReadSyncBtn.setAttribute("data-copied", "false");
-          if (copyReadSyncLabel) copyReadSyncLabel.textContent = "Copy Read Progress";
+          if (copyReadSyncLabel) copyReadSyncLabel.textContent = t("copyReadProgress");
           copyResetTimer = null;
         }}, 3500);
       }}
@@ -2359,9 +2872,9 @@ def build_html(
           var total = feedObj ? feedObj.total_stories : 0;
           var readCount = countValidRead(feedObj);
           var isSelected = day.date === activeDate && activeFeed !== "weekly";
-          var labelText = day.display_date + (day.is_latest ? " (Today)" : "");
+          var labelText = formatMenuDate(day.date, day.is_latest);
           var doneCls = total > 0 && readCount >= total ? "badge-read-done" : "bg-[var(--content)] border-[var(--card-border)] text-[var(--muted-foreground)]";
-          var readBadge = total > 0 ? (readCount + "/" + total + " read") : "No stories";
+          var readBadge = total > 0 ? t("dateReadBadge", {{ r: readCount, t: total }}) : t("noStoriesBadge");
 
           return (
             '<button type="button"' +
@@ -2384,9 +2897,53 @@ def build_html(
         if (typeof iso !== "string" || !iso.trim()) return "";
         var d = new Date(iso.trim());
         if (isNaN(d.getTime())) return "";
-        var hh = d.getHours() < 10 ? "0" + d.getHours() : String(d.getHours());
-        var mm = d.getMinutes() < 10 ? "0" + d.getMinutes() : String(d.getMinutes());
-        return MONTHS_SHORT[d.getMonth()] + " " + d.getDate() + ", " + hh + ":" + mm;
+        var locale = activeLang === "ja" ? "ja-JP" : "en-US";
+        try {{
+          return d.toLocaleString(locale, {{
+            month: "short",
+            day: "numeric",
+            hour: "2-digit",
+            minute: "2-digit",
+            hour12: false
+          }});
+        }} catch (_) {{
+          var hh = d.getHours() < 10 ? "0" + d.getHours() : String(d.getHours());
+          var mm = d.getMinutes() < 10 ? "0" + d.getMinutes() : String(d.getMinutes());
+          return MONTHS_SHORT[d.getMonth()] + " " + d.getDate() + ", " + hh + ":" + mm;
+        }}
+      }}
+
+      function resolveStoryContent(story, feedLang, lang) {{
+        var nativeLang = story.lang || feedLang || "en";
+        var base = {{
+          title: story.title || "",
+          category: story.category || "",
+          tldr: story.tldr || "",
+          why_it_matters: story.why_it_matters || "",
+          hn_takeaways: Array.isArray(story.hn_takeaways) ? story.hn_takeaways : [],
+          jargon_buster: Array.isArray(story.jargon_buster) ? story.jargon_buster : [],
+          originalTitle: null,
+          isFallbackNative: false,
+          nativeLang: nativeLang
+        }};
+        if (lang === nativeLang) return base;
+        var tr = story.translations && story.translations[lang];
+        if (!tr || typeof tr !== "object") {{
+          base.isFallbackNative = true;
+          return base;
+        }}
+        var trTitle = tr.title || base.title;
+        return {{
+          title: trTitle,
+          category: tr.category || base.category,
+          tldr: tr.tldr || base.tldr,
+          why_it_matters: tr.why_it_matters || base.why_it_matters,
+          hn_takeaways: (Array.isArray(tr.hn_takeaways) && tr.hn_takeaways.length > 0) ? tr.hn_takeaways : base.hn_takeaways,
+          jargon_buster: (Array.isArray(tr.jargon_buster) && tr.jargon_buster.length > 0) ? tr.jargon_buster : base.jargon_buster,
+          originalTitle: (tr.title && tr.title !== base.title) ? base.title : null,
+          isFallbackNative: false,
+          nativeLang: nativeLang
+        }};
       }}
 
       function renderStoryBadges(story) {{
@@ -2395,7 +2952,7 @@ def build_html(
           if (story.is_hot) {{
             badges.push(
               '<span class="badge-hot inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-xs font-semibold tracking-tight whitespace-nowrap">' +
-              ICONS.flame + '<span>Hot Topic</span></span>'
+              ICONS.flame + '<span>' + escapeHtml(t("badgeHot")) + '</span></span>'
             );
           }}
           return badges.join("");
@@ -2403,34 +2960,35 @@ def build_html(
         if (story.is_hot) {{
           badges.push(
             '<span class="badge-hot inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-xs font-semibold tracking-tight whitespace-nowrap">' +
-            ICONS.flame + '<span>Hot Topic</span></span>'
+            ICONS.flame + '<span>' + escapeHtml(t("badgeHot")) + '</span></span>'
           );
         }}
         if (story.is_rising) {{
           badges.push(
             '<span class="badge-rising inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-xs font-semibold tracking-tight whitespace-nowrap">' +
-            ICONS.rising + '<span>Rising</span></span>'
+            ICONS.rising + '<span>' + escapeHtml(t("badgeRising")) + '</span></span>'
           );
         }}
         if (story.is_advanced) {{
           badges.push(
             '<span class="badge-advanced inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-xs font-semibold tracking-tight whitespace-nowrap">' +
-            ICONS.graduation + '<span>Advanced</span></span>'
+            ICONS.graduation + '<span>' + escapeHtml(t("badgeAdvanced")) + '</span></span>'
           );
         }} else {{
           badges.push(
             '<span class="badge-beginner inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-xs font-semibold tracking-tight whitespace-nowrap">' +
-            ICONS.sparkle + '<span>Beginner-Friendly</span></span>'
+            ICONS.sparkle + '<span>' + escapeHtml(t("badgeBeginner")) + '</span></span>'
           );
         }}
         return badges.join("");
       }}
 
-      function renderStoryCardHtml(story, index, feedKey, dateSlug, isRead) {{
+      function renderStoryCardHtml(story, index, feedKey, dateSlug, isRead, feedLang) {{
         var storyId = String(story.id || ("story-" + (index + 1)));
         var rankNum = Number(story.rank) || (index + 1);
         var rankLabel = rankNum < 10 ? ("0" + rankNum) : String(rankNum);
         var isRss = story.source_type === "rss";
+        var resolved = resolveStoryContent(story, feedLang, activeLang);
         var hnUrl = safeHttpUrl(story.hn_url, isRss ? "" : "https://news.ycombinator.com");
         var articleUrl = safeHttpUrl(story.url, hnUrl || "#");
         var domain = story.domain || (isRss ? "" : "news.ycombinator.com");
@@ -2439,11 +2997,15 @@ def build_html(
         var defaultCat = feedKey === "ai" ? "AI News" : (feedKey === "world" ? "World" : (feedKey === "japan" ? "\u56fd\u5185" : "Top Story"));
         var statsHtml = isRss
           ? (publishedLabel ? '      <span class="inline-flex items-center gap-1">' + ICONS.calendar + '<span>' + escapeHtml(publishedLabel) + '</span></span>' : '')
-          : ('      <span class="inline-flex items-center gap-1">' + ICONS.arrowUp + '<span>' + escapeHtml(formatNumber(story.points)) + ' pts</span></span>' +
-             '      <span class="inline-flex items-center gap-1">' + ICONS.chat + '<span>' + escapeHtml(formatNumber(story.comments_count)) + ' comments</span></span>');
-        var category = story.category || defaultCat;
-        var takeaways = Array.isArray(story.hn_takeaways) ? story.hn_takeaways : [];
-        var jargon = Array.isArray(story.jargon_buster) ? story.jargon_buster : [];
+          : ('      <span class="inline-flex items-center gap-1">' + ICONS.arrowUp + '<span>' + escapeHtml(t("metaPoints", {{ n: formatNumber(story.points) }})) + '</span></span>' +
+             '      <span class="inline-flex items-center gap-1">' + ICONS.chat + '<span>' + escapeHtml(t("metaComments", {{ n: formatNumber(story.comments_count) }})) + '</span></span>');
+        var fallbackTagHtml = resolved.isFallbackNative
+          ? '      <span class="inline-flex items-center px-2 py-0.5 rounded-full bg-[var(--content)] border border-[var(--card-border)] text-xs font-medium text-[var(--muted-foreground)] whitespace-nowrap">' + escapeHtml(resolved.nativeLang === "ja" ? t("fallbackNativeJa") : t("fallbackNativeEn")) + '</span>'
+          : '';
+        var category = resolved.category || defaultCat;
+        var takeaways = resolved.hn_takeaways;
+        var jargon = resolved.jargon_buster;
+        var cardLangAttr = (resolved.isFallbackNative ? resolved.nativeLang : activeLang) === "ja" ? ' lang="ja"' : ' lang="en"';
 
         var drawerParts = [];
         if (takeaways.length > 0) {{
@@ -2458,7 +3020,7 @@ def build_html(
           drawerParts.push(
             '<div class="space-y-2">' +
             '  <div class="flex items-center gap-1.5 text-xs font-semibold uppercase tracking-wider text-[var(--muted-foreground)]">' +
-            ICONS.users + '<span>' + (isRss ? "Key Context" : "HN Community Takeaways") + '</span>' +
+            ICONS.users + '<span>' + escapeHtml(isRss ? t("keyContext") : t("hnCommunityTakeaways")) + '</span>' +
             '  </div>' +
             '  <ul class="rounded-2xl bg-[var(--content)] border border-[var(--card-border)] divide-y divide-[var(--card-border)] overflow-hidden">' +
             lis +
@@ -2478,11 +3040,11 @@ def build_html(
           }}).join("");
           var jargonBoxCls = story.is_advanced ? "jargon-box-advanced" : "bg-[var(--content)] border-[var(--card-border)]";
           var jargonLabelCls = story.is_advanced ? "text-[var(--primary)]" : "text-[var(--muted-foreground)]";
-          var jargonHeading = isRss ? "Key Terms" : (feedKey === "ai" ? "New to AI? Jargon Buster" : "Plain-English Jargon Buster");
+          var jargonHeading = isRss ? t("keyTerms") : (feedKey === "ai" ? t("jargonHeadingAi") : t("jargonHeadingPlain"));
           drawerParts.push(
             '<div class="space-y-2">' +
             '  <div class="flex items-center gap-1.5 text-xs font-semibold uppercase tracking-wider ' + jargonLabelCls + '">' +
-            ICONS.book + '<span>' + jargonHeading + '</span>' +
+            ICONS.book + '<span>' + escapeHtml(jargonHeading) + '</span>' +
             '  </div>' +
             '  <dl class="rounded-2xl border divide-y divide-[var(--card-border)] overflow-hidden ' + jargonBoxCls + '">' +
             rows +
@@ -2494,12 +3056,12 @@ def build_html(
         var drawerHtml = "";
         if (drawerParts.length > 0) {{
           var summaryBits = [];
-          if (takeaways.length > 0) summaryBits.push((isRss ? "Key Context (" : "HN Takeaways (") + takeaways.length + ")");
-          if (jargon.length > 0) summaryBits.push((isRss ? "Key Terms (" : "Jargon Buster (") + jargon.length + ")");
-          var drawerLabel = summaryBits.join(" &amp; ");
+          if (takeaways.length > 0) summaryBits.push(isRss ? t("drawerKeyContext", {{ n: takeaways.length }}) : t("drawerHnTakeaways", {{ n: takeaways.length }}));
+          if (jargon.length > 0) summaryBits.push(isRss ? t("drawerKeyTerms", {{ n: jargon.length }}) : t("drawerJargonBuster", {{ n: jargon.length }}));
+          var drawerLabel = summaryBits.map(escapeHtml).join(" &amp; ");
           var drawerId = "drawer-" + escapeHtml(dateSlug) + "-" + escapeHtml(feedKey) + "-" + index + "-" + escapeHtml(storyId);
           var jargonHint = (story.is_advanced && jargon.length > 0)
-            ? '<span class="badge-advanced-subtle px-2 py-0.5 rounded-full text-xs font-medium whitespace-nowrap">Glossary</span>'
+            ? '<span class="badge-advanced-subtle px-2 py-0.5 rounded-full text-xs font-medium whitespace-nowrap">' + escapeHtml(t("glossary")) + '</span>'
             : "";
           drawerHtml = (
             '<div class="pt-1">' +
@@ -2519,22 +3081,26 @@ def build_html(
         }}
 
         var whyBlock = "";
-        if (story.why_it_matters) {{
+        if (resolved.why_it_matters) {{
           whyBlock = (
             '<div class="rounded-2xl bg-[var(--content)] border border-[var(--card-border)] p-3.5 sm:p-4 space-y-1">' +
-            '  <div class="text-xs font-semibold uppercase tracking-wider text-[var(--muted-foreground)]">Why it matters</div>' +
-            '  <p class="text-sm leading-relaxed text-[var(--foreground)] break-words">' + escapeHtml(story.why_it_matters) + '</p>' +
+            '  <div class="text-xs font-semibold uppercase tracking-wider text-[var(--muted-foreground)]">' + escapeHtml(t("whyItMatters")) + '</div>' +
+            '  <p class="text-sm leading-relaxed text-[var(--foreground)] break-words">' + escapeHtml(resolved.why_it_matters) + '</p>' +
             '</div>'
           );
         }}
 
-        var articleBtnLabel = (!isRss && articleUrl === hnUrl) ? "Read on HN" : "Read Article";
+        var originalTitleHtml = resolved.originalTitle
+          ? '<p class="text-xs text-[var(--muted-foreground)] leading-snug mt-1 break-words">' + escapeHtml(resolved.originalTitle) + '</p>'
+          : '';
+
+        var articleBtnLabel = (!isRss && articleUrl === hnUrl) ? t("readOnHn") : t("readArticle");
         var hnButtonHtml = "";
         if (hnUrl && articleUrl !== hnUrl) {{
           hnButtonHtml = (
             '<a href="' + escapeHtml(hnUrl) + '" target="_blank" rel="noopener noreferrer"' +
             ' class="inline-flex items-center justify-center gap-1.5 px-3.5 py-2 rounded-full bg-[var(--secondary)] text-[var(--secondary-foreground)] border border-[var(--card-border)] text-xs font-semibold hover:opacity-90 transition-opacity whitespace-nowrap">' +
-            ICONS.chat + '<span>HN Discussion</span></a>'
+            ICONS.chat + '<span>' + escapeHtml(t("hnDiscussion")) + '</span></a>'
           );
         }}
 
@@ -2542,7 +3108,7 @@ def build_html(
         return (
           '<article class="story-card ' + hotCardCls + ' rounded-3xl bg-[var(--card)] border border-[var(--border)] overflow-hidden transition-all duration-200"' +
           ' data-feed="' + escapeHtml(feedKey) + '"' +
-          (story.lang === "ja" ? ' lang="ja"' : '') +
+          cardLangAttr +
           ' data-story-id="' + escapeHtml(storyId) + '"' +
           ' data-hot="' + (story.is_hot ? "true" : "false") + '"' +
           ' data-advanced="' + (story.is_advanced ? "true" : "false") + '"' +
@@ -2557,17 +3123,21 @@ def build_html(
           renderStoryBadges(story) +
           '      </div>' +
           '    </div>' +
-          '    <h2 class="text-lg sm:text-[20px] font-bold leading-snug tracking-tight text-[var(--foreground)] break-words">' +
-          '      <a href="' + escapeHtml(articleUrl) + '" target="_blank" rel="noopener noreferrer" class="hover:text-[var(--link)] transition-colors">' +
-          escapeHtml(story.title) +
-          '      </a>' +
-          '    </h2>' +
+          '    <div>' +
+          '      <h2 class="text-lg sm:text-[20px] font-bold leading-snug tracking-tight text-[var(--foreground)] break-words">' +
+          '        <a href="' + escapeHtml(articleUrl) + '" target="_blank" rel="noopener noreferrer" class="hover:text-[var(--link)] transition-colors">' +
+          escapeHtml(resolved.title) +
+          '        </a>' +
+          '      </h2>' +
+          originalTitleHtml +
+          '    </div>' +
           '    <div class="flex flex-wrap items-center gap-x-3.5 gap-y-1.5 text-xs text-[var(--muted-foreground)] tabular-nums">' +
           '      <span class="inline-flex items-center gap-1 min-w-0 max-w-full">' + ICONS.globe + '<span class="break-words">' + escapeHtml(sourceLabel) + '</span></span>' +
           statsHtml +
-          '      <span class="inline-flex items-center gap-1">' + ICONS.clock + '<span>~' + escapeHtml(String(story.reading_time_min || 2)) + ' min read</span></span>' +
+          '      <span class="inline-flex items-center gap-1">' + ICONS.clock + '<span>' + escapeHtml(t("readTimeMin", {{ m: story.reading_time_min || 2 }})) + '</span></span>' +
+          fallbackTagHtml +
           '    </div>' +
-          '    <p class="text-sm sm:text-[15px] font-medium leading-relaxed text-[var(--foreground)] break-words">' + escapeHtml(story.tldr) + '</p>' +
+          '    <p class="text-sm sm:text-[15px] font-medium leading-relaxed text-[var(--foreground)] break-words">' + escapeHtml(resolved.tldr) + '</p>' +
           whyBlock +
           drawerHtml +
           '  </div>' +
@@ -2575,7 +3145,7 @@ def build_html(
           '    <div class="flex flex-wrap items-center gap-2">' +
           '      <a href="' + escapeHtml(articleUrl) + '" target="_blank" rel="noopener noreferrer"' +
           '         class="inline-flex items-center justify-center gap-1.5 px-3.5 py-2 rounded-full bg-[var(--primary)] text-[var(--primary-foreground)] text-xs font-semibold hover:opacity-90 transition-opacity whitespace-nowrap">' +
-          '        <span>' + articleBtnLabel + '</span>' + ICONS.external +
+          '        <span>' + escapeHtml(articleBtnLabel) + '</span>' + ICONS.external +
           '      </a>' +
           hnButtonHtml +
           '    </div>' +
@@ -2583,7 +3153,7 @@ def build_html(
           '            class="mark-read-btn inline-flex items-center justify-center gap-1.5 px-3.5 py-2 rounded-full border border-[var(--border)] bg-[var(--card)] text-[var(--foreground)] text-xs font-semibold hover:border-[var(--primary)] transition-colors cursor-pointer whitespace-nowrap"' +
           '            data-story-id="' + escapeHtml(storyId) + '"' +
           '            aria-pressed="' + (isRead ? "true" : "false") + '">' +
-          ICONS.check + '<span class="mark-read-label">' + (isRead ? "Read" : "Mark Read") + '</span>' +
+          ICONS.check + '<span class="mark-read-label">' + escapeHtml(isRead ? t("markedRead") : t("markRead")) + '</span>' +
           '    </button>' +
           '  </div>' +
           '</article>'
@@ -2600,45 +3170,63 @@ def build_html(
         return "badge-scope-both";
       }}
 
+      function scopeBadgeLabel(scope) {{
+        var s = String(scope || "").toLowerCase();
+        if (s === "ai") return t("scopeAi");
+        if (s === "ai & tech" || s === "ai and tech") return t("scopeAiTech");
+        if (s === "world") return t("scopeWorld");
+        if (s === "japan") return t("scopeJapan");
+        if (s === "overall") return t("scopeOverall");
+        return String(scope || "");
+      }}
+
       function renderWeeklyHtml() {{
         if (!WEEKLY) return "";
+        var isJa = activeLang === "ja";
+        var wJa = (isJa && WEEKLY.translations && WEEKLY.translations.ja) ? WEEKLY.translations.ja : null;
+        var weeklyRangeLabel = formatWeeklyRange(WEEKLY);
         var daysCovered = Array.isArray(WEEKLY.days_covered) ? WEEKLY.days_covered : [];
         var daysLabel = daysCovered.length > 0
-          ? (daysCovered.length + (daysCovered.length === 1 ? " day covered" : " days covered"))
+          ? t(daysCovered.length === 1 ? "daysCoveredOne" : "daysCoveredMany", {{ n: daysCovered.length }})
           : "";
+        var weeklyHeadline = (wJa && wJa.headline) || WEEKLY.headline || t("feedWeekly");
+        var weeklySummary = (wJa && wJa.summary) || WEEKLY.summary || "";
         var sections = [];
 
         // 1. Hero Weekly Headline & Summary Card
         sections.push(
-          '<section class="pulse-card rounded-3xl border p-5 sm:p-6 space-y-3" aria-label="Weekly Summary">' +
+          '<section class="pulse-card rounded-3xl border p-5 sm:p-6 space-y-3" aria-label="' + escapeHtml(t("feedWeekly")) + '">' +
           '  <div class="flex flex-wrap items-center gap-2 text-xs font-semibold">' +
-          (WEEKLY.date_range ? '<span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-[var(--card)] border border-[var(--border)] text-[var(--primary)]">' + ICONS.calendar + '<span>' + escapeHtml(WEEKLY.date_range) + '</span></span>' : '') +
+          (weeklyRangeLabel ? '<span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-[var(--card)] border border-[var(--border)] text-[var(--primary)]">' + ICONS.calendar + '<span>' + escapeHtml(weeklyRangeLabel) + '</span></span>' : '') +
           (daysLabel ? '<span class="inline-flex items-center px-2.5 py-1 rounded-full bg-[var(--content)] border border-[var(--card-border)] text-[var(--muted-foreground)] tabular-nums">' + escapeHtml(daysLabel) + '</span>' : '') +
           '  </div>' +
-          '  <h2 class="text-xl sm:text-2xl font-bold leading-snug tracking-tight text-[var(--foreground)] break-words">' + escapeHtml(WEEKLY.headline || WEEKLY.title) + '</h2>' +
-          (WEEKLY.summary ? '<p class="text-sm sm:text-[15px] leading-relaxed text-[var(--foreground)] break-words">' + escapeHtml(WEEKLY.summary) + '</p>' : '') +
+          '  <h2 class="text-xl sm:text-2xl font-bold leading-snug tracking-tight text-[var(--foreground)] break-words">' + escapeHtml(weeklyHeadline) + '</h2>' +
+          (weeklySummary ? '<p class="text-sm sm:text-[15px] leading-relaxed text-[var(--foreground)] break-words">' + escapeHtml(weeklySummary) + '</p>' : '') +
           '</section>'
         );
 
         // 2. The Week's Big Picture
         if (Array.isArray(WEEKLY.big_picture) && WEEKLY.big_picture.length > 0) {{
           var themeCards = WEEKLY.big_picture.map(function (item) {{
+            var tr = (isJa && item.translations && item.translations.ja) ? item.translations.ja : null;
+            var bpTheme = (tr && tr.theme) || item.theme;
+            var bpExp = (tr && tr.explanation) || item.explanation;
             return (
               '<article class="story-card rounded-3xl bg-[var(--card)] border border-[var(--border)] p-4 sm:p-5 space-y-2">' +
               '  <div class="flex flex-wrap items-center justify-between gap-2">' +
-              '    <h3 class="text-base sm:text-lg font-bold leading-snug text-[var(--foreground)] break-words">' + escapeHtml(item.theme) + '</h3>' +
-              '    <span class="' + scopeBadgeClass(item.scope) + ' inline-flex items-center px-2.5 py-1 rounded-full text-xs font-semibold whitespace-nowrap shrink-0">' + escapeHtml(item.scope) + '</span>' +
+              '    <h3 class="text-base sm:text-lg font-bold leading-snug text-[var(--foreground)] break-words">' + escapeHtml(bpTheme) + '</h3>' +
+              '    <span class="' + scopeBadgeClass(item.scope) + ' inline-flex items-center px-2.5 py-1 rounded-full text-xs font-semibold whitespace-nowrap shrink-0">' + escapeHtml(scopeBadgeLabel(item.scope)) + '</span>' +
               '  </div>' +
-              '  <p class="text-sm leading-relaxed text-[var(--muted-foreground)] break-words">' + escapeHtml(item.explanation) + '</p>' +
+              '  <p class="text-sm leading-relaxed text-[var(--muted-foreground)] break-words">' + escapeHtml(bpExp) + '</p>' +
               '</article>'
             );
           }}).join("");
 
           sections.push(
-            '<section class="space-y-3" aria-label="The Week&#39;s Big Picture">' +
+            '<section class="space-y-3" aria-label="' + escapeHtml(t("weeklyBigPicture")) + '">' +
             '  <div class="flex items-center gap-2 px-1 text-xs font-semibold uppercase tracking-wider text-[var(--muted-foreground)]">' +
             '    <span class="text-[var(--primary)] inline-flex">' + ICONS.layers + '</span>' +
-            '    <span>The Week&rsquo;s Big Picture</span>' +
+            '    <span>' + escapeHtml(t("weeklyBigPicture")) + '</span>' +
             '  </div>' +
             '  <div class="space-y-3">' + themeCards + '</div>' +
             '</section>'
@@ -2649,22 +3237,25 @@ def build_html(
         if (Array.isArray(WEEKLY.carry_forward) && WEEKLY.carry_forward.length > 0) {{
           var carryRows = WEEKLY.carry_forward.map(function (item, idx) {{
             var numLabel = idx + 1 < 10 ? ("0" + (idx + 1)) : String(idx + 1);
+            var tr = (isJa && item.translations && item.translations.ja) ? item.translations.ja : null;
+            var cfPoint = (tr && tr.point) || item.point;
+            var cfDetail = (tr && tr.detail) || item.detail;
             return (
               '<li class="p-4 sm:p-5 flex items-start gap-3.5">' +
               '  <span class="inline-flex items-center justify-center w-7 h-7 rounded-xl bg-[var(--content)] border border-[var(--card-border)] text-xs font-bold tabular-nums text-[var(--primary)] shrink-0 mt-0.5">' + numLabel + '</span>' +
               '  <div class="min-w-0 space-y-1">' +
-              '    <p class="text-sm sm:text-[15px] font-semibold leading-snug text-[var(--foreground)] break-words">' + escapeHtml(item.point) + '</p>' +
-              (item.detail ? '<p class="text-sm leading-relaxed text-[var(--muted-foreground)] break-words">' + escapeHtml(item.detail) + '</p>' : '') +
+              '    <p class="text-sm sm:text-[15px] font-semibold leading-snug text-[var(--foreground)] break-words">' + escapeHtml(cfPoint) + '</p>' +
+              (cfDetail ? '<p class="text-sm leading-relaxed text-[var(--muted-foreground)] break-words">' + escapeHtml(cfDetail) + '</p>' : '') +
               '  </div>' +
               '</li>'
             );
           }}).join("");
 
           sections.push(
-            '<section class="space-y-3" aria-label="What to Carry Forward">' +
+            '<section class="space-y-3" aria-label="' + escapeHtml(t("weeklyCarryForward")) + '">' +
             '  <div class="flex items-center gap-2 px-1 text-xs font-semibold uppercase tracking-wider text-[var(--muted-foreground)]">' +
             '    <span class="text-[var(--primary)] inline-flex">' + ICONS.lightbulb + '</span>' +
-            '    <span>What to Carry Forward</span>' +
+            '    <span>' + escapeHtml(t("weeklyCarryForward")) + '</span>' +
             '  </div>' +
             '  <ol class="story-card rounded-3xl bg-[var(--card)] border border-[var(--border)] divide-y divide-[var(--card-border)] overflow-hidden">' +
             carryRows +
@@ -2679,15 +3270,38 @@ def build_html(
             var isRssMR = story.source_type === "rss";
             var hnUrl = safeHttpUrl(story.hn_url, isRssMR ? "" : "https://news.ycombinator.com");
             var articleUrl = safeHttpUrl(story.url, hnUrl || "#");
-            var articleLabel = (!isRssMR && articleUrl === hnUrl) ? "Read on HN" : "Read Article";
+            var articleLabel = (!isRssMR && articleUrl === hnUrl) ? t("readOnHn") : t("readArticle");
             var dateBadge = formatShortIsoDate(story.date);
-            var feedLabelMap = {{ ai: "AI Briefing", world: "World", japan: "Japan", overall: "Overall" }};
-            var feedLabel = feedLabelMap[story.feed] || "AI Briefing";
+            var feedLabelMap = {{ ai: t("feedAi"), world: t("feedWorld"), japan: t("feedJapan"), overall: t("feedOverall") }};
+            var feedLabel = feedLabelMap[story.feed] || t("feedAi");
             var mrSource = isRssMR ? (story.source_name || story.domain || "") : (story.domain || "news.ycombinator.com");
             var hotCls = story.is_hot ? "story-card-hot" : "";
 
+            var mrNativeLang = story.lang || (story.feed === "japan" ? "ja" : "en");
+            var mrTitle = story.title || "";
+            var mrOriginalTitle = null;
+            var mrFallbackNative = false;
+            if (activeLang !== mrNativeLang) {{
+              var trTitle = story.translations && story.translations[activeLang] && story.translations[activeLang].title;
+              if (trTitle) {{
+                mrTitle = trTitle;
+                if (trTitle !== story.title) mrOriginalTitle = story.title;
+              }} else {{
+                mrFallbackNative = true;
+              }}
+            }}
+            var mrWhyRead = isJa
+              ? ((story.translations && story.translations.ja && story.translations.ja.why_read) || story.why_read)
+              : story.why_read;
+            var mrOrigHtml = mrOriginalTitle
+              ? '<p class="text-xs text-[var(--muted-foreground)] leading-snug mt-1 break-words">' + escapeHtml(mrOriginalTitle) + '</p>'
+              : '';
+            var mrFallbackTag = mrFallbackNative
+              ? '<span class="inline-flex items-center px-2 py-0.5 rounded-full bg-[var(--content)] border border-[var(--card-border)] text-xs font-medium text-[var(--muted-foreground)] whitespace-nowrap">' + escapeHtml(mrNativeLang === "ja" ? t("fallbackNativeJa") : t("fallbackNativeEn")) + '</span>'
+              : '';
+
             var hnBtn = (hnUrl && articleUrl !== hnUrl)
-              ? '<a href="' + escapeHtml(hnUrl) + '" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-1.5 px-3.5 py-2 rounded-full bg-[var(--secondary)] text-[var(--secondary-foreground)] border border-[var(--card-border)] text-xs font-semibold hover:opacity-90 transition-opacity whitespace-nowrap">' + ICONS.chat + '<span>HN Discussion</span></a>'
+              ? '<a href="' + escapeHtml(hnUrl) + '" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-1.5 px-3.5 py-2 rounded-full bg-[var(--secondary)] text-[var(--secondary-foreground)] border border-[var(--card-border)] text-xs font-semibold hover:opacity-90 transition-opacity whitespace-nowrap">' + ICONS.chat + '<span>' + escapeHtml(t("hnDiscussion")) + '</span></a>'
               : "";
 
             return (
@@ -2702,22 +3316,26 @@ def build_html(
               renderStoryBadges(story) +
               '      </div>' +
               '    </div>' +
-              '    <h3 class="text-base sm:text-lg font-bold leading-snug tracking-tight text-[var(--foreground)] break-words">' +
-              '      <a href="' + escapeHtml(articleUrl) + '" target="_blank" rel="noopener noreferrer" class="hover:text-[var(--link)] transition-colors">' + escapeHtml(story.title) + '</a>' +
-              '    </h3>' +
+              '    <div>' +
+              '      <h3 class="text-base sm:text-lg font-bold leading-snug tracking-tight text-[var(--foreground)] break-words">' +
+              '        <a href="' + escapeHtml(articleUrl) + '" target="_blank" rel="noopener noreferrer" class="hover:text-[var(--link)] transition-colors">' + escapeHtml(mrTitle) + '</a>' +
+              '      </h3>' +
+              mrOrigHtml +
+              '    </div>' +
               '    <div class="flex flex-wrap items-center gap-2 text-xs text-[var(--muted-foreground)]">' +
               '      <span class="inline-flex items-center gap-1 min-w-0 max-w-full">' + ICONS.globe + '<span class="break-words">' + escapeHtml(mrSource) + '</span></span>' +
+              mrFallbackTag +
               '    </div>' +
-              (story.why_read
+              (mrWhyRead
                 ? '<div class="rounded-2xl bg-[var(--content)] border border-[var(--card-border)] p-3.5 space-y-1">' +
-                  '  <div class="text-xs font-semibold uppercase tracking-wider text-[var(--muted-foreground)]">Why read it</div>' +
-                  '  <p class="text-sm leading-relaxed text-[var(--foreground)] break-words">' + escapeHtml(story.why_read) + '</p>' +
+                  '  <div class="text-xs font-semibold uppercase tracking-wider text-[var(--muted-foreground)]">' + escapeHtml(t("weeklyWhyRead")) + '</div>' +
+                  '  <p class="text-sm leading-relaxed text-[var(--foreground)] break-words">' + escapeHtml(mrWhyRead) + '</p>' +
                   '</div>'
                 : '') +
               '  </div>' +
               '  <div class="px-4 sm:px-5 py-3 bg-[var(--content)] border-t border-[var(--card-border)] flex flex-wrap items-center gap-2">' +
               '    <a href="' + escapeHtml(articleUrl) + '" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-1.5 px-3.5 py-2 rounded-full bg-[var(--primary)] text-[var(--primary-foreground)] text-xs font-semibold hover:opacity-90 transition-opacity whitespace-nowrap">' +
-              '      <span>' + articleLabel + '</span>' + ICONS.external +
+              '      <span>' + escapeHtml(articleLabel) + '</span>' + ICONS.external +
               '    </a>' +
               hnBtn +
               '  </div>' +
@@ -2726,10 +3344,10 @@ def build_html(
           }}).join("");
 
           sections.push(
-            '<section class="space-y-3" aria-label="Top Must-Reads of the Week">' +
+            '<section class="space-y-3" aria-label="' + escapeHtml(t("weeklyMustReads")) + '">' +
             '  <div class="flex items-center gap-2 px-1 text-xs font-semibold uppercase tracking-wider text-[var(--muted-foreground)]">' +
             '    <span class="text-[var(--primary)] inline-flex">' + ICONS.bookmark + '</span>' +
-            '    <span>Top Must-Reads of the Week</span>' +
+            '    <span>' + escapeHtml(t("weeklyMustReads")) + '</span>' +
             '  </div>' +
             '  <div class="space-y-3">' + mustReadCards + '</div>' +
             '</section>'
@@ -2739,24 +3357,28 @@ def build_html(
         // 5. Weekly AI Vocabulary Recap
         if (Array.isArray(WEEKLY.vocabulary_recap) && WEEKLY.vocabulary_recap.length > 0) {{
           var vocabRows = WEEKLY.vocabulary_recap.map(function (entry) {{
+            var tr = (isJa && entry.translations && entry.translations.ja) ? entry.translations.ja : null;
+            var vTerm = (tr && tr.term) || entry.term;
+            var vMeaning = (tr && tr.meaning) || entry.meaning;
+            var vSeenIn = (tr && tr.seen_in) || entry.seen_in;
             return (
               '<div class="p-4 sm:p-5 space-y-1.5">' +
               '  <div class="flex flex-wrap items-center justify-between gap-2">' +
-              '    <dt class="text-sm sm:text-[15px] font-semibold text-[var(--foreground)] break-words">' + escapeHtml(entry.term) + '</dt>' +
-              (entry.seen_in
-                ? '<span class="inline-flex items-center px-2.5 py-0.5 rounded-full bg-[var(--content)] border border-[var(--card-border)] text-xs font-medium text-[var(--muted-foreground)] whitespace-normal break-words leading-snug">' + escapeHtml(entry.seen_in) + '</span>'
+              '    <dt class="text-sm sm:text-[15px] font-semibold text-[var(--foreground)] break-words">' + escapeHtml(vTerm) + '</dt>' +
+              (vSeenIn
+                ? '<span class="inline-flex items-center px-2.5 py-0.5 rounded-full bg-[var(--content)] border border-[var(--card-border)] text-xs font-medium text-[var(--muted-foreground)] whitespace-normal break-words leading-snug">' + escapeHtml(vSeenIn) + '</span>'
                 : '') +
               '  </div>' +
-              '  <dd class="text-sm leading-relaxed text-[var(--muted-foreground)] break-words">' + escapeHtml(entry.meaning) + '</dd>' +
+              '  <dd class="text-sm leading-relaxed text-[var(--muted-foreground)] break-words">' + escapeHtml(vMeaning) + '</dd>' +
               '</div>'
             );
           }}).join("");
 
           sections.push(
-            '<section class="space-y-3" aria-label="Weekly AI Vocabulary Recap">' +
+            '<section class="space-y-3" aria-label="' + escapeHtml(t("weeklyVocabRecap")) + '">' +
             '  <div class="flex items-center gap-2 px-1 text-xs font-semibold uppercase tracking-wider text-[var(--muted-foreground)]">' +
             '    <span class="text-[var(--primary)] inline-flex">' + ICONS.book + '</span>' +
-            '    <span>Weekly AI Vocabulary Recap</span>' +
+            '    <span>' + escapeHtml(t("weeklyVocabRecap")) + '</span>' +
             '  </div>' +
             '  <dl class="story-card rounded-3xl bg-[var(--card)] border border-[var(--border)] divide-y divide-[var(--card-border)] overflow-hidden">' +
             vocabRows +
@@ -2770,7 +3392,7 @@ def build_html(
           '<div class="pt-2 flex justify-center">' +
           '  <button id="back-to-daily-btn" type="button"' +
           '          class="inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-full bg-[var(--card)] border border-[var(--border)] text-xs font-semibold text-[var(--foreground)] hover:border-[var(--primary)] hover:text-[var(--primary)] transition-colors cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-[var(--primary)]">' +
-          ICONS.arrowLeft + '<span>Back to Daily Briefing</span>' +
+          ICONS.arrowLeft + '<span>' + escapeHtml(t("backToDaily")) + '</span>' +
           '  </button>' +
           '</div>'
         );
@@ -2812,7 +3434,7 @@ def build_html(
           expandAllBtn.setAttribute("aria-pressed", allExpanded ? "true" : "false");
         }}
         if (expandAllLabel) {{
-          expandAllLabel.textContent = allExpanded ? "Collapse details" : "Expand details";
+          expandAllLabel.textContent = allExpanded ? t("collapseDetails") : t("expandDetails");
         }}
       }}
 
@@ -2834,12 +3456,12 @@ def build_html(
           if (btn) {{
             btn.setAttribute("aria-pressed", isRead ? "true" : "false");
             var lbl = btn.querySelector(".mark-read-label");
-            if (lbl) lbl.textContent = isRead ? "Read" : "Mark Read";
+            if (lbl) lbl.textContent = isRead ? t("markedRead") : t("markRead");
           }}
         }});
 
         if (progressText) {{
-          progressText.textContent = validReadCount + " of " + totalStories + " read";
+          progressText.textContent = t("progressRead", {{ r: validReadCount, t: totalStories }});
         }}
         var pct = totalStories > 0 ? Math.round((validReadCount / totalStories) * 100) : 0;
         if (progressFill) {{
@@ -2901,13 +3523,13 @@ def build_html(
             var hasStories = Boolean(feedObj && feedObj.total_stories > 0);
             if (emptyStateTitle) {{
               emptyStateTitle.textContent = hasStories
-                ? "You\u2019re all caught up here"
-                : "No stories loaded for this date";
+                ? t("emptyCaughtUpTitle")
+                : t("emptyNoArchiveTitle");
             }}
             if (emptyStateDesc) {{
               emptyStateDesc.textContent = hasStories
-                ? "No stories match the current filter."
-                : "This briefing feed does not have archived stories for this day.";
+                ? t("emptyCaughtUpDesc")
+                : t("emptyNoArchiveDesc");
             }}
             if (resetFiltersBtn) {{
               if (hasStories) {{
@@ -2951,23 +3573,40 @@ def build_html(
         }});
       }}
 
-      function renderActiveView() {{
+      function getFeedLabelI18n(feedKey) {{
+        if (feedKey === "world") return t("feedWorld");
+        if (feedKey === "japan") return t("feedJapan");
+        if (feedKey === "weekly") return t("feedWeekly");
+        return t("feedAi");
+      }}
+
+      function getFeedSubtitleI18n(feedKey) {{
+        if (feedKey === "world") return t("subtitleWorld");
+        if (feedKey === "japan") return t("subtitleJapan");
+        if (feedKey === "weekly") return t("subtitleWeekly");
+        return t("subtitleAi");
+      }}
+
+      function renderActiveView(options) {{
+        var preserveState = Boolean(options && options.preserveState);
         var day = getCurrentDay();
         syncFeedMenuSelection();
 
         if (activeFeed === "weekly" && WEEKLY) {{
           // Weekly Conclusion view
-          document.title = (WEEKLY.title || "Weekly Conclusion") + (WEEKLY.date_range ? (" \u00b7 " + WEEKLY.date_range) : "");
-          if (switcherTitle) switcherTitle.textContent = WEEKLY.title || "Weekly Conclusion";
-          if (headerDate && day) headerDate.textContent = (WEEKLY.display_date || day.display_date).toUpperCase();
-          if (headerGreeting) headerGreeting.textContent = (WEEKLY.week_id || "Weekly") + ".";
+          var weeklyTitleLabel = t("feedWeekly");
+          var weeklyRangeStr = formatWeeklyRange(WEEKLY);
+          document.title = weeklyTitleLabel + (weeklyRangeStr ? (" \u00b7 " + weeklyRangeStr) : "");
+          if (switcherTitle) switcherTitle.textContent = weeklyTitleLabel;
+          if (headerDate) headerDate.textContent = formatHeaderDate(WEEKLY.generated_date || (day ? day.date : activeDate));
+          if (headerGreeting) headerGreeting.textContent = t("greetingWeekly", {{ week_id: WEEKLY.week_id || weeklyTitleLabel }});
           if (summaryAdvancedSep) summaryAdvancedSep.classList.remove("hidden");
-          if (footerSource) footerSource.textContent = "Curated from Hacker News, BBC, The Guardian & NHK";
-          if (headerSubtitle) headerSubtitle.textContent = "What to carry forward from this week across AI, World & Japan";
+          if (footerSource) footerSource.textContent = t("footerSourceWeekly");
+          if (headerSubtitle) headerSubtitle.textContent = t("subtitleWeekly");
 
           if (progressPill) progressPill.classList.add("hidden");
           if (weeklyCoveragePill) weeklyCoveragePill.classList.remove("hidden");
-          if (weeklyCoverageText) weeklyCoverageText.textContent = WEEKLY.short_range || WEEKLY.date_range || "Weekly";
+          if (weeklyCoverageText) weeklyCoverageText.textContent = weeklyRangeStr || weeklyTitleLabel;
           if (dailySummaryStrip) dailySummaryStrip.classList.add("hidden");
           if (weeklyBanner) weeklyBanner.classList.add("hidden");
           if (pulseCard) pulseCard.classList.add("hidden");
@@ -2976,12 +3615,16 @@ def build_html(
           if (emptyState) emptyState.classList.add("hidden");
           if (clearReadBtn) clearReadBtn.classList.add("hidden");
 
+          var savedWeeklyScroll = preserveState ? window.scrollY : null;
           if (weeklyPanel) {{
             weeklyPanel.innerHTML = renderWeeklyHtml();
             weeklyPanel.classList.remove("hidden");
           }}
           if (footerMeta) {{
-            footerMeta.textContent = WEEKLY.date_range ? (WEEKLY.date_range + " \u00b7 ") : "";
+            footerMeta.textContent = weeklyRangeStr ? (weeklyRangeStr + " \u00b7 ") : "";
+          }}
+          if (preserveState && savedWeeklyScroll !== null) {{
+            window.scrollTo(0, savedWeeklyScroll);
           }}
           return;
         }}
@@ -2991,18 +3634,24 @@ def build_html(
         var feedObj = getFeedObj(activeDate, activeFeed) || getFeedObj(activeDate, "ai");
         if (!feedObj) return;
 
-        var displayUpper = (feedObj.display_date || day.display_date || activeDate).toUpperCase();
-        var storyWord = feedObj.total_stories === 1 ? "story" : "stories";
-
-        document.title = feedObj.label + " \u00b7 " + displayUpper;
-        if (switcherTitle) switcherTitle.textContent = feedObj.label;
-        if (headerDate) headerDate.textContent = displayUpper;
-        if (headerGreeting) {{
-          var greetText = String(feedObj.greeting || "");
-          var noDot = feedObj.lang === "ja" || /[.\u3002!]$/.test(greetText);
-          headerGreeting.textContent = noDot ? greetText : (greetText + ".");
+        var savedScrollY = preserveState ? window.scrollY : null;
+        var expandedStoryIds = Object.create(null);
+        if (preserveState && storyList) {{
+          var openToggles = storyList.querySelectorAll('.drawer-toggle[aria-expanded="true"]');
+          for (var oi = 0; oi < openToggles.length; oi += 1) {{
+            var art = openToggles[oi].closest("article[data-story-id]");
+            if (art) expandedStoryIds[art.getAttribute("data-story-id")] = true;
+          }}
         }}
-        if (headerSubtitle) headerSubtitle.textContent = feedObj.subtitle;
+
+        var feedTitleLabel = getFeedLabelI18n(feedObj.key);
+        var displayHeaderDate = formatHeaderDate(day.date);
+
+        document.title = feedTitleLabel + " \u00b7 " + displayHeaderDate;
+        if (switcherTitle) switcherTitle.textContent = feedTitleLabel;
+        if (headerDate) headerDate.textContent = displayHeaderDate;
+        if (headerGreeting) headerGreeting.textContent = t("greetingDaily");
+        if (headerSubtitle) headerSubtitle.textContent = getFeedSubtitleI18n(feedObj.key);
 
         if (progressPill) progressPill.classList.remove("hidden");
         if (weeklyCoveragePill) weeklyCoveragePill.classList.add("hidden");
@@ -3014,6 +3663,7 @@ def build_html(
         // Show Weekly Conclusion banner on newest date when available and not dismissed
         if (weeklyBanner) {{
           if (WEEKLY && day.is_latest && !weeklyBannerDismissed) {{
+            if (weeklyBannerText) weeklyBannerText.textContent = t("weeklyBannerReady", {{ range: formatWeeklyRange(WEEKLY) }});
             weeklyBanner.classList.remove("hidden");
           }} else {{
             weeklyBanner.classList.add("hidden");
@@ -3021,10 +3671,10 @@ def build_html(
         }}
 
         // Update summary strip
-        if (summaryStories) summaryStories.textContent = feedObj.total_stories + " " + storyWord;
-        if (summaryReadTime) summaryReadTime.textContent = "~" + feedObj.total_read_min + " min read";
-        if (summaryHot) summaryHot.textContent = feedObj.hot_count + " Hot";
-        if (summaryAdvanced) summaryAdvanced.textContent = feedObj.advanced_count + " Advanced";
+        if (summaryStories) summaryStories.textContent = t(feedObj.total_stories === 1 ? "summaryStoryOne" : "summaryStoryMany", {{ n: feedObj.total_stories }});
+        if (summaryReadTime) summaryReadTime.textContent = t("readTimeMin", {{ m: feedObj.total_read_min }});
+        if (summaryHot) summaryHot.textContent = t("summaryHot", {{ n: feedObj.hot_count }});
+        if (summaryAdvanced) summaryAdvanced.textContent = t("summaryAdvanced", {{ n: feedObj.advanced_count }});
         var feedIsRss = feedObj.source_type === "rss";
         if (summaryAdvanced) summaryAdvanced.classList.toggle("hidden", feedIsRss);
         if (summaryAdvancedSep) summaryAdvancedSep.classList.toggle("hidden", feedIsRss);
@@ -3034,20 +3684,27 @@ def build_html(
         }});
         if (footerSource) {{
           var footerMap = {{
-            ai: "Curated from Hacker News",
-            world: "Curated from BBC World & The Guardian",
-            japan: "Curated from NHK News"
+            ai: t("footerSourceAi"),
+            world: t("footerSourceWorld"),
+            japan: t("footerSourceJapan")
           }};
-          footerSource.textContent = footerMap[feedObj.key] || "Curated from Hacker News";
+          footerSource.textContent = footerMap[feedObj.key] || t("footerSourceAi");
         }}
 
         // Update Today's Pulse card
         if (pulseCard && pulseText) {{
           if (pulseHeading) {{
-            pulseHeading.textContent = day.is_latest ? "Today\u2019s Pulse" : ("Daily Pulse \u00b7 " + day.short_date);
+            pulseHeading.textContent = day.is_latest
+              ? t("pulseToday")
+              : t("pulseDaily", {{ date: formatShortIsoDate(day.date) }});
           }}
-          if (feedObj.hot_theme_summary) {{
-            pulseText.textContent = feedObj.hot_theme_summary;
+          var feedNativeLang = feedObj.lang || "en";
+          var pulseSummary = feedObj.hot_theme_summary || "";
+          if (activeLang !== feedNativeLang && feedObj.translations && feedObj.translations[activeLang] && feedObj.translations[activeLang].hot_theme_summary) {{
+            pulseSummary = feedObj.translations[activeLang].hot_theme_summary;
+          }}
+          if (pulseSummary) {{
+            pulseText.textContent = pulseSummary;
             pulseCard.classList.remove("hidden");
           }} else {{
             pulseText.textContent = "";
@@ -3062,25 +3719,58 @@ def build_html(
         if (filterCountAdvanced) filterCountAdvanced.textContent = String(feedObj.advanced_count);
 
         // Update footer metadata
-        if (footerMeta) footerMeta.textContent = feedObj.footer_meta || "";
+        if (footerMeta) {{
+          footerMeta.textContent = formatGeneratedMeta(feedObj.generated_at) || feedObj.footer_meta || "";
+        }}
 
         // Render story cards cleanly from sanitized JSON
         var readSet = getReadSet(feedObj.storage_key);
         if (storyList) {{
           var cardsHtml = (feedObj.stories || []).map(function (story, idx) {{
             var isRead = readSet.has(String(story.id));
-            return renderStoryCardHtml(story, idx, feedObj.key, day.date, isRead);
+            return renderStoryCardHtml(story, idx, feedObj.key, day.date, isRead, feedObj.lang || "en");
           }}).join("");
           storyList.innerHTML = cardsHtml;
         }}
 
-        // Reset transient view toggles cleanly on date/feed switch
-        hideRead = false;
-        if (hideReadBtn) hideReadBtn.setAttribute("aria-pressed", "false");
-        allExpanded = false;
-        syncExpandAllUI();
-        updateProgressUI();
-        setFilter("all");
+        if (preserveState) {{
+          if (storyList) {{
+            var newToggles = storyList.querySelectorAll(".drawer-toggle");
+            for (var ni = 0; ni < newToggles.length; ni += 1) {{
+              var newArt = newToggles[ni].closest("article[data-story-id]");
+              if (newArt && expandedStoryIds[newArt.getAttribute("data-story-id")]) {{
+                setDrawerState(newToggles[ni], true);
+              }}
+            }}
+          }}
+          syncExpandAllUI();
+          updateProgressUI();
+          applyFilters();
+          if (savedScrollY !== null) {{
+            window.scrollTo(0, savedScrollY);
+          }}
+        }} else {{
+          // Reset transient view toggles cleanly on date/feed switch
+          hideRead = false;
+          if (hideReadBtn) hideReadBtn.setAttribute("aria-pressed", "false");
+          allExpanded = false;
+          syncExpandAllUI();
+          updateProgressUI();
+          setFilter("all");
+        }}
+      }}
+
+      function setLanguage(nextLang) {{
+        var target = nextLang === "ja" ? "ja" : "en";
+        activeLang = target;
+        try {{ window.localStorage.setItem(LANG_KEY, target); }} catch (_) {{}}
+        document.documentElement.lang = target;
+        applyStaticI18n();
+        renderDateMenu();
+        renderActiveView({{ preserveState: true }});
+        updateStorageStatusUI();
+        if (typeof refreshThemeUI === "function") refreshThemeUI();
+        if (typeof refreshGistUI === "function") refreshGistUI();
       }}
 
       function switchFeed(nextFeed) {{
@@ -3309,7 +3999,7 @@ def build_html(
           allExpanded = !allExpanded;
           expandAllBtn.setAttribute("aria-pressed", allExpanded ? "true" : "false");
           if (expandAllLabel) {{
-            expandAllLabel.textContent = allExpanded ? "Collapse details" : "Expand details";
+            expandAllLabel.textContent = allExpanded ? t("collapseDetails") : t("expandDetails");
           }}
           getCurrentDrawerToggles().forEach(function (btn) {{
             setDrawerState(btn, allExpanded);
@@ -3358,8 +4048,16 @@ def build_html(
         }});
       }}
 
-      // Initial render{standalone_theme_js}
+      // Wire Language Toggle button (EN / 日本語)
+      if (langToggleBtn) {{
+        langToggleBtn.addEventListener("click", function () {{
+          setLanguage(activeLang === "ja" ? "en" : "ja");
+        }});
+      }}
+
+      // Initial render (exact order: storage status -> static i18n -> standalone theme & Gist -> active view)
       updateStorageStatusUI();
+      applyStaticI18n();{standalone_theme_js}
       renderActiveView();
     }})();
   </script>
