@@ -1182,81 +1182,9 @@ def load_latest_weekly(weekly_dir: Path) -> dict[str, Any] | None:
     return candidates[0][3]
 
 
-def sanitize_read_state(raw: Any) -> dict[str, list[str]]:
-    """Sanitize a read-state dict into {storage_key: [unique_story_ids...]}."""
-    if not isinstance(raw, dict):
-        return {}
-    source = raw.get("by_storage_key") if isinstance(raw.get("by_storage_key"), dict) else raw
-    sanitized: dict[str, list[str]] = {}
-    for key, values in source.items():
-        if not isinstance(key, str):
-            continue
-        clean_key = key.strip()
-        if not clean_key or clean_key == "updated_at":
-            continue
-        if not isinstance(values, (list, tuple, set)):
-            continue
-        seen: set[str] = set()
-        clean_ids: list[str] = []
-        for item in values:
-            if item is None:
-                continue
-            sid = str(item).strip()
-            if sid and sid not in seen:
-                seen.add(sid)
-                clean_ids.append(sid)
-        if clean_ids:
-            sanitized[clean_key] = clean_ids
-    return sanitized
-
-
-def load_read_state(path: Path | None) -> dict[str, list[str]]:
-    """Load persisted read-state JSON from disk, returning {} if absent."""
-    if path is None or not path.exists():
-        return {}
-    parsed = load_json_dict(path)
-    return sanitize_read_state(parsed)
-
-
-def merge_read_state_file(read_state_path: Path, incoming_spec: str) -> dict[str, list[str]]:
-    """Merge incoming read-progress JSON (raw string or file path) into read_state_path."""
-    existing = load_read_state(read_state_path)
-    trimmed = incoming_spec.strip()
-    if trimmed.startswith("{"):
-        incoming_raw = json.loads(trimmed)
-    else:
-        incoming_path = Path(trimmed)
-        if not incoming_path.exists():
-            raise ValueError(f"Merge read-state file not found: {incoming_path}")
-        incoming_raw = load_json_dict(incoming_path)
-    if not isinstance(incoming_raw, dict):
-        raise ValueError("Incoming read-state payload must be a JSON object")
-
-    incoming = sanitize_read_state(incoming_raw)
-    merged: dict[str, list[str]] = {k: list(v) for k, v in existing.items()}
-    for storage_key, ids in incoming.items():
-        current = merged.get(storage_key, [])
-        seen = set(current)
-        for sid in ids:
-            if sid not in seen:
-                seen.add(sid)
-                current.append(sid)
-        if current:
-            merged[storage_key] = current
-
-    payload = {
-        "updated_at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
-        "by_storage_key": merged,
-    }
-    read_state_path.parent.mkdir(parents=True, exist_ok=True)
-    read_state_path.write_text(json.dumps(payload, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
-    return merged
-
-
 def build_payload(
     days: list[dict[str, Any]],
     weekly: dict[str, Any] | None = None,
-    persisted_read: dict[str, list[str]] | None = None,
 ) -> dict[str, Any]:
     """Assemble the complete sanitized payload embedded in #briefing-data."""
     default_date = days[0]["date"] if days else "today"
@@ -1265,7 +1193,6 @@ def build_payload(
         "defaultFeed": "ai",
         "days": days,
         "weekly": weekly,
-        "persisted_read": persisted_read or {},
     }
 
 
@@ -1283,7 +1210,8 @@ I18N_DICT: dict[str, dict[str, str]] = {
         "feedWeeklyDesc": "What to carry forward from this week",
         "feedOverall": "Overall",
         "greetingDaily": "Good Morning.",
-        "greetingWeekly": "{week_id}.",
+        "weeklyShort": "Weekly",
+        "greetingWeekly": "{week_id}",
         "subtitleAi": "Your Hacker News AI briefing \u2014 tailored for newcomers",
         "subtitleWorld": "Top international news today",
         "subtitleJapan": "Top domestic news in Japan",
@@ -1404,6 +1332,7 @@ I18N_DICT: dict[str, dict[str, str]] = {
         "feedWeeklyDesc": "今週の振り返りと重要ポイント",
         "feedOverall": "総合",
         "greetingDaily": "おはようございます。",
+        "weeklyShort": "週間",
         "greetingWeekly": "{week_id}",
         "subtitleAi": "初心者向けに厳選したHacker NewsのAIニュース",
         "subtitleWorld": "今日の海外主要ニュース",
@@ -1522,7 +1451,6 @@ def build_html(
     *,
     days: list[dict[str, Any]] | None = None,
     weekly: dict[str, Any] | None = None,
-    persisted_read: dict[str, list[str]] | None = None,
     standalone: bool = False,
 ) -> str:
     """Build the complete standalone iOS Briefing HTML page.
@@ -1543,8 +1471,7 @@ def build_html(
         ]
 
     sanitized_weekly = sanitize_weekly(weekly) if weekly is not None else None
-    sanitized_persisted_read = sanitize_read_state(persisted_read) if persisted_read else {}
-    payload = build_payload(days=days, weekly=sanitized_weekly, persisted_read=sanitized_persisted_read)
+    payload = build_payload(days=days, weekly=sanitized_weekly)
     payload_json = safe_json_for_script(payload)
 
     initial_day = days[0]
@@ -2494,18 +2421,17 @@ def build_html(
       var refreshGistUI = null;
 
       var payloadEl = document.getElementById("briefing-data");
-      var DATA = {{ defaultDate: "today", defaultFeed: "ai", days: [], weekly: null, persisted_read: {{}} }};
+      var DATA = {{ defaultDate: "today", defaultFeed: "ai", days: [], weekly: null }};
       if (payloadEl && payloadEl.textContent) {{
         try {{
           DATA = JSON.parse(payloadEl.textContent);
         }} catch (_) {{
-          DATA = {{ defaultDate: "today", defaultFeed: "ai", days: [], weekly: null, persisted_read: {{}} }};
+          DATA = {{ defaultDate: "today", defaultFeed: "ai", days: [], weekly: null }};
         }}
       }}
 
       var DAYS = Array.isArray(DATA.days) ? DATA.days : [];
       var WEEKLY = DATA.weekly && typeof DATA.weekly === "object" ? DATA.weekly : null;
-      var PERSISTED_READ = DATA.persisted_read && typeof DATA.persisted_read === "object" ? DATA.persisted_read : Object.create(null);
       var dayMap = Object.create(null);
       DAYS.forEach(function (d) {{
         if (d && d.date) dayMap[d.date] = d;
@@ -2579,14 +2505,6 @@ def build_html(
       function getReadSet(storageKey) {{
         if (!readSetsByStorageKey[storageKey]) {{
           var set = new Set();
-          var persistedList = PERSISTED_READ[storageKey];
-          if (Array.isArray(persistedList)) {{
-            persistedList.forEach(function (id) {{
-              if (id !== null && id !== undefined && String(id).trim() !== "") {{
-                set.add(String(id));
-              }}
-            }});
-          }}
           if (localStorageAvailable) {{
             try {{
               var raw = window.localStorage.getItem(storageKey);
@@ -2643,10 +2561,7 @@ def build_html(
         return count;
       }}
 
-      // Pre-load read state for any persisted keys and all archived days & both feeds
-      Object.keys(PERSISTED_READ).forEach(function (storageKey) {{
-        if (storageKey) getReadSet(storageKey);
-      }});
+      // Pre-load read state for all archived days & feeds from this browser's localStorage
       DAYS.forEach(function (day) {{
         if (day && day.feeds) {{
           ["ai", "world", "japan"].forEach(function (fk) {{
@@ -2724,6 +2639,7 @@ def build_html(
       var menuRangeWeekly = document.getElementById("menu-range-weekly");
       var weeklyBannerText = document.getElementById("weekly-banner-text");
       var copyResetTimer = null;
+      var copyFeedbackKey = "";
 
       function applyStaticI18n() {{
         var nodes = document.querySelectorAll("[data-i18n]");
@@ -2742,8 +2658,8 @@ def build_html(
           if (aKey) ariaNodes[k].setAttribute("aria-label", t(aKey));
         }}
         if (langToggleLabel) langToggleLabel.textContent = t("langToggleLabel");
-        if (copyReadSyncLabel && (!copyReadSyncBtn || copyReadSyncBtn.getAttribute("data-copied") !== "true")) {{
-          copyReadSyncLabel.textContent = t("copyReadProgress");
+        if (copyReadSyncLabel) {{
+          copyReadSyncLabel.textContent = t(copyFeedbackKey || "copyReadProgress");
         }}
         if (WEEKLY) {{
           var rangeStr = formatWeeklyRange(WEEKLY);
@@ -2817,13 +2733,16 @@ def build_html(
           copyResetTimer = null;
         }}
         if (copied) {{
+          copyFeedbackKey = "copyCopied";
           copyReadSyncBtn.setAttribute("data-copied", "true");
           copyReadSyncLabel.textContent = t("copyCopied");
         }} else {{
+          copyFeedbackKey = "copyUnavailable";
           copyReadSyncBtn.setAttribute("data-copied", "false");
           copyReadSyncLabel.textContent = t("copyUnavailable");
         }}
         copyResetTimer = window.setTimeout(function () {{
+          copyFeedbackKey = "";
           if (copyReadSyncBtn) copyReadSyncBtn.setAttribute("data-copied", "false");
           if (copyReadSyncLabel) copyReadSyncLabel.textContent = t("copyReadProgress");
           copyResetTimer = null;
@@ -2939,7 +2858,7 @@ def build_html(
           tldr: tr.tldr || base.tldr,
           why_it_matters: tr.why_it_matters || base.why_it_matters,
           hn_takeaways: (Array.isArray(tr.hn_takeaways) && tr.hn_takeaways.length > 0) ? tr.hn_takeaways : base.hn_takeaways,
-          jargon_buster: (Array.isArray(tr.jargon_buster) && tr.jargon_buster.length > 0) ? tr.jargon_buster : base.jargon_buster,
+          jargon_buster: base.jargon_buster.length === 0 ? [] : ((Array.isArray(tr.jargon_buster) && tr.jargon_buster.length > 0) ? tr.jargon_buster : base.jargon_buster),
           originalTitle: (tr.title && tr.title !== base.title) ? base.title : null,
           isFallbackNative: false,
           nativeLang: nativeLang
@@ -3599,7 +3518,7 @@ def build_html(
           document.title = weeklyTitleLabel + (weeklyRangeStr ? (" \u00b7 " + weeklyRangeStr) : "");
           if (switcherTitle) switcherTitle.textContent = weeklyTitleLabel;
           if (headerDate) headerDate.textContent = formatHeaderDate(WEEKLY.generated_date || (day ? day.date : activeDate));
-          if (headerGreeting) headerGreeting.textContent = t("greetingWeekly", {{ week_id: WEEKLY.week_id || weeklyTitleLabel }});
+          if (headerGreeting) headerGreeting.textContent = WEEKLY.week_id || t("weeklyShort");
           if (summaryAdvancedSep) summaryAdvancedSep.classList.remove("hidden");
           if (footerSource) footerSource.textContent = t("footerSourceWeekly");
           if (headerSubtitle) headerSubtitle.textContent = t("subtitleWeekly");
@@ -4102,16 +4021,6 @@ def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
         help="Fallback path to optional curated Japan digest JSON file (default: data/curated_japan_digest.json)",
     )
     parser.add_argument(
-        "--read-state",
-        default="data/read_state.json",
-        help="Optional path to persisted read-state JSON file (default: data/read_state.json)",
-    )
-    parser.add_argument(
-        "--merge-read-state",
-        default=None,
-        help="Optional JSON string or file path with copied read progress to merge into --read-state before rendering",
-    )
-    parser.add_argument(
         "--standalone",
         action="store_true",
         help="Render standalone browser & iOS PWA build (e.g. docs/index.html for GitHub Pages) instead of Antigravity side-pane build",
@@ -4128,7 +4037,6 @@ def main(argv: list[str] | None = None) -> int:
     args = parse_args(argv)
     archive_dir = Path(args.archive_dir) if args.archive_dir else None
     weekly_dir = Path(args.weekly_dir) if args.weekly_dir else None
-    read_state_path = Path(args.read_state) if args.read_state else None
     input_path = Path(args.input)
     world_path = Path(args.world_input) if args.world_input else None
     japan_path = Path(args.japan_input) if args.japan_input else None
@@ -4189,25 +4097,9 @@ def main(argv: list[str] | None = None) -> int:
             print(f"Error: Failed to parse weekly JSON under {weekly_dir}: {exc}", file=sys.stderr)
             return 1
 
-    persisted_read: dict[str, list[str]] = {}
-    if args.merge_read_state:
-        target_read_state = read_state_path or Path("data/read_state.json")
-        try:
-            persisted_read = merge_read_state_file(target_read_state, args.merge_read_state)
-        except (json.JSONDecodeError, ValueError, OSError) as exc:
-            print(f"Error: Failed to merge read state into {target_read_state}: {exc}", file=sys.stderr)
-            return 1
-    elif read_state_path is not None:
-        try:
-            persisted_read = load_read_state(read_state_path)
-        except (json.JSONDecodeError, ValueError) as exc:
-            print(f"Error: Failed to parse read state JSON in {read_state_path}: {exc}", file=sys.stderr)
-            return 1
-
     rendered_html = build_html(
         days=days,
         weekly=weekly_data,
-        persisted_read=persisted_read,
         standalone=bool(args.standalone),
     )
     output_path.parent.mkdir(parents=True, exist_ok=True)

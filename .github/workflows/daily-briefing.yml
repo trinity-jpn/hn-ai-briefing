@@ -62,8 +62,8 @@ jobs:
 
       - name: Render Antigravity and standalone GitHub Pages UI
         run: |
-          python render_ui.py --read-state data/read_state.json --output digests/ios_briefing.html
-          python render_ui.py --standalone --read-state data/read_state.json --output docs/index.html
+          python render_ui.py --output digests/ios_briefing.html
+          python render_ui.py --standalone --output docs/index.html
 
       - name: Commit and push updated briefings
         run: |

@@ -67,6 +67,6 @@ python fetch_news_rss.py --mode world --out data/raw_world_candidates.json --his
 python fetch_news_rss.py --mode japan --out data/raw_japan_candidates.json --history history.json --limit 25
 python curate_with_gemini.py            # Add --skip-translation for fast local debugging without translations
 python render_markdown.py && python render_markdown.py --world && python render_markdown.py --japan
-python render_ui.py --read-state data/read_state.json --output digests/ios_briefing.html
-python render_ui.py --standalone --read-state data/read_state.json --output docs/index.html
+python render_ui.py --output digests/ios_briefing.html
+python render_ui.py --standalone --output docs/index.html
 ```
