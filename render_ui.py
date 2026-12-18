@@ -1567,7 +1567,7 @@ def build_html(
   <meta name="apple-mobile-web-app-status-bar-style" content="default" />
   <meta name="apple-mobile-web-app-title" content="AI Briefing" />
   <meta name="theme-color" media="(prefers-color-scheme: light)" content="#F2F2F7" />
-  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#000000" />"""
+  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#181819" />"""
 
         standalone_theme_css = """
     /* Native iOS Light & Dark semantic tokens for standalone web & PWA */
@@ -1592,42 +1592,68 @@ def build_html(
 
     @media (prefers-color-scheme: dark) {
       :root:not([data-theme="light"]) {
-        --background: #000000;
-        --content: #1C1C1E;
-        --card: #141416;
-        --card-border: rgba(255, 255, 255, 0.10);
+        --background: #181819;
+        --content: #262628;
+        --card: #1F1F20;
+        --card-border: rgba(255, 255, 255, 0.08);
         --border: rgba(255, 255, 255, 0.16);
-        --foreground: #F2F2F7;
-        --muted-foreground: #98989F;
-        --primary: #0A84FF;
-        --primary-foreground: #FFFFFF;
-        --secondary: #2C2C2E;
-        --secondary-foreground: #F2F2F7;
-        --link: #0A84FF;
-        --error: #FF453A;
-        --warning: #FF9F0A;
-        --success: #30D158;
+        --foreground: #F4F4F5;
+        --muted-foreground: #A8A8AE;
+        --primary: #5E9EFF;
+        --primary-foreground: #141517;
+        --secondary: #2E2E31;
+        --secondary-foreground: #F4F4F5;
+        --link: #7AB2FF;
+        --error: #FF6B63;
+        --warning: #F5B547;
+        --success: #4CD97B;
         color-scheme: dark;
+      }
+
+      :root:not([data-theme="light"]) .segment-btn[aria-pressed="true"] {
+        background: #2E2E31;
+        border-color: rgba(244, 244, 245, 0.72);
+        color: #F4F4F5;
+        box-shadow: none;
+      }
+
+      :root:not([data-theme="light"]) .pulse-card,
+      :root:not([data-theme="light"]) .weekly-banner {
+        background: color-mix(in srgb, var(--primary) 6%, var(--card));
+        border-color: color-mix(in srgb, var(--primary) 22%, var(--border));
       }
     }
 
     html[data-theme="dark"] {
-      --background: #000000;
-      --content: #1C1C1E;
-      --card: #141416;
-      --card-border: rgba(255, 255, 255, 0.10);
+      --background: #181819;
+      --content: #262628;
+      --card: #1F1F20;
+      --card-border: rgba(255, 255, 255, 0.08);
       --border: rgba(255, 255, 255, 0.16);
-      --foreground: #F2F2F7;
-      --muted-foreground: #98989F;
-      --primary: #0A84FF;
-      --primary-foreground: #FFFFFF;
-      --secondary: #2C2C2E;
-      --secondary-foreground: #F2F2F7;
-      --link: #0A84FF;
-      --error: #FF453A;
-      --warning: #FF9F0A;
-      --success: #30D158;
+      --foreground: #F4F4F5;
+      --muted-foreground: #A8A8AE;
+      --primary: #5E9EFF;
+      --primary-foreground: #141517;
+      --secondary: #2E2E31;
+      --secondary-foreground: #F4F4F5;
+      --link: #7AB2FF;
+      --error: #FF6B63;
+      --warning: #F5B547;
+      --success: #4CD97B;
       color-scheme: dark;
+    }
+
+    html[data-theme="dark"] .segment-btn[aria-pressed="true"] {
+      background: #2E2E31;
+      border-color: rgba(244, 244, 245, 0.72);
+      color: #F4F4F5;
+      box-shadow: none;
+    }
+
+    html[data-theme="dark"] .pulse-card,
+    html[data-theme="dark"] .weekly-banner {
+      background: color-mix(in srgb, var(--primary) 6%, var(--card));
+      border-color: color-mix(in srgb, var(--primary) 22%, var(--border));
     }
 
     body {
