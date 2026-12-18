@@ -2140,7 +2140,7 @@ def build_html(
           </div>
         </div>
 
-        <div class="flex flex-wrap items-center gap-2 shrink-0">
+        <div class="flex flex-wrap items-center gap-2 max-w-full min-w-0">
           <!-- Daily Progress Pill -->
           <div id="progress-pill" class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-[var(--card)] border border-[var(--border)] text-xs font-medium text-[var(--muted-foreground)] tabular-nums shrink-0">
             <span id="progress-dot" class="w-2 h-2 rounded-full bg-[var(--primary)] shrink-0" aria-hidden="true"></span>
@@ -2317,26 +2317,26 @@ def build_html(
 
     <!-- iOS Segmented Filter Bar (Daily views only) -->
     <nav id="filter-bar" aria-label="Filter stories" class="w-full overflow-x-auto no-scrollbar">
-      <div class="inline-flex sm:flex items-center gap-1 p-1 rounded-2xl bg-[var(--content)] border border-[var(--border)] min-w-full sm:w-full">
+      <div class="inline-flex sm:flex items-center gap-0.5 sm:gap-1 p-1 rounded-2xl bg-[var(--content)] border border-[var(--border)] min-w-full sm:w-full">
         <button type="button" data-filter="all" aria-pressed="true"
-                class="segment-btn flex-1 inline-flex items-center justify-center gap-1.5 px-3.5 py-2 rounded-xl border text-xs font-semibold whitespace-nowrap transition-all cursor-pointer">
+                class="segment-btn flex-1 inline-flex items-center justify-center gap-1 sm:gap-1.5 px-2 sm:px-3.5 py-2 rounded-xl border text-xs font-semibold whitespace-nowrap transition-all cursor-pointer">
           <span data-i18n="filterAll">All</span>
           <span id="filter-count-all" class="opacity-75 tabular-nums">{initial_ai["total_stories"]}</span>
         </button>
         <button type="button" data-filter="hot" aria-pressed="false"
-                class="segment-btn flex-1 inline-flex items-center justify-center gap-1.5 px-3.5 py-2 rounded-xl border text-xs font-semibold whitespace-nowrap transition-all cursor-pointer">
+                class="segment-btn flex-1 inline-flex items-center justify-center gap-1 sm:gap-1.5 px-2 sm:px-3.5 py-2 rounded-xl border text-xs font-semibold whitespace-nowrap transition-all cursor-pointer">
           <span class="text-[var(--error)] inline-flex">{SVG_FLAME}</span>
           <span data-i18n="filterHot">Hot Topic</span>
           <span id="filter-count-hot" class="opacity-75 tabular-nums">{initial_ai["hot_count"]}</span>
         </button>
         <button type="button" data-filter="beginner" aria-pressed="false"
-                class="segment-btn flex-1 inline-flex items-center justify-center gap-1.5 px-3.5 py-2 rounded-xl border text-xs font-semibold whitespace-nowrap transition-all cursor-pointer">
+                class="segment-btn flex-1 inline-flex items-center justify-center gap-1 sm:gap-1.5 px-2 sm:px-3.5 py-2 rounded-xl border text-xs font-semibold whitespace-nowrap transition-all cursor-pointer">
           <span class="text-[var(--success)] inline-flex">{SVG_SPARKLE}</span>
           <span data-i18n="filterBeginner">Beginner</span>
           <span id="filter-count-beginner" class="opacity-75 tabular-nums">{initial_ai["beginner_count"]}</span>
         </button>
         <button type="button" data-filter="advanced" aria-pressed="false"
-                class="segment-btn flex-1 inline-flex items-center justify-center gap-1.5 px-3.5 py-2 rounded-xl border text-xs font-semibold whitespace-nowrap transition-all cursor-pointer">
+                class="segment-btn flex-1 inline-flex items-center justify-center gap-1 sm:gap-1.5 px-2 sm:px-3.5 py-2 rounded-xl border text-xs font-semibold whitespace-nowrap transition-all cursor-pointer">
           <span class="text-[var(--primary)] inline-flex">{SVG_GRADUATION}</span>
           <span data-i18n="filterAdvanced">Advanced</span>
           <span id="filter-count-advanced" class="opacity-75 tabular-nums">{initial_ai["advanced_count"]}</span>
