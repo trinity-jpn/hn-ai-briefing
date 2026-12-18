@@ -1,0 +1,151 @@
+{
+  "date": "2026-12-18",
+  "display_date": "Friday, December 18",
+  "generated_at": "2026-12-18T04:01:01Z",
+  "lang": "en",
+  "source_type": "rss",
+  "greeting": "Good Morning",
+  "subtitle": "Top international news today",
+  "hot_theme_summary": "US President Donald Trump faces heavy resistance from Congress as lawmakers override his veto on an Epstein files bill, while a diplomatic dispute arises over Taiwan and high-stakes congressional hearings test his cabinet.",
+  "stories": [
+    {
+      "id": 162129876867476,
+      "rank": 1,
+      "title": "New Epstein files bill becomes law after US Congress overrides Trump veto",
+      "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo",
+      "domain": "bbc.co.uk",
+      "hn_url": "",
+      "points": 0,
+      "comments_count": 0,
+      "is_rising": false,
+      "reading_time_min": 1,
+      "category": "Politics",
+      "is_hot": true,
+      "is_advanced": false,
+      "labels": [
+        "Hot Topic"
+      ],
+      "tldr": "The US Congress successfully overrode Donald Trump's veto to pass a new bill regarding Jeffrey Epstein records.",
+      "why_it_matters": "This marks a major bipartisan rebuke of the White House and signals a more adversarial relationship between the executive branch and Congress. The legislation will force the accelerated release of additional documents held by the administration.",
+      "hn_takeaways": [
+        "Trump vetoed the bill hours before the override, arguing it threatened victims' privacy and exposed officials to legal attacks.",
+        "Congress bypassed the president to make the bill law, demonstrating rare unity on the issue."
+      ],
+      "jargon_buster": [],
+      "lang": "en",
+      "source_type": "rss",
+      "source_name": "BBC World",
+      "published_at_iso": "2026-12-17T23:57:19+00:00"
+    },
+    {
+      "id": 65005702544881,
+      "rank": 2,
+      "title": "US says China quoted Trump inaccurately after remarks trigger outrage in Taiwan",
+      "url": "https://www.theguardian.com/world/2026/dec/18/us-says-china-trump-xi-taiwan-comments-inaccurate",
+      "domain": "theguardian.com",
+      "hn_url": "",
+      "points": 0,
+      "comments_count": 0,
+      "is_rising": false,
+      "reading_time_min": 1,
+      "category": "Politics",
+      "is_hot": true,
+      "is_advanced": false,
+      "labels": [
+        "Hot Topic"
+      ],
+      "tldr": "The US stated that China's description of a conversation between Donald Trump and Xi Jinping regarding Taiwan was inaccurate.",
+      "why_it_matters": "Disputes over diplomatic summaries between superpowers risk escalating regional tensions, particularly concerning Taiwan's sovereignty and leadership. The public contradiction from Washington highlights ongoing friction over how US policy is communicated to Beijing.",
+      "hn_takeaways": [
+        "China's foreign ministry claimed Trump told Xi that the US does not support the views and actions of Taiwan's leader.",
+        "The remarks triggered immediate outrage and concern in Taiwan before the US officially disputed Beijing's characterization."
+      ],
+      "jargon_buster": [],
+      "lang": "en",
+      "source_type": "rss",
+      "source_name": "The Guardian",
+      "published_at_iso": "2026-12-18T03:33:59+00:00"
+    },
+    {
+      "id": 220964465809060,
+      "rank": 3,
+      "title": "Two Iranian men jailed for spying on UK-based journalists",
+      "url": "https://www.theguardian.com/world/2026/dec/18/two-iranian-men-sentenced-jailed-for-spying-on-uk-based-journalists",
+      "domain": "theguardian.com",
+      "hn_url": "",
+      "points": 0,
+      "comments_count": 0,
+      "is_rising": false,
+      "reading_time_min": 1,
+      "category": "Conflict",
+      "is_hot": false,
+      "is_advanced": false,
+      "labels": [],
+      "tldr": "Two Iranian men were sentenced to prison in the UK for spying on London-based Persian-language journalists.",
+      "why_it_matters": "The case highlights transnational repression and foreign intelligence operations targeting dissident journalists on British soil, raising serious security concerns for media workers operating abroad.",
+      "hn_takeaways": [
+        "Mostafa Sepahvand and Farhad Javadi Manesh received sentences of nine and four years, respectively.",
+        "The men were convicted of conducting surveillance on behalf of Iran's Revolutionary Guards against staff at Iran International."
+      ],
+      "jargon_buster": [],
+      "lang": "en",
+      "source_type": "rss",
+      "source_name": "The Guardian",
+      "published_at_iso": "2026-12-18T01:34:24+00:00"
+    },
+    {
+      "id": 68776979501274,
+      "rank": 4,
+      "title": "Woman accused of shooting at Rihanna’s home sought advice from ChatGPT, court records show",
+      "url": "https://www.theguardian.com/music/2026/dec/17/rihanna-asap-rocky-home-shooting-chatgpt",
+      "domain": "theguardian.com",
+      "hn_url": "",
+      "points": 0,
+      "comments_count": 0,
+      "is_rising": false,
+      "reading_time_min": 1,
+      "category": "Technology",
+      "is_hot": false,
+      "is_advanced": false,
+      "labels": [],
+      "tldr": "Court records show that a woman accused of shooting at Rihanna's home consulted ChatGPT for advice beforehand.",
+      "why_it_matters": "This incident highlights growing questions around how generative AI chatbots handle harmful prompts, as the suspect allegedly sought guidance on survival strategies and locations during the planning phase.",
+      "hn_takeaways": [
+        "The defendant, Ivanna Ortiz, was deemed mentally competent to stand trial for the March shooting.",
+        "Court documents revealed the chatbot advised her on hiding spots in her vehicle, though it declined to provide the celebrity's address."
+      ],
+      "jargon_buster": [],
+      "lang": "en",
+      "source_type": "rss",
+      "source_name": "The Guardian",
+      "published_at_iso": "2026-12-18T02:19:12+00:00"
+    },
+    {
+      "id": 226798272136136,
+      "rank": 5,
+      "title": "Board of Peace and Cairo sign deal to train new Gaza police force in Egypt",
+      "url": "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go",
+      "domain": "bbc.co.uk",
+      "hn_url": "",
+      "points": 0,
+      "comments_count": 0,
+      "is_rising": false,
+      "reading_time_min": 1,
+      "category": "Conflict",
+      "is_hot": false,
+      "is_advanced": false,
+      "labels": [],
+      "tldr": "A new agreement signed in Cairo will train a civilian Gaza police force in Egypt as part of a post-Hamas governance plan.",
+      "why_it_matters": "Establishing alternative civil security forces is a critical step in international frameworks aimed at transitioning administrative control away from Hamas and stabilizing the region.",
+      "hn_takeaways": [
+        "The plan involves the Board of Peace and Cairo establishing training programs on Egyptian soil.",
+        "The newly formed civilian force is intended to help govern Gaza following a transfer of rule."
+      ],
+      "jargon_buster": [],
+      "lang": "en",
+      "source_type": "rss",
+      "source_name": "BBC World",
+      "published_at_iso": "2026-12-18T02:02:10+00:00"
+    }
+  ]
+}

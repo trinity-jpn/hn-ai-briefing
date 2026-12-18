@@ -1,8 +1,8 @@
-# HN AI & Overall Morning Briefing
+# HN AI, World & Japan Morning Briefing
 
 Automated daily Hacker News briefing tailored for AI newcomers, featuring:
 - **AI Briefing** (5–7 curated stories with `Hot Topic`, `Advanced`, `Beginner-Friendly`, `Rising`, plain-English summaries, HN community takeaways, and Jargon Busters)
-- **Overall** (5–7 top stories across every Hacker News topic)
+- **World** (5–7 top international stories from RSS, in English) and **Japan** (5–7 top domestic NHK stories, written natively in Japanese)
 - **7-Day Date Switcher** + **Sunday Weekly Conclusion**
 - **iOS-Style Web & PWA Reader** (`docs/index.html`) for PC and smartphone, plus native Antigravity side-pane UI (`digests/ios_briefing.html`)
 
@@ -62,9 +62,10 @@ Keep your read/unread articles synced automatically between your PC and phone us
 ```bash
 pip install -r requirements.txt
 python fetch_hn_ai.py --mode ai --out data/raw_candidates.json --history history.json --limit 25
-python fetch_hn_ai.py --mode overall --out data/raw_overall_candidates.json --history history.json --limit 25
+python fetch_news_rss.py --mode world --out data/raw_world_candidates.json --history history.json --limit 25
+python fetch_news_rss.py --mode japan --out data/raw_japan_candidates.json --history history.json --limit 25
 python curate_with_gemini.py
-python render_markdown.py && python render_markdown.py --overall
+python render_markdown.py && python render_markdown.py --world && python render_markdown.py --japan
 python render_ui.py --read-state data/read_state.json --output digests/ios_briefing.html
 python render_ui.py --standalone --read-state data/read_state.json --output docs/index.html
 ```

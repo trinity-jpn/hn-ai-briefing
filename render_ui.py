@@ -2,11 +2,11 @@
 """Render curated Hacker News archive digests and Weekly Conclusion into a standalone iOS-style HTML UI.
 
 Supports:
-- Up to 7 days of dated archives from data/archive/YYYY-MM-DD/{ai,overall}.json (newest-first)
-- Graceful fallback to single-day --input / --overall-input if archive directory is absent or empty
+- Up to 7 days of dated archives from data/archive/YYYY-MM-DD/{ai,world,japan}.json (newest-first)
+- Graceful fallback to single-day --input / --world-input / --japan-input if archive directory is absent or empty
 - Weekly Conclusion view from the latest JSON in data/weekly/*.json
 - Compact client-side rendering from a single sanitized JSON payload (<script id="briefing-data">)
-- Exact per-date localStorage read-progress parity (hn_ai_briefing_read_<date> / hn_overall_briefing_read_<date>)
+- Exact per-date localStorage read-progress parity (hn_ai_briefing_read_<date> / hn_world_briefing_read_<date> / hn_japan_briefing_read_<date>)
 
 Designed strictly for Antigravity Generative UI (standalone side-pane artifact):
 - Uses ONLY the allowlisted Antigravity Tailwind script and inline SVGs.
@@ -682,13 +682,22 @@ def sanitize_story(story: dict[str, Any], index: int, feed_key: str) -> dict[str
     story_id = str(story.get("id", f"story-{index + 1}"))
     rank = safe_int(story.get("rank"), index + 1)
     title = str(story.get("title") or "Untitled Story").strip()
-    hn_url = safe_http_url(story.get("hn_url"), "https://news.ycombinator.com")
-    article_url = safe_http_url(story.get("url"), hn_url)
+    source_type = str(story.get("source_type") or ("rss" if feed_key in ("world", "japan") else "hn")).strip().lower()
+    source_type = "rss" if source_type == "rss" else "hn"
+    lang = str(story.get("lang") or ("ja" if feed_key == "japan" else "en")).strip().lower()
+    lang = "ja" if lang == "ja" else "en"
+    if source_type == "rss":
+        hn_url = safe_http_url(story.get("hn_url"), "")
+    else:
+        hn_url = safe_http_url(story.get("hn_url"), "https://news.ycombinator.com")
+    article_url = safe_http_url(story.get("url"), hn_url or "#")
     domain = extract_domain(article_url, story.get("domain"))
+    source_name = str(story.get("source_name") or "").strip()
+    published_at_iso = str(story.get("published_at_iso") or "").strip()
     points = safe_int(story.get("points"), 0)
     comments_count = safe_int(story.get("comments_count"), 0)
     reading_time = max(1, safe_int(story.get("reading_time_min"), 2))
-    default_category = "AI News" if feed_key == "ai" else "Top Story"
+    default_category = {"ai": "AI News", "world": "World", "japan": "国内"}.get(feed_key, "Top Story")
     category = str(story.get("category") or default_category).strip()
     is_hot = bool(story.get("is_hot", False))
     is_advanced = bool(story.get("is_advanced", False))
@@ -720,6 +729,10 @@ def sanitize_story(story: dict[str, Any], index: int, feed_key: str) -> dict[str
         "url": article_url,
         "hn_url": hn_url,
         "domain": domain,
+        "source_type": source_type,
+        "source_name": source_name,
+        "published_at_iso": published_at_iso,
+        "lang": lang,
         "points": points,
         "comments_count": comments_count,
         "reading_time_min": reading_time,
@@ -748,7 +761,13 @@ def sanitize_feed(
     data = digest if isinstance(digest, dict) else {}
     date_slug = str(data.get("date") or fallback_date or "today").strip()
     display_date, _ = format_date_labels(date_slug, data.get("display_date") or fallback_display_date)
-    greeting = str(data.get("greeting") or fallback_greeting or "Good Morning").strip()
+    greeting = str(
+        data.get("greeting") or fallback_greeting or ("おはようございます" if feed_key == "japan" else "Good Morning")
+    ).strip()
+    feed_source_type = str(data.get("source_type") or ("rss" if feed_key in ("world", "japan") else "hn")).strip().lower()
+    feed_source_type = "rss" if feed_source_type == "rss" else "hn"
+    feed_lang = str(data.get("lang") or ("ja" if feed_key == "japan" else "en")).strip().lower()
+    feed_lang = "ja" if feed_lang == "ja" else "en"
     subtitle = str(data.get("subtitle") or default_subtitle).strip()
     hot_theme_summary = str(data.get("hot_theme_summary") or "").strip()
     generated_label = format_generated_at(data.get("generated_at"))
@@ -756,7 +775,11 @@ def sanitize_feed(
 
     raw_stories = data.get("stories") or []
     stories = [
-        sanitize_story(s, idx, feed_key=feed_key)
+        sanitize_story(
+            {**s, "source_type": s.get("source_type") or feed_source_type, "lang": s.get("lang") or feed_lang},
+            idx,
+            feed_key=feed_key,
+        )
         for idx, s in enumerate(raw_stories)
         if isinstance(s, dict)
     ] if isinstance(raw_stories, list) else []
@@ -771,6 +794,8 @@ def sanitize_feed(
 
     return {
         "key": feed_key,
+        "source_type": feed_source_type,
+        "lang": feed_lang,
         "label": label,
         "menu_description": menu_description,
         "date": date_slug,
@@ -792,14 +817,14 @@ def sanitize_feed(
 def sanitize_day_entry(
     date_slug: str,
     ai_digest: dict[str, Any] | None,
-    overall_digest: dict[str, Any] | None,
-    is_latest: bool,
+    world_digest: dict[str, Any] | None = None,
+    japan_digest: dict[str, Any] | None = None,
+    is_latest: bool = False,
 ) -> dict[str, Any]:
-    """Build a sanitized single-day archive entry containing AI and Overall feeds."""
-    primary = ai_digest if isinstance(ai_digest, dict) else (overall_digest if isinstance(overall_digest, dict) else {})
+    """Build a sanitized single-day archive entry containing AI, World and Japan feeds."""
+    primary = next((d for d in (ai_digest, world_digest, japan_digest) if isinstance(d, dict)), {})
     effective_date = str(primary.get("date") or date_slug or "today").strip()
     display_date, short_date = format_date_labels(effective_date, primary.get("display_date"))
-    fallback_greeting = str(primary.get("greeting") or "Good Morning").strip()
 
     ai_feed = sanitize_feed(
         feed_key="ai",
@@ -808,18 +833,28 @@ def sanitize_day_entry(
         digest=ai_digest,
         fallback_date=effective_date,
         fallback_display_date=display_date,
-        fallback_greeting=fallback_greeting,
+        fallback_greeting="Good Morning",
         default_subtitle="Your Hacker News AI briefing \u2014 tailored for newcomers",
     )
-    overall_feed = sanitize_feed(
-        feed_key="overall",
-        label="Overall",
-        menu_description="Every major Hacker News topic today",
-        digest=overall_digest,
+    world_feed = sanitize_feed(
+        feed_key="world",
+        label="World",
+        menu_description="Top international news today",
+        digest=world_digest,
         fallback_date=effective_date,
         fallback_display_date=display_date,
-        fallback_greeting=fallback_greeting,
-        default_subtitle="Top stories across every Hacker News topic today",
+        fallback_greeting="Good Morning",
+        default_subtitle="Top international news today",
+    )
+    japan_feed = sanitize_feed(
+        feed_key="japan",
+        label="Japan",
+        menu_description="Top domestic news in Japan",
+        digest=japan_digest,
+        fallback_date=effective_date,
+        fallback_display_date=display_date,
+        fallback_greeting="おはようございます",
+        default_subtitle="Top domestic news in Japan",
     )
 
     return {
@@ -829,10 +864,10 @@ def sanitize_day_entry(
         "is_latest": is_latest,
         "feeds": {
             "ai": ai_feed,
-            "overall": overall_feed,
+            "world": world_feed,
+            "japan": japan_feed,
         },
     }
-
 
 def sanitize_weekly(weekly: dict[str, Any] | None) -> dict[str, Any] | None:
     """Sanitize a Weekly Conclusion JSON dict into safe render-ready data."""
@@ -873,11 +908,16 @@ def sanitize_weekly(weekly: dict[str, Any] | None) -> dict[str, Any] | None:
     must_reads: list[dict[str, Any]] = []
     for idx, item in enumerate(weekly.get("must_reads") or []):
         if isinstance(item, dict):
-            hn_url = safe_http_url(item.get("hn_url"), "https://news.ycombinator.com")
-            article_url = safe_http_url(item.get("url"), hn_url)
-            domain = extract_domain(article_url, item.get("domain"))
             feed_raw = str(item.get("feed") or "ai").strip().lower()
-            feed_norm = "overall" if feed_raw == "overall" else "ai"
+            feed_norm = feed_raw if feed_raw in ("ai", "world", "japan", "overall") else "ai"
+            st_raw = str(item.get("source_type") or "").strip().lower()
+            source_type = "rss" if (st_raw == "rss" or feed_norm in ("world", "japan")) else "hn"
+            if source_type == "rss":
+                hn_url = safe_http_url(item.get("hn_url"), "")
+            else:
+                hn_url = safe_http_url(item.get("hn_url"), "https://news.ycombinator.com")
+            article_url = safe_http_url(item.get("url"), hn_url or "#")
+            domain = extract_domain(article_url, item.get("domain"))
             must_reads.append(
                 {
                     "id": str(item.get("id", f"must-read-{idx + 1}")),
@@ -887,6 +927,8 @@ def sanitize_weekly(weekly: dict[str, Any] | None) -> dict[str, Any] | None:
                     "url": article_url,
                     "hn_url": hn_url,
                     "domain": domain,
+                    "source_type": source_type,
+                    "source_name": str(item.get("source_name") or "").strip(),
                     "is_hot": bool(item.get("is_hot", False)),
                     "is_advanced": bool(item.get("is_advanced", False)),
                     "is_rising": bool(item.get("is_rising", False)),
@@ -967,16 +1009,20 @@ def load_archive_days(archive_dir: Path, max_days: int) -> list[dict[str, Any]]:
         if len(days) >= limit:
             break
         ai_path = folder / "ai.json"
-        overall_path = folder / "overall.json"
-        if not ai_path.exists() and not overall_path.exists():
+        world_path = folder / "world.json"
+        japan_path = folder / "japan.json"
+        legacy_overall = folder / "overall.json"
+        if not (ai_path.exists() or world_path.exists() or japan_path.exists() or legacy_overall.exists()):
             continue
         ai_data = load_json_dict(ai_path)
-        overall_data = load_json_dict(overall_path)
+        world_data = load_json_dict(world_path)
+        japan_data = load_json_dict(japan_path)
         days.append(
             sanitize_day_entry(
                 date_slug=date_slug,
                 ai_digest=ai_data,
-                overall_digest=overall_data,
+                world_digest=world_data,
+                japan_digest=japan_data,
                 is_latest=(len(days) == 0),
             )
         )
@@ -1100,7 +1146,8 @@ def build_payload(
 
 def build_html(
     digest: dict[str, Any] | None = None,
-    overall_digest: dict[str, Any] | None = None,
+    world_digest: dict[str, Any] | None = None,
+    japan_digest: dict[str, Any] | None = None,
     *,
     days: list[dict[str, Any]] | None = None,
     weekly: dict[str, Any] | None = None,
@@ -1109,16 +1156,17 @@ def build_html(
 ) -> str:
     """Build the complete standalone iOS Briefing HTML page.
 
-    Accepts either pre-loaded `days` (multi-day archive) or single-day `digest`/`overall_digest`
+    Accepts either pre-loaded `days` (multi-day archive) or single-day `digest`/`world_digest`/`japan_digest`
     for 100% backward compatibility.
     """
     if days is None:
-        fallback_date = str((digest or overall_digest or {}).get("date") or "today")
+        fallback_date = str((digest or world_digest or japan_digest or {}).get("date") or "today")
         days = [
             sanitize_day_entry(
                 date_slug=fallback_date,
                 ai_digest=digest,
-                overall_digest=overall_digest,
+                world_digest=world_digest,
+                japan_digest=japan_digest,
                 is_latest=True,
             )
         ]
@@ -1130,7 +1178,8 @@ def build_html(
 
     initial_day = days[0]
     initial_ai = initial_day["feeds"]["ai"]
-    initial_overall = initial_day["feeds"]["overall"]
+    initial_world = initial_day["feeds"]["world"]
+    initial_japan = initial_day["feeds"]["japan"]
     initial_display_upper = initial_ai["display_date"].upper()
     initial_story_word = "story" if initial_ai["total_stories"] == 1 else "stories"
     pulse_hidden_cls = "" if initial_ai["hot_theme_summary"] else "hidden"
@@ -1522,6 +1571,24 @@ def build_html(
       border: 1px solid color-mix(in srgb, var(--primary) 30%, transparent);
     }}
 
+    .badge-scope-aitech {{
+      background: color-mix(in srgb, var(--primary) 9%, color-mix(in srgb, var(--warning) 8%, transparent));
+      color: color-mix(in srgb, var(--primary) 60%, var(--warning));
+      border: 1px solid color-mix(in srgb, var(--primary) 24%, var(--warning));
+    }}
+
+    .badge-scope-world {{
+      background: color-mix(in srgb, var(--link) 13%, transparent);
+      color: var(--link);
+      border: 1px solid color-mix(in srgb, var(--link) 30%, transparent);
+    }}
+
+    .badge-scope-japan {{
+      background: color-mix(in srgb, var(--error) 11%, transparent);
+      color: color-mix(in srgb, var(--error) 70%, var(--warning));
+      border: 1px solid color-mix(in srgb, var(--error) 28%, transparent);
+    }}
+
     .badge-scope-overall {{
       background: color-mix(in srgb, var(--success) 12%, transparent);
       color: var(--success);
@@ -1757,17 +1824,37 @@ def build_html(
             <button type="button"
                     role="menuitemradio"
                     aria-checked="false"
-                    data-feed-option="overall"
+                    data-feed-option="world"
+                    class="feed-option w-full flex items-center gap-3 px-3 py-2.5 rounded-xl text-left transition-colors cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-[var(--primary)]">
+              <span class="feed-option-icon inline-flex items-center justify-center w-8 h-8 rounded-xl border shrink-0 transition-colors" aria-hidden="true">
+                {SVG_GLOBE}
+              </span>
+              <span class="flex-1 min-w-0">
+                <span class="flex items-center flex-wrap gap-2">
+                  <span class="text-sm font-semibold text-[var(--foreground)] whitespace-normal break-normal leading-snug">World</span>
+                  <span id="menu-count-world" class="inline-flex items-center px-2 py-0.5 rounded-full bg-[var(--content)] border border-[var(--card-border)] text-xs font-semibold tabular-nums text-[var(--muted-foreground)] shrink-0">{initial_world["total_stories"]}</span>
+                </span>
+                <span class="block text-xs text-[var(--muted-foreground)] whitespace-normal leading-snug mt-0.5">Top international news today</span>
+              </span>
+              <span class="feed-option-check text-[var(--primary)] shrink-0 transition-opacity" aria-hidden="true">
+                {SVG_MENU_CHECK}
+              </span>
+            </button>
+
+            <button type="button"
+                    role="menuitemradio"
+                    aria-checked="false"
+                    data-feed-option="japan"
                     class="feed-option w-full flex items-center gap-3 px-3 py-2.5 rounded-xl text-left transition-colors cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-[var(--primary)]">
               <span class="feed-option-icon inline-flex items-center justify-center w-8 h-8 rounded-xl border shrink-0 transition-colors" aria-hidden="true">
                 {SVG_COMPASS}
               </span>
               <span class="flex-1 min-w-0">
                 <span class="flex items-center flex-wrap gap-2">
-                  <span class="text-sm font-semibold text-[var(--foreground)] whitespace-normal break-normal leading-snug">Overall</span>
-                  <span id="menu-count-overall" class="inline-flex items-center px-2 py-0.5 rounded-full bg-[var(--content)] border border-[var(--card-border)] text-xs font-semibold tabular-nums text-[var(--muted-foreground)] shrink-0">{initial_overall["total_stories"]}</span>
+                  <span class="text-sm font-semibold text-[var(--foreground)] whitespace-normal break-normal leading-snug">Japan</span>
+                  <span id="menu-count-japan" class="inline-flex items-center px-2 py-0.5 rounded-full bg-[var(--content)] border border-[var(--card-border)] text-xs font-semibold tabular-nums text-[var(--muted-foreground)] shrink-0">{initial_japan["total_stories"]}</span>
                 </span>
-                <span class="block text-xs text-[var(--muted-foreground)] whitespace-normal leading-snug mt-0.5">Every major Hacker News topic today</span>
+                <span class="block text-xs text-[var(--muted-foreground)] whitespace-normal leading-snug mt-0.5">Top domestic news in Japan</span>
               </span>
               <span class="feed-option-check text-[var(--primary)] shrink-0 transition-opacity" aria-hidden="true">
                 {SVG_MENU_CHECK}
@@ -1791,7 +1878,7 @@ def build_html(
             <span id="summary-read-time">~{initial_ai["total_read_min"]} min read</span>
             <span aria-hidden="true">&middot;</span>
             <span id="summary-hot">{initial_ai["hot_count"]} Hot</span>
-            <span aria-hidden="true">&middot;</span>
+            <span id="summary-advanced-sep" aria-hidden="true">&middot;</span>
             <span id="summary-advanced">{initial_ai["advanced_count"]} Advanced</span>
           </div>
 
@@ -1893,7 +1980,7 @@ def build_html(
     <!-- Minimal Editorial Footer -->
     <footer class="pt-3 pb-4 border-t border-[var(--card-border)] space-y-3 text-xs text-[var(--muted-foreground)]">
       <div class="flex flex-wrap items-center justify-between gap-2">
-        <span><span id="footer-meta">{esc(initial_ai["footer_meta"])}</span>Curated from Hacker News</span>
+        <span><span id="footer-meta">{esc(initial_ai["footer_meta"])}</span><span id="footer-source">Curated from Hacker News</span></span>
         <button id="clear-read-btn" type="button" class="hidden text-[var(--link)] hover:underline cursor-pointer font-medium">
           Reset read progress
         </button>
@@ -1953,7 +2040,7 @@ def build_html(
       var allExpanded = false;
       var weeklyBannerDismissed = false;
 
-      // Read sets keyed by storage_key ("hn_ai_briefing_read_<date>" / "hn_overall_briefing_read_<date>")
+      // Read sets keyed by storage_key ("hn_ai_briefing_read_<date>" / "hn_world_briefing_read_<date>" / "hn_japan_briefing_read_<date>")
       var readSetsByStorageKey = Object.create(null);
 
       function escapeHtml(value) {{
@@ -1967,7 +2054,7 @@ def build_html(
       }}
 
       function safeHttpUrl(url, fallback) {{
-        var fb = fallback || "#";
+        var fb = (fallback === undefined || fallback === null) ? "#" : fallback;
         if (typeof url !== "string") return fb;
         var cleaned = url.trim();
         if (!cleaned) return fb;
@@ -2084,8 +2171,9 @@ def build_html(
       }});
       DAYS.forEach(function (day) {{
         if (day && day.feeds) {{
-          if (day.feeds.ai) getReadSet(day.feeds.ai.storage_key);
-          if (day.feeds.overall) getReadSet(day.feeds.overall.storage_key);
+          ["ai", "world", "japan"].forEach(function (fk) {{
+            if (day.feeds[fk]) getReadSet(day.feeds[fk].storage_key);
+          }});
         }}
       }});
 
@@ -2101,7 +2189,8 @@ def build_html(
       var switcherMenu = document.getElementById("feed-switcher-menu");
       var feedOptions = Array.prototype.slice.call(document.querySelectorAll(".feed-option"));
       var menuCountAi = document.getElementById("menu-count-ai");
-      var menuCountOverall = document.getElementById("menu-count-overall");
+      var menuCountWorld = document.getElementById("menu-count-world");
+      var menuCountJapan = document.getElementById("menu-count-japan");
 
       var headerGreeting = document.getElementById("header-greeting");
       var headerSubtitle = document.getElementById("header-subtitle");
@@ -2110,6 +2199,8 @@ def build_html(
       var summaryReadTime = document.getElementById("summary-read-time");
       var summaryHot = document.getElementById("summary-hot");
       var summaryAdvanced = document.getElementById("summary-advanced");
+      var summaryAdvancedSep = document.getElementById("summary-advanced-sep");
+      var footerSource = document.getElementById("footer-source");
 
       var progressPill = document.getElementById("progress-pill");
       var progressText = document.getElementById("progress-text");
@@ -2289,8 +2380,26 @@ def build_html(
         dateMenu.innerHTML = htmlParts.join("");
       }}
 
+      function formatPublishedLocal(iso) {{
+        if (typeof iso !== "string" || !iso.trim()) return "";
+        var d = new Date(iso.trim());
+        if (isNaN(d.getTime())) return "";
+        var hh = d.getHours() < 10 ? "0" + d.getHours() : String(d.getHours());
+        var mm = d.getMinutes() < 10 ? "0" + d.getMinutes() : String(d.getMinutes());
+        return MONTHS_SHORT[d.getMonth()] + " " + d.getDate() + ", " + hh + ":" + mm;
+      }}
+
       function renderStoryBadges(story) {{
         var badges = [];
+        if (story.source_type === "rss") {{
+          if (story.is_hot) {{
+            badges.push(
+              '<span class="badge-hot inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-xs font-semibold tracking-tight whitespace-nowrap">' +
+              ICONS.flame + '<span>Hot Topic</span></span>'
+            );
+          }}
+          return badges.join("");
+        }}
         if (story.is_hot) {{
           badges.push(
             '<span class="badge-hot inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-xs font-semibold tracking-tight whitespace-nowrap">' +
@@ -2321,10 +2430,17 @@ def build_html(
         var storyId = String(story.id || ("story-" + (index + 1)));
         var rankNum = Number(story.rank) || (index + 1);
         var rankLabel = rankNum < 10 ? ("0" + rankNum) : String(rankNum);
-        var hnUrl = safeHttpUrl(story.hn_url, "https://news.ycombinator.com");
-        var articleUrl = safeHttpUrl(story.url, hnUrl);
-        var domain = story.domain || "news.ycombinator.com";
-        var defaultCat = feedKey === "ai" ? "AI News" : "Top Story";
+        var isRss = story.source_type === "rss";
+        var hnUrl = safeHttpUrl(story.hn_url, isRss ? "" : "https://news.ycombinator.com");
+        var articleUrl = safeHttpUrl(story.url, hnUrl || "#");
+        var domain = story.domain || (isRss ? "" : "news.ycombinator.com");
+        var sourceLabel = isRss ? (story.source_name || domain) : domain;
+        var publishedLabel = isRss ? formatPublishedLocal(story.published_at_iso) : "";
+        var defaultCat = feedKey === "ai" ? "AI News" : (feedKey === "world" ? "World" : (feedKey === "japan" ? "\u56fd\u5185" : "Top Story"));
+        var statsHtml = isRss
+          ? (publishedLabel ? '      <span class="inline-flex items-center gap-1">' + ICONS.calendar + '<span>' + escapeHtml(publishedLabel) + '</span></span>' : '')
+          : ('      <span class="inline-flex items-center gap-1">' + ICONS.arrowUp + '<span>' + escapeHtml(formatNumber(story.points)) + ' pts</span></span>' +
+             '      <span class="inline-flex items-center gap-1">' + ICONS.chat + '<span>' + escapeHtml(formatNumber(story.comments_count)) + ' comments</span></span>');
         var category = story.category || defaultCat;
         var takeaways = Array.isArray(story.hn_takeaways) ? story.hn_takeaways : [];
         var jargon = Array.isArray(story.jargon_buster) ? story.jargon_buster : [];
@@ -2342,7 +2458,7 @@ def build_html(
           drawerParts.push(
             '<div class="space-y-2">' +
             '  <div class="flex items-center gap-1.5 text-xs font-semibold uppercase tracking-wider text-[var(--muted-foreground)]">' +
-            ICONS.users + '<span>HN Community Takeaways</span>' +
+            ICONS.users + '<span>' + (isRss ? "Key Context" : "HN Community Takeaways") + '</span>' +
             '  </div>' +
             '  <ul class="rounded-2xl bg-[var(--content)] border border-[var(--card-border)] divide-y divide-[var(--card-border)] overflow-hidden">' +
             lis +
@@ -2362,7 +2478,7 @@ def build_html(
           }}).join("");
           var jargonBoxCls = story.is_advanced ? "jargon-box-advanced" : "bg-[var(--content)] border-[var(--card-border)]";
           var jargonLabelCls = story.is_advanced ? "text-[var(--primary)]" : "text-[var(--muted-foreground)]";
-          var jargonHeading = feedKey === "ai" ? "New to AI? Jargon Buster" : "Plain-English Jargon Buster";
+          var jargonHeading = isRss ? "Key Terms" : (feedKey === "ai" ? "New to AI? Jargon Buster" : "Plain-English Jargon Buster");
           drawerParts.push(
             '<div class="space-y-2">' +
             '  <div class="flex items-center gap-1.5 text-xs font-semibold uppercase tracking-wider ' + jargonLabelCls + '">' +
@@ -2378,8 +2494,8 @@ def build_html(
         var drawerHtml = "";
         if (drawerParts.length > 0) {{
           var summaryBits = [];
-          if (takeaways.length > 0) summaryBits.push("HN Takeaways (" + takeaways.length + ")");
-          if (jargon.length > 0) summaryBits.push("Jargon Buster (" + jargon.length + ")");
+          if (takeaways.length > 0) summaryBits.push((isRss ? "Key Context (" : "HN Takeaways (") + takeaways.length + ")");
+          if (jargon.length > 0) summaryBits.push((isRss ? "Key Terms (" : "Jargon Buster (") + jargon.length + ")");
           var drawerLabel = summaryBits.join(" &amp; ");
           var drawerId = "drawer-" + escapeHtml(dateSlug) + "-" + escapeHtml(feedKey) + "-" + index + "-" + escapeHtml(storyId);
           var jargonHint = (story.is_advanced && jargon.length > 0)
@@ -2412,9 +2528,9 @@ def build_html(
           );
         }}
 
-        var articleBtnLabel = articleUrl === hnUrl ? "Read on HN" : "Read Article";
+        var articleBtnLabel = (!isRss && articleUrl === hnUrl) ? "Read on HN" : "Read Article";
         var hnButtonHtml = "";
-        if (articleUrl !== hnUrl) {{
+        if (hnUrl && articleUrl !== hnUrl) {{
           hnButtonHtml = (
             '<a href="' + escapeHtml(hnUrl) + '" target="_blank" rel="noopener noreferrer"' +
             ' class="inline-flex items-center justify-center gap-1.5 px-3.5 py-2 rounded-full bg-[var(--secondary)] text-[var(--secondary-foreground)] border border-[var(--card-border)] text-xs font-semibold hover:opacity-90 transition-opacity whitespace-nowrap">' +
@@ -2426,6 +2542,7 @@ def build_html(
         return (
           '<article class="story-card ' + hotCardCls + ' rounded-3xl bg-[var(--card)] border border-[var(--border)] overflow-hidden transition-all duration-200"' +
           ' data-feed="' + escapeHtml(feedKey) + '"' +
+          (story.lang === "ja" ? ' lang="ja"' : '') +
           ' data-story-id="' + escapeHtml(storyId) + '"' +
           ' data-hot="' + (story.is_hot ? "true" : "false") + '"' +
           ' data-advanced="' + (story.is_advanced ? "true" : "false") + '"' +
@@ -2446,9 +2563,8 @@ def build_html(
           '      </a>' +
           '    </h2>' +
           '    <div class="flex flex-wrap items-center gap-x-3.5 gap-y-1.5 text-xs text-[var(--muted-foreground)] tabular-nums">' +
-          '      <span class="inline-flex items-center gap-1 min-w-0 max-w-full">' + ICONS.globe + '<span class="break-words">' + escapeHtml(domain) + '</span></span>' +
-          '      <span class="inline-flex items-center gap-1">' + ICONS.arrowUp + '<span>' + escapeHtml(formatNumber(story.points)) + ' pts</span></span>' +
-          '      <span class="inline-flex items-center gap-1">' + ICONS.chat + '<span>' + escapeHtml(formatNumber(story.comments_count)) + ' comments</span></span>' +
+          '      <span class="inline-flex items-center gap-1 min-w-0 max-w-full">' + ICONS.globe + '<span class="break-words">' + escapeHtml(sourceLabel) + '</span></span>' +
+          statsHtml +
           '      <span class="inline-flex items-center gap-1">' + ICONS.clock + '<span>~' + escapeHtml(String(story.reading_time_min || 2)) + ' min read</span></span>' +
           '    </div>' +
           '    <p class="text-sm sm:text-[15px] font-medium leading-relaxed text-[var(--foreground)] break-words">' + escapeHtml(story.tldr) + '</p>' +
@@ -2477,6 +2593,9 @@ def build_html(
       function scopeBadgeClass(scope) {{
         var s = String(scope || "").toLowerCase();
         if (s === "ai") return "badge-scope-ai";
+        if (s === "ai & tech" || s === "ai and tech") return "badge-scope-aitech";
+        if (s === "world") return "badge-scope-world";
+        if (s === "japan") return "badge-scope-japan";
         if (s === "overall") return "badge-scope-overall";
         return "badge-scope-both";
       }}
@@ -2557,14 +2676,17 @@ def build_html(
         // 4. Top Must-Reads of the Week
         if (Array.isArray(WEEKLY.must_reads) && WEEKLY.must_reads.length > 0) {{
           var mustReadCards = WEEKLY.must_reads.map(function (story) {{
-            var hnUrl = safeHttpUrl(story.hn_url, "https://news.ycombinator.com");
-            var articleUrl = safeHttpUrl(story.url, hnUrl);
-            var articleLabel = articleUrl === hnUrl ? "Read on HN" : "Read Article";
+            var isRssMR = story.source_type === "rss";
+            var hnUrl = safeHttpUrl(story.hn_url, isRssMR ? "" : "https://news.ycombinator.com");
+            var articleUrl = safeHttpUrl(story.url, hnUrl || "#");
+            var articleLabel = (!isRssMR && articleUrl === hnUrl) ? "Read on HN" : "Read Article";
             var dateBadge = formatShortIsoDate(story.date);
-            var feedLabel = story.feed === "overall" ? "Overall" : "AI Briefing";
+            var feedLabelMap = {{ ai: "AI Briefing", world: "World", japan: "Japan", overall: "Overall" }};
+            var feedLabel = feedLabelMap[story.feed] || "AI Briefing";
+            var mrSource = isRssMR ? (story.source_name || story.domain || "") : (story.domain || "news.ycombinator.com");
             var hotCls = story.is_hot ? "story-card-hot" : "";
 
-            var hnBtn = articleUrl !== hnUrl
+            var hnBtn = (hnUrl && articleUrl !== hnUrl)
               ? '<a href="' + escapeHtml(hnUrl) + '" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-1.5 px-3.5 py-2 rounded-full bg-[var(--secondary)] text-[var(--secondary-foreground)] border border-[var(--card-border)] text-xs font-semibold hover:opacity-90 transition-opacity whitespace-nowrap">' + ICONS.chat + '<span>HN Discussion</span></a>'
               : "";
 
@@ -2584,7 +2706,7 @@ def build_html(
               '      <a href="' + escapeHtml(articleUrl) + '" target="_blank" rel="noopener noreferrer" class="hover:text-[var(--link)] transition-colors">' + escapeHtml(story.title) + '</a>' +
               '    </h3>' +
               '    <div class="flex flex-wrap items-center gap-2 text-xs text-[var(--muted-foreground)]">' +
-              '      <span class="inline-flex items-center gap-1 min-w-0 max-w-full">' + ICONS.globe + '<span class="break-words">' + escapeHtml(story.domain || "news.ycombinator.com") + '</span></span>' +
+              '      <span class="inline-flex items-center gap-1 min-w-0 max-w-full">' + ICONS.globe + '<span class="break-words">' + escapeHtml(mrSource) + '</span></span>' +
               '    </div>' +
               (story.why_read
                 ? '<div class="rounded-2xl bg-[var(--content)] border border-[var(--card-border)] p-3.5 space-y-1">' +
@@ -2816,8 +2938,11 @@ def build_html(
           if (menuCountAi && day.feeds.ai) {{
             menuCountAi.textContent = String(day.feeds.ai.total_stories);
           }}
-          if (menuCountOverall && day.feeds.overall) {{
-            menuCountOverall.textContent = String(day.feeds.overall.total_stories);
+          if (menuCountWorld && day.feeds.world) {{
+            menuCountWorld.textContent = String(day.feeds.world.total_stories);
+          }}
+          if (menuCountJapan && day.feeds.japan) {{
+            menuCountJapan.textContent = String(day.feeds.japan.total_stories);
           }}
         }}
         feedOptions.forEach(function (opt) {{
@@ -2836,7 +2961,9 @@ def build_html(
           if (switcherTitle) switcherTitle.textContent = WEEKLY.title || "Weekly Conclusion";
           if (headerDate && day) headerDate.textContent = (WEEKLY.display_date || day.display_date).toUpperCase();
           if (headerGreeting) headerGreeting.textContent = (WEEKLY.week_id || "Weekly") + ".";
-          if (headerSubtitle) headerSubtitle.textContent = "What to carry forward from this week across AI and Hacker News";
+          if (summaryAdvancedSep) summaryAdvancedSep.classList.remove("hidden");
+          if (footerSource) footerSource.textContent = "Curated from Hacker News, BBC, The Guardian & NHK";
+          if (headerSubtitle) headerSubtitle.textContent = "What to carry forward from this week across AI, World & Japan";
 
           if (progressPill) progressPill.classList.add("hidden");
           if (weeklyCoveragePill) weeklyCoveragePill.classList.remove("hidden");
@@ -2859,7 +2986,7 @@ def build_html(
           return;
         }}
 
-        // Daily view (AI or Overall)
+        // Daily view (AI, World or Japan)
         if (!day) return;
         var feedObj = getFeedObj(activeDate, activeFeed) || getFeedObj(activeDate, "ai");
         if (!feedObj) return;
@@ -2870,7 +2997,11 @@ def build_html(
         document.title = feedObj.label + " \u00b7 " + displayUpper;
         if (switcherTitle) switcherTitle.textContent = feedObj.label;
         if (headerDate) headerDate.textContent = displayUpper;
-        if (headerGreeting) headerGreeting.textContent = feedObj.greeting + ".";
+        if (headerGreeting) {{
+          var greetText = String(feedObj.greeting || "");
+          var noDot = feedObj.lang === "ja" || /[.\u3002!]$/.test(greetText);
+          headerGreeting.textContent = noDot ? greetText : (greetText + ".");
+        }}
         if (headerSubtitle) headerSubtitle.textContent = feedObj.subtitle;
 
         if (progressPill) progressPill.classList.remove("hidden");
@@ -2894,6 +3025,21 @@ def build_html(
         if (summaryReadTime) summaryReadTime.textContent = "~" + feedObj.total_read_min + " min read";
         if (summaryHot) summaryHot.textContent = feedObj.hot_count + " Hot";
         if (summaryAdvanced) summaryAdvanced.textContent = feedObj.advanced_count + " Advanced";
+        var feedIsRss = feedObj.source_type === "rss";
+        if (summaryAdvanced) summaryAdvanced.classList.toggle("hidden", feedIsRss);
+        if (summaryAdvancedSep) summaryAdvancedSep.classList.toggle("hidden", feedIsRss);
+        filterButtons.forEach(function (btn) {{
+          var f = btn.getAttribute("data-filter");
+          if (f === "beginner" || f === "advanced") btn.classList.toggle("hidden", feedIsRss);
+        }});
+        if (footerSource) {{
+          var footerMap = {{
+            ai: "Curated from Hacker News",
+            world: "Curated from BBC World & The Guardian",
+            japan: "Curated from NHK News"
+          }};
+          footerSource.textContent = footerMap[feedObj.key] || "Curated from Hacker News";
+        }}
 
         // Update Today's Pulse card
         if (pulseCard && pulseText) {{
@@ -2941,7 +3087,8 @@ def build_html(
         if (nextFeed === "weekly") {{
           if (!WEEKLY) return;
           activeFeed = "weekly";
-        }} else if (nextFeed === "ai" || nextFeed === "overall") {{
+          activeFilter = "all";
+        }} else if (nextFeed === "ai" || nextFeed === "world" || nextFeed === "japan") {{
           activeFeed = nextFeed;
           lastDailyFeed = nextFeed;
         }} else {{
@@ -3223,7 +3370,7 @@ def build_html(
 
 def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
     parser = argparse.ArgumentParser(
-        description="Render 7-day archived Hacker News AI/Overall digests and Weekly Conclusion into a standalone iOS-style HTML briefing."
+        description="Render 7-day archived AI/World/Japan digests and Weekly Conclusion into a standalone iOS-style HTML briefing."
     )
     parser.add_argument(
         "--archive-dir",
@@ -3247,9 +3394,14 @@ def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
         help="Fallback path to curated AI digest JSON file if archive-dir is empty (default: data/curated_digest.json)",
     )
     parser.add_argument(
-        "--overall-input",
-        default="data/curated_overall_digest.json",
-        help="Fallback path to optional curated Overall digest JSON file (default: data/curated_overall_digest.json)",
+        "--world-input",
+        default="data/curated_world_digest.json",
+        help="Fallback path to optional curated World digest JSON file (default: data/curated_world_digest.json)",
+    )
+    parser.add_argument(
+        "--japan-input",
+        default="data/curated_japan_digest.json",
+        help="Fallback path to optional curated Japan digest JSON file (default: data/curated_japan_digest.json)",
     )
     parser.add_argument(
         "--read-state",
@@ -3280,7 +3432,8 @@ def main(argv: list[str] | None = None) -> int:
     weekly_dir = Path(args.weekly_dir) if args.weekly_dir else None
     read_state_path = Path(args.read_state) if args.read_state else None
     input_path = Path(args.input)
-    overall_path = Path(args.overall_input) if args.overall_input else None
+    world_path = Path(args.world_input) if args.world_input else None
+    japan_path = Path(args.japan_input) if args.japan_input else None
     output_path = Path(args.output)
 
     days: list[dict[str, Any]] = []
@@ -3301,26 +3454,31 @@ def main(argv: list[str] | None = None) -> int:
             print(f"Error: Failed to parse JSON in {input_path}: {exc}", file=sys.stderr)
             return 1
 
-        overall_digest: dict[str, Any] | None = None
-        if overall_path is not None:
-            if overall_path.exists():
+        optional_digests: dict[str, dict[str, Any] | None] = {"World": None, "Japan": None}
+        for label, opt_path in (("World", world_path), ("Japan", japan_path)):
+            if opt_path is None:
+                continue
+            if opt_path.exists():
                 try:
-                    overall_digest = load_json_dict(overall_path)
+                    optional_digests[label] = load_json_dict(opt_path)
                 except (json.JSONDecodeError, ValueError) as exc:
-                    print(f"Error: Failed to parse JSON in {overall_path}: {exc}", file=sys.stderr)
+                    print(f"Error: Failed to parse JSON in {opt_path}: {exc}", file=sys.stderr)
                     return 1
             else:
                 print(
-                    f"Note: Overall digest not found at {overall_path}; rendering with graceful fallback.",
+                    f"Note: {label} digest not found at {opt_path}; rendering with graceful fallback.",
                     file=sys.stderr,
                 )
+        world_digest = optional_digests["World"]
+        japan_digest = optional_digests["Japan"]
 
         fallback_date = str((digest or {}).get("date") or "today")
         days = [
             sanitize_day_entry(
                 date_slug=fallback_date,
                 ai_digest=digest,
-                overall_digest=overall_digest,
+                world_digest=world_digest,
+                japan_digest=japan_digest,
                 is_latest=True,
             )
         ]
@@ -3358,10 +3516,11 @@ def main(argv: list[str] | None = None) -> int:
     output_path.write_text(rendered_html, encoding="utf-8")
 
     total_ai = sum(d["feeds"]["ai"]["total_stories"] for d in days)
-    total_overall = sum(d["feeds"]["overall"]["total_stories"] for d in days)
+    total_world = sum(d["feeds"]["world"]["total_stories"] for d in days)
+    total_japan = sum(d["feeds"]["japan"]["total_stories"] for d in days)
     weekly_note = f" + Weekly ({weekly_data['week_id']})" if weekly_data else ""
     print(
-        f"Rendered {len(days)} day(s) ({total_ai} AI + {total_overall} Overall stories){weekly_note} to {output_path}"
+        f"Rendered {len(days)} day(s) ({total_ai} AI + {total_world} World + {total_japan} Japan stories){weekly_note} to {output_path}"
     )
     return 0
 

@@ -35,10 +35,11 @@ jobs:
       - name: Install dependencies
         run: python -m pip install --upgrade pip && pip install -r requirements.txt
 
-      - name: Fetch live Hacker News AI and Overall candidates
+      - name: Fetch live AI (Hacker News), World and Japan (RSS) candidates
         run: |
           python fetch_hn_ai.py --mode ai --out data/raw_candidates.json --history history.json --limit 25
-          python fetch_hn_ai.py --mode overall --out data/raw_overall_candidates.json --history history.json --limit 25
+          python fetch_news_rss.py --mode world --out data/raw_world_candidates.json --history history.json --limit 25
+          python fetch_news_rss.py --mode japan --out data/raw_japan_candidates.json --history history.json --limit 25
 
       - name: Curate briefings via Gemini API
         env:
@@ -53,7 +54,8 @@ jobs:
       - name: Render Markdown archives
         run: |
           python render_markdown.py
-          python render_markdown.py --overall
+          python render_markdown.py --world
+          python render_markdown.py --japan
           if ls data/weekly/*.json >/dev/null 2>&1; then
             python render_markdown.py --weekly
           fi

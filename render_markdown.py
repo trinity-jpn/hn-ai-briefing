@@ -3,8 +3,9 @@
 
 By default, reads ``data/curated_digest.json`` and writes both
 ``digests/<YYYY-MM-DD>.md`` and ``latest.md`` using UTF-8 encoding.
-Pass ``--overall`` (or custom CLI flags) to render the multi-topic Overall
-briefing into ``digests/<YYYY-MM-DD>-overall.md`` and ``latest-overall.md``.
+Pass ``--world`` / ``--japan`` to render the RSS World and Japan briefings into
+``digests/<YYYY-MM-DD>-world.md`` / ``latest-world.md`` and
+``digests/<YYYY-MM-DD>-japan.md`` / ``latest-japan.md``.
 Pass ``--weekly`` to render the Weekly Conclusion JSON from ``data/weekly/``
 into ``digests/weekly-<week_id>.md`` and ``latest-weekly.md``.
 """
@@ -28,16 +29,22 @@ def _escape_md_link_text(text: str) -> str:
     return _escape_md_inline(text).replace("[", r"\[").replace("]", r"\]")
 
 
-def _format_badges(story: dict[str, Any]) -> str:
+def _is_rss(obj: dict[str, Any], default: bool = False) -> bool:
+    st = obj.get("source_type")
+    return st == "rss" if st else default
+
+
+def _format_badges(story: dict[str, Any], rss: bool = False) -> str:
     badges: list[str] = []
     if story.get("is_hot"):
         badges.append("**🔥 Hot Topic**")
-    if story.get("is_rising"):
-        badges.append("**⚡ Rising**")
-    if story.get("is_advanced"):
-        badges.append("**🎓 Advanced**")
-    else:
-        badges.append("**✨ Beginner-Friendly**")
+    if not rss:
+        if story.get("is_rising"):
+            badges.append("**⚡ Rising**")
+        if story.get("is_advanced"):
+            badges.append("**🎓 Advanced**")
+        else:
+            badges.append("**✨ Beginner-Friendly**")
 
     category = _escape_md_inline(story.get("category", ""))
     if category:
@@ -74,20 +81,32 @@ def render_markdown(
     hot_count = sum(1 for s in stories if s.get("is_hot"))
     advanced_count = sum(1 for s in stories if s.get("is_advanced"))
     beginner_count = total_stories - advanced_count
-
-    lines: list[str] = [
-        f"# {greeting} — {resolved_title} ({display_date})",
-        "",
-        f"*{subtitle}*",
-        "",
-        (
+    digest_rss = _is_rss(digest) or (
+        bool(stories) and all(_is_rss(s) for s in stories)
+    )
+    if digest_rss:
+        stats_line = (
+            f"**Date:** `{date_str}` · "
+            f"**{total_stories} stories** · "
+            f"~{total_minutes} min read · "
+            f"🔥 {hot_count} Hot"
+        )
+    else:
+        stats_line = (
             f"**Date:** `{date_str}` · "
             f"**{total_stories} stories** · "
             f"~{total_minutes} min read · "
             f"🔥 {hot_count} Hot · "
             f"✨ {beginner_count} Beginner-Friendly · "
             f"🎓 {advanced_count} Advanced"
-        ),
+        )
+
+    lines: list[str] = [
+        f"# {greeting} — {resolved_title} ({display_date})",
+        "",
+        f"*{subtitle}*",
+        "",
+        stats_line,
         "",
     ]
 
@@ -110,21 +129,29 @@ def render_markdown(
         hn_url = str(story.get("hn_url") or "").strip()
         url = str(story.get("url") or hn_url).strip()
 
+        story_rss = _is_rss(story, digest_rss)
         tag_parts: list[str] = []
         if story.get("is_hot"):
             tag_parts.append("`Hot Topic`")
-        if story.get("is_rising"):
-            tag_parts.append("`Rising`")
-        if story.get("is_advanced"):
-            tag_parts.append("`Advanced`")
-        else:
-            tag_parts.append("`Beginner-Friendly`")
+        if not story_rss:
+            if story.get("is_rising"):
+                tag_parts.append("`Rising`")
+            if story.get("is_advanced"):
+                tag_parts.append("`Advanced`")
+            else:
+                tag_parts.append("`Beginner-Friendly`")
         tags = " ".join(tag_parts)
+        tags_prefix = f"{tags} " if tags else ""
 
         title_md = f"[{_escape_md_link_text(title)}]({url})" if url else title
-        lines.append(
-            f"{rank}. {tags} **{title_md}** — ▲ {points} pts · 💬 {comments} comments"
-        )
+        if story_rss:
+            src = _escape_md_inline(story.get("source_name") or story.get("domain") or "")
+            suffix = f" — {src}" if src else ""
+            lines.append(f"{rank}. {tags_prefix}**{title_md}**{suffix}")
+        else:
+            lines.append(
+                f"{rank}. {tags_prefix}**{title_md}** — ▲ {points} pts · 💬 {comments} comments"
+            )
 
     lines.extend(["", "---", ""])
 
@@ -144,14 +171,27 @@ def render_markdown(
 
         lines.append(f"## {rank}. {title}")
         lines.append("")
-        lines.append(_format_badges(story))
-        lines.append("")
+        story_rss = _is_rss(story, digest_rss)
+        badges_md = _format_badges(story, rss=story_rss)
+        if badges_md:
+            lines.append(badges_md)
+            lines.append("")
 
-        source_md = f"[{domain}]({url})" if url else domain
-        hn_md = f"[{comments} comments]({hn_url})" if hn_url else f"{comments} comments"
-        lines.append(
-            f"Source: {source_md} · ▲ {points} points · 💬 {hn_md} · ⏱️ {reading_min} min read"
-        )
+        if story_rss:
+            src_name = _escape_md_inline(story.get("source_name") or story.get("domain") or "")
+            published = _escape_md_inline(story.get("published_at_iso") or "")
+            src_md = f"[{src_name}]({url})" if (url and src_name) else src_name
+            parts = [f"Source: {src_md}"] if src_md else []
+            if published:
+                parts.append(f"🕒 {published}")
+            parts.append(f"⏱️ {reading_min} min read")
+            lines.append(" · ".join(parts))
+        else:
+            source_md = f"[{domain}]({url})" if url else domain
+            hn_md = f"[{comments} comments]({hn_url})" if hn_url else f"{comments} comments"
+            lines.append(
+                f"Source: {source_md} · ▲ {points} points · 💬 {hn_md} · ⏱️ {reading_min} min read"
+            )
         lines.append("")
 
         if tldr:
@@ -165,7 +205,7 @@ def render_markdown(
             lines.append("")
 
         if takeaways:
-            lines.append("**What Hacker News is saying**")
+            lines.append("**Key Context**" if story_rss else "**What Hacker News is saying**")
             lines.append("")
             for item in takeaways:
                 cleaned = _escape_md_inline(item)
@@ -174,8 +214,10 @@ def render_markdown(
             lines.append("")
 
         if jargon:
-            resolved_jargon_heading = _escape_md_inline(
-                jargon_heading or "Jargon Buster"
+            resolved_jargon_heading = (
+                "Key Terms"
+                if story_rss
+                else _escape_md_inline(jargon_heading or "Jargon Buster")
             )
             lines.append(f"**{resolved_jargon_heading}**")
             lines.append("")
@@ -189,10 +231,11 @@ def render_markdown(
         action_links: list[str] = []
         if url:
             action_links.append(f"[Read Original Article ↗]({url})")
-        if hn_url and hn_url != url:
-            action_links.append(f"[Hacker News Discussion]({hn_url})")
-        elif hn_url:
-            action_links.append(f"[View on Hacker News]({hn_url})")
+        if hn_url and not story_rss:
+            if hn_url != url:
+                action_links.append(f"[Hacker News Discussion]({hn_url})")
+            else:
+                action_links.append(f"[View on Hacker News]({hn_url})")
         if action_links:
             lines.append(" | ".join(action_links))
             lines.append("")
@@ -281,10 +324,19 @@ def render_weekly_markdown(weekly: dict[str, Any]) -> str:
             stitle = _escape_md_inline(story.get("title", "Untitled"))
             sdate = _escape_md_inline(story.get("date", ""))
             feed = _escape_md_inline(story.get("feed", ""))
-            feed_label = "AI Briefing" if feed.lower() == "ai" else ("Overall" if feed.lower() == "overall" else feed)
+            feed_label = {
+                "ai": "AI Briefing",
+                "world": "World",
+                "japan": "Japan",
+                "overall": "Overall",
+            }.get(feed.lower(), feed)
+            story_rss = _is_rss(story, feed.lower() in ("world", "japan"))
             url = str(story.get("url") or "").strip()
             hn_url = str(story.get("hn_url") or "").strip()
-            domain = _escape_md_inline(story.get("domain") or "")
+            domain = _escape_md_inline(
+                (story.get("source_name") or story.get("domain") or "") if story_rss
+                else (story.get("domain") or "")
+            )
             why_read = _escape_md_inline(story.get("why_read") or "")
 
             tag_parts: list[str] = []
@@ -294,10 +346,11 @@ def render_weekly_markdown(weekly: dict[str, Any]) -> str:
                 tag_parts.append(f"`{feed_label}`")
             if story.get("is_hot"):
                 tag_parts.append("`Hot Topic`")
-            if story.get("is_advanced"):
-                tag_parts.append("`Advanced`")
-            else:
-                tag_parts.append("`Beginner-Friendly`")
+            if not story_rss:
+                if story.get("is_advanced"):
+                    tag_parts.append("`Advanced`")
+                else:
+                    tag_parts.append("`Beginner-Friendly`")
 
             title_md = f"[{_escape_md_link_text(stitle)}]({url})" if url else stitle
             lines.append(f"### {idx}. {title_md}")
@@ -313,7 +366,7 @@ def render_weekly_markdown(weekly: dict[str, Any]) -> str:
             if url:
                 label = f"Read Article ({domain}) ↗" if domain else "Read Article ↗"
                 links.append(f"[{label}]({url})")
-            if hn_url:
+            if hn_url and not story_rss:
                 links.append(f"[Hacker News Discussion]({hn_url})")
             if links:
                 lines.append(" | ".join(links))
@@ -353,11 +406,19 @@ def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
         description="Render curated Hacker News digest JSON to Markdown files."
     )
     parser.add_argument(
-        "--overall",
+        "--world",
         action="store_true",
         help=(
-            "Use Overall briefing defaults: data/curated_overall_digest.json, "
-            "digests/<date>-overall.md, latest-overall.md, and Overall headings."
+            "Use World briefing defaults: data/curated_world_digest.json, "
+            "digests/<date>-world.md, latest-world.md."
+        ),
+    )
+    parser.add_argument(
+        "--japan",
+        action="store_true",
+        help=(
+            "Use Japan briefing defaults: data/curated_japan_digest.json, "
+            "digests/<date>-japan.md, latest-japan.md."
         ),
     )
     parser.add_argument(
@@ -378,7 +439,7 @@ def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
         "--input",
         type=Path,
         default=None,
-        help="Path to curated digest JSON (default: data/curated_digest.json, data/curated_overall_digest.json with --overall, or latest file in data/weekly with --weekly)",
+        help="Path to curated digest JSON (default: data/curated_digest.json, data/curated_world_digest.json with --world, data/curated_japan_digest.json with --japan, or latest file in data/weekly with --weekly)",
     )
     parser.add_argument(
         "--digests-dir",
@@ -390,19 +451,19 @@ def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
         "--latest",
         type=Path,
         default=None,
-        help="Path to latest Markdown digest (default: latest.md, latest-overall.md with --overall, or latest-weekly.md with --weekly)",
+        help="Path to latest Markdown digest (default: latest.md, latest-world.md / latest-japan.md with --world / --japan, or latest-weekly.md with --weekly)",
     )
     parser.add_argument(
         "--suffix",
         type=str,
         default=None,
-        help="Optional filename suffix for dated Markdown archive (e.g. '-overall')",
+        help="Optional filename suffix for dated Markdown archive (e.g. '-world')",
     )
     parser.add_argument(
         "--feed-title",
         type=str,
         default=None,
-        help="Heading title for the digest (default: 'AI Briefing', or 'Overall Briefing' with --overall)",
+        help="Heading title for the digest (default: 'AI Briefing', or 'World'/'Japan Briefing' with --world/--japan)",
     )
     parser.add_argument(
         "--jargon-heading",
@@ -421,19 +482,20 @@ def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
     if args.weekly:
         if args.latest is None:
             args.latest = Path("latest-weekly.md")
-    elif args.overall:
+    elif args.world or args.japan:
+        name = "world" if args.world else "japan"
         if args.input is None:
-            args.input = Path("data/curated_overall_digest.json")
+            args.input = Path(f"data/curated_{name}_digest.json")
         if args.latest is None:
-            args.latest = Path("latest-overall.md")
+            args.latest = Path(f"latest-{name}.md")
         if args.suffix is None:
-            args.suffix = "-overall"
+            args.suffix = f"-{name}"
         if args.feed_title is None:
-            args.feed_title = "Overall Briefing"
+            args.feed_title = "World Briefing" if args.world else "Japan Briefing"
         if args.jargon_heading is None:
-            args.jargon_heading = "Jargon Buster"
+            args.jargon_heading = "Key Terms"
         if args.footer_topic is None:
-            args.footer_topic = "Hacker News top discussions"
+            args.footer_topic = "international news RSS feeds" if args.world else "NHK news RSS feeds"
     else:
         if args.input is None:
             args.input = Path("data/curated_digest.json")
