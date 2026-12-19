@@ -1,0 +1,298 @@
+{
+  "date": "2026-12-20",
+  "display_date": "Sunday, December 20",
+  "generated_at": "2026-12-19T22:54:32Z",
+  "lang": "en",
+  "source_type": "hn",
+  "status": "ok",
+  "greeting": "Good Morning",
+  "subtitle": "Your Hacker News AI briefing — tailored for newcomers",
+  "hot_theme_summary": "The AI community is heavily debating model guardrails and safety restrictions, with widespread frustration over major AI labs locking down scientific, biological, and security tools behind enterprise paywalls or strict refusals, sparking developer backlash and calls for open-source alternatives.",
+  "stories": [
+    {
+      "id": 50968353,
+      "rank": 1,
+      "title": "Tell HN: Opus 5.5 refuses to work on any \"biology-adjacent\" code",
+      "url": "https://news.ycombinator.com/item?id=50968353",
+      "domain": "news.ycombinator.com",
+      "hn_url": "https://news.ycombinator.com/item?id=50968353",
+      "points": 861,
+      "comments_count": 292,
+      "is_rising": true,
+      "reading_time_min": 4,
+      "category": "Models & Policy",
+      "is_hot": true,
+      "is_advanced": false,
+      "labels": [
+        "Hot Topic"
+      ],
+      "tldr": "Researchers report that Anthropic's Claude Opus 5.5 is increasingly refusing to process code related to biology, chemistry, and cybersecurity unless users pay for expensive enterprise tiers.",
+      "why_it_matters": "When AI assistants refuse to handle basic scientific or coding tasks due to overzealous safety filters, they become frustratingly unreliable for everyday professionals. This creates a market pressure where closed-source models risk losing users to more permissive open-source alternatives.",
+      "hn_takeaways": [
+        "Labs are accused of bundling valuable real-world capabilities (like biopharma or security tooling) behind expensive corporate contracts.",
+        "Researchers find safety checks unpredictable, working sometimes and arbitrarily blocking legitimate work the next.",
+        "Some commentators argue that essential AI infrastructure should ultimately be regulated as a public utility."
+      ],
+      "jargon_buster": [
+        {
+          "term": "Frontier Model",
+          "meaning": "The most advanced, capable, and expensive AI models currently available from leading labs."
+        },
+        {
+          "term": "Guardrails",
+          "meaning": "Safety filters and programming constraints built into an AI to prevent it from generating dangerous or harmful content."
+        }
+      ],
+      "lang": "en",
+      "source_type": "hn",
+      "translations": {
+        "ja": {
+          "title": "HNでの話題: Opus 5.5が「生物学関連」のコードを一切拒否",
+          "category": "モデルとポリシー",
+          "tldr": "AnthropicのClaude Opus 5.5が、高価なエンタープライズプランに加入しない限り、生物学、化学、サイバーセキュリティに関連するコードの処理をますます拒否していると研究者らが報告しています。",
+          "why_it_matters": "過剰な安全性フィルターのためにAIアシスタントが基本的な科学やコーディングのタスクを拒否すると、日々の業務において非常に信頼性が低くなります。これにより、クローズドソースモデルがより寛容なオープンソースの代替案にユーザーを奪われる市場圧力が生まれます。",
+          "hn_takeaways": [
+            "研究所は、実際の現場で有用な機能（バイオ医薬品やセキュリティツールなど）を高額な法人契約の裏に抱き合わせていると非難されている。",
+            "安全性チェックの予測がつかず、ある時は機能するのに、次の瞬間には正当な作業が恣意的にブロックされると研究者は指摘している。",
+            "不可欠なAIインフラは、最終的には公共インフラとして規制されるべきだと主張するコメントもある。"
+          ],
+          "jargon_buster": [
+            {
+              "term": "Frontier Model",
+              "meaning": "主要なAI研究所から現在提供されている、最も先進的で能力が高く、コストのかかるAIモデル。"
+            },
+            {
+              "term": "Guardrails",
+              "meaning": "危険有害なコンテンツの生成を防ぐため、AIに組み込まれた安全性フィルターやプログラミング上の制約。"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 50953208,
+      "rank": 2,
+      "title": "GPT‑Live‑1.2 with full-duplex video",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+      "domain": "openai.com",
+      "hn_url": "https://news.ycombinator.com/item?id=50953208",
+      "points": 468,
+      "comments_count": 205,
+      "is_rising": false,
+      "reading_time_min": 3,
+      "category": "Releases",
+      "is_hot": true,
+      "is_advanced": false,
+      "labels": [
+        "Hot Topic"
+      ],
+      "tldr": "OpenAI has rolled out GPT-Live-1.2, introducing full-duplex video capabilities for real-time visual and conversational interactions.",
+      "why_it_matters": "Real-time video and audio processing allows AI models to act as interactive companions that can see your screen or surroundings live. This transforms AI from a simple text-box tool into an active assistant that can guide you through tasks step-by-step as they happen.",
+      "hn_takeaways": [
+        "Users are beginning to integrate real-time video models into hardware and gaming setups as interactive live companions.",
+        "Some users note that while capabilities improve, conversational nuances can fluctuate across model versions.",
+        "There is consumer confusion regarding OpenAI's product naming and strategy for these specialized live releases."
+      ],
+      "jargon_buster": [
+        {
+          "term": "Full-Duplex",
+          "meaning": "The ability to transmit and receive data (like audio or video) simultaneously, enabling natural, zero-lag conversations without taking turns."
+        }
+      ],
+      "lang": "en",
+      "source_type": "hn",
+      "translations": {
+        "ja": {
+          "title": "全二重ビデオ対応のGPT-Live-1.2が登場",
+          "category": "リリース",
+          "tldr": "OpenAIは、リアルタイムの視覚的・会話的インタラクションに向けた全二重ビデオ機能を導入した「GPT-Live-1.2」を展開しました。",
+          "why_it_matters": "リアルタイムのビデオおよび音声処理により、AIモデルはユーザーの画面や周囲の状況をライブで確認できる対話型コンパニオンとして機能します。これにより、AIは単なるテキストボックス型のツールから、タスクをその場で段階的にガイドしてくれるアクティブなアシスタントへと変貌します。",
+          "hn_takeaways": [
+            "ユーザーは、リアルタイムのビデオモデルをハードウェアやゲームのセットアップにインタラクティブなライブコンパニオンとして統合し始めている。",
+            "機能が向上する一方で、モデルのバージョン間で会話のニュアンスが変動することがあると指摘するユーザーもいる。",
+            "OpenAIの製品命名規則や、こうした特殊なライブリリースに関する戦略について消費者の混乱が見られる。"
+          ],
+          "jargon_buster": [
+            {
+              "term": "Full-Duplex",
+              "meaning": "音声やビデオなどのデータを同時に送受信する能力のことで、順番を待つことなく自然でラグのない会話を可能にする。"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 50956530,
+      "rank": 3,
+      "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
+      "url": "https://github.com/V3sr/chonk.cpp",
+      "domain": "github.com",
+      "hn_url": "https://news.ycombinator.com/item?id=50956530",
+      "points": 408,
+      "comments_count": 116,
+      "is_rising": false,
+      "reading_time_min": 3,
+      "category": "Open Source Models",
+      "is_hot": false,
+      "is_advanced": true,
+      "labels": [
+        "Advanced"
+      ],
+      "tldr": "A new open-source implementation called 'chonk.cpp' achieves a blazing 107.9 tokens per second on a single consumer graphics card using Mistral 5 Nano.",
+      "why_it_matters": "Running powerful AI models quickly on standard home computers used to require massive, expensive server hardware. Breakthroughs in efficient local runtimes mean everyday users can run smart models locally with high speed and low energy use.",
+      "hn_takeaways": [
+        "Community benchmarks show massive speedups in processing long prompts (prefill) on consumer hardware like the RTX 3090.",
+        "Optimized local engines make running large open-source models practical on standard desktop and laptop setups.",
+        "Users appreciate hardware flexibility that allows memory offloading between GPUs and system RAM."
+      ],
+      "jargon_buster": [
+        {
+          "term": "Tokens per Second (tok/s)",
+          "meaning": "A standard speed metric measuring how many pieces of words an AI model can generate or read per second."
+        },
+        {
+          "term": "Prefill",
+          "meaning": "The initial phase where an AI model reads and processes your input prompt before it starts generating a response."
+        },
+        {
+          "term": "VRAM",
+          "meaning": "Video RAM, specialized high-speed memory on a graphics card crucial for holding and running AI models locally."
+        }
+      ],
+      "lang": "en",
+      "source_type": "hn",
+      "translations": {
+        "ja": {
+          "title": "Show HN: Mistral 5 Nano (95B)をRTX 3090 1基で秒間107.9トークンを達成",
+          "category": "オープンソースモデル",
+          "tldr": "「chonk.cpp」と呼ばれる新しいオープンソースの実装により、単一のコンシューマー向けグラフィックカード上でMistral 5 Nanoを使用し、秒間107.9トークンという驚異的な速度を実現しました。",
+          "why_it_matters": "強力なAIモデルを通常の家庭用パソコンで高速に実行するには、従来は大規模で高価なサーバーハードウェアが必要でした。効率的なローカルランタイムのブレークスルーにより、一般ユーザーでもスマートなモデルを高速かつ低消費電力でローカル実行できるようになりました。",
+          "hn_takeaways": [
+            "RTX 3090などのコンシューマー向けハードウェアにおいて、長大なプロンプトの処理（プリフィル）速度が大幅に向上していることがコミュニティのベンチマークで示されている。",
+            "最適化されたローカルエンジンにより、大規模なオープンソースモデルを標準的なデスクトップやノートPCの環境で実用的に実行できる。",
+            "GPUとシステムRAMの間でメモリをオフロードできる柔軟なハードウェア構成がユーザーに評価されている。"
+          ],
+          "jargon_buster": [
+            {
+              "term": "Tokens per Second (tok/s)",
+              "meaning": "AIモデルが1秒間に生成または読み取ることができる単語の断片（トークン）の数を示す標準的な速度指標。"
+            },
+            {
+              "term": "Prefill",
+              "meaning": "AIモデルが応答の生成を開始する前に、入力プロンプトを読み込んで処理する初期フェーズ。"
+            },
+            {
+              "term": "VRAM",
+              "meaning": "ビデオRAM。AIモデルをローカルに保持して実行するために不可欠な、グラフィックカード上の特殊な高速メモリ。"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 50952346,
+      "rank": 4,
+      "title": "Run Gemma 4 faster on desktop with new LiteRT accelerators",
+      "url": "https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/",
+      "domain": "developers.googleblog.com",
+      "hn_url": "https://news.ycombinator.com/item?id=50952346",
+      "points": 228,
+      "comments_count": 48,
+      "is_rising": false,
+      "reading_time_min": 3,
+      "category": "Hardware & Efficiency",
+      "is_hot": false,
+      "is_advanced": false,
+      "labels": [],
+      "tldr": "Google updated its LiteRT accelerators to help users run compact Gemma models significantly faster and with lower energy usage on desktop hardware.",
+      "why_it_matters": "Optimizing AI to run efficiently on consumer chips like Apple Silicon or PC neural processors means users can summarize documents locally without draining laptop batteries or sending private data to the cloud.",
+      "hn_takeaways": [
+        "Smaller, efficient local models are gaining attention for practical daily tasks like document summarization.",
+        "Hardware-specific accelerators (like neural engines) offer massive energy savings compared to running tasks on standard graphics cards.",
+        "Developers are eager to see how smaller on-device models will continue to evolve in upcoming iterations."
+      ],
+      "jargon_buster": [
+        {
+          "term": "Neural Engine / NPU",
+          "meaning": "A specialized computer chip designed specifically to run artificial intelligence and machine learning tasks efficiently."
+        }
+      ],
+      "lang": "en",
+      "source_type": "hn",
+      "translations": {
+        "ja": {
+          "title": "新しいLiteRTアクセラレータでデスクトップ上のGemma 4がさらに高速に",
+          "category": "ハードウェアと効率化",
+          "tldr": "Googleは、ユーザーがコンパクトなGemmaモデルをデスクトップハードウェア上で大幅に高速かつ低消費電力で実行できるように、LiteRTアクセラレータをアップデートしました。",
+          "why_it_matters": "Apple SiliconやPCのニューラルプロセッサなどのコンシューマー向けチップ上でAIが効率的に動作するよう最適化されれば、ノートPCのバッテリーを消耗させたり、プライベートなデータをクラウドに送信したりすることなく、ローカルでドキュメントの要約などを行うことができます。",
+          "hn_takeaways": [
+            "文書の要約などの実用的な日々のタスクにおいて、小型で効率的なローカルモデルが注目を集めている。",
+            "標準的なグラフィックカードでタスクを実行するのと比較して、ハードウェア特化型アクセラレータ（ニューラルエンジンなど）は圧倒的な省電力性を発揮する。",
+            "今後のイテレーションで小型のオンデバイスモデルがどのように進化し続けるのか、開発者たちは期待を寄せている。"
+          ],
+          "jargon_buster": [
+            {
+              "term": "Neural Engine / NPU",
+              "meaning": "人工知能や機械学習のタスクを効率的に実行するために特化して設計された専用のコンピュータチップ。"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 50947359,
+      "rank": 5,
+      "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
+      "url": "https://github.com/web-casa/divemakeup",
+      "domain": "github.com",
+      "hn_url": "https://news.ycombinator.com/item?id=50947359",
+      "points": 293,
+      "comments_count": 124,
+      "is_rising": false,
+      "reading_time_min": 3,
+      "category": "Tools & Agents",
+      "is_hot": false,
+      "is_advanced": false,
+      "labels": [],
+      "tldr": "Developers have released a lightweight Go-based alternative to OpenAI Skydive, designed to make desktop automation agents vastly faster.",
+      "why_it_matters": "Desktop AI agents that control your computer often consume enormous amounts of data and tokens by constantly taking screenshots. Faster, open-source alternatives help developers build automated workflows without burning through usage limits or wasting compute power.",
+      "hn_takeaways": [
+        "Users point out that relying purely on continuous screen recording is resource-heavy compared to direct API integrations.",
+        "Speed is highlighted as a major differentiator for efficient computer-use agent frameworks.",
+        "Optimizing token and resource usage is critical for making autonomous desktop agents affordable for daily work."
+      ],
+      "jargon_buster": [
+        {
+          "term": "Computer Use Agent",
+          "meaning": "An AI system capable of interacting with desktop software by viewing screens, clicking buttons, and typing like a human."
+        }
+      ],
+      "lang": "en",
+      "source_type": "hn",
+      "translations": {
+        "ja": {
+          "title": "OpenAI Skydiveの代替となる、Go製で約30MBのオープンソースツール",
+          "category": "ツールとエージェント",
+          "tldr": "デスクトップ自動化エージェントを劇的に高速化するために設計された、OpenAI Skydiveの軽量なGo言語製代替ツールが開発者によってリリースされました。",
+          "why_it_matters": "コンピューターを操作するデスクトップAIエージェントは、常にスクリーンショットを撮影するため、膨大なデータとトークンを消費しがちです。より高速なオープンソースの代替案は、使用制限を使い果たしたり計算能力を無駄にしたりすることなく、開発者が自動化ワークフローを構築するのに役立ちます。",
+          "hn_takeaways": [
+            "直接的なAPI統合と比較して、継続的な画面録画だけに依存することはリソースの消費が大きいとユーザーは指摘している。",
+            "効率的なコンピューター操作エージェントのフレームワークにおいて、速度が重要な差別化要因として強調されている。",
+            "自律型デスクトップエージェントを日々の業務で手頃な価格で利用できるようにするためには、トークンとリソースの最適化が不可欠である。"
+          ],
+          "jargon_buster": [
+            {
+              "term": "Computer Use Agent",
+              "meaning": "画面の閲覧、ボタンのクリック、人間のようなタイピングを通じて、デスクトップソフトウェアと対話できるAIシステム。"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "translations": {
+    "ja": {
+      "hot_theme_summary": "AIコミュニティの間では、モデルのガードレールや安全性の制限を巡り激しい議論が交わされています。主要なAI研究所が科学、バイオ、セキュリティに関するツールをエンタープライズ向けの有料プランや厳格な制限の裏に閉じ込めていることに対する不満が広がっており、開発者の反発やオープンソースの代替案を求める声に火がついています。"
+    }
+  }
+}

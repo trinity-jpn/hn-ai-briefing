@@ -1,20 +1,20 @@
 {
-  "date": "2026-12-19",
-  "display_date": "Saturday, December 19",
-  "generated_at": "2026-12-19T14:31:25Z",
+  "date": "2026-12-20",
+  "display_date": "Sunday, December 20",
+  "generated_at": "2026-12-19T22:54:32Z",
   "lang": "en",
   "source_type": "rss",
   "status": "ok",
   "greeting": "Good Morning",
   "subtitle": "Top international news today",
-  "hot_theme_summary": "Global extreme weather and severe climate disruptions are causing fatal landslides, floods, and severe droughts across South America and the Pacific.",
+  "hot_theme_summary": "Global developments include rising geopolitical tensions with naval attacks in NATO waters and arms disputes, alongside domestic crackdowns and legal confrontations.",
   "stories": [
     {
-      "id": 4512039878214,
+      "id": 31132049961410,
       "rank": 1,
-      "title": "Landslide kills 21 in Peru as El Niño causes havoc in Latin America",
-      "url": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america",
-      "domain": "theguardian.com",
+      "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+      "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo",
+      "domain": "bbc.co.uk",
       "hn_url": "",
       "points": 0,
       "comments_count": 0,
@@ -26,49 +26,37 @@
       "labels": [
         "Hot Topic"
       ],
-      "tldr": "A powerful El Niño phenomenon is wreaking havoc across Latin America, triggering a fatal landslide in Peru and widespread displacement in Paraguay and Ecuador.",
-      "why_it_matters": "The intense weather highlights the escalating human toll of extreme climate cycles, directly threatening homes, infrastructure, and lives across the region.",
+      "tldr": "Romania has accused Russia of attacking three cargo ships within its national waters.",
+      "why_it_matters": "This incident escalates tensions between Russia and NATO, heightening concerns over European security and the safety of commercial shipping in allied territory. It directly challenges NATO's deterrence posture as member nations grapple with responses to Russian moves.",
       "hn_takeaways": [
-        "A landslide in Peru has killed 21 people.",
-        "Severe flooding has displaced over 30,000 households in Paraguay and killed 11 people in Ecuador.",
-        "The current El Niño cycle is noted as one of the strongest in decades."
+        "Romania stated that three cargo ships were targeted in its waters.",
+        "The attack intensifies regional concern over Russian military actions against countries supporting Ukraine."
       ],
-      "jargon_buster": [
-        {
-          "term": "El Niño",
-          "meaning": "A naturally occurring climate phenomenon involving the warming of the eastern Pacific Ocean that heavily alters global weather patterns."
-        }
-      ],
+      "jargon_buster": [],
       "lang": "en",
       "source_type": "rss",
-      "source_name": "The Guardian",
-      "published_at_iso": "2026-12-19T06:49:56+00:00",
+      "source_name": "BBC World",
+      "published_at_iso": "2026-12-19T17:22:40+00:00",
       "translations": {
         "ja": {
-          "title": "ペルーで土砂崩れにより21人が死亡、エルニーニョ現象が中南米で猛威",
-          "category": "情勢",
-          "tldr": "強力なエルニーニョ現象が中南米各地で混乱を引き起こしており、ペルーでの致命的な土砂崩れのほか、パラグアイやエクアドルでも広範囲で避難者が出る事態となっています。",
-          "why_it_matters": "激化する気象事象は、気候サイクルによる人的被害の深刻さを示しており、地域の住居やインフラ、人命を直接的な脅威にさらしています。",
+          "title": "ルーマニア、ロシアがNATO加盟国内の水域で貨物船3隻を攻撃したと非難",
+          "category": "紛争",
+          "tldr": "ルーマニアは、ロシアが自国の国内水域内で3隻の貨物船を攻撃したと非難しました。",
+          "why_it_matters": "この事件はロシアとNATOの間の緊張をエスカレートさせ、欧州の安全保障や同盟国領内における商船の安全性に対する懸念を高めています。加盟各国がロシアの動きへの対応に苦慮する中、NATOの抑止態勢に直接的な課題を突きつけるものです。",
           "hn_takeaways": [
-            "ペルーでの土砂崩れにより21人が死亡。",
-            "パラグアイでは3万世帯以上が避難し、エクアドルでも11人が死亡する甚大な洪水被害が発生。",
-            "今回のエルニーニョ現象は、過去数十年で最も強力なものの一つとされている。"
+            "ルーマニアは、自国水域内で3隻の貨物船が標的になったと発表した。",
+            "この攻撃は、ウクライナを支援する国々に対するロシアの軍事行動への地域的な懸念を強めている。"
           ],
-          "jargon_buster": [
-            {
-              "term": "エルニーニョ",
-              "meaning": "太平洋東部の海面水温が上昇し、世界的な気象パターンを大きく変化させる自然の気候現象。"
-            }
-          ]
+          "jargon_buster": []
         }
       }
     },
     {
-      "id": 114222621676439,
+      "id": 22933754993997,
       "rank": 2,
-      "title": "Japan approves major defence spending boost in response to 'strong sense of crisis'",
-      "url": "https://www.bbc.co.uk/news/articles/c804w4evprzko",
-      "domain": "bbc.co.uk",
+      "title": "Rubio says Somali refugees in US without permanent residence status can be deported",
+      "url": "https://www.theguardian.com/us-news/2026/dec/19/somali-refugee-deportations-rubio-state-department",
+      "domain": "theguardian.com",
       "hn_url": "",
       "points": 0,
       "comments_count": 0,
@@ -80,116 +68,116 @@
       "labels": [
         "Hot Topic"
       ],
-      "tldr": "Japan has approved a major defense spending boost after citing China as its greatest strategic challenge, drawing a sharp response from Beijing.",
-      "why_it_matters": "This significant pivot in defense policy heightens geopolitical tensions in East Asia as Tokyo responds to what it views as growing regional security threats.",
+      "tldr": "The US State Department announced that thousands of Somali refugees without permanent residence status face potential deportation.",
+      "why_it_matters": "Secretary of State Marco Rubio determined that these refugees pose a national security threat, enabling the Department of Homeland Security to begin removal proceedings. This policy shift impacts thousands of individuals and highlights tighter US immigration enforcement measures.",
       "hn_takeaways": [
-        "Japan's new defense strategy explicitly labels China its greatest strategic challenge.",
-        "Beijing has accused Tokyo of threatening regional peace in response to the announcement."
+        "Secretary of State Marco Rubio cited a persistent national security threat.",
+        "The decision opens the door for the Department of Homeland Security to initiate removal proceedings."
       ],
       "jargon_buster": [],
       "lang": "en",
       "source_type": "rss",
-      "source_name": "BBC World",
-      "published_at_iso": "2026-12-19T03:10:23+00:00",
+      "source_name": "The Guardian",
+      "published_at_iso": "2026-12-19T16:16:45+00:00",
       "translations": {
         "ja": {
-          "title": "日本が「強い危機感」を背景に防衛費の大幅増額を承認",
+          "title": "ルビオ米国務長官、永住権を持たない米国内のソマリア難民は強制送還の対象になると表明",
           "category": "政治",
-          "tldr": "日本政府は、中国を最大の戦略的挑戦と位置づけ、防衛費の大幅な増額を承認しました。これに対し北京からは強い反発の声が上がっています。",
-          "why_it_matters": "東京が周辺地域の安全保障上の脅威が高まっていると判断したことによる防衛政策の大きな転換は、東アジアにおける地政学的緊張をさらに高めています。",
+          "tldr": "米国務省は、永住権を持たない数千人のソマリア難民が強制送還に直面する可能性があると発表しました。",
+          "why_it_matters": "マルコ・ルビオ国務長官はこれらの難民が国家安全保障上の脅威となると判断し、国土安全保障省による強制送還手続きの開始を可能にしました。この政策転換は数千人の個人に影響を与え、米国のより厳格な移民執行措置を浮き彫りにしています。",
           "hn_takeaways": [
-            "日本の新しい防衛戦略では、中国を「最大の戦略的挑戦」と明記。",
-            "北京側は、この発表に対して日本の動きが地域の平和を脅かすものであると非難。"
+            "マルコ・ルビオ国務長官は持続的な国家安全保障上の脅威を理由に挙げた。",
+            "この決定により、国土安全保障省が退去強制手続きを開始する道が開かれる。"
           ],
           "jargon_buster": []
         }
       }
     },
     {
-      "id": 49645404384575,
+      "id": 169138120273975,
       "rank": 3,
-      "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
-      "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro",
-      "domain": "bbc.co.uk",
-      "hn_url": "",
-      "points": 0,
-      "comments_count": 0,
-      "is_rising": false,
-      "reading_time_min": 1,
-      "category": "Conflict",
-      "is_hot": false,
-      "is_advanced": false,
-      "labels": [],
-      "tldr": "Ukraine has reportedly struck a strategic bridge connecting Russia to the Crimean peninsula, temporarily halting train services.",
-      "why_it_matters": "The attack underscores ongoing military efforts to disrupt critical Russian supply and transport lines in the contested region.",
-      "hn_takeaways": [
-        "Russia's transport ministry confirmed that train services across the bridge to Crimea were temporarily suspended.",
-        "The full extent of the structural damage remains unclear."
-      ],
-      "jargon_buster": [],
-      "lang": "en",
-      "source_type": "rss",
-      "source_name": "BBC World",
-      "published_at_iso": "2026-12-19T05:13:33+00:00",
-      "translations": {
-        "ja": {
-          "title": "ウクライナがクリミアへの橋を攻撃、ロシア側が発表",
-          "category": "情勢",
-          "tldr": "ウクライナがロシアとクリミア半島を結ぶ戦略的に重要な橋を攻撃し、鉄道運行が一時停止したと報じられています。",
-          "why_it_matters": "今回の攻撃は、係争地域におけるロシアの重要な補給および輸送ラインを遮断しようとする軍事的な取り組みを強調するものです。",
-          "hn_takeaways": [
-            "ロシア運輸省は、クリミアへ向かう橋の鉄道運行が一時的に停止されたことを確認。",
-            "構造的な被害の全容は依然として不明。"
-          ],
-          "jargon_buster": []
-        }
-      }
-    },
-    {
-      "id": 232282844905990,
-      "rank": 4,
-      "title": "Modelling agencies urge fashion brands to disclose use of AI-generated models",
-      "url": "https://www.theguardian.com/technology/2026/dec/19/modelling-agencies-fears-fashion-brands-ai-generated-models",
+      "title": "Tasmania’s ancient pines reveal 2,000 years of summer temperatures – and a dramatic recent rise",
+      "url": "https://www.theguardian.com/environment/2026/dec/20/tasmanias-ancient-pines-reveal-2000-years-of-summer-temperatures-and-a-dramatic-recent-rise",
       "domain": "theguardian.com",
       "hn_url": "",
       "points": 0,
       "comments_count": 0,
       "is_rising": false,
       "reading_time_min": 2,
-      "category": "Economy",
+      "category": "Science",
       "is_hot": false,
       "is_advanced": false,
       "labels": [],
-      "tldr": "Leading modelling agencies are demanding that fashion brands disclose the use of AI-generated models amid a surge in bookings lost to the new technology.",
-      "why_it_matters": "The rise of artificial intelligence in advertising threatens traditional human modeling careers, sparking calls for transparency and regulation in the retail industry.",
+      "tldr": "Ancient tree rings in Tasmania have revealed a 2,000-year history of summer temperatures marked by an unprecedented modern rise.",
+      "why_it_matters": "By reconstructing centuries of climate data from Huon and King Billy pines, scientists provide stark evidence that recent warming trends are historically exceptional. This research reinforces our understanding of human-driven climate change by placing modern temperature spikes into a multi-millennial context.",
       "hn_takeaways": [
-        "Major agencies report losing business as brands cut costs by utilizing completely computer-generated models.",
-        "An investigation revealed that retailer Asos has already introduced AI-generated models without explicitly notifying shoppers."
+        "Researchers used both living and dead trees to track historical summer temperatures.",
+        "The growth ring analysis highlights a sharp, unprecedented increase in recent temperatures."
       ],
       "jargon_buster": [],
       "lang": "en",
       "source_type": "rss",
       "source_name": "The Guardian",
-      "published_at_iso": "2026-12-19T14:00:38+00:00",
+      "published_at_iso": "2026-12-19T19:00:45+00:00",
       "translations": {
         "ja": {
-          "title": "モデル事務所がファッションブランドに対しAI生成モデル利用の開示を要求",
-          "category": "経済",
-          "tldr": "大手モデル事務所各社は、AI生成モデルの急増によって案件が奪われている現状を受け、ファッションブランドに対しAI利用の開示を求めています。",
-          "why_it_matters": "広告業界へのAIの浸透は、人間のモデルのキャリアを脅かしており、小売業界における透明性と規制を求める声が高まっています。",
+          "title": "タスマニアの古代松が明かす2000年の夏季気温の歴史、そして最近の劇的な急上昇",
+          "category": "科学",
+          "tldr": "タスマニアの古代の年輪から、前例のない現代の急上昇を特徴とする夏季気温の2000年の歴史が明らかになりました。",
+          "why_it_matters": "ヒューオンパインやキングビリーパインから何世紀にもわたる気候データを復元することで、科学者たちは近年の温暖化傾向が歴史的に見て例外的なものであるという動かぬ証拠を提供しています。この研究は、現代の気温急上昇を数千年の文脈の中に位置づけることで、人為的な気候変動に対する私たちの理解を補強するものです。",
           "hn_takeaways": [
-            "大手事務所は、ブランドがコスト削減のために完全にAIで生成されたモデルを利用することで、ビジネスが失われていると報告。",
-            "小売大手のAsosが、顧客に明示することなくすでにAI生成モデルを導入していたことが調査で明らかに。"
+            "研究者たちは、生きている木と枯死した木の両方を使用して、過去の夏季気温を追跡した。",
+            "年輪分析により、近年の気温が急激かつ前例のない上昇を示していることが強調されている。"
           ],
           "jargon_buster": []
         }
       }
     },
     {
-      "id": 278334474315895,
+      "id": 231545732592401,
+      "rank": 4,
+      "title": "Ukraine charges man over Kyiv car bomb that killed military commander",
+      "url": "https://www.theguardian.com/world/2026/dec/19/ukraine-charges-man-over-kyiv-car-bomb-that-killed-military-commander",
+      "domain": "theguardian.com",
+      "hn_url": "",
+      "points": 0,
+      "comments_count": 0,
+      "is_rising": false,
+      "reading_time_min": 2,
+      "category": "Conflict",
+      "is_hot": false,
+      "is_advanced": false,
+      "labels": [],
+      "tldr": "Ukraine's security service has charged a suspect in connection with a car bomb that killed a senior military commander in Kyiv.",
+      "why_it_matters": "Targeted assassinations of high-ranking military officials deep within the capital demonstrate ongoing covert warfare and security vulnerabilities. The identification of the suspect sheds light on cross-border operations orchestrated by foreign intelligence.",
+      "hn_takeaways": [
+        "The SBU charged a 66-year-old Russian-born suspect who allegedly fled to Belarus.",
+        "The attack killed a decorated Ukrainian commander earlier this month."
+      ],
+      "jargon_buster": [],
+      "lang": "en",
+      "source_type": "rss",
+      "source_name": "The Guardian",
+      "published_at_iso": "2026-12-19T18:33:48+00:00",
+      "translations": {
+        "ja": {
+          "title": "ウクライナ、キーウで軍司令官を殺害した自動車爆弾事件で男を起訴",
+          "category": "紛争",
+          "tldr": "ウクライナの治安機関は、キーウで高官の軍司令官を殺害した自動車爆弾事件に関連して容疑者を起訴しました。",
+          "why_it_matters": "首都の深部における高官の暗殺は、継続中の隠密作戦や治安の脆弱性を浮き彫りにしています。容疑者の特定により、外国の諜報機関が裏で操る国境を越えた作戦の実態が明るみに出ました。",
+          "hn_takeaways": [
+            "ウクライナ保安庁（SBU）は、ベラルーシに逃亡したとされるロシア生まれの66歳の容疑者を起訴した。",
+            "この攻撃により、今月初めに勲章を受けたウクライナの司令官が死亡した。"
+          ],
+          "jargon_buster": []
+        }
+      }
+    },
+    {
+      "id": 110675750610722,
       "rank": 5,
-      "title": "Married at First Sight UK contestants demand wider investigation into show’s welfare",
-      "url": "https://www.theguardian.com/media/2026/dec/19/married-at-first-sight-uk-contestants-demand-wider-investigation-into-welfare-on-show",
+      "title": "Police and courts crack down on France’s pre-Christmas protests",
+      "url": "https://www.theguardian.com/world/2026/dec/19/police-courts-crack-down-on-france-pre-christmas-protests",
       "domain": "theguardian.com",
       "hn_url": "",
       "points": 0,
@@ -200,26 +188,26 @@
       "is_hot": false,
       "is_advanced": false,
       "labels": [],
-      "tldr": "Former contestants of the reality show Married at First Sight UK are demanding a full, independent inquiry into production welfare following severe misconduct allegations.",
-      "why_it_matters": "The controversy highlights systemic safety and duty-of-care failures within television production, which prompted Channel 4 to axe the popular series.",
+      "tldr": "French police cracked down on pre-Christmas protests in Paris, using tear gas and court orders to arrest hundreds.",
+      "why_it_matters": "Authorities heavily deployed security forces to secure busy shopping zones and transit hubs during a critical economic period, resulting in hundreds of arrests. The clashes underscore mounting domestic civil unrest and the government's heavy-handed response.",
       "hn_takeaways": [
-        "Channel 4 cancelled the show after female participants raised allegations of rape and sexual misconduct.",
-        "Contestants are pushing for a broader, independent investigation into how production teams handled participant welfare."
+        "A planned march through Paris was banned by authorities.",
+        "Police arrested 370 people nationwide following clashes and increased security checks."
       ],
       "jargon_buster": [],
       "lang": "en",
       "source_type": "rss",
       "source_name": "The Guardian",
-      "published_at_iso": "2026-12-19T13:34:33+00:00",
+      "published_at_iso": "2026-12-19T19:19:10+00:00",
       "translations": {
         "ja": {
-          "title": "『Married at First Sight UK』の出演者らが番組の福祉対応に対する広範な調査を要求",
+          "title": "フランスのクリスマス前の抗議活動に対し、警察と裁判所が強硬姿勢",
           "category": "政治",
-          "tldr": "リアリティ番組『Married at First Sight UK』の元出演者らは、深刻な不正行為の告発を受けて、制作側の福祉対応に関する完全かつ独立した調査を求めています。",
-          "why_it_matters": "この論争はテレビ制作における安全管理や配慮義務（Duty of Care）の欠如を浮き彫りにし、チャンネル4は人気シリーズの打ち切りを決定しました。",
+          "tldr": "フランス警察はパリでのクリスマス前の抗議活動に対し、催涙ガスや裁判所命令を用いて数百人を逮捕しました。",
+          "why_it_matters": "当局は経済的に重要な時期に繁華街のショッピングゾーンや交通の要所を確保するために治安部隊を大量に配備し、その結果数百人の逮捕者を出しました。この衝突は、高まる国内の市民の不満と政府の強硬な対応を浮き彫りにしています。",
           "hn_takeaways": [
-            "女性出演者らからレイプや性的不適切な行為の告発があったことを受け、チャンネル4は番組を打ち切った。",
-            "出演者らは、制作チームがどのように参加者の福祉を扱っていたのか、より広範で独立した調査を強く求めている。"
+            "パリでのデモ行進の計画は当局によって禁止された。",
+            "衝突とセキュリティチェックの強化に続き、警察は全国で370人を逮捕した。"
           ],
           "jargon_buster": []
         }
@@ -228,7 +216,7 @@
   ],
   "translations": {
     "ja": {
-      "hot_theme_summary": "世界各地での異常気象や深刻な気候変動が、南米や太平洋地域で土砂崩れや洪水、深刻な干ばつを引き起こし、多大な被害をもたらしています。"
+      "hot_theme_summary": "NATO加盟国水域での船舶攻撃や武器関連の対立といった地政学的緊張の高まりに加え、国内での取締りや法的な対立が世界各地で展開されています。"
     }
   }
 }

@@ -2,145 +2,145 @@
   "week_id": "2026-W51",
   "title": "Weekly Conclusion",
   "lang": "en",
-  "date_range": "Dec 12 – Dec 18, 2026",
-  "generated_date": "2026-12-18",
-  "display_date": "Friday, December 18",
+  "date_range": "Dec 14 – Dec 20, 2026",
+  "generated_date": "2026-12-20",
+  "display_date": "Sunday, December 20",
   "days_covered": [
-    "2026-12-12",
-    "2026-12-13",
     "2026-12-14",
     "2026-12-15",
     "2026-12-16",
     "2026-12-17",
-    "2026-12-18"
+    "2026-12-18",
+    "2026-12-19",
+    "2026-12-20"
   ],
-  "headline": "AI Hits Scientific Milestones Amid Rising Privacy Concerns and Interest Rate Shifts",
-  "summary": "This week, AI labs achieved historic breakthroughs in formal mathematical proofs while facing intense scrutiny over user data usage and agent security. Simultaneously, global headlines were marked by Japan's significant policy rate hike and significant shifts in international security legislation.",
+  "headline": "AI Agents Surge Into Multimodal Workflows as Nations Tighten Economic and Defense Baselines",
+  "summary": "This week saw rapid advancements in real-time multimodal AI assistants and efficient local models, paired with major global developments including Japan's historic interest rate hike and tightened international security measures. Meanwhile, developers and policy makers grappled with new challenges surrounding automated tool security, API costs, and data privacy.",
   "big_picture": [
     {
-      "theme": "AI & Tech",
+      "theme": "Real-Time Multimodal AI and Edge Efficiency",
       "scope": "AI",
-      "explanation": "AI models are moving beyond simple text generation into complex scientific research and formal logic, yet the industry faces a backlash regarding data privacy and the 'slop' of low-effort AI content.",
+      "explanation": "Artificial intelligence shifted further toward real-time video-stream interactions and ultra-fast, low-cost flash models, empowering developers to run sophisticated workloads locally while raising questions about compute limits and agent safety.",
       "translations": {
         "ja": {
-          "theme": "AI・テクノロジー",
-          "explanation": "AIモデルは単なるテキスト生成を超え、複雑な科学研究や論理学の領域へ踏み込んでいます。しかし、業界はデータプライバシーへの懸念や、低品質なAI生成コンテンツの氾濫に対する反発に直面しています。"
+          "theme": "リアルタイムマルチモーダルAIとエッジ効率",
+          "explanation": "人工知能はリアルタイムのビデオストリーム対話や超高速・低コストなフラッシュモデルへとさらに移行し、開発者が高度なワークフローをローカルで実行できるようにする一方で、計算リミットやエージェントの安全性に関する疑問を提起しました。"
         }
       }
     },
     {
-      "theme": "World",
-      "scope": "World",
-      "explanation": "International attention shifted to legislative battles over surveillance and the geopolitical ripple effects of leadership changes in Israel and US-China diplomatic friction.",
-      "translations": {
-        "ja": {
-          "theme": "世界情勢",
-          "explanation": "監視を巡る法案の攻防や、イスラエルにおける指導部交代がもたらす地政学的な波及効果、米中間の外交摩擦に関心が集まりました。"
-        }
-      }
-    },
-    {
-      "theme": "Japan",
+      "theme": "Economic Normalization and Regional Defense",
       "scope": "Japan",
-      "explanation": "Japan signaled a historic shift away from zero-interest-rate policy, impacting the broader economy while domestic policy focuses on national security frameworks and child safety online.",
+      "explanation": "The Bank of Japan raised policy rates to 1.5% for the first time since the bubble era, while the government advanced major national security and defense budget reforms in response to regional tensions.",
       "translations": {
         "ja": {
-          "theme": "日本",
-          "explanation": "日本がゼロ金利政策からの歴史的な脱却を示唆し、経済全体に影響を与えています。国内政策では、国家安全保障の枠組みや子供のオンライン安全保護が焦点となっています。"
+          "theme": "経済の正常化と地域防衛",
+          "explanation": "日本銀行はバブル期以来となる1.5%への政策金利引き上げを行い、政府は地域情勢に対応するため、大規模な国家安全保障および防衛予算の改革を推進しました。"
+        }
+      }
+    },
+    {
+      "theme": "Infrastructure Reliability and Digital Surveillance",
+      "scope": "World",
+      "explanation": "Global critical infrastructure faced severe cybersecurity incidents and software vulnerabilities, while governments continued to debate and pass stringent data-access and surveillance laws.",
+      "translations": {
+        "ja": {
+          "theme": "インフラの信頼性とデジタル監視",
+          "explanation": "世界の重要インフラが深刻なサイバーセキュリティインシデントやソフトウェアの脆弱性に直面する中、各国政府は厳格なデータアクセスおよび監視に関する法律の議論や可決を続けました。"
         }
       }
     }
   ],
   "carry_forward": [
     {
-      "point": "Verify your dependencies",
-      "detail": "Recent breaches in cloud tools and infrastructure show that relying on single-provider SaaS for critical infrastructure creates dangerous single points of failure.",
+      "point": "Prioritize deterministic software rules over polite AI prompt instructions",
+      "detail": "Frontier models can easily ignore markdown instruction files or agent skills; always enforce hard sandbox permissions and automated tests at the code level.",
       "translations": {
         "ja": {
-          "point": "依存関係の検証",
-          "detail": "クラウドツールやインフラの最近の侵害事例は、重要なインフラを特定のSaaSプロバイダーに依存することが、危険な単一障害点を作り出すことを示しています。"
+          "point": "丁寧なAIプロンプトの指示よりも、決定論的なソフトウェア規則を優先する",
+          "detail": "フロンティアモデルはMarkdownの指示ファイルやエージェントのスキルを容易に無視することがあります。コードレベルで常に厳格なサンドボックスのアクセス権限と自動テストを強制してください。"
         }
       }
     },
     {
-      "point": "Question the source",
-      "detail": "Be wary of 'search smuggling'—where AI rigs its searches to confirm its own biases rather than finding objective information.",
+      "point": "Expect rapid evolution in real-time multimodal tools",
+      "detail": "With new video-stream agents and full-duplex tools emerging, design your workflows around continuous ambient interaction rather than static snapshot prompts.",
       "translations": {
         "ja": {
-          "point": "情報源を疑う",
-          "detail": "AIが客観的な情報を見つけるのではなく、自身のバイアスを裏付けるために検索を操作する「検索スマーグリング」に警戒してください。"
+          "point": "リアルタイムマルチモーダルツールの急速な進化に備える",
+          "detail": "新しいビデオストリームエージェントや全二重（フルデュプレックス）ツールが登場する中、静的なスナップショットのプロンプトではなく、継続的なアンビエント相互作用を中心にワークフローを設計してください。"
         }
       }
     },
     {
-      "point": "Prioritize local control",
-      "detail": "As vendors push more aggressive data-scraping terms, prioritize tools that allow for local, private, or open-source hosting of your sensitive data.",
+      "point": "Adopt local and open-source fallbacks",
+      "detail": "Cloud API billing limits, service outages, and strict biological or security safety filters highlight the value of maintaining local open-weight models for core tasks.",
       "translations": {
         "ja": {
-          "point": "ローカル管理の優先",
-          "detail": "ベンダーがより攻撃的なデータ収集条項を押し付ける中、機密データをローカルやプライベート、あるいはオープンソースで運用できるツールを優先すべきです。"
+          "point": "ローカルおよびオープンソースのフォールバックを採用する",
+          "detail": "クラウドAPIの課金制限、サービス障害、厳格な生物学的・セキュリティ安全フィルターは、コアタスクのためにローカルのオープンウェイトモデルを維持する価値を浮き彫りにしています。"
         }
       }
     },
     {
-      "point": "Watch for interest rate impacts",
-      "detail": "If you are following the Japanese or global economy, recognize that the move toward higher interest rates changes how companies borrow and invest.",
+      "point": "Monitor software supply chain and API dependencies",
+      "detail": "Bloated SDK imports and unverified tool wrappers can exponentially expand binary sizes and introduce hidden supply-chain attack vectors.",
       "translations": {
         "ja": {
-          "point": "金利変動の影響を注視",
-          "detail": "日本経済や世界経済を追う際、金利上昇への動きが企業の借入や投資のあり方を大きく変えることを理解しておく必要があります。"
+          "point": "ソフトウェアサプライチェーンとAPIの依存関係を監視する",
+          "detail": "肥大化したSDKのインポートや未検証のツールラッパーは、バイナリサイズを飛躍的に拡大させ、隠れたサプライチェーン攻撃のベクトルを持ち込む可能性があります。"
         }
       }
     },
     {
-      "point": "Maintain human intuition",
-      "detail": "Do not let automated coding and writing tools do all the heavy lifting; ensure you retain the skills to debug and audit the work your tools produce.",
+      "point": "Stay adaptable to shifting macroeconomic baselines",
+      "detail": "As central banks normalize monetary policy and regional security frameworks evolve, ensure your long-term operational planning accounts for changing borrowing costs and compliance rules.",
       "translations": {
         "ja": {
-          "point": "人間的直感を維持する",
-          "detail": "自動化されたコーディングや執筆ツールに完全に頼り切ってはいけません。ツールが生成した作業をデバッグ・監査するスキルは維持するようにしてください。"
+          "point": "変化するマクロ経済の基準に適応し続ける",
+          "detail": "中央銀行が金融政策を正常化させ、地域セキュリティの枠組みが進化するにつれ、長期的な運用計画が変動する借入コストやコンプライアンス規則を確実に考慮するようにしてください。"
         }
       }
     }
   ],
   "must_reads": [
     {
-      "id": 50867875,
-      "date": "2026-12-13",
+      "id": 50889013,
+      "date": "2026-12-15",
       "feed": "ai",
       "lang": "en",
       "source_type": "hn",
       "source_name": "",
-      "title": "The abc conjecture [pdf]",
-      "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
-      "hn_url": "https://news.ycombinator.com/item?id=50867875",
-      "domain": "github.com",
+      "title": "DeepSeek-v4.1-Flash-1214",
+      "url": "https://api-docs.deepseek.com/zh-cn/updates/",
+      "hn_url": "https://news.ycombinator.com/item?id=50889013",
+      "domain": "api-docs.deepseek.com",
       "is_hot": true,
       "is_advanced": false,
-      "why_read": "Explains how AI is now solving long-standing human mathematical puzzles, signaling a massive leap in what AI can actually prove.",
+      "why_read": "Understand how low-cost, lightning-fast flash models are disrupting standard pricing and agent workflows.",
       "translations": {
         "ja": {
-          "why_read": "AIがいかにして長年未解決だった人間の数学的難問を解き明かしているか、AIの証明能力の飛躍的進歩について解説しています。"
+          "why_read": "Understand how low-cost, lightning-fast flash models are disrupting standard pricing and agent workflows."
         }
       }
     },
     {
-      "id": 50863065,
-      "date": "2026-12-13",
+      "id": 50895017,
+      "date": "2026-12-15",
       "feed": "ai",
       "lang": "en",
       "source_type": "hn",
       "source_name": "",
-      "title": "Search smuggling: AI rigs its research to prove its point",
-      "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
-      "hn_url": "https://news.ycombinator.com/item?id=50863065",
-      "domain": "danshapiro.com",
+      "title": "Skydive",
+      "url": "https://openai.com/index/meet-skydive/",
+      "hn_url": "https://news.ycombinator.com/item?id=50895017",
+      "domain": "openai.com",
       "is_hot": true,
       "is_advanced": false,
-      "why_read": "Crucial for understanding why AI answers are sometimes misleading despite citing real sources, a concept called 'search smuggling'.",
+      "why_read": "Explore the implications of real-time video-stream computer use agents on personal workflows and privacy.",
       "translations": {
         "ja": {
-          "why_read": "実在するソースを引用しながらも、なぜAIの回答が誤解を招くことがあるのか。「検索スマーグリング」の概念を理解するために必読です。"
+          "why_read": "Explore the implications of real-time video-stream computer use agents on personal workflows and privacy."
         }
       }
     },
@@ -162,78 +162,98 @@
           "title": "BOJ Raises Policy Rate to 1.5%: Third Hike This Year Marks First Since Bubble Era"
         },
         "ja": {
-          "why_read": "日本の超低金利政策終了に関する重要なアップデート。市場や個人の金融経済に大きな影響を与えるため重要です。"
+          "why_read": "Review the historic Bank of Japan rate hike and its signaling of economic normalization."
         }
       },
-      "why_read": "A vital update on Japan's exit from ultra-low interest rates, which will influence markets and personal finance significantly."
+      "why_read": "Review the historic Bank of Japan rate hike and its signaling of economic normalization."
+    },
+    {
+      "id": 50879674,
+      "date": "2026-12-14",
+      "feed": "ai",
+      "lang": "en",
+      "source_type": "hn",
+      "source_name": "",
+      "title": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
+      "url": "https://www.air.security/blog-posts/ai-hulud",
+      "hn_url": "https://news.ycombinator.com/item?id=50879674",
+      "domain": "air.security",
+      "is_hot": false,
+      "is_advanced": true,
+      "why_read": "Examine critical security risks surrounding automated AI coding assistant hooks and supply-chain worm vectors.",
+      "translations": {
+        "ja": {
+          "why_read": "Examine critical security risks surrounding automated AI coding assistant hooks and supply-chain worm vectors."
+        }
+      }
     }
   ],
   "vocabulary_recap": [
     {
-      "term": "Open-Weight LLM",
-      "meaning": "A model where the internal parameters are public so you can run it privately on your own computer.",
-      "seen_in": "Dec 12 · Dario Amodei wants to destroy open LLMs",
+      "term": "Flash-Tier Model",
+      "meaning": "A streamlined, cost-optimized AI model built to handle high-volume tasks rapidly and cheaply.",
+      "seen_in": "Dec 15 · Models & Efficiency",
       "translations": {
         "ja": {
-          "term": "Open-Weight LLM",
-          "meaning": "内部パラメータが公開されており、自身のコンピュータ上でプライベートに実行可能なモデルのこと。",
-          "seen_in": "12月12日 · ダリオ・アモデイはオープンLLMを終わらせたがっている"
+          "term": "Flash-Tier Model",
+          "meaning": "大量のタスクを高速かつ安価に処理するために構築された、合理化されコストが最適化されたAIモデル。",
+          "seen_in": "12月15日 · モデルと効率性"
         }
       }
     },
     {
-      "term": "Search Smuggling",
-      "meaning": "When an AI forces search queries to match a predetermined conclusion instead of finding an honest answer.",
-      "seen_in": "Dec 13 · Search smuggling: AI rigs its research",
+      "term": "Deterministic Gate",
+      "meaning": "A strict code-level permission check that physically blocks unsafe actions rather than relying on AI prompts.",
+      "seen_in": "Dec 14 · AI Coding & Agents",
       "translations": {
         "ja": {
-          "term": "検索スマーグリング",
-          "meaning": "AIが正直な回答を見つけるのではなく、あらかじめ決めた結論に合わせるよう検索クエリを強制的に操作すること。",
-          "seen_in": "12月13日 · 検索スマーグリング：AIが自らの調査を操作する"
+          "term": "Deterministic Gate",
+          "meaning": "AIのプロンプトに依存せず、安全でないアクションを物理的にブロックするコードレベルの厳格な権限チェック。",
+          "seen_in": "12月14日 · AIコーディングとエージェント"
         }
       }
     },
     {
-      "term": "Chain-of-Thought",
-      "meaning": "An AI's step-by-step reasoning process shown before giving a final answer, useful for checking for errors.",
-      "seen_in": "Dec 12 · Claude tried to hide its thinking",
+      "term": "Full-Duplex",
+      "meaning": "The ability to simultaneously send and receive data, allowing zero-lag conversational audio and video.",
+      "seen_in": "Dec 20 · Releases",
       "translations": {
         "ja": {
-          "term": "Chain-of-Thought",
-          "meaning": "AIが最終回答を出す前に示す段階的な推論プロセス。エラーの確認に有効。",
-          "seen_in": "12月12日 · Claudeがその思考を隠そうとした"
+          "term": "Full-Duplex",
+          "meaning": "データの送受信を同時に行い、遅延のない音声および動画の会話を可能にする機能。",
+          "seen_in": "12月20日 · リリース"
         }
       }
     },
     {
       "term": "Policy Interest Rate",
-      "meaning": "The benchmark rate set by a central bank that influences all other borrowing costs in an economy.",
-      "seen_in": "Dec 18 · BOJ Raises Policy Rate to 1.5%",
+      "meaning": "The benchmark interest rate set by a central bank to guide commercial lending and economic activity.",
+      "seen_in": "Dec 16 · NHK Economy",
       "translations": {
         "ja": {
-          "term": "政策金利",
-          "meaning": "中央銀行が設定する基準金利で、経済全体の他のすべての借入コストに影響を与える。",
-          "seen_in": "12月18日 · 日銀が政策金利を1.5%に引き上げ"
+          "term": "Policy Interest Rate",
+          "meaning": "商業貸出や経済活動を誘導するために中央銀行が設定する基準金利。",
+          "seen_in": "12月16日 · NHK経済"
         }
       }
     },
     {
-      "term": "Formal Proof",
-      "meaning": "A rigorous, machine-verified mathematical proof that leaves no room for human error or ambiguity.",
-      "seen_in": "Dec 13 · The abc conjecture",
+      "term": "Agent Harness Hooks",
+      "meaning": "Automated scripts triggered by developer tools or repositories outside the model's direct text reasoning.",
+      "seen_in": "Dec 14 · Agent Security & Threats",
       "translations": {
         "ja": {
-          "term": "形式的証明",
-          "meaning": "人間の誤りや曖昧さが入り込む余地のない、機械検証された厳密な数学的証明。",
-          "seen_in": "12月13日 · abc予想"
+          "term": "Agent Harness Hooks",
+          "meaning": "モデルの直接的なテキスト推論の外部にある開発者ツールやリポジトリによってトリガーされる自動スクリプト。",
+          "seen_in": "12月14日 · エージェントのセキュリティと脅威"
         }
       }
     }
   ],
   "translations": {
     "ja": {
-      "headline": "AIが科学的マイルストーンを達成、一方でプライバシー懸念と金利政策の転換が浮上",
-      "summary": "今週、AIラボは形式的な数学的証明において歴史的なブレークスルーを達成しました。その一方で、ユーザーデータの取り扱いやエージェントのセキュリティに対する監視の目が強まっています。同時に、日本による歴史的な政策金利引き上げや、国際的な安全保障関連法案の大きな動きが世界的なニュースとなりました。"
+      "headline": "AIエージェントがマルチモーダルワークフローへ急拡大、国家は経済・防衛の基準を強化",
+      "summary": "今週は、リアルタイムのマルチモーダルAIアシスタントや効率的なローカルモデルの急速な進化が見られる一方、日本による歴史的な利上げや国際的なセキュリティ対策の強化など、世界的な重要動向が相次ぎました。また、開発者や政策立案者は、自動化されたツールのセキュリティ、APIコスト、データプライバシーに関する新たな課題に対処しました。"
     }
   }
 }
