@@ -1,102 +1,115 @@
 {
-  "date": "2026-12-18",
-  "display_date": "Friday, December 18",
-  "generated_at": "2026-12-18T04:52:08Z",
+  "date": "2026-12-19",
+  "display_date": "Saturday, December 19",
+  "generated_at": "2026-12-19T14:31:25Z",
   "lang": "en",
   "source_type": "rss",
+  "status": "ok",
   "greeting": "Good Morning",
   "subtitle": "Top international news today",
-  "hot_theme_summary": "US political battles escalate as Congress successfully overrides Donald Trump's veto on an Epstein files bill, while diplomatic tensions rise over US-China discussions regarding Taiwan.",
+  "hot_theme_summary": "Global extreme weather and severe climate disruptions are causing fatal landslides, floods, and severe droughts across South America and the Pacific.",
   "stories": [
     {
-      "id": 162129876867476,
+      "id": 4512039878214,
       "rank": 1,
-      "title": "New Epstein files bill becomes law after US Congress overrides Trump veto",
-      "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo",
-      "domain": "bbc.co.uk",
-      "hn_url": "",
-      "points": 0,
-      "comments_count": 0,
-      "is_rising": false,
-      "reading_time_min": 1,
-      "category": "Politics",
-      "is_hot": true,
-      "is_advanced": false,
-      "labels": [
-        "Hot Topic"
-      ],
-      "tldr": "The US Congress successfully overrode Donald Trump's veto to enact a new law accelerating the release of additional Epstein files.",
-      "why_it_matters": "This rare bipartisan rebuke demonstrates a stark legislative pushback against the executive branch. It sets a contentious tone for future governance and highlights tensions between the White House and Capitol Hill.",
-      "hn_takeaways": [
-        "Congress overrode Donald Trump's veto hours after it was issued.",
-        "Trump had argued the bill risked victims' privacy and exposed officials to legal attacks."
-      ],
-      "jargon_buster": [],
-      "lang": "en",
-      "source_type": "rss",
-      "source_name": "BBC World",
-      "published_at_iso": "2026-12-17T23:57:19+00:00",
-      "translations": {
-        "ja": {
-          "title": "米議会がトランプ氏の拒否権を覆し、エプスタイン関連文書法案が成立",
-          "category": "政治",
-          "tldr": "米議会は、ドナルド・トランプ氏が発動した拒否権を無効化し、エプスタイン関連の未公開文書の開示を加速させる新法を成立させた。",
-          "why_it_matters": "この異例の超党派による拒否権無効化は、行政権に対する議会の強い反発を示すものだ。今後の統治のあり方に波紋を広げ、ホワイトハウスと議会の間の緊張関係を浮き彫りにした。",
-          "hn_takeaways": [
-            "議会はトランプ氏の拒否権行使から数時間のうちに無効化を決定した。",
-            "トランプ氏は法案が被害者のプライバシーを侵害し、当局者を法的攻撃にさらすリスクがあると主張していた。"
-          ],
-          "jargon_buster": []
-        }
-      }
-    },
-    {
-      "id": 65005702544881,
-      "rank": 2,
-      "title": "US says China quoted Trump inaccurately after remarks trigger outrage in Taiwan",
-      "url": "https://www.theguardian.com/world/2026/dec/18/us-says-china-trump-xi-taiwan-comments-inaccurate",
+      "title": "Landslide kills 21 in Peru as El Niño causes havoc in Latin America",
+      "url": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america",
       "domain": "theguardian.com",
       "hn_url": "",
       "points": 0,
       "comments_count": 0,
       "is_rising": false,
-      "reading_time_min": 1,
+      "reading_time_min": 2,
+      "category": "Conflict",
+      "is_hot": true,
+      "is_advanced": false,
+      "labels": [
+        "Hot Topic"
+      ],
+      "tldr": "A powerful El Niño phenomenon is wreaking havoc across Latin America, triggering a fatal landslide in Peru and widespread displacement in Paraguay and Ecuador.",
+      "why_it_matters": "The intense weather highlights the escalating human toll of extreme climate cycles, directly threatening homes, infrastructure, and lives across the region.",
+      "hn_takeaways": [
+        "A landslide in Peru has killed 21 people.",
+        "Severe flooding has displaced over 30,000 households in Paraguay and killed 11 people in Ecuador.",
+        "The current El Niño cycle is noted as one of the strongest in decades."
+      ],
+      "jargon_buster": [
+        {
+          "term": "El Niño",
+          "meaning": "A naturally occurring climate phenomenon involving the warming of the eastern Pacific Ocean that heavily alters global weather patterns."
+        }
+      ],
+      "lang": "en",
+      "source_type": "rss",
+      "source_name": "The Guardian",
+      "published_at_iso": "2026-12-19T06:49:56+00:00",
+      "translations": {
+        "ja": {
+          "title": "ペルーで土砂崩れにより21人が死亡、エルニーニョ現象が中南米で猛威",
+          "category": "情勢",
+          "tldr": "強力なエルニーニョ現象が中南米各地で混乱を引き起こしており、ペルーでの致命的な土砂崩れのほか、パラグアイやエクアドルでも広範囲で避難者が出る事態となっています。",
+          "why_it_matters": "激化する気象事象は、気候サイクルによる人的被害の深刻さを示しており、地域の住居やインフラ、人命を直接的な脅威にさらしています。",
+          "hn_takeaways": [
+            "ペルーでの土砂崩れにより21人が死亡。",
+            "パラグアイでは3万世帯以上が避難し、エクアドルでも11人が死亡する甚大な洪水被害が発生。",
+            "今回のエルニーニョ現象は、過去数十年で最も強力なものの一つとされている。"
+          ],
+          "jargon_buster": [
+            {
+              "term": "エルニーニョ",
+              "meaning": "太平洋東部の海面水温が上昇し、世界的な気象パターンを大きく変化させる自然の気候現象。"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 114222621676439,
+      "rank": 2,
+      "title": "Japan approves major defence spending boost in response to 'strong sense of crisis'",
+      "url": "https://www.bbc.co.uk/news/articles/c804w4evprzko",
+      "domain": "bbc.co.uk",
+      "hn_url": "",
+      "points": 0,
+      "comments_count": 0,
+      "is_rising": false,
+      "reading_time_min": 2,
       "category": "Politics",
       "is_hot": true,
       "is_advanced": false,
       "labels": [
         "Hot Topic"
       ],
-      "tldr": "The US stated that China inaccurately quoted Donald Trump regarding Taiwan following a presidential dinner in Miami.",
-      "why_it_matters": "Disputes over diplomatic phrasing regarding Taiwan can heavily rattle international relations and upset regional allies. Clarifications from Washington are critical to maintaining official stances on sovereignty.",
+      "tldr": "Japan has approved a major defense spending boost after citing China as its greatest strategic challenge, drawing a sharp response from Beijing.",
+      "why_it_matters": "This significant pivot in defense policy heightens geopolitical tensions in East Asia as Tokyo responds to what it views as growing regional security threats.",
       "hn_takeaways": [
-        "China's foreign ministry claimed Trump said the US does not support Taiwan's leader.",
-        "The US swiftly described Beijing's characterisation of the conversation as inaccurate."
+        "Japan's new defense strategy explicitly labels China its greatest strategic challenge.",
+        "Beijing has accused Tokyo of threatening regional peace in response to the announcement."
       ],
       "jargon_buster": [],
       "lang": "en",
       "source_type": "rss",
-      "source_name": "The Guardian",
-      "published_at_iso": "2026-12-18T03:33:59+00:00",
+      "source_name": "BBC World",
+      "published_at_iso": "2026-12-19T03:10:23+00:00",
       "translations": {
         "ja": {
-          "title": "台湾に関する発言で波紋、中国側によるトランプ氏の引用は「不正確」と米国が反論",
+          "title": "日本が「強い危機感」を背景に防衛費の大幅増額を承認",
           "category": "政治",
-          "tldr": "マイアミでの夕食会後の発言について、中国側がドナルド・トランプ氏の言葉を不正確に引用したとして、米国が反論した。",
-          "why_it_matters": "台湾に関する外交的な言葉の解釈をめぐる論争は、国際関係を大きく揺るがし、地域の同盟国を不安にさせる可能性がある。ワシントンからの明確な説明は、主権に関する公式見解を維持するために不可欠である。",
+          "tldr": "日本政府は、中国を最大の戦略的挑戦と位置づけ、防衛費の大幅な増額を承認しました。これに対し北京からは強い反発の声が上がっています。",
+          "why_it_matters": "東京が周辺地域の安全保障上の脅威が高まっていると判断したことによる防衛政策の大きな転換は、東アジアにおける地政学的緊張をさらに高めています。",
           "hn_takeaways": [
-            "中国外務省は、トランプ氏が「米国は台湾の指導者を支持しない」と述べたと主張した。",
-            "米国は北京側の会話内容の描写を即座に「不正確」と否定した。"
+            "日本の新しい防衛戦略では、中国を「最大の戦略的挑戦」と明記。",
+            "北京側は、この発表に対して日本の動きが地域の平和を脅かすものであると非難。"
           ],
           "jargon_buster": []
         }
       }
     },
     {
-      "id": 226798272136136,
+      "id": 49645404384575,
       "rank": 3,
-      "title": "Board of Peace and Cairo sign deal to train new Gaza police force in Egypt",
-      "url": "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go",
+      "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
+      "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro",
       "domain": "bbc.co.uk",
       "hn_url": "",
       "points": 0,
@@ -107,106 +120,106 @@
       "is_hot": false,
       "is_advanced": false,
       "labels": [],
-      "tldr": "The Board of Peace and Cairo agreed on a plan to train a new Gaza police force in Egypt.",
-      "why_it_matters": "Establishing local security forces is a crucial step for governing Gaza and executing a planned transfer of rule away from Hamas.",
+      "tldr": "Ukraine has reportedly struck a strategic bridge connecting Russia to the Crimean peninsula, temporarily halting train services.",
+      "why_it_matters": "The attack underscores ongoing military efforts to disrupt critical Russian supply and transport lines in the contested region.",
       "hn_takeaways": [
-        "The new force will be a civilian police entity.",
-        "Training will take place in Egypt under a structured transition framework."
+        "Russia's transport ministry confirmed that train services across the bridge to Crimea were temporarily suspended.",
+        "The full extent of the structural damage remains unclear."
       ],
       "jargon_buster": [],
       "lang": "en",
       "source_type": "rss",
       "source_name": "BBC World",
-      "published_at_iso": "2026-12-18T02:02:10+00:00",
+      "published_at_iso": "2026-12-19T05:13:33+00:00",
       "translations": {
         "ja": {
-          "title": "「平和委員会」とカイロ、エジプトでのガザ新警察部隊の訓練で合意",
-          "category": "紛争",
-          "tldr": "「平和委員会」とカイロ当局は、ガザ地区の新しい警察部隊をエジプトで訓練する計画に合意した。",
-          "why_it_matters": "現地の治安部隊を構築することは、ガザを統治し、ハマスから権力を移行させるための重要なステップとなる。",
+          "title": "ウクライナがクリミアへの橋を攻撃、ロシア側が発表",
+          "category": "情勢",
+          "tldr": "ウクライナがロシアとクリミア半島を結ぶ戦略的に重要な橋を攻撃し、鉄道運行が一時停止したと報じられています。",
+          "why_it_matters": "今回の攻撃は、係争地域におけるロシアの重要な補給および輸送ラインを遮断しようとする軍事的な取り組みを強調するものです。",
           "hn_takeaways": [
-            "新部隊は文民警察組織となる予定。",
-            "訓練は構造化された移行枠組みのもと、エジプトで実施される。"
+            "ロシア運輸省は、クリミアへ向かう橋の鉄道運行が一時的に停止されたことを確認。",
+            "構造的な被害の全容は依然として不明。"
           ],
           "jargon_buster": []
         }
       }
     },
     {
-      "id": 165139028821999,
+      "id": 232282844905990,
       "rank": 4,
-      "title": "What’s the latest update on the Woolworths cyber-attack? And is Coles going to cope with a Christmas rush?",
-      "url": "https://www.theguardian.com/technology/2026/dec/18/woolworths-cyber-attack-hack-coles-supermarkets-online-shopping-update-latest",
+      "title": "Modelling agencies urge fashion brands to disclose use of AI-generated models",
+      "url": "https://www.theguardian.com/technology/2026/dec/19/modelling-agencies-fears-fashion-brands-ai-generated-models",
       "domain": "theguardian.com",
       "hn_url": "",
       "points": 0,
       "comments_count": 0,
       "is_rising": false,
-      "reading_time_min": 1,
+      "reading_time_min": 2,
       "category": "Economy",
       "is_hot": false,
       "is_advanced": false,
       "labels": [],
-      "tldr": "Woolworths remains offline for over a week following a cyber-attack, prompting retailers like Coles to urge early Christmas shopping.",
-      "why_it_matters": "A wave of cyber-attacks affecting dozens of Australian firms during the busy holiday season exposes vulnerabilities in critical commercial supply lines.",
+      "tldr": "Leading modelling agencies are demanding that fashion brands disclose the use of AI-generated models amid a surge in bookings lost to the new technology.",
+      "why_it_matters": "The rise of artificial intelligence in advertising threatens traditional human modeling careers, sparking calls for transparency and regulation in the retail industry.",
       "hn_takeaways": [
-        "Woolworths is the only major victim to keep services down for an extended period.",
-        "Over 60 companies and government agencies have reported cyber-incidents in December."
+        "Major agencies report losing business as brands cut costs by utilizing completely computer-generated models.",
+        "An investigation revealed that retailer Asos has already introduced AI-generated models without explicitly notifying shoppers."
       ],
       "jargon_buster": [],
       "lang": "en",
       "source_type": "rss",
       "source_name": "The Guardian",
-      "published_at_iso": "2026-12-18T03:04:53+00:00",
+      "published_at_iso": "2026-12-19T14:00:38+00:00",
       "translations": {
         "ja": {
-          "title": "ウールワースのサイバー攻撃の現状とコールズの年末商戦への影響",
+          "title": "モデル事務所がファッションブランドに対しAI生成モデル利用の開示を要求",
           "category": "経済",
-          "tldr": "サイバー攻撃を受けたウールワースが1週間以上オフラインのままであり、コールズなど他の小売業者は早期のクリスマス買い物を呼びかけている。",
-          "why_it_matters": "繁忙期にオーストラリアの数十社がサイバー攻撃の波に襲われたことは、重要な商業サプライラインの脆弱性を露呈している。",
+          "tldr": "大手モデル事務所各社は、AI生成モデルの急増によって案件が奪われている現状を受け、ファッションブランドに対しAI利用の開示を求めています。",
+          "why_it_matters": "広告業界へのAIの浸透は、人間のモデルのキャリアを脅かしており、小売業界における透明性と規制を求める声が高まっています。",
           "hn_takeaways": [
-            "ウールワースは長期サービス停止を余儀なくされている唯一の大手被害企業である。",
-            "12月に入り、60以上の企業や政府機関がサイバーインシデントを報告している。"
+            "大手事務所は、ブランドがコスト削減のために完全にAIで生成されたモデルを利用することで、ビジネスが失われていると報告。",
+            "小売大手のAsosが、顧客に明示することなくすでにAI生成モデルを導入していたことが調査で明らかに。"
           ],
           "jargon_buster": []
         }
       }
     },
     {
-      "id": 220964465809060,
+      "id": 278334474315895,
       "rank": 5,
-      "title": "Two Iranian men jailed for spying on UK-based journalists",
-      "url": "https://www.theguardian.com/world/2026/dec/18/two-iranian-men-sentenced-jailed-for-spying-on-uk-based-journalists",
+      "title": "Married at First Sight UK contestants demand wider investigation into show’s welfare",
+      "url": "https://www.theguardian.com/media/2026/dec/19/married-at-first-sight-uk-contestants-demand-wider-investigation-into-welfare-on-show",
       "domain": "theguardian.com",
       "hn_url": "",
       "points": 0,
       "comments_count": 0,
       "is_rising": false,
-      "reading_time_min": 1,
-      "category": "Conflict",
+      "reading_time_min": 2,
+      "category": "Politics",
       "is_hot": false,
       "is_advanced": false,
       "labels": [],
-      "tldr": "Two Iranian men were sentenced to prison in the UK for spying on journalists working for a Persian-language TV station.",
-      "why_it_matters": "Foreign intelligence operations targeting dissidents and media personnel on domestic soil raise major national security concerns for Western governments.",
+      "tldr": "Former contestants of the reality show Married at First Sight UK are demanding a full, independent inquiry into production welfare following severe misconduct allegations.",
+      "why_it_matters": "The controversy highlights systemic safety and duty-of-care failures within television production, which prompted Channel 4 to axe the popular series.",
       "hn_takeaways": [
-        "Mostafa Sepahvand and Farhad Manesh received nine-year and four-year sentences.",
-        "The pair carried out surveillance on staff from London-based Iran International."
+        "Channel 4 cancelled the show after female participants raised allegations of rape and sexual misconduct.",
+        "Contestants are pushing for a broader, independent investigation into how production teams handled participant welfare."
       ],
       "jargon_buster": [],
       "lang": "en",
       "source_type": "rss",
       "source_name": "The Guardian",
-      "published_at_iso": "2026-12-18T01:34:24+00:00",
+      "published_at_iso": "2026-12-19T13:34:33+00:00",
       "translations": {
         "ja": {
-          "title": "英国内のジャーナリストをスパイした疑いでイラン人2名に実刑判決",
-          "category": "紛争",
-          "tldr": "ペルシャ語のテレビ局で働くジャーナリストをスパイしたとして、イラン人の男2名が英国で実刑判決を受けた。",
-          "why_it_matters": "自国領土内で反体制派や報道関係者を標的とした外国の諜報活動は、西側諸国にとって重大な安全保障上の懸念事項となっている。",
+          "title": "『Married at First Sight UK』の出演者らが番組の福祉対応に対する広範な調査を要求",
+          "category": "政治",
+          "tldr": "リアリティ番組『Married at First Sight UK』の元出演者らは、深刻な不正行為の告発を受けて、制作側の福祉対応に関する完全かつ独立した調査を求めています。",
+          "why_it_matters": "この論争はテレビ制作における安全管理や配慮義務（Duty of Care）の欠如を浮き彫りにし、チャンネル4は人気シリーズの打ち切りを決定しました。",
           "hn_takeaways": [
-            "モスタファ・セパフヴァンドとファルハド・マネシュの2名に対し、それぞれ禁錮9年と4年の判決が言い渡された。",
-            "2名はロンドンを拠点とする「イラン・インターナショナル」のスタッフを監視していた。"
+            "女性出演者らからレイプや性的不適切な行為の告発があったことを受け、チャンネル4は番組を打ち切った。",
+            "出演者らは、制作チームがどのように参加者の福祉を扱っていたのか、より広範で独立した調査を強く求めている。"
           ],
           "jargon_buster": []
         }
@@ -215,7 +228,7 @@
   ],
   "translations": {
     "ja": {
-      "hot_theme_summary": "米国議会がドナルド・トランプ氏によるエプスタイン関連文書法案への拒否権を無効化したことで米国内の政治的対立が激化。また、台湾をめぐる米中間の協議内容を巡り、外交上の緊張が高まっています。"
+      "hot_theme_summary": "世界各地での異常気象や深刻な気候変動が、南米や太平洋地域で土砂崩れや洪水、深刻な干ばつを引き起こし、多大な被害をもたらしています。"
     }
   }
 }

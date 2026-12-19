@@ -1,0 +1,304 @@
+{
+  "date": "2026-12-19",
+  "display_date": "Saturday, December 19",
+  "generated_at": "2026-12-19T14:31:25Z",
+  "lang": "ja",
+  "source_type": "rss",
+  "status": "ok",
+  "greeting": "おはようございます",
+  "subtitle": "今日の日本の主要ニュース",
+  "hot_theme_summary": "北海道での震度5強地震に伴う後発地震注意情報の発表や、防衛予算案における体制強化・無人機運用隊の新設など、社会・安全保障に関する主要ニュースが注目されています。",
+  "stories": [
+    {
+      "id": 122372783240083,
+      "rank": 1,
+      "title": "北海道震度5強、続発に注意と調査委員長(共同通信)",
+      "url": "https://news.yahoo.co.jp/articles/e13dccf8d48e385e25085eab524ff22d8e36065a?source=rss",
+      "domain": "news.yahoo.co.jp",
+      "hn_url": "",
+      "points": 0,
+      "comments_count": 0,
+      "is_rising": false,
+      "reading_time_min": 2,
+      "category": "社会",
+      "is_hot": true,
+      "is_advanced": false,
+      "labels": [
+        "Hot Topic"
+      ],
+      "tldr": "北海道で観測された震度5強の地震を受け、政府の地震調査委員会は今後も続発する可能性があるとして注意を呼びかけました。",
+      "why_it_matters": "北海道・三陸沖後発地震注意情報が発表されており、広い範囲で防災への備えや警戒が必要となっています。冬場の避難における防寒対策や積雪時の避難路確保の重要性も指摘されています。",
+      "hn_takeaways": [
+        "北海道・三陸沖後発地震注意情報が発令され、広範囲で特別な備えが求められている。",
+        "地震調査委員会は同地域での地震の続発に対する注意を喚起している。",
+        "冬場の避難では防寒着や断熱シート、複数の避難路確保が不可欠である。"
+      ],
+      "jargon_buster": [
+        {
+          "term": "後発地震注意情報",
+          "meaning": "大規模地震の発生後に、さらなる大規模地震の発生確率が平常時より高まっていると判断された場合に発表される情報。"
+        }
+      ],
+      "lang": "ja",
+      "source_type": "rss",
+      "source_name": "Yahoo!ニュース 国内",
+      "published_at_iso": "2026-12-19T11:51:52+00:00",
+      "translations": {
+        "en": {
+          "title": "Hokkaido Hit by Magnitude 5-Strong Quake; Seismic Committee Urges Caution Regarding Aftershocks (Kyodo News)",
+          "category": "Society",
+          "tldr": "Following a magnitude 5-strong earthquake in Hokkaido, the government's Earthquake Research Committee has warned that further subsequent earthquakes are possible.",
+          "why_it_matters": "A 'Hokkaido-Sanriku Subsequent Earthquake Advisory' has been issued, necessitating widespread emergency preparedness. Experts have highlighted the critical need for cold-weather evacuation gear and ensuring access to escape routes in snowy conditions.",
+          "hn_takeaways": [
+            "A Hokkaido-Sanriku Subsequent Earthquake Advisory has been issued, calling for heightened vigilance across a wide region.",
+            "The Earthquake Research Committee warns of the possibility of recurring seismic activity in the area.",
+            "For winter evacuations, carrying thermal clothing, insulating sheets, and identifying multiple escape routes is essential."
+          ],
+          "jargon_buster": [
+            {
+              "term": "Subsequent Earthquake Advisory",
+              "meaning": "Information issued after a major earthquake when it is determined that the probability of another major earthquake is higher than normal."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 227117827810439,
+      "rank": 2,
+      "title": "海自、無人機運用隊を新設へ VLS潜水艦の基盤も整備(共同通信)",
+      "url": "https://news.yahoo.co.jp/articles/17775a853276ac76a2e7b7e453666dcd25099f7f?source=rss",
+      "domain": "news.yahoo.co.jp",
+      "hn_url": "",
+      "points": 0,
+      "comments_count": 0,
+      "is_rising": false,
+      "reading_time_min": 2,
+      "category": "政治",
+      "is_hot": true,
+      "is_advanced": false,
+      "labels": [
+        "Hot Topic"
+      ],
+      "tldr": "政府の2027年度防衛省予算案の全容が判明し、海上自衛隊への無人機運用隊の新設やVLS（垂直ミサイル発射装置）潜水艦の基盤整備が盛り込まれました。",
+      "why_it_matters": "安全保障環境の変化に対応するため、自衛隊の体制強化や無人装備の導入が急ピッチで進められています。反撃能力の保有に向けた具体的な装備基盤の整備が進む重要な動きです。",
+      "hn_takeaways": [
+        "海上自衛隊に無人機を専門に運用する新しい部隊が新設される方針。",
+        "反撃能力の手段となる垂直ミサイル発射装置（VLS）を備えた潜水艦の基盤整備も含まれる。",
+        "2027年度防衛省予算案として年内に編成される予定。"
+      ],
+      "jargon_buster": [
+        {
+          "term": "VLS",
+          "meaning": "Vertical Launching System（垂直発射システム）の略で、ミサイルを垂直に収容・発射する装置。"
+        }
+      ],
+      "lang": "ja",
+      "source_type": "rss",
+      "source_name": "Yahoo!ニュース 国内",
+      "published_at_iso": "2026-12-19T12:00:00+00:00",
+      "translations": {
+        "en": {
+          "title": "Maritime Self-Defense Force to Establish Drone Operations Unit; Infrastructure for VLS Submarines Also Planned (Kyodo News)",
+          "category": "Politics",
+          "tldr": "The full scope of the government's fiscal year 2027 defense budget draft has been revealed, including the establishment of a drone operations unit for the Maritime Self-Defense Force (MSDF) and infrastructure upgrades for submarines equipped with Vertical Launching Systems (VLS).",
+          "why_it_matters": "To address the changing security environment, the Self-Defense Forces are rapidly strengthening their structure and adopting unmanned equipment. This move represents a significant step in building the foundation for possessing counterstrike capabilities.",
+          "hn_takeaways": [
+            "The MSDF plans to establish a new unit specializing in the operation of unmanned aerial vehicles.",
+            "The plan includes upgrading infrastructure for submarines equipped with Vertical Launching Systems (VLS), a component of counterstrike capabilities.",
+            "The fiscal year 2027 defense budget is scheduled to be compiled by the end of the year."
+          ],
+          "jargon_buster": [
+            {
+              "term": "VLS",
+              "meaning": "Vertical Launching System; an advanced system for storing and firing missiles vertically."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 38256638346504,
+      "rank": 3,
+      "title": "東京・杉並区 建物5軒燃える火事 1人意識不明(ABEMA TIMES)",
+      "url": "https://news.yahoo.co.jp/articles/39a37920302a4ed181705beeccc33e4db19669ca?source=rss",
+      "domain": "news.yahoo.co.jp",
+      "hn_url": "",
+      "points": 0,
+      "comments_count": 0,
+      "is_rising": false,
+      "reading_time_min": 1,
+      "category": "社会",
+      "is_hot": false,
+      "is_advanced": false,
+      "labels": [],
+      "tldr": "東京・阿佐谷駅近くの住宅街で建物5軒が燃える火事が発生し、現場から救助された男性1人の意識が不明となっています。",
+      "why_it_matters": "住宅密集地での大規模な火災は人命や財産に深刻な被害をもたらすため、出火原因の究明や周辺地域の防火対策が重要となります。",
+      "hn_takeaways": [
+        "東京・杉並区阿佐谷北の駅近くで建物5軒が全焼する火災が発生。",
+        "現場から男性が救助されたが意識不明の重体。",
+        "警視庁などが当時の状況や原因を調べている。"
+      ],
+      "jargon_buster": [],
+      "lang": "ja",
+      "source_type": "rss",
+      "source_name": "Yahoo!ニュース 国内",
+      "published_at_iso": "2026-12-19T14:15:34+00:00",
+      "translations": {
+        "en": {
+          "title": "Fire Engulfs Five Buildings in Suginami, Tokyo; One Person Found Unconscious (ABEMA TIMES)",
+          "category": "Society",
+          "tldr": "A fire near Asagaya Station in Tokyo burned down five buildings; one man was rescued from the scene but remains unconscious.",
+          "why_it_matters": "Large-scale fires in densely populated residential areas pose severe risks to life and property, making the investigation into causes and the enhancement of local fire prevention measures vital.",
+          "hn_takeaways": [
+            "A fire destroyed five buildings near Asagaya-kita, Suginami Ward, Tokyo.",
+            "One man was rescued from the scene and remains in critical condition.",
+            "The Metropolitan Police Department is investigating the cause and the circumstances of the fire."
+          ],
+          "jargon_buster": []
+        }
+      }
+    },
+    {
+      "id": 157144670427423,
+      "rank": 4,
+      "title": "“決定”は持ち越しに…愛知県知事選挙で自民党県連が大村知事推薦の方向を確認「現職を変える必要がない」等の意見多く(東海テレビ)",
+      "url": "https://news.yahoo.co.jp/articles/1ff1242069fd96b501360afd6f75a49700d20792?source=rss",
+      "domain": "news.yahoo.co.jp",
+      "hn_url": "",
+      "points": 0,
+      "comments_count": 0,
+      "is_rising": false,
+      "reading_time_min": 1,
+      "category": "政治",
+      "is_hot": false,
+      "is_advanced": false,
+      "labels": [],
+      "tldr": "2027年2月投開票の愛知県知事選挙をめぐり、自民党愛知県連は現職の大村知事を推薦する方針を確認しました。",
+      "why_it_matters": "主要政党の地方組織が次期知事選に向けた候補者の方向性を固めたことで、今後の選挙戦の構図に大きな影響を与えます。",
+      "hn_takeaways": [
+        "自民党愛知県連が選挙対策委員会を開催し、大村知事の推薦方向を確認。",
+        "「現職を変える必要がない」などの意見が多く出た。",
+        "正式な決定は持ち越しとなった。"
+      ],
+      "jargon_buster": [],
+      "lang": "ja",
+      "source_type": "rss",
+      "source_name": "Yahoo!ニュース 国内",
+      "published_at_iso": "2026-12-19T14:02:59+00:00",
+      "translations": {
+        "en": {
+          "title": "Decision Deferred: LDP Aichi Prefectural Chapter Leans Toward Endorsing Governor Omura, Citing 'No Need to Replace Incumbent' (Tokai TV)",
+          "category": "Politics",
+          "tldr": "Regarding the Aichi gubernatorial election scheduled for February 2027, the Aichi Prefectural chapter of the Liberal Democratic Party (LDP) has confirmed its intention to endorse the incumbent, Governor Omura.",
+          "why_it_matters": "As a major political party's local branch solidifies its candidate preference, it will significantly influence the landscape of the upcoming election race.",
+          "hn_takeaways": [
+            "The LDP's Aichi chapter held an election strategy committee meeting and leaned toward endorsing Governor Omura.",
+            "Many members expressed the sentiment that 'there is no need to change the incumbent.'",
+            "A formal decision has been postponed."
+          ],
+          "jargon_buster": []
+        }
+      }
+    },
+    {
+      "id": 235801669547260,
+      "rank": 5,
+      "title": "安川電機がAI人型ロボを2028年に市場投入へ 「ヒューマノイド開発本部」を来年3月新設(西日本新聞me)",
+      "url": "https://news.yahoo.co.jp/articles/999c05d446d89d67f64d186b28e314f66d18d8f1?source=rss",
+      "domain": "news.yahoo.co.jp",
+      "hn_url": "",
+      "points": 0,
+      "comments_count": 0,
+      "is_rising": false,
+      "reading_time_min": 2,
+      "category": "経済",
+      "is_hot": false,
+      "is_advanced": false,
+      "labels": [],
+      "tldr": "産業用ロボット大手の安川電機は、2028年に人工知能を搭載した人型ロボットの市場投入を目指す方針を明らかにしました。",
+      "why_it_matters": "労働力不足が深刻化する中、産業用ロボット大手がヒューマノイド開発に本格参入することで、製造や物流現場の自動化・高度化がさらに加速することが期待されます。",
+      "hn_takeaways": [
+        "安川電機の小笠原浩会長兼社長がインタビューで2028年の市場投入計画を表明。",
+        "AIを搭載した人型ロボット（ヒューマノイド）の開発を推進する。",
+        "来年3月に「ヒューマノイド開発本部」を新設する予定。"
+      ],
+      "jargon_buster": [
+        {
+          "term": "ヒューマノイド",
+          "meaning": "人間の身体構造や動作に似せて作られた人型ロボット。"
+        }
+      ],
+      "lang": "ja",
+      "source_type": "rss",
+      "source_name": "Yahoo!ニュース 経済",
+      "published_at_iso": "2026-12-19T13:01:23+00:00",
+      "translations": {
+        "en": {
+          "title": "Yaskawa Electric Aims to Launch AI-Powered Humanoid Robot by 2028, Plans New Division Next March (Nishinippon Shimbun)",
+          "category": "Economy",
+          "tldr": "Major industrial robot manufacturer Yaskawa Electric has announced plans to launch an AI-equipped humanoid robot on the market by 2028.",
+          "why_it_matters": "As labor shortages intensify, the entry of a leading industrial robotics firm into humanoid development is expected to accelerate the automation and sophistication of manufacturing and logistics sites.",
+          "hn_takeaways": [
+            "Chairman and President Hiroshi Ogasawara revealed the 2028 market launch plan in an interview.",
+            "The company is promoting the development of AI-powered humanoids.",
+            "A 'Humanoid Development Division' is scheduled to be established next March."
+          ],
+          "jargon_buster": [
+            {
+              "term": "Humanoid",
+              "meaning": "A robot designed to resemble the physical structure and movements of a human."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 26523087149537,
+      "rank": 6,
+      "title": "国民民主大阪、「都構想」に反対 「副首都と別もの、必要ない」(共同通信)",
+      "url": "https://news.yahoo.co.jp/articles/3842d36a8fecd4e5df5a4a0106721f7036c9159a?source=rss",
+      "domain": "news.yahoo.co.jp",
+      "hn_url": "",
+      "points": 0,
+      "comments_count": 0,
+      "is_rising": false,
+      "reading_time_min": 1,
+      "category": "政治",
+      "is_hot": false,
+      "is_advanced": false,
+      "labels": [],
+      "tldr": "国民民主党大阪府連は、大阪市を廃止して特別区に再編する「大阪都構想」について、反対する方針を正式に表明しました。",
+      "why_it_matters": "大阪の統治機構改革を巡る議論において、副首都化への賛成と都構想への反対を明確に分けることで、今後の地域政党との関係や政治的議論に一石を投じる動きとなります。",
+      "hn_takeaways": [
+        "国民民主党大阪府連が「大阪都構想」への反対方針を正式決定。",
+        "大阪府の副首都化自体には賛成する立場をとっている。",
+        "「都構想は副首都とは別のもので必要ない」との認識を示している。"
+      ],
+      "jargon_buster": [],
+      "lang": "ja",
+      "source_type": "rss",
+      "source_name": "Yahoo!ニュース 国内",
+      "published_at_iso": "2026-12-19T11:55:36+00:00",
+      "translations": {
+        "en": {
+          "title": "Democratic Party for the People (DPP) Osaka Chapter Opposes 'Osaka Metropolis Plan': 'Distinct from Vice-Capital Status; Unnecessary' (Kyodo News)",
+          "category": "Politics",
+          "tldr": "The Osaka Prefectural chapter of the Democratic Party for the People (DPP) has formally announced its opposition to the 'Osaka Metropolis Plan,' which seeks to abolish Osaka City and reorganize it into special wards.",
+          "why_it_matters": "By clearly distinguishing its support for achieving 'vice-capital' status from its opposition to the Metropolis Plan, the party is introducing a new dynamic into the political debate and its future relations with local parties.",
+          "hn_takeaways": [
+            "The Osaka chapter of the DPP has officially decided to oppose the 'Osaka Metropolis Plan.'",
+            "The party remains in favor of Osaka Prefecture achieving 'vice-capital' status.",
+            "They maintain that the Metropolis Plan is separate from the goal of becoming a vice-capital and is deemed unnecessary."
+          ],
+          "jargon_buster": []
+        }
+      }
+    }
+  ],
+  "translations": {
+    "en": {
+      "hot_theme_summary": "Major social and security news are dominating headlines, including an 'Advisory on Subsequent Earthquakes' issued following a magnitude 5-strong earthquake in Hokkaido, and the planned reinforcement of defense capabilities, including the establishment of a new drone operations unit in the defense budget draft."
+    }
+  }
+}

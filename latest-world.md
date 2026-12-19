@@ -1,126 +1,131 @@
-# Good Morning — World Briefing (Friday, December 18)
+# Good Morning — World Briefing (Saturday, December 19)
 
 *Top international news today*
 
-**Date:** `2026-12-18` · **5 stories** · ~5 min read · 🔥 2 Hot
+**Date:** `2026-12-19` · **5 stories** · ~9 min read · 🔥 2 Hot
 
 ## Today's Pulse
 
-> US political battles escalate as Congress successfully overrides Donald Trump's veto on an Epstein files bill, while diplomatic tensions rise over US-China discussions regarding Taiwan.
+> Global extreme weather and severe climate disruptions are causing fatal landslides, floods, and severe droughts across South America and the Pacific.
 
 ## At a Glance
 
-1. `Hot Topic` **[New Epstein files bill becomes law after US Congress overrides Trump veto](https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo)** — BBC World
-2. `Hot Topic` **[US says China quoted Trump inaccurately after remarks trigger outrage in Taiwan](https://www.theguardian.com/world/2026/dec/18/us-says-china-trump-xi-taiwan-comments-inaccurate)** — The Guardian
-3. **[Board of Peace and Cairo sign deal to train new Gaza police force in Egypt](https://www.bbc.co.uk/news/articles/ckg5rrpvl33go)** — BBC World
-4. **[What’s the latest update on the Woolworths cyber-attack? And is Coles going to cope with a Christmas rush?](https://www.theguardian.com/technology/2026/dec/18/woolworths-cyber-attack-hack-coles-supermarkets-online-shopping-update-latest)** — The Guardian
-5. **[Two Iranian men jailed for spying on UK-based journalists](https://www.theguardian.com/world/2026/dec/18/two-iranian-men-sentenced-jailed-for-spying-on-uk-based-journalists)** — The Guardian
+1. `Hot Topic` **[Landslide kills 21 in Peru as El Niño causes havoc in Latin America](https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america)** — The Guardian
+2. `Hot Topic` **[Japan approves major defence spending boost in response to 'strong sense of crisis'](https://www.bbc.co.uk/news/articles/c804w4evprzko)** — BBC World
+3. **[Ukraine strikes Russian bridge to Crimea, Russia says](https://www.bbc.co.uk/news/articles/cvglrr7804rro)** — BBC World
+4. **[Modelling agencies urge fashion brands to disclose use of AI-generated models](https://www.theguardian.com/technology/2026/dec/19/modelling-agencies-fears-fashion-brands-ai-generated-models)** — The Guardian
+5. **[Married at First Sight UK contestants demand wider investigation into show’s welfare](https://www.theguardian.com/media/2026/dec/19/married-at-first-sight-uk-contestants-demand-wider-investigation-into-welfare-on-show)** — The Guardian
 
 ---
 
-## 1. New Epstein files bill becomes law after US Congress overrides Trump veto
+## 1. Landslide kills 21 in Peru as El Niño causes havoc in Latin America
 
-**🔥 Hot Topic** · *Politics*
+**🔥 Hot Topic** · *Conflict*
 
-Source: [BBC World](https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo) · 🕒 2026-12-17T23:57:19+00:00 · ⏱️ 1 min read
+Source: [The Guardian](https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america) · 🕒 2026-12-19T06:49:56+00:00 · ⏱️ 2 min read
 
-> **TL;DR:** The US Congress successfully overrode Donald Trump's veto to enact a new law accelerating the release of additional Epstein files.
+> **TL;DR:** A powerful El Niño phenomenon is wreaking havoc across Latin America, triggering a fatal landslide in Peru and widespread displacement in Paraguay and Ecuador.
 
 **Why it matters**
 
-This rare bipartisan rebuke demonstrates a stark legislative pushback against the executive branch. It sets a contentious tone for future governance and highlights tensions between the White House and Capitol Hill.
+The intense weather highlights the escalating human toll of extreme climate cycles, directly threatening homes, infrastructure, and lives across the region.
 
 **Key Context**
 
-- Congress overrode Donald Trump's veto hours after it was issued.
-- Trump had argued the bill risked victims' privacy and exposed officials to legal attacks.
+- A landslide in Peru has killed 21 people.
+- Severe flooding has displaced over 30,000 households in Paraguay and killed 11 people in Ecuador.
+- The current El Niño cycle is noted as one of the strongest in decades.
 
-[Read Original Article ↗](https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo)
+**Key Terms**
+
+- **El Niño:** A naturally occurring climate phenomenon involving the warming of the eastern Pacific Ocean that heavily alters global weather patterns.
+
+[Read Original Article ↗](https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america)
 
 ---
 
-## 2. US says China quoted Trump inaccurately after remarks trigger outrage in Taiwan
+## 2. Japan approves major defence spending boost in response to 'strong sense of crisis'
 
 **🔥 Hot Topic** · *Politics*
 
-Source: [The Guardian](https://www.theguardian.com/world/2026/dec/18/us-says-china-trump-xi-taiwan-comments-inaccurate) · 🕒 2026-12-18T03:33:59+00:00 · ⏱️ 1 min read
+Source: [BBC World](https://www.bbc.co.uk/news/articles/c804w4evprzko) · 🕒 2026-12-19T03:10:23+00:00 · ⏱️ 2 min read
 
-> **TL;DR:** The US stated that China inaccurately quoted Donald Trump regarding Taiwan following a presidential dinner in Miami.
+> **TL;DR:** Japan has approved a major defense spending boost after citing China as its greatest strategic challenge, drawing a sharp response from Beijing.
 
 **Why it matters**
 
-Disputes over diplomatic phrasing regarding Taiwan can heavily rattle international relations and upset regional allies. Clarifications from Washington are critical to maintaining official stances on sovereignty.
+This significant pivot in defense policy heightens geopolitical tensions in East Asia as Tokyo responds to what it views as growing regional security threats.
 
 **Key Context**
 
-- China's foreign ministry claimed Trump said the US does not support Taiwan's leader.
-- The US swiftly described Beijing's characterisation of the conversation as inaccurate.
+- Japan's new defense strategy explicitly labels China its greatest strategic challenge.
+- Beijing has accused Tokyo of threatening regional peace in response to the announcement.
 
-[Read Original Article ↗](https://www.theguardian.com/world/2026/dec/18/us-says-china-trump-xi-taiwan-comments-inaccurate)
+[Read Original Article ↗](https://www.bbc.co.uk/news/articles/c804w4evprzko)
 
 ---
 
-## 3. Board of Peace and Cairo sign deal to train new Gaza police force in Egypt
+## 3. Ukraine strikes Russian bridge to Crimea, Russia says
 
 *Conflict*
 
-Source: [BBC World](https://www.bbc.co.uk/news/articles/ckg5rrpvl33go) · 🕒 2026-12-18T02:02:10+00:00 · ⏱️ 1 min read
+Source: [BBC World](https://www.bbc.co.uk/news/articles/cvglrr7804rro) · 🕒 2026-12-19T05:13:33+00:00 · ⏱️ 1 min read
 
-> **TL;DR:** The Board of Peace and Cairo agreed on a plan to train a new Gaza police force in Egypt.
+> **TL;DR:** Ukraine has reportedly struck a strategic bridge connecting Russia to the Crimean peninsula, temporarily halting train services.
 
 **Why it matters**
 
-Establishing local security forces is a crucial step for governing Gaza and executing a planned transfer of rule away from Hamas.
+The attack underscores ongoing military efforts to disrupt critical Russian supply and transport lines in the contested region.
 
 **Key Context**
 
-- The new force will be a civilian police entity.
-- Training will take place in Egypt under a structured transition framework.
+- Russia's transport ministry confirmed that train services across the bridge to Crimea were temporarily suspended.
+- The full extent of the structural damage remains unclear.
 
-[Read Original Article ↗](https://www.bbc.co.uk/news/articles/ckg5rrpvl33go)
+[Read Original Article ↗](https://www.bbc.co.uk/news/articles/cvglrr7804rro)
 
 ---
 
-## 4. What’s the latest update on the Woolworths cyber-attack? And is Coles going to cope with a Christmas rush?
+## 4. Modelling agencies urge fashion brands to disclose use of AI-generated models
 
 *Economy*
 
-Source: [The Guardian](https://www.theguardian.com/technology/2026/dec/18/woolworths-cyber-attack-hack-coles-supermarkets-online-shopping-update-latest) · 🕒 2026-12-18T03:04:53+00:00 · ⏱️ 1 min read
+Source: [The Guardian](https://www.theguardian.com/technology/2026/dec/19/modelling-agencies-fears-fashion-brands-ai-generated-models) · 🕒 2026-12-19T14:00:38+00:00 · ⏱️ 2 min read
 
-> **TL;DR:** Woolworths remains offline for over a week following a cyber-attack, prompting retailers like Coles to urge early Christmas shopping.
-
-**Why it matters**
-
-A wave of cyber-attacks affecting dozens of Australian firms during the busy holiday season exposes vulnerabilities in critical commercial supply lines.
-
-**Key Context**
-
-- Woolworths is the only major victim to keep services down for an extended period.
-- Over 60 companies and government agencies have reported cyber-incidents in December.
-
-[Read Original Article ↗](https://www.theguardian.com/technology/2026/dec/18/woolworths-cyber-attack-hack-coles-supermarkets-online-shopping-update-latest)
-
----
-
-## 5. Two Iranian men jailed for spying on UK-based journalists
-
-*Conflict*
-
-Source: [The Guardian](https://www.theguardian.com/world/2026/dec/18/two-iranian-men-sentenced-jailed-for-spying-on-uk-based-journalists) · 🕒 2026-12-18T01:34:24+00:00 · ⏱️ 1 min read
-
-> **TL;DR:** Two Iranian men were sentenced to prison in the UK for spying on journalists working for a Persian-language TV station.
+> **TL;DR:** Leading modelling agencies are demanding that fashion brands disclose the use of AI-generated models amid a surge in bookings lost to the new technology.
 
 **Why it matters**
 
-Foreign intelligence operations targeting dissidents and media personnel on domestic soil raise major national security concerns for Western governments.
+The rise of artificial intelligence in advertising threatens traditional human modeling careers, sparking calls for transparency and regulation in the retail industry.
 
 **Key Context**
 
-- Mostafa Sepahvand and Farhad Manesh received nine-year and four-year sentences.
-- The pair carried out surveillance on staff from London-based Iran International.
+- Major agencies report losing business as brands cut costs by utilizing completely computer-generated models.
+- An investigation revealed that retailer Asos has already introduced AI-generated models without explicitly notifying shoppers.
 
-[Read Original Article ↗](https://www.theguardian.com/world/2026/dec/18/two-iranian-men-sentenced-jailed-for-spying-on-uk-based-journalists)
+[Read Original Article ↗](https://www.theguardian.com/technology/2026/dec/19/modelling-agencies-fears-fashion-brands-ai-generated-models)
 
 ---
 
-*Curated from international news RSS feeds for 2026-12-18. Generated at `2026-12-18T04:52:08Z`.*
+## 5. Married at First Sight UK contestants demand wider investigation into show’s welfare
+
+*Politics*
+
+Source: [The Guardian](https://www.theguardian.com/media/2026/dec/19/married-at-first-sight-uk-contestants-demand-wider-investigation-into-welfare-on-show) · 🕒 2026-12-19T13:34:33+00:00 · ⏱️ 2 min read
+
+> **TL;DR:** Former contestants of the reality show Married at First Sight UK are demanding a full, independent inquiry into production welfare following severe misconduct allegations.
+
+**Why it matters**
+
+The controversy highlights systemic safety and duty-of-care failures within television production, which prompted Channel 4 to axe the popular series.
+
+**Key Context**
+
+- Channel 4 cancelled the show after female participants raised allegations of rape and sexual misconduct.
+- Contestants are pushing for a broader, independent investigation into how production teams handled participant welfare.
+
+[Read Original Article ↗](https://www.theguardian.com/media/2026/dec/19/married-at-first-sight-uk-contestants-demand-wider-investigation-into-welfare-on-show)
+
+---
+
+*Curated from international news RSS feeds for 2026-12-19. Generated at `2026-12-19T14:31:25Z`.*
