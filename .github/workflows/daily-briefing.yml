@@ -37,9 +37,33 @@ jobs:
 
       - name: Fetch live AI (Hacker News), World and Japan (RSS) candidates
         run: |
-          python fetch_hn_ai.py --mode ai --out data/raw_candidates.json --history history.json --limit 25
-          python fetch_news_rss.py --mode world --out data/raw_world_candidates.json --history history.json --limit 25
-          python fetch_news_rss.py --mode japan --out data/raw_japan_candidates.json --history history.json --limit 25
+          rm -f data/raw_candidates.json data/raw_world_candidates.json data/raw_japan_candidates.json
+          if ! python fetch_hn_ai.py --mode ai --out data/raw_candidates.json --history history.json --limit 25; then
+            echo "::warning::AI Briefing (Hacker News) fetch failed; writing empty stub."
+            printf '{"mode": "ai", "source_type": "hn", "lang": "en", "status": "empty", "candidates": []}\n' > data/raw_candidates.json
+          fi
+          python fetch_news_rss.py --mode world --out data/raw_world_candidates.json --history history.json --limit 25 --allow-empty --summary-file "$GITHUB_STEP_SUMMARY"
+          python fetch_news_rss.py --mode japan --out data/raw_japan_candidates.json --history history.json --limit 25 --allow-empty --summary-file "$GITHUB_STEP_SUMMARY"
+          python - <<'PY'
+          import json, pathlib, sys
+          tabs = [
+              ("AI Briefing", "data/raw_candidates.json"),
+              ("World", "data/raw_world_candidates.json"),
+              ("Japan", "data/raw_japan_candidates.json"),
+          ]
+          total = 0
+          for label, path_str in tabs:
+              p = pathlib.Path(path_str)
+              count = 0
+              if p.exists():
+                  count = len(json.loads(p.read_text(encoding="utf-8")).get("candidates") or [])
+              if count == 0:
+                  print(f"::warning::{label} ({path_str}) yielded 0 candidates.")
+              total += count
+          if total == 0:
+              print("::error::All 3 feeds yielded 0 candidates; aborting run.")
+              sys.exit(1)
+          PY
 
       - name: Curate briefings via Gemini API
         env:

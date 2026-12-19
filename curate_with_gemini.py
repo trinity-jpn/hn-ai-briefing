@@ -505,6 +505,27 @@ def canonicalize_curated_stories(
     return canonical
 
 
+def build_unavailable_digest_payload(
+    feed: str,
+    target_date: dt.date,
+    generated_at_iso: str,
+) -> dict[str, Any]:
+    """Assemble an unavailable daily digest payload when upstream candidates are empty."""
+    meta = FEED_META.get(feed, FEED_META["ai"])
+    return {
+        "date": target_date.isoformat(),
+        "display_date": format_display_date(target_date),
+        "generated_at": generated_at_iso,
+        "lang": meta["lang"],
+        "source_type": meta["source_type"],
+        "status": "unavailable",
+        "greeting": meta["greeting"],
+        "subtitle": meta["subtitle"],
+        "hot_theme_summary": "",
+        "stories": [],
+    }
+
+
 def build_daily_digest_payload(
     feed: str,
     target_date: dt.date,
@@ -536,6 +557,7 @@ def build_daily_digest_payload(
         "generated_at": generated_at_iso,
         "lang": meta["lang"],
         "source_type": meta["source_type"],
+        "status": "ok",
         "greeting": meta["greeting"],
         "subtitle": meta["subtitle"],
         "hot_theme_summary": hot_theme,
@@ -550,7 +572,8 @@ def load_recent_archive_for_weekly(
 ) -> list[dict[str, Any]]:
     """Load up to `max_days` recent archive days up to `target_date` (oldest first).
 
-    Loads ai/world/japan (plus legacy overall.json on older dates).
+    Loads ai/world/japan (plus legacy overall.json on older dates), skipping
+    unavailable or empty-story feeds so partial outages do not skew Weekly synthesis.
     """
     if not archive_dir.exists():
         return []
@@ -567,7 +590,14 @@ def load_recent_archive_for_weekly(
         day_entry: dict[str, Any] = {"date": d.name}
         for feed_key in ALL_FEED_KEYS:
             path = d / f"{feed_key}.json"
-            day_entry[feed_key] = load_json(path) if path.exists() else None
+            if path.exists():
+                loaded = load_json(path)
+                if loaded.get("status") == "unavailable" or not (loaded.get("stories") or []):
+                    day_entry[feed_key] = None
+                else:
+                    day_entry[feed_key] = loaded
+            else:
+                day_entry[feed_key] = None
         if any(day_entry[k] for k in ALL_FEED_KEYS):
             days.append(day_entry)
     return days[-max_days:]
@@ -824,12 +854,14 @@ def curate_rss_feed(
     else:
         system_prompt = (
             "\u3042\u306a\u305f\u306f\u65e5\u672c\u306e\u56fd\u5185\u30cb\u30e5\u30fc\u30b9\u3092\u6bce\u671d\u307e\u3068\u3081\u308b\u7de8\u96c6\u8005\u3067\u3059\u3002"
-            "\u63d0\u4f9b\u3055\u308c\u305fNHK\u306eRSS\u5019\u88dc\u304b\u3089\u3001\u56fd\u5185\u306e\u4e3b\u8981\u30cb\u30e5\u30fc\u30b95\u301c7\u4ef6\u3092\u9078\u3073\u3001"
-            "`NHK \u793e\u4f1a`\u3001`NHK \u653f\u6cbb`\u3001`NHK \u7d4c\u6e08` \u306e\u30d0\u30e9\u30f3\u30b9\u3092\u53d6\u3063\u3066\u304f\u3060\u3055\u3044\u3002"
+            "\u63d0\u4f9b\u3055\u308c\u305f\u56fd\u5185\u30cb\u30e5\u30fc\u30b9RSS\u5019\u88dc\u304b\u3089\u3001\u793e\u4f1a\u30fb\u653f\u6cbb\u30fb\u7d4c\u6e08\u306e\u30d0\u30e9\u30f3\u30b9\u3092\u53d6\u308a\u3064\u3064\u3001"
+            "`source_name`\uff08\u5a92\u4f53\uff09\u304c\u504f\u3089\u306a\u3044\u3088\u3046\u306b\u4e3b\u8981\u30cb\u30e5\u30fc\u30b95\u301c7\u4ef6\u3092\u9078\u3073\u3001"
             "\u3059\u3079\u3066\u81ea\u7136\u306a\u65e5\u672c\u8a9e\u3067\u66f8\u3044\u3066\u304f\u3060\u3055\u3044\u3002\n"
             "Rules (\u30eb\u30fc\u30eb):\n"
             + common_rules
-            + "- `hot_theme_summary`\u3001`category`\uff08\u4f8b: \u793e\u4f1a\u30fb\u653f\u6cbb\u30fb\u7d4c\u6e08\uff09\u3001`tldr`\uff081\u6587\uff09\u3001`why_it_matters`\uff082\u301c3\u6587\uff09\u3092\u65e5\u672c\u8a9e\u3067\u66f8\u304f\u3002\n"
+            + "- \u8907\u6570\u306e\u5a92\u4f53\u304c\u540c\u4e00\u306e\u51fa\u6765\u4e8b\u3092\u5831\u3058\u3066\u3044\u308b\u5834\u5408\u306f\u91cd\u8907\u9078\u5b9a\u305b\u305a\u3001\u6700\u3082\u60c5\u5831\u91cf\u304c\u591a\u304f\u5206\u304b\u308a\u3084\u3059\u30441\u4ef6\u306e\u307f\u3092\u9078\u3076\u3002\n"
+            "- `story_text` \u304c\u77ed\u3044\u307e\u305f\u306f\u7a7a\u306e\u5834\u5408\u3082\u3001`title` \u3068 `story_text` \u306b\u660e\u8a18\u3055\u308c\u305f\u4e8b\u5b9f\u306e\u307f\u306b\u57fa\u3065\u304d\u3001\u63a8\u6e2c\u3084\u672a\u78ba\u8a8d\u60c5\u5831\u3092\u88dc\u308f\u306a\u3044\u3002\n"
+            "- `hot_theme_summary`\u3001`category`\uff08\u4f8b: \u793e\u4f1a\u30fb\u653f\u6cbb\u30fb\u7d4c\u6e08\uff09\u3001`tldr`\uff081\u6587\uff09\u3001`why_it_matters`\uff082\u301c3\u6587\uff09\u3092\u65e5\u672c\u8a9e\u3067\u66f8\u304f\u3002\n"
             "- `hn_takeaways` \u30d5\u30a3\u30fc\u30eb\u30c9\u306b\u306f\u80cc\u666f\u30dd\u30a4\u30f3\u30c8\uff08Key Context\uff09\u3092\u65e5\u672c\u8a9e\u30672\u301c3\u4ef6\u5165\u308c\u308b\u3002\n"
             "- \u5fc5\u8981\u306a\u5834\u5408\u306e\u307f `jargon_buster` \u306b\u7528\u8a9e\u89e3\u8aac\u3092\u65e5\u672c\u8a9e\u3067\u5165\u308c\u308b\u3002"
         )
@@ -866,50 +898,66 @@ def curate_daily_feeds(
     active_model_ref: list[str] | None = None,
 ) -> tuple[dict[str, Any], dict[str, Any], dict[str, Any]]:
     """Curate the AI (HN), World (RSS, English) and Japan (RSS, Japanese) feeds."""
-    ai_raw = load_json(ai_raw_path)
-    world_raw = load_json(world_raw_path)
-    japan_raw = load_json(japan_raw_path)
+    ai_raw = load_json(ai_raw_path) if ai_raw_path.exists() else {}
+    world_raw = load_json(world_raw_path) if world_raw_path.exists() else {}
+    japan_raw = load_json(japan_raw_path) if japan_raw_path.exists() else {}
     ai_candidates = ai_raw.get("candidates") or []
+    world_candidates = world_raw.get("candidates") or []
+    japan_candidates = japan_raw.get("candidates") or []
 
-    ai_compact = compact_candidates_for_prompt(ai_candidates)
-    ai_system = (
-        "You are an expert AI news editor curating a daily Hacker News AI Briefing for a reader who is NEW to AI. "
-        "Select 5 to 7 of the most important, high-signal AI stories from the provided candidates. "
-        "Rules:\n"
-        "- Only return integer `id` values that exist verbatim in the candidate list.\n"
-        "- Mark the 1-2 hottest/most impactful stories with `is_hot: true`.\n"
-        "- Mark deeply technical/research/systems/math stories with `is_advanced: true` (aim for 2 Advanced stories if candidates support it, and keep 4-5 stories `is_advanced: false` beginner-friendly).\n"
-        "- Write plain-English `tldr` (1 crisp sentence) and `why_it_matters` (2-3 sentences explaining real-world impact simply).\n"
-        "- Write 2-3 `hn_takeaways` grounded directly in the provided `top_comments`.\n"
-        "- Include 2-3 simple `jargon_buster` terms on every `is_advanced: true` story (and 1-2 helpful terms on others)."
-    )
-    ai_prompt = (
-        f"Date: {format_display_date(target_date)} ({target_date.isoformat()})\n"
-        f"Candidates JSON:\n{json.dumps(ai_compact, ensure_ascii=False)}"
-    )
-    ai_curation = call_gemini_structured(
-        client=client,
-        model=model,
-        system_prompt=ai_system,
-        user_prompt=ai_prompt,
-        schema=DAILY_CURATION_SCHEMA,
-        active_model_ref=active_model_ref,
-    )
-    ai_digest = build_daily_digest_payload(
-        feed="ai",
-        target_date=target_date,
-        generated_at_iso=generated_at_iso,
-        raw_curation=ai_curation,
-        candidates=ai_candidates,
-    )
-    world_digest = curate_rss_feed(
-        client, model, "world", target_date, generated_at_iso,
-        world_raw.get("candidates") or [], active_model_ref,
-    )
-    japan_digest = curate_rss_feed(
-        client, model, "japan", target_date, generated_at_iso,
-        japan_raw.get("candidates") or [], active_model_ref,
-    )
+    if not ai_candidates:
+        print("[warn] No candidates for 'ai'; skipping Gemini curation.", file=sys.stderr)
+        ai_digest = build_unavailable_digest_payload("ai", target_date, generated_at_iso)
+    else:
+        ai_compact = compact_candidates_for_prompt(ai_candidates)
+        ai_system = (
+            "You are an expert AI news editor curating a daily Hacker News AI Briefing for a reader who is NEW to AI. "
+            "Select 5 to 7 of the most important, high-signal AI stories from the provided candidates. "
+            "Rules:\n"
+            "- Only return integer `id` values that exist verbatim in the candidate list.\n"
+            "- Mark the 1-2 hottest/most impactful stories with `is_hot: true`.\n"
+            "- Mark deeply technical/research/systems/math stories with `is_advanced: true` (aim for 2 Advanced stories if candidates support it, and keep 4-5 stories `is_advanced: false` beginner-friendly).\n"
+            "- Write plain-English `tldr` (1 crisp sentence) and `why_it_matters` (2-3 sentences explaining real-world impact simply).\n"
+            "- Write 2-3 `hn_takeaways` grounded directly in the provided `top_comments`.\n"
+            "- Include 2-3 simple `jargon_buster` terms on every `is_advanced: true` story (and 1-2 helpful terms on others)."
+        )
+        ai_prompt = (
+            f"Date: {format_display_date(target_date)} ({target_date.isoformat()})\n"
+            f"Candidates JSON:\n{json.dumps(ai_compact, ensure_ascii=False)}"
+        )
+        ai_curation = call_gemini_structured(
+            client=client,
+            model=model,
+            system_prompt=ai_system,
+            user_prompt=ai_prompt,
+            schema=DAILY_CURATION_SCHEMA,
+            active_model_ref=active_model_ref,
+        )
+        ai_digest = build_daily_digest_payload(
+            feed="ai",
+            target_date=target_date,
+            generated_at_iso=generated_at_iso,
+            raw_curation=ai_curation,
+            candidates=ai_candidates,
+        )
+
+    if not world_candidates:
+        print("[warn] No candidates for 'world'; skipping Gemini curation.", file=sys.stderr)
+        world_digest = build_unavailable_digest_payload("world", target_date, generated_at_iso)
+    else:
+        world_digest = curate_rss_feed(
+            client, model, "world", target_date, generated_at_iso,
+            world_candidates, active_model_ref,
+        )
+
+    if not japan_candidates:
+        print("[warn] No candidates for 'japan'; skipping Gemini curation.", file=sys.stderr)
+        japan_digest = build_unavailable_digest_payload("japan", target_date, generated_at_iso)
+    else:
+        japan_digest = curate_rss_feed(
+            client, model, "japan", target_date, generated_at_iso,
+            japan_candidates, active_model_ref,
+        )
     return ai_digest, world_digest, japan_digest
 
 
@@ -1545,9 +1593,66 @@ def run_validation_only(
     assert weekly_sample["must_reads"][1]["translations"]["ja"]["title"] == "AI\u30ea\u30ea\u30fc\u30b9"
     assert weekly_sample["must_reads"][1]["translations"]["ja"]["why_read"] == "\u4e3b\u8981\u306aAI\u30ea\u30ea\u30fc\u30b9\u3002"
 
-    # --- History records all three feeds ---
+    # --- Fault isolation: empty candidates -> unavailable digest, Weekly skips unavailable ---
     import tempfile
 
+    with tempfile.TemporaryDirectory() as tmp:
+        tmp_path = pathlib.Path(tmp)
+        ai_p = tmp_path / "ai.json"
+        world_p = tmp_path / "world.json"
+        japan_p = tmp_path / "japan.json"
+        write_json(ai_p, {"candidates": sample_candidates})
+        write_json(world_p, {"candidates": [rss_candidates[0]]})
+        write_json(japan_p, {"candidates": []})
+
+        calls: list[str] = []
+
+        class _FakeInteractions:
+            def create(self, **kwargs):
+                sys_inst = kwargs.get("system_instruction", "")
+                if "\u56fd\u5185\u30cb\u30e5\u30fc\u30b9" in sys_inst:
+                    raise AssertionError("Gemini must NOT be called when japan candidates are empty")
+                calls.append("world" if "international news" in sys_inst else "ai")
+                sid = 1 if "international news" in sys_inst else 999001
+                payload = {
+                    "hot_theme_summary": "Theme",
+                    "stories": [
+                        {
+                            "id": sid,
+                            "reading_time_min": 2,
+                            "category": "News",
+                            "is_hot": True,
+                            "is_advanced": False,
+                            "tldr": "T",
+                            "why_it_matters": "W",
+                            "hn_takeaways": ["K"],
+                            "jargon_buster": [],
+                        }
+                    ],
+                }
+                return type("Resp", (), {"output_text": json.dumps(payload), "status": "completed"})()
+
+        fake_client = type("FakeClient", (), {"interactions": _FakeInteractions()})()
+        out_ai, out_world, out_japan = curate_daily_feeds(
+            fake_client, DEFAULT_MODEL, target, "2026-12-18T00:00:00Z", ai_p, world_p, japan_p
+        )
+        assert sorted(calls) == ["ai", "world"], f"Expected only ai & world calls, got {calls}"
+        assert out_ai["status"] == "ok" and len(out_ai["stories"]) == 1
+        assert out_world["status"] == "ok" and len(out_world["stories"]) == 1
+        assert out_japan["status"] == "unavailable"
+        assert out_japan["stories"] == []
+        assert out_japan["hot_theme_summary"] == ""
+
+        arch = tmp_path / "archive"
+        write_json(arch / "2026-12-18" / "ai.json", out_ai)
+        write_json(arch / "2026-12-18" / "world.json", out_world)
+        write_json(arch / "2026-12-18" / "japan.json", out_japan)
+        loaded_days = load_recent_archive_for_weekly(arch, target_date=target, max_days=7)
+        assert len(loaded_days) == 1
+        assert loaded_days[0]["ai"] is not None and loaded_days[0]["world"] is not None
+        assert loaded_days[0]["japan"] is None, "Unavailable feed must be skipped by load_recent_archive_for_weekly"
+
+    # --- History records all three feeds ---
     with tempfile.TemporaryDirectory() as tmp:
         hp = pathlib.Path(tmp) / "history.json"
         write_json(hp, {"entries": [{"id": 5, "date": "2026-12-17", "feed": "overall"}], "seen_ids": [5]})
@@ -1686,9 +1791,12 @@ def main(argv: list[str] | None = None) -> int:
     )
 
     if not args.skip_translation:
-        ai_digest = translate_daily_digest(client, args.model, ai_digest, "ja", active_model_ref)
-        world_digest = translate_daily_digest(client, args.model, world_digest, "ja", active_model_ref)
-        japan_digest = translate_daily_digest(client, args.model, japan_digest, "en", active_model_ref)
+        if ai_digest.get("status") != "unavailable" and ai_digest.get("stories"):
+            ai_digest = translate_daily_digest(client, args.model, ai_digest, "ja", active_model_ref)
+        if world_digest.get("status") != "unavailable" and world_digest.get("stories"):
+            world_digest = translate_daily_digest(client, args.model, world_digest, "ja", active_model_ref)
+        if japan_digest.get("status") != "unavailable" and japan_digest.get("stories"):
+            japan_digest = translate_daily_digest(client, args.model, japan_digest, "en", active_model_ref)
 
     date_slug = target_date.isoformat()
     outputs = (

@@ -110,6 +110,23 @@ def render_markdown(
         "",
     ]
 
+    if digest.get("status") == "unavailable" or not stories:
+        notice = (
+            "> *本日のニュースは配信元から取得できませんでした。*"
+            if digest.get("lang") == "ja"
+            else "> *Today's briefing for this feed could not be fetched from upstream sources.*"
+        )
+        lines.extend([notice, "", "---", ""])
+        resolved_footer_topic = _escape_md_inline(
+            footer_topic or "Hacker News discussions"
+        )
+        footer = f"*Curated from {resolved_footer_topic} for {date_str}."
+        if generated_at:
+            footer += f" Generated at `{generated_at}`."
+        footer += "*"
+        lines.extend([footer, ""])
+        return "\n".join(lines)
+
     if hot_theme:
         lines.extend(
             [
@@ -495,7 +512,7 @@ def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
         if args.jargon_heading is None:
             args.jargon_heading = "Key Terms"
         if args.footer_topic is None:
-            args.footer_topic = "international news RSS feeds" if args.world else "NHK news RSS feeds"
+            args.footer_topic = "international news RSS feeds" if args.world else "Japanese news RSS feeds"
     else:
         if args.input is None:
             args.input = Path("data/curated_digest.json")

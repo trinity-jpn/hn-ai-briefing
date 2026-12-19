@@ -819,8 +819,9 @@ def sanitize_feed(
     feed_source_type = "rss" if feed_source_type == "rss" else "hn"
     feed_lang = str(data.get("lang") or ("ja" if feed_key == "japan" else "en")).strip().lower()
     feed_lang = "ja" if feed_lang == "ja" else "en"
+    feed_status = "unavailable" if str(data.get("status") or "").strip().lower() == "unavailable" else "ok"
     subtitle = str(data.get("subtitle") or default_subtitle).strip()
-    hot_theme_summary = str(data.get("hot_theme_summary") or "").strip()
+    hot_theme_summary = "" if feed_status == "unavailable" else str(data.get("hot_theme_summary") or "").strip()
     generated_at_iso = str(data.get("generated_at") or "").strip()
     generated_label = format_generated_at(generated_at_iso)
     footer_meta = f"Updated {generated_label} \u00b7 " if generated_label else ""
@@ -856,6 +857,7 @@ def sanitize_feed(
 
     return {
         "key": feed_key,
+        "status": feed_status,
         "source_type": feed_source_type,
         "lang": feed_lang,
         "label": label,
@@ -1275,12 +1277,14 @@ I18N_DICT: dict[str, dict[str, str]] = {
         "updatedMeta": "Updated {ts} \u00b7 ",
         "footerSourceAi": "Curated from Hacker News",
         "footerSourceWorld": "Curated from BBC World & The Guardian",
-        "footerSourceJapan": "Curated from NHK News",
-        "footerSourceWeekly": "Curated from Hacker News, BBC, The Guardian & NHK",
+        "footerSourceJapan": "Curated from Japanese News RSS",
+        "footerSourceWeekly": "Curated from Hacker News, World & Japan RSS",
         "resetReadProgress": "Reset read progress",
         "showAllStories": "Show All Stories",
         "emptyCaughtUpTitle": "You\u2019re all caught up here",
         "emptyCaughtUpDesc": "No stories match the current filter.",
+        "emptyUnavailableTitle": "Feed temporarily unavailable",
+        "emptyUnavailableDesc": "Today's briefing for this tab could not be fetched from upstream feeds. Other tabs remain up to date.",
         "emptyNoArchiveTitle": "No stories loaded for this date",
         "emptyNoArchiveDesc": "Archive not available for this feed on this date.",
         "storageSavedLocal": "Saved locally \u00b7 Copy Read Sync",
@@ -1397,12 +1401,14 @@ I18N_DICT: dict[str, dict[str, str]] = {
         "updatedMeta": "更新: {ts} \u00b7 ",
         "footerSourceAi": "Hacker Newsより厳選",
         "footerSourceWorld": "BBC World・The Guardianより厳選",
-        "footerSourceJapan": "NHKニュースより厳選",
-        "footerSourceWeekly": "Hacker News・BBC・The Guardian・NHKより厳選",
+        "footerSourceJapan": "国内ニュースRSSから厳選",
+        "footerSourceWeekly": "Hacker News・海外・国内ニュースRSSから厳選",
         "resetReadProgress": "既読をリセット",
         "showAllStories": "すべて表示",
         "emptyCaughtUpTitle": "すべて確認済みです",
         "emptyCaughtUpDesc": "現在のフィルターに一致する記事はありません。",
+        "emptyUnavailableTitle": "本日の配信を取得できませんでした",
+        "emptyUnavailableDesc": "本日のこのタブのニュースは配信元から取得できませんでした。他のタブは通常どおり閲覧できます。",
         "emptyNoArchiveTitle": "この日の記事はありません",
         "emptyNoArchiveDesc": "この日のアーカイブはまだありません。",
         "storageSavedLocal": "ローカル保存済み \u00b7 既読同期コピー",
@@ -3466,15 +3472,16 @@ def build_html(
         if (emptyState) {{
           if (visibleCount === 0) {{
             var hasStories = Boolean(feedObj && feedObj.total_stories > 0);
+            var isUnavailable = Boolean(feedObj && feedObj.status === "unavailable");
             if (emptyStateTitle) {{
               emptyStateTitle.textContent = hasStories
                 ? t("emptyCaughtUpTitle")
-                : t("emptyNoArchiveTitle");
+                : (isUnavailable ? t("emptyUnavailableTitle") : t("emptyNoArchiveTitle"));
             }}
             if (emptyStateDesc) {{
               emptyStateDesc.textContent = hasStories
                 ? t("emptyCaughtUpDesc")
-                : t("emptyNoArchiveDesc");
+                : (isUnavailable ? t("emptyUnavailableDesc") : t("emptyNoArchiveDesc"));
             }}
             if (resetFiltersBtn) {{
               if (hasStories) {{
@@ -3530,6 +3537,37 @@ def build_html(
         if (feedKey === "japan") return t("subtitleJapan");
         if (feedKey === "weekly") return t("subtitleWeekly");
         return t("subtitleAi");
+      }}
+
+      function formatJapanFooterSource(feedObj, lang) {{
+        var stories = (feedObj && Array.isArray(feedObj.stories)) ? feedObj.stories : [];
+        var seen = Object.create(null);
+        var outlets = [];
+        for (var i = 0; i < stories.length; i += 1) {{
+          var raw = stories[i] && typeof stories[i].source_name === "string" ? stories[i].source_name.trim() : "";
+          if (!raw) continue;
+          var label = raw;
+          if (raw.indexOf("Yahoo!\u30cb\u30e5\u30fc\u30b9") === 0) {{
+            label = lang === "ja" ? "Yahoo!\u30cb\u30e5\u30fc\u30b9" : "Yahoo! News";
+          }} else if (raw.toLowerCase().indexOf("livedoor") === 0) {{
+            label = lang === "ja" ? "livedoor \u30cb\u30e5\u30fc\u30b9" : "livedoor News";
+          }} else if (raw === "\u6bce\u65e5\u65b0\u805e") {{
+            label = lang === "ja" ? "\u6bce\u65e5\u65b0\u805e" : "Mainichi";
+          }}
+          if (!seen[label]) {{
+            seen[label] = true;
+            outlets.push(label);
+            if (outlets.length >= 3) break;
+          }}
+        }}
+        if (outlets.length === 0) return t("footerSourceJapan");
+        if (lang === "ja") {{
+          if (outlets.length >= 3) return outlets.join("\u30fb") + "\u306a\u3069\u304b\u3089\u53b3\u9078";
+          return outlets.join("\u30fb") + "\u304b\u3089\u53b3\u9078";
+        }}
+        if (outlets.length === 1) return "Curated from " + outlets[0];
+        if (outlets.length === 2) return "Curated from " + outlets[0] + " & " + outlets[1];
+        return "Curated from " + outlets[0] + ", " + outlets[1] + " & " + outlets[2];
       }}
 
       function renderActiveView(options) {{
@@ -3631,7 +3669,7 @@ def build_html(
           var footerMap = {{
             ai: t("footerSourceAi"),
             world: t("footerSourceWorld"),
-            japan: t("footerSourceJapan")
+            japan: formatJapanFooterSource(feedObj, activeLang)
           }};
           footerSource.textContent = footerMap[feedObj.key] || t("footerSourceAi");
         }}
@@ -3644,11 +3682,11 @@ def build_html(
               : t("pulseDaily", {{ date: formatShortIsoDate(day.date) }});
           }}
           var feedNativeLang = feedObj.lang || "en";
-          var pulseSummary = feedObj.hot_theme_summary || "";
-          if (activeLang !== feedNativeLang && feedObj.translations && feedObj.translations[activeLang] && feedObj.translations[activeLang].hot_theme_summary) {{
+          var pulseSummary = feedObj.status === "unavailable" ? "" : (feedObj.hot_theme_summary || "");
+          if (pulseSummary && activeLang !== feedNativeLang && feedObj.translations && feedObj.translations[activeLang] && feedObj.translations[activeLang].hot_theme_summary) {{
             pulseSummary = feedObj.translations[activeLang].hot_theme_summary;
           }}
-          if (pulseSummary) {{
+          if (feedObj.status !== "unavailable" && pulseSummary) {{
             pulseText.textContent = pulseSummary;
             pulseCard.classList.remove("hidden");
           }} else {{
