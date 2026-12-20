@@ -1,289 +1,365 @@
 {
-  "date": "2026-12-20",
-  "display_date": "Sunday, December 20",
-  "generated_at": "2026-12-19T22:54:32Z",
+  "date": "2026-12-21",
+  "display_date": "Monday, December 21",
+  "generated_at": "2026-12-20T23:04:52Z",
   "lang": "en",
   "source_type": "hn",
   "status": "ok",
   "greeting": "Good Morning",
   "subtitle": "Your Hacker News AI briefing — tailored for newcomers",
-  "hot_theme_summary": "The AI community is heavily debating model guardrails and safety restrictions, with widespread frustration over major AI labs locking down scientific, biological, and security tools behind enterprise paywalls or strict refusals, sparking developer backlash and calls for open-source alternatives.",
+  "hot_theme_summary": "The AI community is intensely debating the growing friction between major AI labs (particularly Anthropic) and scientific freedom, open research, and web-scale scraping, as backlash mounts over restrictive model safety guards and content blocks.",
   "stories": [
     {
-      "id": 50968353,
+      "id": 50965083,
       "rank": 1,
-      "title": "Tell HN: Opus 5.5 refuses to work on any \"biology-adjacent\" code",
-      "url": "https://news.ycombinator.com/item?id=50968353",
-      "domain": "news.ycombinator.com",
-      "hn_url": "https://news.ycombinator.com/item?id=50968353",
-      "points": 861,
-      "comments_count": 292,
-      "is_rising": true,
-      "reading_time_min": 4,
-      "category": "Models & Policy",
+      "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+      "url": "https://twitter.com/mark_k/status/2134189805395120497",
+      "domain": "twitter.com",
+      "hn_url": "https://news.ycombinator.com/item?id=50965083",
+      "points": 2844,
+      "comments_count": 934,
+      "is_rising": false,
+      "reading_time_min": 5,
+      "category": "Policy & Society",
       "is_hot": true,
       "is_advanced": false,
       "labels": [
         "Hot Topic"
       ],
-      "tldr": "Researchers report that Anthropic's Claude Opus 5.5 is increasingly refusing to process code related to biology, chemistry, and cybersecurity unless users pay for expensive enterprise tiers.",
-      "why_it_matters": "When AI assistants refuse to handle basic scientific or coding tasks due to overzealous safety filters, they become frustratingly unreliable for everyday professionals. This creates a market pressure where closed-source models risk losing users to more permissive open-source alternatives.",
+      "tldr": "Criticism is mounting against Anthropic as developers and scientists accuse closed-model safety guards of overreaching and stifling open scientific inquiry.",
+      "why_it_matters": "As top-tier AI models become central to research and software engineering, heavy-handed restrictions or sudden refusals on sensitive topics (like biology or coding) risk alienating the scientific community and driving users toward open-source alternatives.",
       "hn_takeaways": [
-        "Labs are accused of bundling valuable real-world capabilities (like biopharma or security tooling) behind expensive corporate contracts.",
-        "Researchers find safety checks unpredictable, working sometimes and arbitrarily blocking legitimate work the next.",
-        "Some commentators argue that essential AI infrastructure should ultimately be regulated as a public utility."
+        "Commenters note a historical parallel to the church regulating the printing press to control the spread of 'pernicious works.'",
+        "Many developers argue that the constant friction and over-refusal of closed models make reliable open-source alternatives increasingly attractive for daily utility.",
+        "Others defend the companies, pointing out that private labs have no obligation to distribute potentially risky, weapons-grade capabilities to the public."
       ],
       "jargon_buster": [
         {
-          "term": "Frontier Model",
-          "meaning": "The most advanced, capable, and expensive AI models currently available from leading labs."
+          "term": "Closed Model",
+          "meaning": "An AI model whose underlying code and weights are kept secret and only accessed through restricted API endpoints."
         },
         {
-          "term": "Guardrails",
-          "meaning": "Safety filters and programming constraints built into an AI to prevent it from generating dangerous or harmful content."
+          "term": "Open-Source Model",
+          "meaning": "An AI model whose weights and architecture are published freely so anyone can run, modify, or audit them locally."
         }
       ],
       "lang": "en",
       "source_type": "hn",
       "translations": {
         "ja": {
-          "title": "HNでの話題: Opus 5.5が「生物学関連」のコードを一切拒否",
-          "category": "モデルとポリシー",
-          "tldr": "AnthropicのClaude Opus 5.5が、高価なエンタープライズプランに加入しない限り、生物学、化学、サイバーセキュリティに関連するコードの処理をますます拒否していると研究者らが報告しています。",
-          "why_it_matters": "過剰な安全性フィルターのためにAIアシスタントが基本的な科学やコーディングのタスクを拒否すると、日々の業務において非常に信頼性が低くなります。これにより、クローズドソースモデルがより寛容なオープンソースの代替案にユーザーを奪われる市場圧力が生まれます。",
+          "title": "Anthropicは科学の自由における最大の脅威の一つになりつつある",
+          "category": "ポリシーと社会",
+          "tldr": "クローズドモデルの安全性ガードレールが過剰であり、自由な科学的探求を窒息させていると開発者や科学者から非難の声が上がり、Anthropicへの批判が高まっています。",
+          "why_it_matters": "最高峰のAIモデルが研究やソフトウェア開発の中心となるにつれ、センシティブなトピック（生物学やコーディングなど）に対する高圧的な制限や突然の拒否は、科学コミュニティを遠ざけ、ユーザーをオープンソースの代替へと向かわせるリスクを孕んでいます。",
           "hn_takeaways": [
-            "研究所は、実際の現場で有用な機能（バイオ医薬品やセキュリティツールなど）を高額な法人契約の裏に抱き合わせていると非難されている。",
-            "安全性チェックの予測がつかず、ある時は機能するのに、次の瞬間には正当な作業が恣意的にブロックされると研究者は指摘している。",
-            "不可欠なAIインフラは、最終的には公共インフラとして規制されるべきだと主張するコメントもある。"
+            "「有害な著作物」の拡散を抑えるために教会が活版印刷を規制した歴史的パラレルを指摘するコメントが見られます。",
+            "クローズドモデルの絶え間ない摩擦や過剰な拒否対応により、日常的な実用性において信頼できるオープンソースの代替手段がますます魅力的になっていると多くの開発者が主張しています。",
+            "民間研究所には、潜在的に危険な兵器レベルの性能を一般に流通させる義務はないと指摘し、企業を擁護する意見もあります。"
           ],
           "jargon_buster": [
             {
-              "term": "Frontier Model",
-              "meaning": "主要なAI研究所から現在提供されている、最も先進的で能力が高く、コストのかかるAIモデル。"
+              "term": "Closed Model",
+              "meaning": "基礎となるコードや重みが非公開であり、制限されたAPIエンドポイント経由でのみアクセスできるAIモデル。"
             },
             {
-              "term": "Guardrails",
-              "meaning": "危険有害なコンテンツの生成を防ぐため、AIに組み込まれた安全性フィルターやプログラミング上の制約。"
+              "term": "Open-Source Model",
+              "meaning": "誰でもローカルで実行、修正、監査できるように、重みとアーキテクチャが自由に公開されているAIモデル。"
             }
           ]
         }
       }
     },
     {
-      "id": 50953208,
+      "id": 50976255,
       "rank": 2,
-      "title": "GPT‑Live‑1.2 with full-duplex video",
-      "url": "https://openai.com/index/introducing-gpt-live-1-2/",
-      "domain": "openai.com",
-      "hn_url": "https://news.ycombinator.com/item?id=50953208",
-      "points": 468,
-      "comments_count": 205,
+      "title": "Block Anthropic traffic from your websites",
+      "url": "https://github.com/LEXUGE/robotic",
+      "domain": "github.com",
+      "hn_url": "https://news.ycombinator.com/item?id=50976255",
+      "points": 1324,
+      "comments_count": 566,
       "is_rising": false,
       "reading_time_min": 3,
-      "category": "Releases",
+      "category": "Infrastructure & Security",
       "is_hot": true,
       "is_advanced": false,
       "labels": [
         "Hot Topic"
       ],
-      "tldr": "OpenAI has rolled out GPT-Live-1.2, introducing full-duplex video capabilities for real-time visual and conversational interactions.",
-      "why_it_matters": "Real-time video and audio processing allows AI models to act as interactive companions that can see your screen or surroundings live. This transforms AI from a simple text-box tool into an active assistant that can guide you through tasks step-by-step as they happen.",
+      "tldr": "A popular new guide and repository outlines how website owners can actively block Anthropic web traffic and aggressive AI scrapers.",
+      "why_it_matters": "Website owners and publishers are increasingly pushing back against automated bots scraping their content for training data without compensation or explicit permission, raising questions about the future of open web data sharing.",
       "hn_takeaways": [
-        "Users are beginning to integrate real-time video models into hardware and gaming setups as interactive live companions.",
-        "Some users note that while capabilities improve, conversational nuances can fluctuate across model versions.",
-        "There is consumer confusion regarding OpenAI's product naming and strategy for these specialized live releases."
+        "Website administrators are sharing grassroots techniques like fail2ban rules to catch and permablock heavy scrapers.",
+        "Some business owners caution that completely blocking automated crawlers might cause a site to become invisible to modern AI-driven discovery engines."
       ],
       "jargon_buster": [
         {
-          "term": "Full-Duplex",
-          "meaning": "The ability to transmit and receive data (like audio or video) simultaneously, enabling natural, zero-lag conversations without taking turns."
+          "term": "Scraper",
+          "meaning": "An automated script or bot that extracts data and content from websites across the internet."
         }
       ],
       "lang": "en",
       "source_type": "hn",
       "translations": {
         "ja": {
-          "title": "全二重ビデオ対応のGPT-Live-1.2が登場",
-          "category": "リリース",
-          "tldr": "OpenAIは、リアルタイムの視覚的・会話的インタラクションに向けた全二重ビデオ機能を導入した「GPT-Live-1.2」を展開しました。",
-          "why_it_matters": "リアルタイムのビデオおよび音声処理により、AIモデルはユーザーの画面や周囲の状況をライブで確認できる対話型コンパニオンとして機能します。これにより、AIは単なるテキストボックス型のツールから、タスクをその場で段階的にガイドしてくれるアクティブなアシスタントへと変貌します。",
+          "title": "ウェブサイトからAnthropicのトラフィックをブロックする",
+          "category": "インフラとセキュリティ",
+          "tldr": "ウェブサイトの所有者がAnthropicのウェブトラフィックやアグレッシブなAIスクレイパーを積極的にブロックする方法を解説した、人気の新しいガイドとリポジトリが公開されました。",
+          "why_it_matters": "ウェブサイトの所有者やパブリッシャーの間で、補償や明示的な許可なしにトレーニングデータとしてコンテンツをスクレイピングする自動ボットに対する反発が強まっており、オープンなウェブデータ共有の将来に疑問が投げかけられています。",
           "hn_takeaways": [
-            "ユーザーは、リアルタイムのビデオモデルをハードウェアやゲームのセットアップにインタラクティブなライブコンパニオンとして統合し始めている。",
-            "機能が向上する一方で、モデルのバージョン間で会話のニュアンスが変動することがあると指摘するユーザーもいる。",
-            "OpenAIの製品命名規則や、こうした特殊なライブリリースに関する戦略について消費者の混乱が見られる。"
+            "ウェブ管理者の間で、大量のスクレイパーを検知して永続ブロックするためのfail2banルールなどの草の根的なテクニックが共有されています。",
+            "自動クローラーを完全にブロックすると、最新のAI駆動型発見エンジンに対してサイトが不可視になってしまう可能性があると警告するビジネスオーナーもいます。"
           ],
           "jargon_buster": [
             {
-              "term": "Full-Duplex",
-              "meaning": "音声やビデオなどのデータを同時に送受信する能力のことで、順番を待つことなく自然でラグのない会話を可能にする。"
+              "term": "Scraper",
+              "meaning": "インターネット上のウェブサイトからデータやコンテンツを抽出する自動スクリプトまたはボット。"
             }
           ]
         }
       }
     },
     {
-      "id": 50956530,
+      "id": 50971112,
       "rank": 3,
-      "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
-      "url": "https://github.com/V3sr/chonk.cpp",
-      "domain": "github.com",
-      "hn_url": "https://news.ycombinator.com/item?id=50956530",
-      "points": 408,
-      "comments_count": 116,
+      "title": "Don't pay Claude API rates",
+      "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+      "domain": "lukasschwab.me",
+      "hn_url": "https://news.ycombinator.com/item?id=50971112",
+      "points": 951,
+      "comments_count": 428,
       "is_rising": false,
-      "reading_time_min": 3,
-      "category": "Open Source Models",
+      "reading_time_min": 4,
+      "category": "Development & Tools",
       "is_hot": false,
       "is_advanced": true,
       "labels": [
         "Advanced"
       ],
-      "tldr": "A new open-source implementation called 'chonk.cpp' achieves a blazing 107.9 tokens per second on a single consumer graphics card using Mistral 5 Nano.",
-      "why_it_matters": "Running powerful AI models quickly on standard home computers used to require massive, expensive server hardware. Breakthroughs in efficient local runtimes mean everyday users can run smart models locally with high speed and low energy use.",
+      "tldr": "A developer guide examines strategies to bypass expensive Claude API usage fees by leveraging alternative routers and open models.",
+      "why_it_matters": "High API costs for frontier models are pushing developers to seek creative routing alternatives and mix-and-match open-source architectures to keep software development costs sustainable.",
       "hn_takeaways": [
-        "Community benchmarks show massive speedups in processing long prompts (prefill) on consumer hardware like the RTX 3090.",
-        "Optimized local engines make running large open-source models practical on standard desktop and laptop setups.",
-        "Users appreciate hardware flexibility that allows memory offloading between GPUs and system RAM."
+        "Developers note that while frontier models excel at heavy coding tasks, their pay-per-token API costs scale rapidly and can break business budgets.",
+        "Open-source alternatives are closing the gap, though top-tier proprietary models remain a crutch when dealing with complex, multi-file codebases."
       ],
       "jargon_buster": [
         {
-          "term": "Tokens per Second (tok/s)",
-          "meaning": "A standard speed metric measuring how many pieces of words an AI model can generate or read per second."
+          "term": "API Rate",
+          "meaning": "The financial cost charged by a platform for every token (word chunk) processed through their software interface."
         },
         {
-          "term": "Prefill",
-          "meaning": "The initial phase where an AI model reads and processes your input prompt before it starts generating a response."
+          "term": "Frontier Model",
+          "meaning": "An artificial intelligence model that sits at the absolute cutting edge of capability and performance."
         },
         {
-          "term": "VRAM",
-          "meaning": "Video RAM, specialized high-speed memory on a graphics card crucial for holding and running AI models locally."
+          "term": "Token",
+          "meaning": "The basic chunk of text—ranging from a part of a word to a whole word—that LLMs read and generate."
         }
       ],
       "lang": "en",
       "source_type": "hn",
       "translations": {
         "ja": {
-          "title": "Show HN: Mistral 5 Nano (95B)をRTX 3090 1基で秒間107.9トークンを達成",
-          "category": "オープンソースモデル",
-          "tldr": "「chonk.cpp」と呼ばれる新しいオープンソースの実装により、単一のコンシューマー向けグラフィックカード上でMistral 5 Nanoを使用し、秒間107.9トークンという驚異的な速度を実現しました。",
-          "why_it_matters": "強力なAIモデルを通常の家庭用パソコンで高速に実行するには、従来は大規模で高価なサーバーハードウェアが必要でした。効率的なローカルランタイムのブレークスルーにより、一般ユーザーでもスマートなモデルを高速かつ低消費電力でローカル実行できるようになりました。",
+          "title": "ClaudeのAPI料金を支払う必要はない",
+          "category": "開発とツール",
+          "tldr": "代替ルーターやオープンモデルを活用することで、高額なClaude APIの利用料を回避するための戦略を開発者向けガイドが検証しています。",
+          "why_it_matters": "最先端モデルの高いAPIコストにより、開発者はソフトウェア開発コストを維持可能な水準に保つため、クリエイティブなルーティングの代替案やオープンソースアーキテクチャの組み合わせを模索せざるを得なくなっています。",
           "hn_takeaways": [
-            "RTX 3090などのコンシューマー向けハードウェアにおいて、長大なプロンプトの処理（プリフィル）速度が大幅に向上していることがコミュニティのベンチマークで示されている。",
-            "最適化されたローカルエンジンにより、大規模なオープンソースモデルを標準的なデスクトップやノートPCの環境で実用的に実行できる。",
-            "GPUとシステムRAMの間でメモリをオフロードできる柔軟なハードウェア構成がユーザーに評価されている。"
+            "最先端モデルは複雑なコーディングタスクに優れているものの、トークン従量課製のAPIコストは急速に膨れ上がり、ビジネスの予算を圧迫する可能性があると開発者は指摘しています。",
+            "オープンソースの代替手段との差は縮まりつつあるものの、複雑な複数ファイルのコードベースを扱う際には、依然としてトップクラスの商用モデルが頼みの綱となっています。"
           ],
           "jargon_buster": [
             {
-              "term": "Tokens per Second (tok/s)",
-              "meaning": "AIモデルが1秒間に生成または読み取ることができる単語の断片（トークン）の数を示す標準的な速度指標。"
+              "term": "API Rate",
+              "meaning": "ソフトウェアインターフェースを通じて処理されるトークン（単語の断片）ごとにプラットフォームから請求される金銭的コスト。"
             },
             {
-              "term": "Prefill",
-              "meaning": "AIモデルが応答の生成を開始する前に、入力プロンプトを読み込んで処理する初期フェーズ。"
+              "term": "Frontier Model",
+              "meaning": "能力とパフォーマンスの最先端に位置する人工知能モデル。"
             },
             {
-              "term": "VRAM",
-              "meaning": "ビデオRAM。AIモデルをローカルに保持して実行するために不可欠な、グラフィックカード上の特殊な高速メモリ。"
+              "term": "Token",
+              "meaning": "LLMが読み取り、生成するテキストの基本的な単位（単語の一部から丸ごとの単語まで）。"
             }
           ]
         }
       }
     },
     {
-      "id": 50952346,
+      "id": 50972876,
       "rank": 4,
-      "title": "Run Gemma 4 faster on desktop with new LiteRT accelerators",
-      "url": "https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/",
-      "domain": "developers.googleblog.com",
-      "hn_url": "https://news.ycombinator.com/item?id=50952346",
-      "points": 228,
-      "comments_count": 48,
+      "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
+      "url": "https://compute.cheap/models/deepseek-v4-1-flash",
+      "domain": "compute.cheap",
+      "hn_url": "https://news.ycombinator.com/item?id=50972876",
+      "points": 467,
+      "comments_count": 224,
       "is_rising": false,
       "reading_time_min": 3,
-      "category": "Hardware & Efficiency",
+      "category": "Infrastructure & Security",
       "is_hot": false,
-      "is_advanced": false,
-      "labels": [],
-      "tldr": "Google updated its LiteRT accelerators to help users run compact Gemma models significantly faster and with lower energy usage on desktop hardware.",
-      "why_it_matters": "Optimizing AI to run efficiently on consumer chips like Apple Silicon or PC neural processors means users can summarize documents locally without draining laptop batteries or sending private data to the cloud.",
+      "is_advanced": true,
+      "labels": [
+        "Advanced"
+      ],
+      "tldr": "A niche directory highlights ultra-cheap, high-speed providers hosting uncensored versions of models like DeepSeek v4.1 Flash.",
+      "why_it_matters": "The race to offer the fastest and cheapest AI inference has spawned hundreds of fringe hosting providers, though security experts warn users to be wary of privacy risks and data leakage.",
       "hn_takeaways": [
-        "Smaller, efficient local models are gaining attention for practical daily tasks like document summarization.",
-        "Hardware-specific accelerators (like neural engines) offer massive energy savings compared to running tasks on standard graphics cards.",
-        "Developers are eager to see how smaller on-device models will continue to evolve in upcoming iterations."
+        "Community members warn that unbelievably cheap API providers might be routing prompts through compromised accounts or quietly harvesting sensitive input data.",
+        "Experienced practitioners emphasize that running high-throughput GPU inference at scale is expensive, meaning heavily discounted platforms may rely on questionable business models."
       ],
       "jargon_buster": [
         {
-          "term": "Neural Engine / NPU",
-          "meaning": "A specialized computer chip designed specifically to run artificial intelligence and machine learning tasks efficiently."
+          "term": "Inference",
+          "meaning": "The process of running a trained AI model to generate a response based on a user's prompt."
+        },
+        {
+          "term": "Uncensored Model",
+          "meaning": "An AI model stripped of its safety guardrails and refusal fine-tuning, allowing it to answer virtually any query."
+        },
+        {
+          "term": "Token Per Second (TPS)",
+          "meaning": "A performance metric measuring how many text chunks an AI model can output every single second."
         }
       ],
       "lang": "en",
       "source_type": "hn",
       "translations": {
         "ja": {
-          "title": "新しいLiteRTアクセラレータでデスクトップ上のGemma 4がさらに高速に",
-          "category": "ハードウェアと効率化",
-          "tldr": "Googleは、ユーザーがコンパクトなGemmaモデルをデスクトップハードウェア上で大幅に高速かつ低消費電力で実行できるように、LiteRTアクセラレータをアップデートしました。",
-          "why_it_matters": "Apple SiliconやPCのニューラルプロセッサなどのコンシューマー向けチップ上でAIが効率的に動作するよう最適化されれば、ノートPCのバッテリーを消耗させたり、プライベートなデータをクラウドに送信したりすることなく、ローカルでドキュメントの要約などを行うことができます。",
+          "title": "最安・最速の検閲なしDeepSeek v4.1 1214 Flash – 秒間812トークン",
+          "category": "インフラとセキュリティ",
+          "tldr": "DeepSeek v4.1 Flashなどの検閲なしモデルをホストする、超安価で高速なプロバイダーを紹介するニッチなディレクトリが注目を集めています。",
+          "why_it_matters": "最速かつ最安のAI推論を提供するための競争により何百ものマイナーなホスティングプロバイダーが誕生していますが、セキュリティ専門家はプライバシーリスクやデータ漏洩に警戒するよう警告しています。",
           "hn_takeaways": [
-            "文書の要約などの実用的な日々のタスクにおいて、小型で効率的なローカルモデルが注目を集めている。",
-            "標準的なグラフィックカードでタスクを実行するのと比較して、ハードウェア特化型アクセラレータ（ニューラルエンジンなど）は圧倒的な省電力性を発揮する。",
-            "今後のイテレーションで小型のオンデバイスモデルがどのように進化し続けるのか、開発者たちは期待を寄せている。"
+            "信じられないほど安価なAPIプロバイダーは、侵害されたアカウントを経由してプロンプトをルーティングしているか、機密の入力データをこっそり収集している可能性があるとコミュニティメンバーが警告しています。",
+            "大規模な高スループットGPU推論の実行にはコストがかかるため、大幅に割引されたプラットフォームは疑問の残るビジネスモデルに依存している可能性があると、経験豊富な実務家は強調しています。"
           ],
           "jargon_buster": [
             {
-              "term": "Neural Engine / NPU",
-              "meaning": "人工知能や機械学習のタスクを効率的に実行するために特化して設計された専用のコンピュータチップ。"
+              "term": "Inference",
+              "meaning": "ユーザーのプロンプトに基づいて応答を生成するために、トレーニング済みのAIモデルを実行するプロセス。"
+            },
+            {
+              "term": "Uncensored Model",
+              "meaning": "安全性ガードレールや拒否のためのファインチューニングを取り除き、事実上あらゆるクエリに回答できるようにしたAIモデル。"
+            },
+            {
+              "term": "Token Per Second (TPS)",
+              "meaning": "AIモデルが毎秒どれだけのテキストチャンクを出力できるかを測定するパフォーマンス指標。"
             }
           ]
         }
       }
     },
     {
-      "id": 50947359,
+      "id": 50964854,
       "rank": 5,
-      "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
-      "url": "https://github.com/web-casa/divemakeup",
-      "domain": "github.com",
-      "hn_url": "https://news.ycombinator.com/item?id=50947359",
-      "points": 293,
-      "comments_count": 124,
+      "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+      "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+      "domain": "npr.org",
+      "hn_url": "https://news.ycombinator.com/item?id=50964854",
+      "points": 347,
+      "comments_count": 219,
       "is_rising": false,
-      "reading_time_min": 3,
-      "category": "Tools & Agents",
+      "reading_time_min": 4,
+      "category": "Policy & Society",
       "is_hot": false,
       "is_advanced": false,
       "labels": [],
-      "tldr": "Developers have released a lightweight Go-based alternative to OpenAI Skydive, designed to make desktop automation agents vastly faster.",
-      "why_it_matters": "Desktop AI agents that control your computer often consume enormous amounts of data and tokens by constantly taking screenshots. Faster, open-source alternatives help developers build automated workflows without burning through usage limits or wasting compute power.",
+      "tldr": "Former employees claim that top labs like OpenAI and Anthropic routinely prioritized winning commercial races over safety protocols.",
+      "why_it_matters": "Internal friction at premier AI labs highlights the ongoing struggle between ambitious commercial expansion and the ethical responsibility to secure potentially transformative technology.",
       "hn_takeaways": [
-        "Users point out that relying purely on continuous screen recording is resource-heavy compared to direct API integrations.",
-        "Speed is highlighted as a major differentiator for efficient computer-use agent frameworks.",
-        "Optimizing token and resource usage is critical for making autonomous desktop agents affordable for daily work."
+        "Observers point out that when organizations balance vague safety goals against clear business targets, the clear commercial objective almost always wins out.",
+        "Commenters debate whether the public has actually been harmed by these alleged shortcuts, noting that concrete examples of catastrophic safety failures remain elusive."
       ],
       "jargon_buster": [
         {
-          "term": "Computer Use Agent",
-          "meaning": "An AI system capable of interacting with desktop software by viewing screens, clicking buttons, and typing like a human."
+          "term": "Safety Protocol",
+          "meaning": "Guidelines and technical measures designed to prevent an AI model from causing harm or being misused."
         }
       ],
       "lang": "en",
       "source_type": "hn",
       "translations": {
         "ja": {
-          "title": "OpenAI Skydiveの代替となる、Go製で約30MBのオープンソースツール",
-          "category": "ツールとエージェント",
-          "tldr": "デスクトップ自動化エージェントを劇的に高速化するために設計された、OpenAI Skydiveの軽量なGo言語製代替ツールが開発者によってリリースされました。",
-          "why_it_matters": "コンピューターを操作するデスクトップAIエージェントは、常にスクリーンショットを撮影するため、膨大なデータとトークンを消費しがちです。より高速なオープンソースの代替案は、使用制限を使い果たしたり計算能力を無駄にしたりすることなく、開発者が自動化ワークフローを構築するのに役立ちます。",
+          "title": "OpenAIとAnthropicは安全よりも勝利を優先したと元従業員が証言",
+          "category": "ポリシーと社会",
+          "tldr": "OpenAIやAnthropicのようなトップ研究所は、安全性プロトコルよりも商業的競争に勝つことを日常的に優先していたと元従業員らが主張しています。",
+          "why_it_matters": "主要AI研究所の内部摩擦は、野心的な商業展開と、潜在的に変革をもたらす技術を安全に保つ倫理的責任との間の終わりのない戦いを浮き彫りにしています。",
           "hn_takeaways": [
-            "直接的なAPI統合と比較して、継続的な画面録画だけに依存することはリソースの消費が大きいとユーザーは指摘している。",
-            "効率的なコンピューター操作エージェントのフレームワークにおいて、速度が重要な差別化要因として強調されている。",
-            "自律型デスクトップエージェントを日々の業務で手頃な価格で利用できるようにするためには、トークンとリソースの最適化が不可欠である。"
+            "曖昧な安全性の目標と明確なビジネス目標が天秤にかかる場合、明確な商業的目標がほぼ常に勝利を収めるとオブザーバーは指摘しています。",
+            "壊滅的な安全性失敗の具体的な事例はいまだに示されていないとして、こうした疑惑のショートカットによって一般社会が実際に害を受けたのかどうかについてコメント欄で議論されています。"
           ],
           "jargon_buster": [
             {
-              "term": "Computer Use Agent",
-              "meaning": "画面の閲覧、ボタンのクリック、人間のようなタイピングを通じて、デスクトップソフトウェアと対話できるAIシステム。"
+              "term": "Safety Protocol",
+              "meaning": "AIモデルが危害を引き起こしたり悪用されたりするのを防ぐために設計されたガイドラインと技術的対策。"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 50967788,
+      "rank": 6,
+      "title": "Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
+      "url": "https://www.manifold.security/blog/chicane-open-source-web-decoy",
+      "domain": "manifold.security",
+      "hn_url": "https://news.ycombinator.com/item?id=50967788",
+      "points": 90,
+      "comments_count": 9,
+      "is_rising": false,
+      "reading_time_min": 3,
+      "category": "Infrastructure & Security",
+      "is_hot": false,
+      "is_advanced": true,
+      "labels": [
+        "Advanced"
+      ],
+      "tldr": "Manifold has open-sourced Chicane, a defensive security tool designed to detect and confuse automated AI-driven cyberattacks.",
+      "why_it_matters": "As malicious actors increasingly deploy autonomous AI agents to scan and probe systems for vulnerabilities, defenders are fighting back with specialized deceptive infrastructure.",
+      "hn_takeaways": [
+        "Security engineers are optimistic about deploying sophisticated 'tarpits' because current LLMs tend to be book-smart rather than street-smart.",
+        "Some commenters warn that this is merely the next iteration of an endless cat-and-mouse game, as future fine-tuning rounds will eventually learn to spot these traps."
+      ],
+      "jargon_buster": [
+        {
+          "term": "Honeypot",
+          "meaning": "A decoy system set up to detect, deflect, or study attempts at unauthorized network access."
+        },
+        {
+          "term": "Open-Source",
+          "meaning": "Software whose source code is made freely available for inspection, modification, and community contribution."
+        },
+        {
+          "term": "Post-Training",
+          "meaning": "The phase after initial model pre-training where AI is refined using alignment and safety techniques."
+        }
+      ],
+      "lang": "en",
+      "source_type": "hn",
+      "translations": {
+        "ja": {
+          "title": "Manifold、AIによる攻撃からの防御を支援する「Chicane」をオープンソース化",
+          "category": "インフラとセキュリティ",
+          "tldr": "Manifoldは、自動化されたAI駆動型サイバー攻撃を検出し、混乱させるために設計された防御用セキュリティツール「Chicane」をオープンソース化しました。",
+          "why_it_matters": "悪意あるアクターがシステムの脆弱性をスキャン・探索するために自律型AIエージェントをますます配備する中、防御側は専門的な欺瞞インフラで反撃に出ています。",
+          "hn_takeaways": [
+            "現在のLLMは世間知らずではなく机上の空論的である傾向があるため、セキュリティエンジニアは洗練された「ターピット（おとり環境）」のデプロイに対して楽観的です。",
+            "今後のファインチューニングの過程でこうした罠を見破る方法が最終的に学習されるため、これは終わりのないイタチごっこの次のイテレーションにすぎないと警告するコメントもあります。"
+          ],
+          "jargon_buster": [
+            {
+              "term": "Honeypot",
+              "meaning": "不正なネットワークアクセスの試みを検知、逸脱、または研究するために設置されたおとりシステム。"
+            },
+            {
+              "term": "Open-Source",
+              "meaning": "検査、修正、コミュニティによる貢献のためにソースコードが無償で公開されているソフトウェア。"
+            },
+            {
+              "term": "Post-Training",
+              "meaning": "アライメントと安全性の技術を使用してAIを洗練させる、初期モデル事前学習の後の段階。"
             }
           ]
         }
@@ -292,7 +368,7 @@
   ],
   "translations": {
     "ja": {
-      "hot_theme_summary": "AIコミュニティの間では、モデルのガードレールや安全性の制限を巡り激しい議論が交わされています。主要なAI研究所が科学、バイオ、セキュリティに関するツールをエンタープライズ向けの有料プランや厳格な制限の裏に閉じ込めていることに対する不満が広がっており、開発者の反発やオープンソースの代替案を求める声に火がついています。"
+      "hot_theme_summary": "大手AI研究所（特にAnthropic）と科学の自由、オープンリサーチ、ウェブ規模のスクレイピングとの間の摩擦の高まりに対し、過度に制限的なモデルの安全性ガードレールやコンテンツブロックへの反発が強まる中で、AIコミュニティで激しい議論が巻き起こっています。"
     }
   }
 }

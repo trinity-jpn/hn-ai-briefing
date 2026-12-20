@@ -1,0 +1,184 @@
+{
+  "date": "2026-12-21",
+  "display_date": "Monday, December 21",
+  "generated_at": "2026-12-20T23:04:52Z",
+  "lang": "ja",
+  "source_type": "rss",
+  "status": "ok",
+  "greeting": "おはようございます",
+  "subtitle": "今日の日本の主要ニュース",
+  "hot_theme_summary": "交通インフラの障害や住宅火災などの社会ニュース、および解体された政党による政党交付金の受給問題など政治・社会の動向が報じられています。",
+  "stories": [
+    {
+      "id": 136353751519862,
+      "rank": 1,
+      "title": "山陽新幹線が一部区間で運転見合わせ(共同通信)",
+      "url": "https://news.yahoo.co.jp/articles/254cc44be04f914130ca4960e5fad1dfd5cbeef4?source=rss",
+      "domain": "news.yahoo.co.jp",
+      "hn_url": "",
+      "points": 0,
+      "comments_count": 0,
+      "is_rising": false,
+      "reading_time_min": 1,
+      "category": "社会",
+      "is_hot": true,
+      "is_advanced": false,
+      "labels": [
+        "Hot Topic"
+      ],
+      "tldr": "山陽新幹線は信号設備の不具合により、小倉―博多の上下線で始発から運転を見合わせました。",
+      "why_it_matters": "通勤や移動の足に大きな影響が出ており、今後の運行状況や原因の究明が注目されています。運転再開は午前9時以降に見込まれています。",
+      "hn_takeaways": [
+        "JR西日本によると信号設備の不具合が原因である。",
+        "小倉―博多間の上下線が影響を受けた。",
+        "運転再開は午前9時以降の予定。"
+      ],
+      "jargon_buster": [],
+      "lang": "ja",
+      "source_type": "rss",
+      "source_name": "Yahoo!ニュース 国内",
+      "published_at_iso": "2026-12-20T22:58:01+00:00",
+      "translations": {
+        "en": {
+          "title": "Sanyo Shinkansen suspends operations on part of line (Kyodo News)",
+          "category": "Society",
+          "tldr": "The Sanyo Shinkansen suspended operations in both directions between Kokura and Hakata from the first train due to a signaling equipment malfunction.",
+          "why_it_matters": "It has caused significant disruptions to commuters and travelers, drawing attention to ongoing operational updates and the investigation into the cause. Operations are expected to resume after 9:00 AM.",
+          "hn_takeaways": [
+            "According to JR West, the cause was a signaling equipment malfunction.",
+            "Both inbound and outbound tracks between Kokura and Hakata were affected.",
+            "Operations were scheduled to resume after 9:00 AM."
+          ],
+          "jargon_buster": []
+        }
+      }
+    },
+    {
+      "id": 159764562201604,
+      "rank": 2,
+      "title": "栃木で住宅火災、2人死亡 高齢夫婦と連絡取れず(共同通信)",
+      "url": "https://news.yahoo.co.jp/articles/a4563d9ed40dd32b24f80ae206568d6a13c4df30?source=rss",
+      "domain": "news.yahoo.co.jp",
+      "hn_url": "",
+      "points": 0,
+      "comments_count": 0,
+      "is_rising": false,
+      "reading_time_min": 1,
+      "category": "社会",
+      "is_hot": false,
+      "is_advanced": false,
+      "labels": [],
+      "tldr": "栃木県栃木市で住宅火災が発生し、焼け跡から2人の遺体が見つかりました。",
+      "why_it_matters": "住人の高齢夫婦と連絡が取れておらず、警察が身元の確認と詳しい出火原因の捜査を進めています。深夜の火災による人的被害が懸念されます。",
+      "hn_takeaways": [
+        "近隣住民からの119番通報で発覚した。",
+        "焼け跡から2人の遺体が発見された。"
+      ],
+      "jargon_buster": [],
+      "lang": "ja",
+      "source_type": "rss",
+      "source_name": "Yahoo!ニュース 国内",
+      "published_at_iso": "2026-12-20T23:00:59+00:00",
+      "translations": {
+        "en": {
+          "title": "House fire in Tochigi leaves 2 dead; elderly couple unreachable (Kyodo News)",
+          "category": "Society",
+          "tldr": "A residential fire broke out in Tochigi City, Tochigi Prefecture, and two bodies were found in the wreckage.",
+          "why_it_matters": "An elderly couple living at the home is unaccounted for, and police are working to confirm identities and investigate the exact cause of the fire. Casualties resulting from nighttime fires remain a serious concern.",
+          "hn_takeaways": [
+            "The incident came to light following an emergency call to 119 by a neighbor.",
+            "Two bodies were discovered in the remains of the burned house."
+          ],
+          "jargon_buster": []
+        }
+      }
+    },
+    {
+      "id": 20375479565363,
+      "rank": 3,
+      "title": "「解体」中道改革連合が5億8470万円おかわり...12月も政党交付金 来年の受け取り「合理性ある」との議員も(J-CASTニュース)",
+      "url": "https://news.yahoo.co.jp/articles/b41abb6d4000388c291d434bf2e040f8c03d17c3?source=rss",
+      "domain": "news.yahoo.co.jp",
+      "hn_url": "",
+      "points": 0,
+      "comments_count": 0,
+      "is_rising": false,
+      "reading_time_min": 1,
+      "category": "政治",
+      "is_hot": true,
+      "is_advanced": false,
+      "labels": [
+        "Hot Topic"
+      ],
+      "tldr": "事実上解体された中道改革連合が12月に政党交付金5億8470万円を受給しました。",
+      "why_it_matters": "すでに解体した組織による巨額の政党交付金の受け取りに対し、その妥当性を巡って議論や言及がなされています。政治資金のあり方として関心を集めるテーマです。",
+      "hn_takeaways": [
+        "2026年9月に解体した組織が対象となった。",
+        "交付金額は5億8470万円にのぼる。"
+      ],
+      "jargon_buster": [],
+      "lang": "ja",
+      "source_type": "rss",
+      "source_name": "Yahoo!ニュース 国内",
+      "published_at_iso": "2026-12-20T22:30:00+00:00",
+      "translations": {
+        "en": {
+          "title": "\"Dissolved\" Centrist Reform Alliance receives another 584.7 million yen in December state subsidies, with some lawmakers calling the receipt \"rational\" (J-CAST News)",
+          "category": "Politics",
+          "tldr": "The Centrist Reform Alliance, which has effectively disbanded, received 584.7 million yen in state political subsidies in December.",
+          "why_it_matters": "The receipt of massive state subsidies by a dissolved organization has sparked debate and commentary over its legitimacy, drawing widespread interest regarding the management of political funds.",
+          "hn_takeaways": [
+            "The organization, which dissolved in September 2026, was the recipient.",
+            "The subsidy amount totals 584.7 million yen."
+          ],
+          "jargon_buster": []
+        }
+      }
+    },
+    {
+      "id": 191029849925019,
+      "rank": 4,
+      "title": "20代の若者に広がる「虚弱」の実態 両腕が真上に上げられない大学生も…専門家が指摘する「小学校低学年の経験」との相関性(AERA DIGITAL)",
+      "url": "https://news.yahoo.co.jp/articles/3a1f09337af8cafb3ac844dcb22cbdf386e1f6b6?source=rss",
+      "domain": "news.yahoo.co.jp",
+      "hn_url": "",
+      "points": 0,
+      "comments_count": 0,
+      "is_rising": false,
+      "reading_time_min": 2,
+      "category": "社会",
+      "is_hot": false,
+      "is_advanced": false,
+      "labels": [],
+      "tldr": "10代から20代の若者の間で、身体機能が低下する「虚弱」の傾向が見られると専門家が指摘しています。",
+      "why_it_matters": "若い世代での体力低下や疲れやすさが問題視されており、幼少期の経験との相関性が指摘されるなど、健康管理の観点から注目されています。",
+      "hn_takeaways": [
+        "両腕を真上に上げられない大学生などもいる。",
+        "小学校低学年の経験との相関性が指摘されている。"
+      ],
+      "jargon_buster": [],
+      "lang": "ja",
+      "source_type": "rss",
+      "source_name": "Yahoo!ニュース 国内",
+      "published_at_iso": "2026-12-20T22:30:35+00:00",
+      "translations": {
+        "en": {
+          "title": "The reality of \"frailty\" spreading among people in their 20s: University students unable to raise both arms straight up—experts point out correlation with \"early elementary school experiences\" (AERA DIGITAL)",
+          "category": "Society",
+          "tldr": "Experts point out that a trend of physical decline, known as \"frailty,\" is emerging among young people in their teens and twenties.",
+          "why_it_matters": "Declining physical strength and chronic fatigue among the younger generation are viewed as problematic, drawing attention from a health management perspective due to the pointed correlation with childhood experiences.",
+          "hn_takeaways": [
+            "Some university students are unable to raise both arms straight up.",
+            "A correlation with early elementary school experiences has been pointed out."
+          ],
+          "jargon_buster": []
+        }
+      }
+    }
+  ],
+  "translations": {
+    "en": {
+      "hot_theme_summary": "Social news such as transportation infrastructure disruptions and residential fires, alongside political and social developments like the receipt of state political subsidies by a dissolved political party, are making headlines."
+    }
+  }
+}

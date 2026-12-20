@@ -1,0 +1,374 @@
+{
+  "date": "2026-12-21",
+  "display_date": "Monday, December 21",
+  "generated_at": "2026-12-20T23:04:52Z",
+  "lang": "en",
+  "source_type": "hn",
+  "status": "ok",
+  "greeting": "Good Morning",
+  "subtitle": "Your Hacker News AI briefing — tailored for newcomers",
+  "hot_theme_summary": "The AI community is intensely debating the growing friction between major AI labs (particularly Anthropic) and scientific freedom, open research, and web-scale scraping, as backlash mounts over restrictive model safety guards and content blocks.",
+  "stories": [
+    {
+      "id": 50965083,
+      "rank": 1,
+      "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+      "url": "https://twitter.com/mark_k/status/2134189805395120497",
+      "domain": "twitter.com",
+      "hn_url": "https://news.ycombinator.com/item?id=50965083",
+      "points": 2844,
+      "comments_count": 934,
+      "is_rising": false,
+      "reading_time_min": 5,
+      "category": "Policy & Society",
+      "is_hot": true,
+      "is_advanced": false,
+      "labels": [
+        "Hot Topic"
+      ],
+      "tldr": "Criticism is mounting against Anthropic as developers and scientists accuse closed-model safety guards of overreaching and stifling open scientific inquiry.",
+      "why_it_matters": "As top-tier AI models become central to research and software engineering, heavy-handed restrictions or sudden refusals on sensitive topics (like biology or coding) risk alienating the scientific community and driving users toward open-source alternatives.",
+      "hn_takeaways": [
+        "Commenters note a historical parallel to the church regulating the printing press to control the spread of 'pernicious works.'",
+        "Many developers argue that the constant friction and over-refusal of closed models make reliable open-source alternatives increasingly attractive for daily utility.",
+        "Others defend the companies, pointing out that private labs have no obligation to distribute potentially risky, weapons-grade capabilities to the public."
+      ],
+      "jargon_buster": [
+        {
+          "term": "Closed Model",
+          "meaning": "An AI model whose underlying code and weights are kept secret and only accessed through restricted API endpoints."
+        },
+        {
+          "term": "Open-Source Model",
+          "meaning": "An AI model whose weights and architecture are published freely so anyone can run, modify, or audit them locally."
+        }
+      ],
+      "lang": "en",
+      "source_type": "hn",
+      "translations": {
+        "ja": {
+          "title": "Anthropicは科学の自由における最大の脅威の一つになりつつある",
+          "category": "ポリシーと社会",
+          "tldr": "クローズドモデルの安全性ガードレールが過剰であり、自由な科学的探求を窒息させていると開発者や科学者から非難の声が上がり、Anthropicへの批判が高まっています。",
+          "why_it_matters": "最高峰のAIモデルが研究やソフトウェア開発の中心となるにつれ、センシティブなトピック（生物学やコーディングなど）に対する高圧的な制限や突然の拒否は、科学コミュニティを遠ざけ、ユーザーをオープンソースの代替へと向かわせるリスクを孕んでいます。",
+          "hn_takeaways": [
+            "「有害な著作物」の拡散を抑えるために教会が活版印刷を規制した歴史的パラレルを指摘するコメントが見られます。",
+            "クローズドモデルの絶え間ない摩擦や過剰な拒否対応により、日常的な実用性において信頼できるオープンソースの代替手段がますます魅力的になっていると多くの開発者が主張しています。",
+            "民間研究所には、潜在的に危険な兵器レベルの性能を一般に流通させる義務はないと指摘し、企業を擁護する意見もあります。"
+          ],
+          "jargon_buster": [
+            {
+              "term": "Closed Model",
+              "meaning": "基礎となるコードや重みが非公開であり、制限されたAPIエンドポイント経由でのみアクセスできるAIモデル。"
+            },
+            {
+              "term": "Open-Source Model",
+              "meaning": "誰でもローカルで実行、修正、監査できるように、重みとアーキテクチャが自由に公開されているAIモデル。"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 50976255,
+      "rank": 2,
+      "title": "Block Anthropic traffic from your websites",
+      "url": "https://github.com/LEXUGE/robotic",
+      "domain": "github.com",
+      "hn_url": "https://news.ycombinator.com/item?id=50976255",
+      "points": 1324,
+      "comments_count": 566,
+      "is_rising": false,
+      "reading_time_min": 3,
+      "category": "Infrastructure & Security",
+      "is_hot": true,
+      "is_advanced": false,
+      "labels": [
+        "Hot Topic"
+      ],
+      "tldr": "A popular new guide and repository outlines how website owners can actively block Anthropic web traffic and aggressive AI scrapers.",
+      "why_it_matters": "Website owners and publishers are increasingly pushing back against automated bots scraping their content for training data without compensation or explicit permission, raising questions about the future of open web data sharing.",
+      "hn_takeaways": [
+        "Website administrators are sharing grassroots techniques like fail2ban rules to catch and permablock heavy scrapers.",
+        "Some business owners caution that completely blocking automated crawlers might cause a site to become invisible to modern AI-driven discovery engines."
+      ],
+      "jargon_buster": [
+        {
+          "term": "Scraper",
+          "meaning": "An automated script or bot that extracts data and content from websites across the internet."
+        }
+      ],
+      "lang": "en",
+      "source_type": "hn",
+      "translations": {
+        "ja": {
+          "title": "ウェブサイトからAnthropicのトラフィックをブロックする",
+          "category": "インフラとセキュリティ",
+          "tldr": "ウェブサイトの所有者がAnthropicのウェブトラフィックやアグレッシブなAIスクレイパーを積極的にブロックする方法を解説した、人気の新しいガイドとリポジトリが公開されました。",
+          "why_it_matters": "ウェブサイトの所有者やパブリッシャーの間で、補償や明示的な許可なしにトレーニングデータとしてコンテンツをスクレイピングする自動ボットに対する反発が強まっており、オープンなウェブデータ共有の将来に疑問が投げかけられています。",
+          "hn_takeaways": [
+            "ウェブ管理者の間で、大量のスクレイパーを検知して永続ブロックするためのfail2banルールなどの草の根的なテクニックが共有されています。",
+            "自動クローラーを完全にブロックすると、最新のAI駆動型発見エンジンに対してサイトが不可視になってしまう可能性があると警告するビジネスオーナーもいます。"
+          ],
+          "jargon_buster": [
+            {
+              "term": "Scraper",
+              "meaning": "インターネット上のウェブサイトからデータやコンテンツを抽出する自動スクリプトまたはボット。"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 50971112,
+      "rank": 3,
+      "title": "Don't pay Claude API rates",
+      "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+      "domain": "lukasschwab.me",
+      "hn_url": "https://news.ycombinator.com/item?id=50971112",
+      "points": 951,
+      "comments_count": 428,
+      "is_rising": false,
+      "reading_time_min": 4,
+      "category": "Development & Tools",
+      "is_hot": false,
+      "is_advanced": true,
+      "labels": [
+        "Advanced"
+      ],
+      "tldr": "A developer guide examines strategies to bypass expensive Claude API usage fees by leveraging alternative routers and open models.",
+      "why_it_matters": "High API costs for frontier models are pushing developers to seek creative routing alternatives and mix-and-match open-source architectures to keep software development costs sustainable.",
+      "hn_takeaways": [
+        "Developers note that while frontier models excel at heavy coding tasks, their pay-per-token API costs scale rapidly and can break business budgets.",
+        "Open-source alternatives are closing the gap, though top-tier proprietary models remain a crutch when dealing with complex, multi-file codebases."
+      ],
+      "jargon_buster": [
+        {
+          "term": "API Rate",
+          "meaning": "The financial cost charged by a platform for every token (word chunk) processed through their software interface."
+        },
+        {
+          "term": "Frontier Model",
+          "meaning": "An artificial intelligence model that sits at the absolute cutting edge of capability and performance."
+        },
+        {
+          "term": "Token",
+          "meaning": "The basic chunk of text—ranging from a part of a word to a whole word—that LLMs read and generate."
+        }
+      ],
+      "lang": "en",
+      "source_type": "hn",
+      "translations": {
+        "ja": {
+          "title": "ClaudeのAPI料金を支払う必要はない",
+          "category": "開発とツール",
+          "tldr": "代替ルーターやオープンモデルを活用することで、高額なClaude APIの利用料を回避するための戦略を開発者向けガイドが検証しています。",
+          "why_it_matters": "最先端モデルの高いAPIコストにより、開発者はソフトウェア開発コストを維持可能な水準に保つため、クリエイティブなルーティングの代替案やオープンソースアーキテクチャの組み合わせを模索せざるを得なくなっています。",
+          "hn_takeaways": [
+            "最先端モデルは複雑なコーディングタスクに優れているものの、トークン従量課製のAPIコストは急速に膨れ上がり、ビジネスの予算を圧迫する可能性があると開発者は指摘しています。",
+            "オープンソースの代替手段との差は縮まりつつあるものの、複雑な複数ファイルのコードベースを扱う際には、依然としてトップクラスの商用モデルが頼みの綱となっています。"
+          ],
+          "jargon_buster": [
+            {
+              "term": "API Rate",
+              "meaning": "ソフトウェアインターフェースを通じて処理されるトークン（単語の断片）ごとにプラットフォームから請求される金銭的コスト。"
+            },
+            {
+              "term": "Frontier Model",
+              "meaning": "能力とパフォーマンスの最先端に位置する人工知能モデル。"
+            },
+            {
+              "term": "Token",
+              "meaning": "LLMが読み取り、生成するテキストの基本的な単位（単語の一部から丸ごとの単語まで）。"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 50972876,
+      "rank": 4,
+      "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
+      "url": "https://compute.cheap/models/deepseek-v4-1-flash",
+      "domain": "compute.cheap",
+      "hn_url": "https://news.ycombinator.com/item?id=50972876",
+      "points": 467,
+      "comments_count": 224,
+      "is_rising": false,
+      "reading_time_min": 3,
+      "category": "Infrastructure & Security",
+      "is_hot": false,
+      "is_advanced": true,
+      "labels": [
+        "Advanced"
+      ],
+      "tldr": "A niche directory highlights ultra-cheap, high-speed providers hosting uncensored versions of models like DeepSeek v4.1 Flash.",
+      "why_it_matters": "The race to offer the fastest and cheapest AI inference has spawned hundreds of fringe hosting providers, though security experts warn users to be wary of privacy risks and data leakage.",
+      "hn_takeaways": [
+        "Community members warn that unbelievably cheap API providers might be routing prompts through compromised accounts or quietly harvesting sensitive input data.",
+        "Experienced practitioners emphasize that running high-throughput GPU inference at scale is expensive, meaning heavily discounted platforms may rely on questionable business models."
+      ],
+      "jargon_buster": [
+        {
+          "term": "Inference",
+          "meaning": "The process of running a trained AI model to generate a response based on a user's prompt."
+        },
+        {
+          "term": "Uncensored Model",
+          "meaning": "An AI model stripped of its safety guardrails and refusal fine-tuning, allowing it to answer virtually any query."
+        },
+        {
+          "term": "Token Per Second (TPS)",
+          "meaning": "A performance metric measuring how many text chunks an AI model can output every single second."
+        }
+      ],
+      "lang": "en",
+      "source_type": "hn",
+      "translations": {
+        "ja": {
+          "title": "最安・最速の検閲なしDeepSeek v4.1 1214 Flash – 秒間812トークン",
+          "category": "インフラとセキュリティ",
+          "tldr": "DeepSeek v4.1 Flashなどの検閲なしモデルをホストする、超安価で高速なプロバイダーを紹介するニッチなディレクトリが注目を集めています。",
+          "why_it_matters": "最速かつ最安のAI推論を提供するための競争により何百ものマイナーなホスティングプロバイダーが誕生していますが、セキュリティ専門家はプライバシーリスクやデータ漏洩に警戒するよう警告しています。",
+          "hn_takeaways": [
+            "信じられないほど安価なAPIプロバイダーは、侵害されたアカウントを経由してプロンプトをルーティングしているか、機密の入力データをこっそり収集している可能性があるとコミュニティメンバーが警告しています。",
+            "大規模な高スループットGPU推論の実行にはコストがかかるため、大幅に割引されたプラットフォームは疑問の残るビジネスモデルに依存している可能性があると、経験豊富な実務家は強調しています。"
+          ],
+          "jargon_buster": [
+            {
+              "term": "Inference",
+              "meaning": "ユーザーのプロンプトに基づいて応答を生成するために、トレーニング済みのAIモデルを実行するプロセス。"
+            },
+            {
+              "term": "Uncensored Model",
+              "meaning": "安全性ガードレールや拒否のためのファインチューニングを取り除き、事実上あらゆるクエリに回答できるようにしたAIモデル。"
+            },
+            {
+              "term": "Token Per Second (TPS)",
+              "meaning": "AIモデルが毎秒どれだけのテキストチャンクを出力できるかを測定するパフォーマンス指標。"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 50964854,
+      "rank": 5,
+      "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+      "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+      "domain": "npr.org",
+      "hn_url": "https://news.ycombinator.com/item?id=50964854",
+      "points": 347,
+      "comments_count": 219,
+      "is_rising": false,
+      "reading_time_min": 4,
+      "category": "Policy & Society",
+      "is_hot": false,
+      "is_advanced": false,
+      "labels": [],
+      "tldr": "Former employees claim that top labs like OpenAI and Anthropic routinely prioritized winning commercial races over safety protocols.",
+      "why_it_matters": "Internal friction at premier AI labs highlights the ongoing struggle between ambitious commercial expansion and the ethical responsibility to secure potentially transformative technology.",
+      "hn_takeaways": [
+        "Observers point out that when organizations balance vague safety goals against clear business targets, the clear commercial objective almost always wins out.",
+        "Commenters debate whether the public has actually been harmed by these alleged shortcuts, noting that concrete examples of catastrophic safety failures remain elusive."
+      ],
+      "jargon_buster": [
+        {
+          "term": "Safety Protocol",
+          "meaning": "Guidelines and technical measures designed to prevent an AI model from causing harm or being misused."
+        }
+      ],
+      "lang": "en",
+      "source_type": "hn",
+      "translations": {
+        "ja": {
+          "title": "OpenAIとAnthropicは安全よりも勝利を優先したと元従業員が証言",
+          "category": "ポリシーと社会",
+          "tldr": "OpenAIやAnthropicのようなトップ研究所は、安全性プロトコルよりも商業的競争に勝つことを日常的に優先していたと元従業員らが主張しています。",
+          "why_it_matters": "主要AI研究所の内部摩擦は、野心的な商業展開と、潜在的に変革をもたらす技術を安全に保つ倫理的責任との間の終わりのない戦いを浮き彫りにしています。",
+          "hn_takeaways": [
+            "曖昧な安全性の目標と明確なビジネス目標が天秤にかかる場合、明確な商業的目標がほぼ常に勝利を収めるとオブザーバーは指摘しています。",
+            "壊滅的な安全性失敗の具体的な事例はいまだに示されていないとして、こうした疑惑のショートカットによって一般社会が実際に害を受けたのかどうかについてコメント欄で議論されています。"
+          ],
+          "jargon_buster": [
+            {
+              "term": "Safety Protocol",
+              "meaning": "AIモデルが危害を引き起こしたり悪用されたりするのを防ぐために設計されたガイドラインと技術的対策。"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 50967788,
+      "rank": 6,
+      "title": "Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
+      "url": "https://www.manifold.security/blog/chicane-open-source-web-decoy",
+      "domain": "manifold.security",
+      "hn_url": "https://news.ycombinator.com/item?id=50967788",
+      "points": 90,
+      "comments_count": 9,
+      "is_rising": false,
+      "reading_time_min": 3,
+      "category": "Infrastructure & Security",
+      "is_hot": false,
+      "is_advanced": true,
+      "labels": [
+        "Advanced"
+      ],
+      "tldr": "Manifold has open-sourced Chicane, a defensive security tool designed to detect and confuse automated AI-driven cyberattacks.",
+      "why_it_matters": "As malicious actors increasingly deploy autonomous AI agents to scan and probe systems for vulnerabilities, defenders are fighting back with specialized deceptive infrastructure.",
+      "hn_takeaways": [
+        "Security engineers are optimistic about deploying sophisticated 'tarpits' because current LLMs tend to be book-smart rather than street-smart.",
+        "Some commenters warn that this is merely the next iteration of an endless cat-and-mouse game, as future fine-tuning rounds will eventually learn to spot these traps."
+      ],
+      "jargon_buster": [
+        {
+          "term": "Honeypot",
+          "meaning": "A decoy system set up to detect, deflect, or study attempts at unauthorized network access."
+        },
+        {
+          "term": "Open-Source",
+          "meaning": "Software whose source code is made freely available for inspection, modification, and community contribution."
+        },
+        {
+          "term": "Post-Training",
+          "meaning": "The phase after initial model pre-training where AI is refined using alignment and safety techniques."
+        }
+      ],
+      "lang": "en",
+      "source_type": "hn",
+      "translations": {
+        "ja": {
+          "title": "Manifold、AIによる攻撃からの防御を支援する「Chicane」をオープンソース化",
+          "category": "インフラとセキュリティ",
+          "tldr": "Manifoldは、自動化されたAI駆動型サイバー攻撃を検出し、混乱させるために設計された防御用セキュリティツール「Chicane」をオープンソース化しました。",
+          "why_it_matters": "悪意あるアクターがシステムの脆弱性をスキャン・探索するために自律型AIエージェントをますます配備する中、防御側は専門的な欺瞞インフラで反撃に出ています。",
+          "hn_takeaways": [
+            "現在のLLMは世間知らずではなく机上の空論的である傾向があるため、セキュリティエンジニアは洗練された「ターピット（おとり環境）」のデプロイに対して楽観的です。",
+            "今後のファインチューニングの過程でこうした罠を見破る方法が最終的に学習されるため、これは終わりのないイタチごっこの次のイテレーションにすぎないと警告するコメントもあります。"
+          ],
+          "jargon_buster": [
+            {
+              "term": "Honeypot",
+              "meaning": "不正なネットワークアクセスの試みを検知、逸脱、または研究するために設置されたおとりシステム。"
+            },
+            {
+              "term": "Open-Source",
+              "meaning": "検査、修正、コミュニティによる貢献のためにソースコードが無償で公開されているソフトウェア。"
+            },
+            {
+              "term": "Post-Training",
+              "meaning": "アライメントと安全性の技術を使用してAIを洗練させる、初期モデル事前学習の後の段階。"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "translations": {
+    "ja": {
+      "hot_theme_summary": "大手AI研究所（特にAnthropic）と科学の自由、オープンリサーチ、ウェブ規模のスクレイピングとの間の摩擦の高まりに対し、過度に制限的なモデルの安全性ガードレールやコンテンツブロックへの反発が強まる中で、AIコミュニティで激しい議論が巻き起こっています。"
+    }
+  }
+}

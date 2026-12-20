@@ -1,19 +1,19 @@
 {
-  "date": "2026-12-20",
-  "display_date": "Sunday, December 20",
-  "generated_at": "2026-12-19T22:54:32Z",
+  "date": "2026-12-21",
+  "display_date": "Monday, December 21",
+  "generated_at": "2026-12-20T23:04:52Z",
   "lang": "ja",
   "source_type": "rss",
   "status": "ok",
   "greeting": "おはようございます",
   "subtitle": "今日の日本の主要ニュース",
-  "hot_theme_summary": "12月20日の国内ニュースは、関東の平地での降雪予報や、国土交通省による置き配の補償外方針に対する議論、そして松阪牛の史上初3連覇の話題などが注目を集めています。",
+  "hot_theme_summary": "交通インフラの障害や住宅火災などの社会ニュース、および解体された政党による政党交付金の受給問題など政治・社会の動向が報じられています。",
   "stories": [
     {
-      "id": 240794772191768,
+      "id": 136353751519862,
       "rank": 1,
-      "title": "東京など関東の平地は20日昼～雪まじる 21日朝にかけて内陸部を中心に積雪(日本気象協会tenki.jp)",
-      "url": "https://news.yahoo.co.jp/articles/5d47d60f8dac0e373c039471d19c1812aa3ea67d?source=rss",
+      "title": "山陽新幹線が一部区間で運転見合わせ(共同通信)",
+      "url": "https://news.yahoo.co.jp/articles/254cc44be04f914130ca4960e5fad1dfd5cbeef4?source=rss",
       "domain": "news.yahoo.co.jp",
       "hn_url": "",
       "points": 0,
@@ -26,118 +26,120 @@
       "labels": [
         "Hot Topic"
       ],
-      "tldr": "関東地方は20日昼頃から平地でも雪がまじり、夕方から21日朝にかけて内陸部を中心に積雪や交通機関への影響が懸念されています。",
-      "why_it_matters": "通勤や生活の足に大きな影響が出る可能性があるため、今後の気象情報や交通機関の運行状況に注意が必要です。",
+      "tldr": "山陽新幹線は信号設備の不具合により、小倉―博多の上下線で始発から運転を見合わせました。",
+      "why_it_matters": "通勤や移動の足に大きな影響が出ており、今後の運行状況や原因の究明が注目されています。運転再開は午前9時以降に見込まれています。",
       "hn_takeaways": [
-        "関東地方における冬型の気象と積雪への備え",
-        "交通機関への影響による混乱の警戒"
+        "JR西日本によると信号設備の不具合が原因である。",
+        "小倉―博多間の上下線が影響を受けた。",
+        "運転再開は午前9時以降の予定。"
       ],
       "jargon_buster": [],
       "lang": "ja",
       "source_type": "rss",
       "source_name": "Yahoo!ニュース 国内",
-      "published_at_iso": "2026-12-19T22:37:57+00:00",
+      "published_at_iso": "2026-12-20T22:58:01+00:00",
       "translations": {
         "en": {
-          "title": "Snow Mixed with Rain in Flat Areas of Kanto Including Tokyo from Dec 20 Afternoon, Snow Accumulation Expected Mainly in Inland Areas Through Dec 21 Morning",
+          "title": "Sanyo Shinkansen suspends operations on part of line (Kyodo News)",
           "category": "Society",
-          "tldr": "Snow is expected to mix with rain in flat areas of the Kanto region from around noon on the 20th, with concerns over snow accumulation and potential impacts on transportation primarily in inland areas from the evening through the morning of the 21st.",
-          "why_it_matters": "Because it could significantly impact commuting and daily travel, residents need to stay tuned to upcoming weather forecasts and transportation updates.",
+          "tldr": "The Sanyo Shinkansen suspended operations in both directions between Kokura and Hakata from the first train due to a signaling equipment malfunction.",
+          "why_it_matters": "It has caused significant disruptions to commuters and travelers, drawing attention to ongoing operational updates and the investigation into the cause. Operations are expected to resume after 9:00 AM.",
           "hn_takeaways": [
-            "Winter weather patterns and snow preparedness in the Kanto region",
-            "Caution regarding potential disruptions caused by impacts on public transportation"
+            "According to JR West, the cause was a signaling equipment malfunction.",
+            "Both inbound and outbound tracks between Kokura and Hakata were affected.",
+            "Operations were scheduled to resume after 9:00 AM."
           ],
           "jargon_buster": []
         }
       }
     },
     {
-      "id": 189516036998992,
+      "id": 159764562201604,
       "rank": 2,
-      "title": "置き配後の破損や盗難は補償外 指針案に利用者懸念 対面の需要増でドライバー負担再増も(産経新聞)",
-      "url": "https://news.yahoo.co.jp/articles/8698470f2cf8545340415d3420391b06bc2b566f?source=rss",
-      "domain": "news.yahoo.co.jp",
-      "hn_url": "",
-      "points": 0,
-      "comments_count": 0,
-      "is_rising": false,
-      "reading_time_min": 2,
-      "category": "社会",
-      "is_hot": true,
-      "is_advanced": false,
-      "labels": [
-        "Hot Topic"
-      ],
-      "tldr": "国土交通省が示した置き配の指針案で、指定場所への配達完了後の破損や盗難を補償対象外とする方針が掲げられ、利用者から懸念の声が上がっています。",
-      "why_it_matters": "ネット通販の普及や再配達削減の切り札とされる置き配ですが、トラブル時の責任所在を巡るルール作りは利用者と運送業者の双方に大きな影響を与えます。",
-      "hn_takeaways": [
-        "再配達削減に向けた置き配の普及と新たな課題",
-        "荷物の破損・盗難リスクに対する補償のあり方"
-      ],
-      "jargon_buster": [],
-      "lang": "ja",
-      "source_type": "rss",
-      "source_name": "Yahoo!ニュース 国内",
-      "published_at_iso": "2026-12-19T22:30:00+00:00",
-      "translations": {
-        "en": {
-          "title": "Damage or Theft After Dropped Package Delivery Excluded from Compensation: User Concerns Over Draft Guidelines, Potential Resurgence of Driver Burden Due to Rise in Face-to-Face Demand",
-          "category": "Society",
-          "tldr": "Under draft guidelines presented by the Ministry of Land, Infrastructure, Transport and Tourism, damage or theft occurring after delivery to a designated location will be excluded from compensation, raising concerns among users.",
-          "why_it_matters": "While dropped package delivery is regarded as a trump card for popularizing online shopping and reducing redeliveries, establishing rules concerning liability during incidents significantly impacts both consumers and delivery operators.",
-          "hn_takeaways": [
-            "The expansion of dropped package delivery and new challenges in reducing redeliveries",
-            "The framework of compensation for cargo damage and theft risks"
-          ],
-          "jargon_buster": []
-        }
-      }
-    },
-    {
-      "id": 269265608479638,
-      "rank": 3,
-      "title": "1頭5000万円!最高級「松阪牛」 育てた畜産農家 物価高や猛暑乗り越え史上初の3連覇(CBCテレビ)",
-      "url": "https://news.yahoo.co.jp/articles/142a2502101425c17b1072490a9dff660d8dbdee?source=rss",
+      "title": "栃木で住宅火災、2人死亡 高齢夫婦と連絡取れず(共同通信)",
+      "url": "https://news.yahoo.co.jp/articles/a4563d9ed40dd32b24f80ae206568d6a13c4df30?source=rss",
       "domain": "news.yahoo.co.jp",
       "hn_url": "",
       "points": 0,
       "comments_count": 0,
       "is_rising": false,
       "reading_time_min": 1,
-      "category": "経済",
+      "category": "社会",
       "is_hot": false,
       "is_advanced": false,
       "labels": [],
-      "tldr": "猛暑や物価高を乗り越え、最高級ブランド牛「松阪牛」の共進会で畜産農家が史上初となる3連覇を達成し、競りで高額な落札価格を記録しました。",
-      "why_it_matters": "厳しい経営環境の中での高品質な畜産物の生産とブランド維持の取り組みを伝える明るいニュースです。",
+      "tldr": "栃木県栃木市で住宅火災が発生し、焼け跡から2人の遺体が見つかりました。",
+      "why_it_matters": "住人の高齢夫婦と連絡が取れておらず、警察が身元の確認と詳しい出火原因の捜査を進めています。深夜の火災による人的被害が懸念されます。",
       "hn_takeaways": [
-        "物価高や気候変動に負けないブランド牛の生産体制",
-        "競りでの高額落札による農家の成果"
+        "近隣住民からの119番通報で発覚した。",
+        "焼け跡から2人の遺体が発見された。"
       ],
       "jargon_buster": [],
       "lang": "ja",
       "source_type": "rss",
       "source_name": "Yahoo!ニュース 国内",
-      "published_at_iso": "2026-12-19T22:50:24+00:00",
+      "published_at_iso": "2026-12-20T23:00:59+00:00",
       "translations": {
         "en": {
-          "title": "50 Million Yen Per Head! Premium 'Matsusaka Beef' Livestock Farmer Overcomes High Inflation and Intense Heat for Historic Third Consecutive Win",
-          "category": "Economy",
-          "tldr": "Overcoming extreme heat and inflation, a livestock farmer achieved a historic third consecutive victory at a cattle show for the top-tier 'Matsusaka beef' brand, recording high bidding prices at auction.",
-          "why_it_matters": "This is positive news showcasing efforts to produce high-quality livestock products and maintain brand value amid a difficult business environment.",
+          "title": "House fire in Tochigi leaves 2 dead; elderly couple unreachable (Kyodo News)",
+          "category": "Society",
+          "tldr": "A residential fire broke out in Tochigi City, Tochigi Prefecture, and two bodies were found in the wreckage.",
+          "why_it_matters": "An elderly couple living at the home is unaccounted for, and police are working to confirm identities and investigate the exact cause of the fire. Casualties resulting from nighttime fires remain a serious concern.",
           "hn_takeaways": [
-            "Brand beef production systems resilient to inflation and climate change",
-            "Farmers' achievements through high auction bids"
+            "The incident came to light following an emergency call to 119 by a neighbor.",
+            "Two bodies were discovered in the remains of the burned house."
           ],
           "jargon_buster": []
         }
       }
     },
     {
-      "id": 66245911342772,
+      "id": 20375479565363,
+      "rank": 3,
+      "title": "「解体」中道改革連合が5億8470万円おかわり...12月も政党交付金 来年の受け取り「合理性ある」との議員も(J-CASTニュース)",
+      "url": "https://news.yahoo.co.jp/articles/b41abb6d4000388c291d434bf2e040f8c03d17c3?source=rss",
+      "domain": "news.yahoo.co.jp",
+      "hn_url": "",
+      "points": 0,
+      "comments_count": 0,
+      "is_rising": false,
+      "reading_time_min": 1,
+      "category": "政治",
+      "is_hot": true,
+      "is_advanced": false,
+      "labels": [
+        "Hot Topic"
+      ],
+      "tldr": "事実上解体された中道改革連合が12月に政党交付金5億8470万円を受給しました。",
+      "why_it_matters": "すでに解体した組織による巨額の政党交付金の受け取りに対し、その妥当性を巡って議論や言及がなされています。政治資金のあり方として関心を集めるテーマです。",
+      "hn_takeaways": [
+        "2026年9月に解体した組織が対象となった。",
+        "交付金額は5億8470万円にのぼる。"
+      ],
+      "jargon_buster": [],
+      "lang": "ja",
+      "source_type": "rss",
+      "source_name": "Yahoo!ニュース 国内",
+      "published_at_iso": "2026-12-20T22:30:00+00:00",
+      "translations": {
+        "en": {
+          "title": "\"Dissolved\" Centrist Reform Alliance receives another 584.7 million yen in December state subsidies, with some lawmakers calling the receipt \"rational\" (J-CAST News)",
+          "category": "Politics",
+          "tldr": "The Centrist Reform Alliance, which has effectively disbanded, received 584.7 million yen in state political subsidies in December.",
+          "why_it_matters": "The receipt of massive state subsidies by a dissolved organization has sparked debate and commentary over its legitimacy, drawing widespread interest regarding the management of political funds.",
+          "hn_takeaways": [
+            "The organization, which dissolved in September 2026, was the recipient.",
+            "The subsidy amount totals 584.7 million yen."
+          ],
+          "jargon_buster": []
+        }
+      }
+    },
+    {
+      "id": 191029849925019,
       "rank": 4,
-      "title": "消えていく娘の言葉 手を“トントン叩く”仕草 主に女の子に発症する「レット症候群」 根本的な治療法は未確立【後編】(CBCテレビ)",
-      "url": "https://news.yahoo.co.jp/articles/7294a1dc5eac4871c4f8dc515fd1742825ad09d1?source=rss",
+      "title": "20代の若者に広がる「虚弱」の実態 両腕が真上に上げられない大学生も…専門家が指摘する「小学校低学年の経験」との相関性(AERA DIGITAL)",
+      "url": "https://news.yahoo.co.jp/articles/3a1f09337af8cafb3ac844dcb22cbdf386e1f6b6?source=rss",
       "domain": "news.yahoo.co.jp",
       "hn_url": "",
       "points": 0,
@@ -148,66 +150,26 @@
       "is_hot": false,
       "is_advanced": false,
       "labels": [],
-      "tldr": "主に女の子に発症する難病「レット症候群」について、言葉が失われていく症状や現在の治療法が確立されていない現状が報じられています。",
-      "why_it_matters": "患者やその家族が直面する困難や、難病に対する社会的認知の重要性を浮き彫りにしています。",
+      "tldr": "10代から20代の若者の間で、身体機能が低下する「虚弱」の傾向が見られると専門家が指摘しています。",
+      "why_it_matters": "若い世代での体力低下や疲れやすさが問題視されており、幼少期の経験との相関性が指摘されるなど、健康管理の観点から注目されています。",
       "hn_takeaways": [
-        "女の子の約1万人に1人に発症する脳の発達に関わる難病",
-        "根本的な治療法の確立が急がれる医療の課題"
+        "両腕を真上に上げられない大学生などもいる。",
+        "小学校低学年の経験との相関性が指摘されている。"
       ],
       "jargon_buster": [],
       "lang": "ja",
       "source_type": "rss",
       "source_name": "Yahoo!ニュース 国内",
-      "published_at_iso": "2026-12-19T22:30:35+00:00",
+      "published_at_iso": "2026-12-20T22:30:35+00:00",
       "translations": {
         "en": {
-          "title": "Fading Words of a Daughter, Hand-Tapping Gestures: 'Rett Syndrome' Affecting Mostly Girls Lacks Fundamental Treatments [Part 2]",
+          "title": "The reality of \"frailty\" spreading among people in their 20s: University students unable to raise both arms straight up—experts point out correlation with \"early elementary school experiences\" (AERA DIGITAL)",
           "category": "Society",
-          "tldr": "Reports highlight 'Rett Syndrome,' an intractable disease affecting primarily girls, detailing symptoms where words are lost and the current reality that no fundamental treatment has been established.",
-          "why_it_matters": "It brings to light the hardships faced by patients and their families, as well as the importance of social awareness regarding rare and intractable diseases.",
+          "tldr": "Experts point out that a trend of physical decline, known as \"frailty,\" is emerging among young people in their teens and twenties.",
+          "why_it_matters": "Declining physical strength and chronic fatigue among the younger generation are viewed as problematic, drawing attention from a health management perspective due to the pointed correlation with childhood experiences.",
           "hn_takeaways": [
-            "A brain development disorder affecting roughly 1 in 10,000 girls",
-            "Urgent medical challenges in establishing fundamental treatments"
-          ],
-          "jargon_buster": []
-        }
-      }
-    },
-    {
-      "id": 279511515742972,
-      "rank": 5,
-      "title": "高市政権\"軍縮予算\"に隠れた「防衛国債」の罠(週プレNEWS)",
-      "url": "https://news.yahoo.co.jp/articles/57dbcb9658a97cc8c53822a389ea3683caf9b25a?source=rss",
-      "domain": "news.yahoo.co.jp",
-      "hn_url": "",
-      "points": 0,
-      "comments_count": 0,
-      "is_rising": false,
-      "reading_time_min": 2,
-      "category": "政治",
-      "is_hot": false,
-      "is_advanced": false,
-      "labels": [],
-      "tldr": "高市政権が掲げる防衛費増額方針や、それに伴う「防衛国債」の活用を巡る議論に党内からも苦言が呈されるなど波紋が広がっています。",
-      "why_it_matters": "国の財政規律や安全保障政策のあり方に直結する重要な政治テーマであり、今後の予算編成の行方が注目されます。",
-      "hn_takeaways": [
-        "防衛力整備計画における巨額の防衛費の是非",
-        "財政負担や国債発行に関する議論の活性化"
-      ],
-      "jargon_buster": [],
-      "lang": "ja",
-      "source_type": "rss",
-      "source_name": "Yahoo!ニュース 国内",
-      "published_at_iso": "2026-12-19T22:10:17+00:00",
-      "translations": {
-        "en": {
-          "title": "The Trap of 'Defense Government Bonds' Hidden Within the Takaichi Administration's 'Disarmament Budget'",
-          "category": "Politics",
-          "tldr": "Discussions surrounding the Takaichi administration's defense budget increase policy and the utilization of associated 'defense government bonds' are creating ripples, including criticism from within the party.",
-          "why_it_matters": "This is an important political topic directly tied to the nation's fiscal discipline and security policy, and the future course of budget compilation is drawing attention.",
-          "hn_takeaways": [
-            "The pros and cons of massive defense expenditures within the defense buildup plan",
-            "Heightened debate regarding fiscal burdens and the issuance of government bonds"
+            "Some university students are unable to raise both arms straight up.",
+            "A correlation with early elementary school experiences has been pointed out."
           ],
           "jargon_buster": []
         }
@@ -216,7 +178,7 @@
   ],
   "translations": {
     "en": {
-      "hot_theme_summary": "Domestic news on December 20 highlights forecasts for snow in flat areas of the Kanto region, discussions surrounding the Ministry of Land, Infrastructure, Transport and Tourism's policy excluding dropped packages from compensation, and a historic third consecutive win for Matsusaka beef."
+      "hot_theme_summary": "Social news such as transportation infrastructure disruptions and residential fires, alongside political and social developments like the receipt of state political subsidies by a dissolved political party, are making headlines."
     }
   }
 }
