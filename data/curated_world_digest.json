@@ -1,61 +1,19 @@
 {
-  "date": "2026-12-21",
-  "display_date": "Monday, December 21",
-  "generated_at": "2026-12-20T23:04:52Z",
+  "date": "2026-12-22",
+  "display_date": "Tuesday, December 22",
+  "generated_at": "2026-12-21T23:01:40Z",
   "lang": "en",
   "source_type": "rss",
   "status": "ok",
   "greeting": "Good Morning",
   "subtitle": "Top international news today",
-  "hot_theme_summary": "Geopolitical friction and domestic political shakeups dominate global headlines, highlighted by infrastructure strikes in Crimea and high-stakes political maneuvers in the United States and the Middle East.",
+  "hot_theme_summary": "Global developments highlight major legislative rebukes on AI export controls, diplomatic strain at the UN, and international security measures amid regional conflicts.",
   "stories": [
     {
-      "id": 79125666709720,
+      "id": 88627078085054,
       "rank": 1,
-      "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
-      "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo",
-      "domain": "bbc.co.uk",
-      "hn_url": "",
-      "points": 0,
-      "comments_count": 0,
-      "is_rising": false,
-      "reading_time_min": 1,
-      "category": "Conflict",
-      "is_hot": true,
-      "is_advanced": false,
-      "labels": [
-        "Hot Topic"
-      ],
-      "tldr": "Fresh strikes on the Crimean Bridge have halted rail traffic as officials inspect the structure for damage.",
-      "why_it_matters": "The Crimean Bridge is a critical logistical and symbolic link for Russian forces. Disrupting transport across the bridge impacts military resupply routes and escalates the ongoing conflict infrastructure war.",
-      "hn_takeaways": [
-        "Train services across the bridge have been entirely suspended.",
-        "Officials are actively inspecting the bridge structure to assess the extent of the damage."
-      ],
-      "jargon_buster": [],
-      "lang": "en",
-      "source_type": "rss",
-      "source_name": "BBC World",
-      "published_at_iso": "2026-12-20T22:19:15+00:00",
-      "translations": {
-        "ja": {
-          "title": "クリミア大橋に再び攻撃、鉄道運行が停止とウクライナ発表",
-          "category": "Conflict",
-          "tldr": "クリミア大橋に対する新たな攻撃により、当局が構造物の損害調査を行っている間、鉄道の運行が停止されました。",
-          "why_it_matters": "クリミア大橋はロシア軍にとって不可欠な物流・象徴的な結節点です。この橋の輸送が阻害されることは、軍の補給ルートに影響を与え、進行中のインフラを巡る紛争を激化させます。",
-          "hn_takeaways": [
-            "橋を渡る鉄道サービスは完全に一時停止された。",
-            "当局は損害の程度を評価するため、橋の構造を積極的に点検している。"
-          ],
-          "jargon_buster": []
-        }
-      }
-    },
-    {
-      "id": 1601087443282,
-      "rank": 2,
-      "title": "Mike Johnson defends decision to override Trump veto of Epstein files bill",
-      "url": "https://www.theguardian.com/us-news/2026/dec/20/mike-johnson-congress-trump-epstein-files-bill-veto",
+      "title": "US House unanimously passes export-control bill in emphatic rebuke to Trump",
+      "url": "https://www.theguardian.com/us-news/2026/dec/21/congress-china-exports-ai-chips",
       "domain": "theguardian.com",
       "hn_url": "",
       "points": 0,
@@ -68,36 +26,82 @@
       "labels": [
         "Hot Topic"
       ],
-      "tldr": "Outgoing US House Speaker Mike Johnson defended his decision to override a presidential veto on the Epstein Files Transparency Act.",
-      "why_it_matters": "The rare congressional override of a presidential veto highlights significant friction between legislative leadership and the executive branch. It ensures transparency legislation moves forward despite strong opposition from the White House.",
+      "tldr": "The US House unanimously passed the Export-contrast Modernization Act to block China’s access to sensitive AI technology following a recent Nvidia scandal.",
+      "why_it_matters": "The unanimous legislative move marks a rare, emphatic rebuke of Donald Trump's administration and aims to tighten national security over critical emerging technologies.",
       "hn_takeaways": [
-        "The House voted overwhelmingly, 415-5, to reverse the veto.",
-        "Speaker Mike Johnson defended the action by stating the equities of the House needed to be respected before stepping down."
+        "The legislation passed the House unanimously after securing similar unanimous support in the Senate.",
+        "Lawmakers acted in response to a recent scandal involving chipmaker Nvidia.",
+        "The law specifically targets China's access to advanced American artificial intelligence technology."
       ],
       "jargon_buster": [],
       "lang": "en",
       "source_type": "rss",
       "source_name": "The Guardian",
-      "published_at_iso": "2026-12-20T19:52:11+00:00",
+      "published_at_iso": "2026-12-21T21:56:24+00:00",
       "translations": {
         "ja": {
-          "title": "マイク・ジョンソン、エプスタイン関連文書法案のトランプによる拒否権を覆した決定を擁護",
+          "title": "米下院、輸出管理法案を全会一致で可決 トランプ氏への異例の反発",
           "category": "Politics",
-          "tldr": "退任する米下院議長のマイク・ジョンソンは、「エプスタイン文書透明化法」に対する大統領拒否権を無効化（オーバーライド）した自身の決定を擁護しました。",
-          "why_it_matters": "大統領拒否権に対する議会の異例の無効化は、立法指導部と行政部門の間の重大な摩擦を浮き彫りにしています。これにより、ホワイトハウスからの強い反対にもかかわらず、透明性に関する法案が前進することになります。",
+          "tldr": "米下院は、NVIDIAをめぐる最近の不祥事を受け、中国が機微なAI技術にアクセスするのを阻止するため、「輸出管理近代化法」を全会一致で可決しました。",
+          "why_it_matters": "この全会一致での立法措置は、ドナルド・トランプ政権に対する異例かつ強い反発を示すものであり、重要新興技術における国家安全保障の引き締めを目的としています。",
           "hn_takeaways": [
-            "下院は415対5の圧倒的多数で拒否権の覆しに投票した。",
-            "マイク・ジョンソン議長は、退任前に下院の権益が尊重される必要があると述べてこの行動を擁護した。"
+            "同法案は、上院での同様の全会一致による支持に続き、下院でも満場一致で可決されました。",
+            "議員らは、半導体大手NVIDIAに関連する最近の不祥事を受けて行動を起こしました。",
+            "この法律は、中国による米国の先進人工知能（AI）技術へのアクセスを特に標的にしています。"
           ],
           "jargon_buster": []
         }
       }
     },
     {
-      "id": 229916145897535,
+      "id": 5001748317711,
+      "rank": 2,
+      "title": "UN forced to appoint caretaker secretary general as UK row with UAE deepens",
+      "url": "https://www.theguardian.com/world/2026/dec/21/un-caretaker-secretary-general-uk-row-uae-lana-nusseibeh",
+      "domain": "theguardian.com",
+      "hn_url": "",
+      "points": 0,
+      "comments_count": 0,
+      "is_rising": false,
+      "reading_time_min": 2,
+      "category": "Politics",
+      "is_hot": true,
+      "is_advanced": false,
+      "labels": [
+        "Hot Topic"
+      ],
+      "tldr": "The UN Security Council appointed a caretaker secretary general for two months as a diplomatic row brewed between the UK and the UAE.",
+      "why_it_matters": "The friction exposes deep geopolitical divisions inside the UN following Britain's decision to block the Emirati candidate Lana Nusseibeh.",
+      "hn_takeaways": [
+        "Catherine Pollard, the undersecretary general for budget, compliance and management, was appointed to the caretaker role.",
+        "The appointment lasts for an initial two months.",
+        "Tensions arose because the UK blocked the nomination of the UAE candidate Lana Nusseibeh."
+      ],
+      "jargon_buster": [],
+      "lang": "en",
+      "source_type": "rss",
+      "source_name": "The Guardian",
+      "published_at_iso": "2026-12-21T21:56:46+00:00",
+      "translations": {
+        "ja": {
+          "title": "英・UAEの対立激化を受け、国連が暫定事務総長の任命を余儀なくされる",
+          "category": "Politics",
+          "tldr": "国連安全保障理事会は、英国とUAEの間で外交上の対立がくすぶる中、2ヶ月間の暫定事務総長を任命しました。",
+          "why_it_matters": "この確執は、アラブ首長国連邦（UAE）の候補者であるラナ・ヌセイベ氏の就任を英国が拒否したことを受け、国連内部の深刻な地政学的分断を露呈しています。",
+          "hn_takeaways": [
+            "予算・コンプライアンス・管理担当事務次長のキャサリン・ポラード氏が暫定職に任命されました。",
+            "任命期間は最初の2ヶ月間です。",
+            "緊張が高まったのは、英国がUAEの候補者であるラナ・ヌセイベ氏の指名をブロックしたためです。"
+          ],
+          "jargon_buster": []
+        }
+      }
+    },
+    {
+      "id": 52446818050639,
       "rank": 3,
-      "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
-      "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o",
+      "title": "Greenland's PM says plan made in case he was seized by US",
+      "url": "https://www.bbc.co.uk/news/articles/c6reed4zxn88o",
       "domain": "bbc.co.uk",
       "hn_url": "",
       "points": 0,
@@ -108,146 +112,108 @@
       "is_hot": false,
       "is_advanced": false,
       "labels": [],
-      "tldr": "Tens of thousands of Hezbollah supporters staged a mass protest in central Beirut amid heightened tensions.",
-      "why_it_matters": "The massive demonstrations mark one of the worst confrontations between Hezbollah and the Lebanese state in nearly two decades, threatening internal stability in an already fragile nation.",
+      "tldr": "Greenland's Prime Minister revealed that an emergency plan was established in case he was seized by the United States.",
+      "why_it_matters": "Jens-Frederik Nielsen confirmed the contingency measures were drafted out of fears sparked by the US capture of Venezuela's leader.",
       "hn_takeaways": [
-        "Unidentified security sources estimate more than 150,000 participants joined the protest.",
-        "The armed group's mobilization underscores deep political divides within Lebanon."
+        "Jens-Frederik Nielsen made the disclosure regarding the contingency plan.",
+        "Fears were triggered after the US operation that captured Venezuela's leader."
       ],
       "jargon_buster": [],
       "lang": "en",
       "source_type": "rss",
       "source_name": "BBC World",
-      "published_at_iso": "2026-12-20T17:57:08+00:00",
+      "published_at_iso": "2026-12-21T16:47:35+00:00",
       "translations": {
         "ja": {
-          "title": "ヒズボラの数万人の支持者がベイルート中心部で大規模な抗議デモを実施",
+          "title": "グリーンランド首相、米国による拘束に備えた計画の存在を明かす",
           "category": "Conflict",
-          "tldr": "緊張が高まる中、ヒズボラの数万人の支持者がベイルート中心部で大規模な抗議デモを行いました。",
-          "why_it_matters": "この大規模なデモは、ヒズボラとレバノン国家の間では過去20年近くで最悪の対立の一つであり、すでに脆弱な国家の内部安定を脅かしています。",
+          "tldr": "グリーンランドの首相は、米国に拘束された場合に備えた緊急時計画が策定されていたことを明らかにしました。",
+          "why_it_matters": "イェンス＝フレデリック・ニールセン氏は、ベネズエラの指導者が米国に拘束された事件から生じた懸念を受けて、偶発時対応措置が起草されたことを認めました。",
           "hn_takeaways": [
-            "身元不明の治安関係者の推計によると、15万を超える参加者が抗議デモに加わった。",
-            "この武装組織の動員は、レバノン国内の深い政治的分断を浮き彫りにしている。"
+            "イェンス＝フレデリック・ニールセン氏が緊急時計画に関する事実を公表しました。",
+            "ベネズエラの指導者を拘束した米国の作戦を受け、懸念が高まっていました。"
           ],
           "jargon_buster": []
         }
       }
     },
     {
-      "id": 233472393287679,
+      "id": 69435094704511,
       "rank": 4,
-      "title": "Pre-Christmas heatwave warnings for five Australian states, with temperatures set to climb past 40C",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/21/pre-christmas-heatwave-warnings-for-five-australian-states-with-temperatures-set-to-climb-past-40c",
-      "domain": "theguardian.com",
+      "title": "Five children among 19 dead after flash flood engulfs Ecuadorean coastal town",
+      "url": "https://www.bbc.co.uk/news/articles/c8y5542lpp35o",
+      "domain": "bbc.co.uk",
       "hn_url": "",
       "points": 0,
       "comments_count": 0,
       "is_rising": false,
       "reading_time_min": 1,
-      "category": "Economy",
+      "category": "Science",
       "is_hot": false,
       "is_advanced": false,
       "labels": [],
-      "tldr": "Australia's Bureau of Meteorology issued pre-Christmas heatwave warnings as temperatures are set to climb past 40C across five states.",
-      "why_it_matters": "Extreme heat events strain public health infrastructure, increase bushfire risks, and disrupt holiday preparations across large parts of the continent.",
+      "tldr": "A devastating flash flood in the coastal town of San Vicente, Ecuador, has left 19 people dead, including five children.",
+      "why_it_matters": "Torrential rains linked to El Niño caused rivers to overflow, demonstrating the extreme local impacts of severe weather phenomena.",
       "hn_takeaways": [
-        "New South Wales, Victoria, Western Australia, South Australia, and Tasmania are all affected.",
-        "Melbourne is forecast to reach 41C before a cooler change arrives midweek."
+        "The disaster struck the Ecuadorean coastal town of San Vicente.",
+        "Nineteen people died, including five children.",
+        "The flash floods were caused by torrential rains associated with El Niño."
       ],
       "jargon_buster": [],
       "lang": "en",
       "source_type": "rss",
-      "source_name": "The Guardian",
-      "published_at_iso": "2026-12-20T19:53:55+00:00",
+      "source_name": "BBC World",
+      "published_at_iso": "2026-12-21T12:47:35+00:00",
       "translations": {
         "ja": {
-          "title": "オーストラリアの5州にクリスマス前の熱波警報、気温は40度超えへ",
-          "category": "Economy",
-          "tldr": "オーストラリア気象局は、5州で気温が40度を超える見込みであることから、クリスマス前の熱波警報を発令しました。",
-          "why_it_matters": "極端な高温現象は公衆衛生インフラに負担をかけ、山火事のリスクを高め、大陸の広範囲で休日の準備を混乱させます。",
+          "title": "エクアドルの沿岸部で鉄砲水、子供5人含む19人が死亡",
+          "category": "Science",
+          "tldr": "エクアドルの沿岸部サンビセンテで発生した壊滅的な鉄砲水により、子供5人を含む19人が死亡しました。",
+          "why_it_matters": "エルニーニョ現象に関連する豪雨により川が氾濫し、激しい気象現象が地域社会に与える極端な影響を物語っています。",
           "hn_takeaways": [
-            "ニューサウスウェールズ州、ビクトリア州、西オーストラリア州、南オーストラリア州、タスマニア州のすべてが影響を受けている。",
-            "メルボルンは週半ばに涼しい空気が流れ込む前に41度に達すると予測されている。"
+            "災害はエクアドルの沿岸都市サンビセンテを襲いました。",
+            "子供5人を含む19人が死亡しました。",
+            "鉄砲水はエルニーニョ現象に関連する豪雨によって引き起こされました。"
           ],
           "jargon_buster": []
         }
       }
     },
     {
-      "id": 171103226796775,
+      "id": 72729581100752,
       "rank": 5,
-      "title": "Jordan executes three men over deadly church shooting",
-      "url": "https://www.bbc.co.uk/news/articles/cw144zz42exeo",
+      "title": "Large mosaic unearthed at school where Aristotle taught Alexander the Great",
+      "url": "https://www.bbc.co.uk/news/articles/c9j3356xl2rno",
       "domain": "bbc.co.uk",
       "hn_url": "",
       "points": 0,
       "comments_count": 0,
       "is_rising": false,
       "reading_time_min": 1,
-      "category": "Politics",
+      "category": "Science",
       "is_hot": false,
       "is_advanced": false,
       "labels": [],
-      "tldr": "Jordan has executed three men convicted over a deadly church shooting as part of a massive group execution.",
-      "why_it_matters": "Carried out alongside six others, this represents Jordan's largest mass execution in nearly a decade, signaling a harsh stance on sectarian violence and security threats.",
+      "tldr": "Archaeologists in Greece have unearthed a large, beautifully preserved Classical-era mosaic at the school where Aristotle taught Alexander the Great.",
+      "why_it_matters": "The historic discovery offers new insights into ancient Greek art and the legendary site of learning.",
       "hn_takeaways": [
-        "The three executed men were directly linked to a deadly church shooting.",
-        "The event marks the country's biggest mass execution in almost ten years."
+        "Greece's culture minister described the find as one of the most beautiful mosaics from the Classical era.",
+        "The excavation took place at the historical school site linked to Aristotle and Alexander the Great."
       ],
       "jargon_buster": [],
       "lang": "en",
       "source_type": "rss",
       "source_name": "BBC World",
-      "published_at_iso": "2026-12-20T11:32:25+00:00",
+      "published_at_iso": "2026-12-21T17:59:27+00:00",
       "translations": {
         "ja": {
-          "title": "ヨルダン、致命的な教会銃撃事件で3人の死刑を執行",
-          "category": "Politics",
-          "tldr": "ヨルダンは、大規模な一斉死刑執行の一環として、致命的な教会銃撃事件で有罪判決を受けた3人の死刑を執行しました。",
-          "why_it_matters": "他の6人と共に執行されたこの死刑は、過去10年近くでヨルダン最大規模の一斉処刑であり、 sectarian（宗派間）の暴力や治安の脅威に対する厳しい姿勢を示しています。",
+          "title": "アリストテレスがアレクサンドロス大王を教えた学校跡で大規模なモザイクが出土",
+          "category": "Science",
+          "tldr": "ギリシャの考古学者らが、アリストテレスがアレクサンドロス大王を教えた学校跡で、古典古代の美しく保存された大規模なモザイクを発掘しました。",
+          "why_it_matters": "この歴史的発見は、古代ギリシャ美術や伝説的な学び舎について新たな知見をもたらします。",
           "hn_takeaways": [
-            "処刑された3人は致命的な教会銃撃事件に直接関連していた。",
-            "この出来事は、同国において過去10年で最大規模の一斉処刑となった。"
-          ],
-          "jargon_buster": []
-        }
-      }
-    },
-    {
-      "id": 23298304151219,
-      "rank": 6,
-      "title": "Serbia seeks international help to investigate factory explosion",
-      "url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo",
-      "domain": "bbc.co.uk",
-      "hn_url": "",
-      "points": 0,
-      "comments_count": 0,
-      "is_rising": false,
-      "reading_time_min": 1,
-      "category": "Economy",
-      "is_hot": false,
-      "is_advanced": false,
-      "labels": [],
-      "tldr": "Serbia is seeking international assistance to investigate a deadly factory explosion that killed 16 people.",
-      "why_it_matters": "With local authorities refusing to rule out any causes and allegations swirling about foreign intelligence involvement, an international inquiry is vital for uncovering the truth.",
-      "hn_takeaways": [
-        "The tragic explosion resulted in 16 fatalities.",
-        "Unverified allegations suggest US officials have pointed fingers at Russian spies."
-      ],
-      "jargon_buster": [],
-      "lang": "en",
-      "source_type": "rss",
-      "source_name": "BBC World",
-      "published_at_iso": "2026-12-20T02:00:53+00:00",
-      "translations": {
-        "ja": {
-          "title": "セルビア、工場爆発の調査に向けて国際的な協力を要請",
-          "category": "Economy",
-          "tldr": "セルビアは、16人が死亡した致命的な工場爆発事故の調査のため、国際的な支援を求めています。",
-          "why_it_matters": "地元の当局が原因の特定を排除せず、外国の情報機関の関与についての疑惑が渦巻く中、真実を解明するには国際的な調査が不可欠です。",
-          "hn_takeaways": [
-            "この悲惨な爆発により16人が死亡した。",
-            "未確認の主張では、米国の当局者がロシアのスパイを非難していると示唆されている。"
+            "ギリシャ文化相は、この発見を古典期における最も美しいモザイクの一つであると称賛しました。",
+            "発掘調査は、アリストテレスやアレクサンドロス大王にゆかりのある歴史的な学校の敷地で行われました。"
           ],
           "jargon_buster": []
         }
@@ -256,7 +222,7 @@
   ],
   "translations": {
     "ja": {
-      "hot_theme_summary": "クリミアのインフラ攻撃や、米国および中東における重大な政治的動向など、地政学的緊張と国内政治の激変が世界のニュースの中心となっています。"
+      "hot_theme_summary": "世界的な動向として、AIの輸出管理に関する超党派の法案可決、国連での外交摩擦、地域紛争にともなう国際的な安全保障措置が浮き彫りになっています。"
     }
   }
 }

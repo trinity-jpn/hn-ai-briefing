@@ -1,0 +1,228 @@
+{
+  "date": "2026-12-22",
+  "display_date": "Tuesday, December 22",
+  "generated_at": "2026-12-21T23:01:40Z",
+  "lang": "en",
+  "source_type": "rss",
+  "status": "ok",
+  "greeting": "Good Morning",
+  "subtitle": "Top international news today",
+  "hot_theme_summary": "Global developments highlight major legislative rebukes on AI export controls, diplomatic strain at the UN, and international security measures amid regional conflicts.",
+  "stories": [
+    {
+      "id": 88627078085054,
+      "rank": 1,
+      "title": "US House unanimously passes export-control bill in emphatic rebuke to Trump",
+      "url": "https://www.theguardian.com/us-news/2026/dec/21/congress-china-exports-ai-chips",
+      "domain": "theguardian.com",
+      "hn_url": "",
+      "points": 0,
+      "comments_count": 0,
+      "is_rising": false,
+      "reading_time_min": 2,
+      "category": "Politics",
+      "is_hot": true,
+      "is_advanced": false,
+      "labels": [
+        "Hot Topic"
+      ],
+      "tldr": "The US House unanimously passed the Export-contrast Modernization Act to block China’s access to sensitive AI technology following a recent Nvidia scandal.",
+      "why_it_matters": "The unanimous legislative move marks a rare, emphatic rebuke of Donald Trump's administration and aims to tighten national security over critical emerging technologies.",
+      "hn_takeaways": [
+        "The legislation passed the House unanimously after securing similar unanimous support in the Senate.",
+        "Lawmakers acted in response to a recent scandal involving chipmaker Nvidia.",
+        "The law specifically targets China's access to advanced American artificial intelligence technology."
+      ],
+      "jargon_buster": [],
+      "lang": "en",
+      "source_type": "rss",
+      "source_name": "The Guardian",
+      "published_at_iso": "2026-12-21T21:56:24+00:00",
+      "translations": {
+        "ja": {
+          "title": "米下院、輸出管理法案を全会一致で可決 トランプ氏への異例の反発",
+          "category": "Politics",
+          "tldr": "米下院は、NVIDIAをめぐる最近の不祥事を受け、中国が機微なAI技術にアクセスするのを阻止するため、「輸出管理近代化法」を全会一致で可決しました。",
+          "why_it_matters": "この全会一致での立法措置は、ドナルド・トランプ政権に対する異例かつ強い反発を示すものであり、重要新興技術における国家安全保障の引き締めを目的としています。",
+          "hn_takeaways": [
+            "同法案は、上院での同様の全会一致による支持に続き、下院でも満場一致で可決されました。",
+            "議員らは、半導体大手NVIDIAに関連する最近の不祥事を受けて行動を起こしました。",
+            "この法律は、中国による米国の先進人工知能（AI）技術へのアクセスを特に標的にしています。"
+          ],
+          "jargon_buster": []
+        }
+      }
+    },
+    {
+      "id": 5001748317711,
+      "rank": 2,
+      "title": "UN forced to appoint caretaker secretary general as UK row with UAE deepens",
+      "url": "https://www.theguardian.com/world/2026/dec/21/un-caretaker-secretary-general-uk-row-uae-lana-nusseibeh",
+      "domain": "theguardian.com",
+      "hn_url": "",
+      "points": 0,
+      "comments_count": 0,
+      "is_rising": false,
+      "reading_time_min": 2,
+      "category": "Politics",
+      "is_hot": true,
+      "is_advanced": false,
+      "labels": [
+        "Hot Topic"
+      ],
+      "tldr": "The UN Security Council appointed a caretaker secretary general for two months as a diplomatic row brewed between the UK and the UAE.",
+      "why_it_matters": "The friction exposes deep geopolitical divisions inside the UN following Britain's decision to block the Emirati candidate Lana Nusseibeh.",
+      "hn_takeaways": [
+        "Catherine Pollard, the undersecretary general for budget, compliance and management, was appointed to the caretaker role.",
+        "The appointment lasts for an initial two months.",
+        "Tensions arose because the UK blocked the nomination of the UAE candidate Lana Nusseibeh."
+      ],
+      "jargon_buster": [],
+      "lang": "en",
+      "source_type": "rss",
+      "source_name": "The Guardian",
+      "published_at_iso": "2026-12-21T21:56:46+00:00",
+      "translations": {
+        "ja": {
+          "title": "英・UAEの対立激化を受け、国連が暫定事務総長の任命を余儀なくされる",
+          "category": "Politics",
+          "tldr": "国連安全保障理事会は、英国とUAEの間で外交上の対立がくすぶる中、2ヶ月間の暫定事務総長を任命しました。",
+          "why_it_matters": "この確執は、アラブ首長国連邦（UAE）の候補者であるラナ・ヌセイベ氏の就任を英国が拒否したことを受け、国連内部の深刻な地政学的分断を露呈しています。",
+          "hn_takeaways": [
+            "予算・コンプライアンス・管理担当事務次長のキャサリン・ポラード氏が暫定職に任命されました。",
+            "任命期間は最初の2ヶ月間です。",
+            "緊張が高まったのは、英国がUAEの候補者であるラナ・ヌセイベ氏の指名をブロックしたためです。"
+          ],
+          "jargon_buster": []
+        }
+      }
+    },
+    {
+      "id": 52446818050639,
+      "rank": 3,
+      "title": "Greenland's PM says plan made in case he was seized by US",
+      "url": "https://www.bbc.co.uk/news/articles/c6reed4zxn88o",
+      "domain": "bbc.co.uk",
+      "hn_url": "",
+      "points": 0,
+      "comments_count": 0,
+      "is_rising": false,
+      "reading_time_min": 1,
+      "category": "Conflict",
+      "is_hot": false,
+      "is_advanced": false,
+      "labels": [],
+      "tldr": "Greenland's Prime Minister revealed that an emergency plan was established in case he was seized by the United States.",
+      "why_it_matters": "Jens-Frederik Nielsen confirmed the contingency measures were drafted out of fears sparked by the US capture of Venezuela's leader.",
+      "hn_takeaways": [
+        "Jens-Frederik Nielsen made the disclosure regarding the contingency plan.",
+        "Fears were triggered after the US operation that captured Venezuela's leader."
+      ],
+      "jargon_buster": [],
+      "lang": "en",
+      "source_type": "rss",
+      "source_name": "BBC World",
+      "published_at_iso": "2026-12-21T16:47:35+00:00",
+      "translations": {
+        "ja": {
+          "title": "グリーンランド首相、米国による拘束に備えた計画の存在を明かす",
+          "category": "Conflict",
+          "tldr": "グリーンランドの首相は、米国に拘束された場合に備えた緊急時計画が策定されていたことを明らかにしました。",
+          "why_it_matters": "イェンス＝フレデリック・ニールセン氏は、ベネズエラの指導者が米国に拘束された事件から生じた懸念を受けて、偶発時対応措置が起草されたことを認めました。",
+          "hn_takeaways": [
+            "イェンス＝フレデリック・ニールセン氏が緊急時計画に関する事実を公表しました。",
+            "ベネズエラの指導者を拘束した米国の作戦を受け、懸念が高まっていました。"
+          ],
+          "jargon_buster": []
+        }
+      }
+    },
+    {
+      "id": 69435094704511,
+      "rank": 4,
+      "title": "Five children among 19 dead after flash flood engulfs Ecuadorean coastal town",
+      "url": "https://www.bbc.co.uk/news/articles/c8y5542lpp35o",
+      "domain": "bbc.co.uk",
+      "hn_url": "",
+      "points": 0,
+      "comments_count": 0,
+      "is_rising": false,
+      "reading_time_min": 1,
+      "category": "Science",
+      "is_hot": false,
+      "is_advanced": false,
+      "labels": [],
+      "tldr": "A devastating flash flood in the coastal town of San Vicente, Ecuador, has left 19 people dead, including five children.",
+      "why_it_matters": "Torrential rains linked to El Niño caused rivers to overflow, demonstrating the extreme local impacts of severe weather phenomena.",
+      "hn_takeaways": [
+        "The disaster struck the Ecuadorean coastal town of San Vicente.",
+        "Nineteen people died, including five children.",
+        "The flash floods were caused by torrential rains associated with El Niño."
+      ],
+      "jargon_buster": [],
+      "lang": "en",
+      "source_type": "rss",
+      "source_name": "BBC World",
+      "published_at_iso": "2026-12-21T12:47:35+00:00",
+      "translations": {
+        "ja": {
+          "title": "エクアドルの沿岸部で鉄砲水、子供5人含む19人が死亡",
+          "category": "Science",
+          "tldr": "エクアドルの沿岸部サンビセンテで発生した壊滅的な鉄砲水により、子供5人を含む19人が死亡しました。",
+          "why_it_matters": "エルニーニョ現象に関連する豪雨により川が氾濫し、激しい気象現象が地域社会に与える極端な影響を物語っています。",
+          "hn_takeaways": [
+            "災害はエクアドルの沿岸都市サンビセンテを襲いました。",
+            "子供5人を含む19人が死亡しました。",
+            "鉄砲水はエルニーニョ現象に関連する豪雨によって引き起こされました。"
+          ],
+          "jargon_buster": []
+        }
+      }
+    },
+    {
+      "id": 72729581100752,
+      "rank": 5,
+      "title": "Large mosaic unearthed at school where Aristotle taught Alexander the Great",
+      "url": "https://www.bbc.co.uk/news/articles/c9j3356xl2rno",
+      "domain": "bbc.co.uk",
+      "hn_url": "",
+      "points": 0,
+      "comments_count": 0,
+      "is_rising": false,
+      "reading_time_min": 1,
+      "category": "Science",
+      "is_hot": false,
+      "is_advanced": false,
+      "labels": [],
+      "tldr": "Archaeologists in Greece have unearthed a large, beautifully preserved Classical-era mosaic at the school where Aristotle taught Alexander the Great.",
+      "why_it_matters": "The historic discovery offers new insights into ancient Greek art and the legendary site of learning.",
+      "hn_takeaways": [
+        "Greece's culture minister described the find as one of the most beautiful mosaics from the Classical era.",
+        "The excavation took place at the historical school site linked to Aristotle and Alexander the Great."
+      ],
+      "jargon_buster": [],
+      "lang": "en",
+      "source_type": "rss",
+      "source_name": "BBC World",
+      "published_at_iso": "2026-12-21T17:59:27+00:00",
+      "translations": {
+        "ja": {
+          "title": "アリストテレスがアレクサンドロス大王を教えた学校跡で大規模なモザイクが出土",
+          "category": "Science",
+          "tldr": "ギリシャの考古学者らが、アリストテレスがアレクサンドロス大王を教えた学校跡で、古典古代の美しく保存された大規模なモザイクを発掘しました。",
+          "why_it_matters": "この歴史的発見は、古代ギリシャ美術や伝説的な学び舎について新たな知見をもたらします。",
+          "hn_takeaways": [
+            "ギリシャ文化相は、この発見を古典期における最も美しいモザイクの一つであると称賛しました。",
+            "発掘調査は、アリストテレスやアレクサンドロス大王にゆかりのある歴史的な学校の敷地で行われました。"
+          ],
+          "jargon_buster": []
+        }
+      }
+    }
+  ],
+  "translations": {
+    "ja": {
+      "hot_theme_summary": "世界的な動向として、AIの輸出管理に関する超党派の法案可決、国連での外交摩擦、地域紛争にともなう国際的な安全保障措置が浮き彫りになっています。"
+    }
+  }
+}

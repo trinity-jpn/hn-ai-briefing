@@ -1,0 +1,262 @@
+{
+  "date": "2026-12-22",
+  "display_date": "Tuesday, December 22",
+  "generated_at": "2026-12-21T23:01:40Z",
+  "lang": "ja",
+  "source_type": "rss",
+  "status": "ok",
+  "greeting": "おはようございます",
+  "subtitle": "今日の日本の主要ニュース",
+  "hot_theme_summary": "本日は、防衛相の対応を巡る政治的議論や、大和証券グループによる融資上限の引き上げなど、社会・政治・経済の幅広いトピックが注目を集めています。",
+  "stories": [
+    {
+      "id": 274649108902693,
+      "rank": 1,
+      "title": "河野太郎氏「私はブチ切れて」防衛相としての経験明かす 小泉防衛相の自衛官死スルーの原因にメール報告と指摘(J-CASTニュース)",
+      "url": "https://news.yahoo.co.jp/articles/cfbf5f4379c1a102abfcc7dece3416db49b63cbb?source=rss",
+      "domain": "news.yahoo.co.jp",
+      "hn_url": "",
+      "points": 0,
+      "comments_count": 0,
+      "is_rising": false,
+      "reading_time_min": 2,
+      "category": "政治",
+      "is_hot": true,
+      "is_advanced": false,
+      "labels": [
+        "Hot Topic"
+      ],
+      "tldr": "小泉防衛相の自衛官暴行死に対するメール報告のみでの対応が、政治家としての資質を問う声として広がっています。",
+      "why_it_matters": "防衛相としての組織管理や危機管理能力に関わる問題であり、国会やメディアでも議論が活発化しています。閣僚の対応のあり方は政権運営にも直結する重要なテーマです。",
+      "hn_takeaways": [
+        "3等陸尉の暴行死事案を巡る対応が問われている",
+        "元防衛相の河野太郎氏らが当時の対応や問題点を指摘している"
+      ],
+      "jargon_buster": [],
+      "lang": "ja",
+      "source_type": "rss",
+      "source_name": "Yahoo!ニュース 国内",
+      "published_at_iso": "2026-12-21T22:30:00+00:00",
+      "translations": {
+        "en": {
+          "title": "Taro Kono Reveals Experience as Defense Minister: 'I Was Furious'; Points to Email Reports as Cause of Defense Minister Koizumi Ignoring SDF Member's Death (J-CAST News)",
+          "category": "Politics",
+          "tldr": "Criticism is growing over Defense Minister Koizumi's response to an SDF member's death by assault using only an email report, with many questioning his qualifications as a politician.",
+          "why_it_matters": "This issue relates to organizational management and crisis management capabilities as Defense Minister, sparking active debate in the Diet and media. How cabinet ministers handle such situations is a crucial theme directly linked to administration management.",
+          "hn_takeaways": [
+            "The response surrounding the assault and death case of a Ground Self-Defense Force third lieutenant is being questioned.",
+            "Former Defense Minister Taro Kono and others have pointed out the response and problems at the time."
+          ],
+          "jargon_buster": []
+        }
+      }
+    },
+    {
+      "id": 162913359324222,
+      "rank": 2,
+      "title": "大和証券G本社・荻野社長、有価証券担保のローン上限3000万から10億円へ(産経新聞)",
+      "url": "https://news.yahoo.co.jp/articles/74ea1f863eb07b7271f96555eed246080c44f0e2?source=rss",
+      "domain": "news.yahoo.co.jp",
+      "hn_url": "",
+      "points": 0,
+      "comments_count": 0,
+      "is_rising": false,
+      "reading_time_min": 2,
+      "category": "経済",
+      "is_hot": true,
+      "is_advanced": false,
+      "labels": [
+        "Hot Topic"
+      ],
+      "tldr": "大和証券グループ本社は、有価証券を担保にしたインターネットローン商品の融資上限を現行の3000万円から10億円へと大幅に引き上げる方針を固めました。",
+      "why_it_matters": "個人や富裕層が保有する株式などの資産を活用した資金調達の選択肢が広がり、証券会社のサービス競争に影響を与える可能性があります。",
+      "hn_takeaways": [
+        "来年1月からの変更が予定されている",
+        "有価証券を活用した大規模な資金調達が可能になる"
+      ],
+      "jargon_buster": [],
+      "lang": "ja",
+      "source_type": "rss",
+      "source_name": "Yahoo!ニュース 経済",
+      "published_at_iso": "2026-12-21T22:52:46+00:00",
+      "translations": {
+        "en": {
+          "title": "Daiwa Securities Group HQ President Ogino Raises Securities-Backed Loan Limit from 30 Million to 1 Billion Yen (Sankei Shimbun)",
+          "category": "Economy",
+          "tldr": "Daiwa Securities Group Inc. has decided to significantly raise the borrowing limit for its internet loan products backed by securities from the current 30 million yen to 1 billion yen.",
+          "why_it_matters": "This expands the financing options utilizing assets such as stocks held by individuals and wealthy investors, potentially impacting service competition among securities firms.",
+          "hn_takeaways": [
+            "The change is scheduled for next January.",
+            "Large-scale fundraising utilizing securities will become possible."
+          ],
+          "jargon_buster": []
+        }
+      }
+    },
+    {
+      "id": 150789931820210,
+      "rank": 3,
+      "title": "勤務時間外の連絡「つながらない権利」はどこまで実現可能？営業時間短縮などで生産性向上の中小企業、一方で「もっと働きたい」の声も(ABEMA TIMES)",
+      "url": "https://news.yahoo.co.jp/articles/3ee1d32f721c23c5dc065e80d1a1b22489552354?source=rss",
+      "domain": "news.yahoo.co.jp",
+      "hn_url": "",
+      "points": 0,
+      "comments_count": 0,
+      "is_rising": false,
+      "reading_time_min": 2,
+      "category": "社会",
+      "is_hot": false,
+      "is_advanced": false,
+      "labels": [],
+      "tldr": "厚生労働省が勤務時間外の連絡に応じなくてよい「つながらない権利」の法制化検討を進める中、現場の働き方に対する賛否が議論を呼んでいます。",
+      "why_it_matters": "労働者の健康維持やワークライフバランスの向上に寄与する一方、業務の柔軟性や個人の希望との間でバランスを取る難しさが浮き彫りになっています。",
+      "hn_takeaways": [
+        "労働者の健康確保と生産性向上の両立が課題",
+        "一方で「もっと働きたい」といった多様な声も存在"
+      ],
+      "jargon_buster": [],
+      "lang": "ja",
+      "source_type": "rss",
+      "source_name": "Yahoo!ニュース 国内",
+      "published_at_iso": "2026-12-21T22:15:35+00:00",
+      "translations": {
+        "en": {
+          "title": "How Feasible is the 'Right to Disconnect' From After-Hours Contact? SMEs Improve Productivity by Shorter Business Hours, While Some Voices Say 'I Want to Work More' (ABEMA TIMES)",
+          "category": "Society",
+          "tldr": "As the Ministry of Health, Labour and Welfare considers legislating a 'right to disconnect' allowing workers to ignore contact outside working hours, pros and cons regarding workplace practices are sparking debate.",
+          "why_it_matters": "While it contributes to maintaining workers' health and improving work-life balance, it highlights the difficulty of striking a balance with business flexibility and individual preferences.",
+          "hn_takeaways": [
+            "Balancing worker health preservation with productivity improvement is a challenge.",
+            "On the other hand, diverse voices such as wanting to work more also exist."
+          ],
+          "jargon_buster": []
+        }
+      }
+    },
+    {
+      "id": 96406638931967,
+      "rank": 4,
+      "title": "「部下たちがお世話になっています」初対面で頭を下げた“ルフィ事件・ボス”の素顔…「私は渡邉教の信者です」人心掌握術と栗田シメイ氏が指摘する“悪の才能”(ABEMA TIMES)",
+      "url": "https://news.yahoo.co.jp/articles/6e75b406e05ef43b67bb7dad72626f3b0ae82469?source=rss",
+      "domain": "news.yahoo.co.jp",
+      "hn_url": "",
+      "points": 0,
+      "comments_count": 0,
+      "is_rising": false,
+      "reading_time_min": 2,
+      "category": "社会",
+      "is_hot": false,
+      "is_advanced": false,
+      "labels": [],
+      "tldr": "一連の広域強盗事件「ルフィ事件」で死刑判決を受けた渡邉優樹被告の人物像や人心掌握術について、専門家による指摘が報じられています。",
+      "why_it_matters": "社会に大きな衝撃を与えた犯罪の背景や、組織的な指示系統がどのように形成されたのかを理解する上で重要な情報です。",
+      "hn_takeaways": [
+        "事件の中心人物としての被告の特異な人物像に迫る内容",
+        "組織内での人心掌握術について取材・解説されている"
+      ],
+      "jargon_buster": [],
+      "lang": "ja",
+      "source_type": "rss",
+      "source_name": "Yahoo!ニュース 国内",
+      "published_at_iso": "2026-12-21T22:51:18+00:00",
+      "translations": {
+        "en": {
+          "title": "'My subordinates are in your care': The True Face of the 'Luffy Case' Boss Who Bowed at First Meeting... Shimei Kurita Points Out 'Talent for Evil' and Manipulation Skills (ABEMA TIMES)",
+          "category": "Society",
+          "tldr": "Expert insights have been reported regarding the personality and psychological manipulation techniques of Yuki Watanabe, who received a death sentence in the series of widespread robberies known as the 'Luffy case'.",
+          "why_it_matters": "This is crucial information for understanding the background of crimes that dealt a major shock to society and how organizational command structures were formed.",
+          "hn_takeaways": [
+            "Content focusing on the defendant's unique personality as the central figure of the case.",
+            "Interviews and commentary on psychological manipulation techniques within the organization."
+          ],
+          "jargon_buster": []
+        }
+      }
+    },
+    {
+      "id": 146237345352395,
+      "rank": 5,
+      "title": "歳出150兆円、税収90兆円、新規国債40兆円で計算は合うか(NRI研究員の時事解説)",
+      "url": "https://news.yahoo.co.jp/articles/8f58f9ac0eed3b5aa89b04533aa1a2dffb3f5aea?source=rss",
+      "domain": "news.yahoo.co.jp",
+      "hn_url": "",
+      "points": 0,
+      "comments_count": 0,
+      "is_rising": false,
+      "reading_time_min": 2,
+      "category": "経済",
+      "is_hot": false,
+      "is_advanced": false,
+      "labels": [],
+      "tldr": "政府が2027年度予算案の一般会計歳出総額を150兆円超とする方向で調整を進めており、財政健全化や財源確保の妥当性が議論されています。",
+      "why_it_matters": "国の財政規模や税収、新規国債の発行額に直結するため、今後の経済政策や国民生活への影響が非常に大きい問題です。",
+      "hn_takeaways": [
+        "歳出が150兆円規模に達する見通し",
+        "税収や国債発行額とのバランス計算が焦点"
+      ],
+      "jargon_buster": [],
+      "lang": "ja",
+      "source_type": "rss",
+      "source_name": "Yahoo!ニュース 経済",
+      "published_at_iso": "2026-12-21T22:31:53+00:00",
+      "translations": {
+        "en": {
+          "title": "Do the Math Add Up with 150 Trillion Yen in Expenditures, 90 Trillion Yen in Tax Revenue, and 40 Trillion Yen in New Government Bonds? (NRI Researcher's Current Affairs Commentary)",
+          "category": "Economy",
+          "tldr": "The government is coordinating to adjust the total general account expenditures for the fiscal 2027 budget to over 150 trillion yen, sparking debate over fiscal consolidation and the validity of securing revenue sources.",
+          "why_it_matters": "Because it is directly linked to the scale of national finance, tax revenues, and the amount of new government bonds issued, it is an issue with an extremely large impact on future economic policies and daily life.",
+          "hn_takeaways": [
+            "Expenditures are expected to reach the scale of 150 trillion yen.",
+            "The focal point is the balance calculation with tax revenues and government bond issuance amounts."
+          ],
+          "jargon_buster": []
+        }
+      }
+    },
+    {
+      "id": 150982719861256,
+      "rank": 6,
+      "title": "《まるで魔法のよう》愛子さまが放った鴨が虹色にきらめく奇跡の瞬間…シックな“ローズピンク”コーデで彩った3度目の鴨場接待(NEWSポストセブン)",
+      "url": "https://news.yahoo.co.jp/articles/15349aae9c0523b995c1108bcdc269900ef9cfbb?source=rss",
+      "domain": "news.yahoo.co.jp",
+      "hn_url": "",
+      "points": 0,
+      "comments_count": 0,
+      "is_rising": false,
+      "reading_time_min": 1,
+      "category": "社会",
+      "is_hot": false,
+      "is_advanced": false,
+      "labels": [],
+      "tldr": "天皇家の長女・愛子さまが新浜鴨場で駐日大使らをもてなされ、皇室の伝統文化である鴨場接待に臨まれました。",
+      "why_it_matters": "皇室の国際親善活動の一環であり、愛子さまの公務における穏やかなご様子や外交団との交流が広く注目を集めています。",
+      "hn_takeaways": [
+        "千葉県市川市の新浜鴨場での実施",
+        "各国駐日大使らを招いた外交・親善の場"
+      ],
+      "jargon_buster": [],
+      "lang": "ja",
+      "source_type": "rss",
+      "source_name": "Yahoo!ニュース 国内",
+      "published_at_iso": "2026-12-21T22:15:00+00:00",
+      "translations": {
+        "en": {
+          "title": "'Like Magic': The Miraculous Moment Princess Aiko Released a Duck Shimmering in Rainbow Colors... Third Duck Hunting Reception Colored in Chic 'Rose Pink' Attire (NEWS Post Seven)",
+          "category": "Society",
+          "tldr": "Princess Aiko, the eldest daughter of the Emperor and Empress, hosted ambassadors to Japan at the Shinhama Duck-Hunting Site, undertaking the imperial family's traditional cultural duck-hunting reception.",
+          "why_it_matters": "As part of the imperial family's international goodwill activities, Princess Aiko's calm demeanor during official duties and her interactions with the diplomatic corps have drawn widespread attention.",
+          "hn_takeaways": [
+            "Held at the Shinhama Duck-Hunting Site in Ichikawa City, Chiba Prefecture.",
+            "A venue for diplomacy and goodwill inviting various ambassadors to Japan."
+          ],
+          "jargon_buster": []
+        }
+      }
+    }
+  ],
+  "translations": {
+    "en": {
+      "hot_theme_summary": "Today, a wide range of social, political, and economic topics are drawing attention, including political discussions surrounding the response of the Defense Minister and Daiwa Securities Group raising its loan limits."
+    }
+  }
+}

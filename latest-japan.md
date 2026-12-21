@@ -1,105 +1,148 @@
-# おはようございます — Japan Briefing (Monday, December 21)
+# おはようございます — Japan Briefing (Tuesday, December 22)
 
 *今日の日本の主要ニュース*
 
-**Date:** `2026-12-21` · **4 stories** · ~5 min read · 🔥 2 Hot
+**Date:** `2026-12-22` · **6 stories** · ~11 min read · 🔥 2 Hot
 
 ## Today's Pulse
 
-> 交通インフラの障害や住宅火災などの社会ニュース、および解体された政党による政党交付金の受給問題など政治・社会の動向が報じられています。
+> 本日は、防衛相の対応を巡る政治的議論や、大和証券グループによる融資上限の引き上げなど、社会・政治・経済の幅広いトピックが注目を集めています。
 
 ## At a Glance
 
-1. `Hot Topic` **[山陽新幹線が一部区間で運転見合わせ(共同通信)](https://news.yahoo.co.jp/articles/254cc44be04f914130ca4960e5fad1dfd5cbeef4?source=rss)** — Yahoo!ニュース 国内
-2. **[栃木で住宅火災、2人死亡 高齢夫婦と連絡取れず(共同通信)](https://news.yahoo.co.jp/articles/a4563d9ed40dd32b24f80ae206568d6a13c4df30?source=rss)** — Yahoo!ニュース 国内
-3. `Hot Topic` **[「解体」中道改革連合が5億8470万円おかわり...12月も政党交付金 来年の受け取り「合理性ある」との議員も(J-CASTニュース)](https://news.yahoo.co.jp/articles/b41abb6d4000388c291d434bf2e040f8c03d17c3?source=rss)** — Yahoo!ニュース 国内
-4. **[20代の若者に広がる「虚弱」の実態 両腕が真上に上げられない大学生も…専門家が指摘する「小学校低学年の経験」との相関性(AERA DIGITAL)](https://news.yahoo.co.jp/articles/3a1f09337af8cafb3ac844dcb22cbdf386e1f6b6?source=rss)** — Yahoo!ニュース 国内
+1. `Hot Topic` **[河野太郎氏「私はブチ切れて」防衛相としての経験明かす 小泉防衛相の自衛官死スルーの原因にメール報告と指摘(J-CASTニュース)](https://news.yahoo.co.jp/articles/cfbf5f4379c1a102abfcc7dece3416db49b63cbb?source=rss)** — Yahoo!ニュース 国内
+2. `Hot Topic` **[大和証券G本社・荻野社長、有価証券担保のローン上限3000万から10億円へ(産経新聞)](https://news.yahoo.co.jp/articles/74ea1f863eb07b7271f96555eed246080c44f0e2?source=rss)** — Yahoo!ニュース 経済
+3. **[勤務時間外の連絡「つながらない権利」はどこまで実現可能？営業時間短縮などで生産性向上の中小企業、一方で「もっと働きたい」の声も(ABEMA TIMES)](https://news.yahoo.co.jp/articles/3ee1d32f721c23c5dc065e80d1a1b22489552354?source=rss)** — Yahoo!ニュース 国内
+4. **[「部下たちがお世話になっています」初対面で頭を下げた“ルフィ事件・ボス”の素顔…「私は渡邉教の信者です」人心掌握術と栗田シメイ氏が指摘する“悪の才能”(ABEMA TIMES)](https://news.yahoo.co.jp/articles/6e75b406e05ef43b67bb7dad72626f3b0ae82469?source=rss)** — Yahoo!ニュース 国内
+5. **[歳出150兆円、税収90兆円、新規国債40兆円で計算は合うか(NRI研究員の時事解説)](https://news.yahoo.co.jp/articles/8f58f9ac0eed3b5aa89b04533aa1a2dffb3f5aea?source=rss)** — Yahoo!ニュース 経済
+6. **[《まるで魔法のよう》愛子さまが放った鴨が虹色にきらめく奇跡の瞬間…シックな“ローズピンク”コーデで彩った3度目の鴨場接待(NEWSポストセブン)](https://news.yahoo.co.jp/articles/15349aae9c0523b995c1108bcdc269900ef9cfbb?source=rss)** — Yahoo!ニュース 国内
 
 ---
 
-## 1. 山陽新幹線が一部区間で運転見合わせ(共同通信)
-
-**🔥 Hot Topic** · *社会*
-
-Source: [Yahoo!ニュース 国内](https://news.yahoo.co.jp/articles/254cc44be04f914130ca4960e5fad1dfd5cbeef4?source=rss) · 🕒 2026-12-20T22:58:01+00:00 · ⏱️ 1 min read
-
-> **TL;DR:** 山陽新幹線は信号設備の不具合により、小倉―博多の上下線で始発から運転を見合わせました。
-
-**Why it matters**
-
-通勤や移動の足に大きな影響が出ており、今後の運行状況や原因の究明が注目されています。運転再開は午前9時以降に見込まれています。
-
-**Key Context**
-
-- JR西日本によると信号設備の不具合が原因である。
-- 小倉―博多間の上下線が影響を受けた。
-- 運転再開は午前9時以降の予定。
-
-[Read Original Article ↗](https://news.yahoo.co.jp/articles/254cc44be04f914130ca4960e5fad1dfd5cbeef4?source=rss)
-
----
-
-## 2. 栃木で住宅火災、2人死亡 高齢夫婦と連絡取れず(共同通信)
-
-*社会*
-
-Source: [Yahoo!ニュース 国内](https://news.yahoo.co.jp/articles/a4563d9ed40dd32b24f80ae206568d6a13c4df30?source=rss) · 🕒 2026-12-20T23:00:59+00:00 · ⏱️ 1 min read
-
-> **TL;DR:** 栃木県栃木市で住宅火災が発生し、焼け跡から2人の遺体が見つかりました。
-
-**Why it matters**
-
-住人の高齢夫婦と連絡が取れておらず、警察が身元の確認と詳しい出火原因の捜査を進めています。深夜の火災による人的被害が懸念されます。
-
-**Key Context**
-
-- 近隣住民からの119番通報で発覚した。
-- 焼け跡から2人の遺体が発見された。
-
-[Read Original Article ↗](https://news.yahoo.co.jp/articles/a4563d9ed40dd32b24f80ae206568d6a13c4df30?source=rss)
-
----
-
-## 3. 「解体」中道改革連合が5億8470万円おかわり...12月も政党交付金 来年の受け取り「合理性ある」との議員も(J-CASTニュース)
+## 1. 河野太郎氏「私はブチ切れて」防衛相としての経験明かす 小泉防衛相の自衛官死スルーの原因にメール報告と指摘(J-CASTニュース)
 
 **🔥 Hot Topic** · *政治*
 
-Source: [Yahoo!ニュース 国内](https://news.yahoo.co.jp/articles/b41abb6d4000388c291d434bf2e040f8c03d17c3?source=rss) · 🕒 2026-12-20T22:30:00+00:00 · ⏱️ 1 min read
+Source: [Yahoo!ニュース 国内](https://news.yahoo.co.jp/articles/cfbf5f4379c1a102abfcc7dece3416db49b63cbb?source=rss) · 🕒 2026-12-21T22:30:00+00:00 · ⏱️ 2 min read
 
-> **TL;DR:** 事実上解体された中道改革連合が12月に政党交付金5億8470万円を受給しました。
+> **TL;DR:** 小泉防衛相の自衛官暴行死に対するメール報告のみでの対応が、政治家としての資質を問う声として広がっています。
 
 **Why it matters**
 
-すでに解体した組織による巨額の政党交付金の受け取りに対し、その妥当性を巡って議論や言及がなされています。政治資金のあり方として関心を集めるテーマです。
+防衛相としての組織管理や危機管理能力に関わる問題であり、国会やメディアでも議論が活発化しています。閣僚の対応のあり方は政権運営にも直結する重要なテーマです。
 
 **Key Context**
 
-- 2026年9月に解体した組織が対象となった。
-- 交付金額は5億8470万円にのぼる。
+- 3等陸尉の暴行死事案を巡る対応が問われている
+- 元防衛相の河野太郎氏らが当時の対応や問題点を指摘している
 
-[Read Original Article ↗](https://news.yahoo.co.jp/articles/b41abb6d4000388c291d434bf2e040f8c03d17c3?source=rss)
+[Read Original Article ↗](https://news.yahoo.co.jp/articles/cfbf5f4379c1a102abfcc7dece3416db49b63cbb?source=rss)
 
 ---
 
-## 4. 20代の若者に広がる「虚弱」の実態 両腕が真上に上げられない大学生も…専門家が指摘する「小学校低学年の経験」との相関性(AERA DIGITAL)
+## 2. 大和証券G本社・荻野社長、有価証券担保のローン上限3000万から10億円へ(産経新聞)
+
+**🔥 Hot Topic** · *経済*
+
+Source: [Yahoo!ニュース 経済](https://news.yahoo.co.jp/articles/74ea1f863eb07b7271f96555eed246080c44f0e2?source=rss) · 🕒 2026-12-21T22:52:46+00:00 · ⏱️ 2 min read
+
+> **TL;DR:** 大和証券グループ本社は、有価証券を担保にしたインターネットローン商品の融資上限を現行の3000万円から10億円へと大幅に引き上げる方針を固めました。
+
+**Why it matters**
+
+個人や富裕層が保有する株式などの資産を活用した資金調達の選択肢が広がり、証券会社のサービス競争に影響を与える可能性があります。
+
+**Key Context**
+
+- 来年1月からの変更が予定されている
+- 有価証券を活用した大規模な資金調達が可能になる
+
+[Read Original Article ↗](https://news.yahoo.co.jp/articles/74ea1f863eb07b7271f96555eed246080c44f0e2?source=rss)
+
+---
+
+## 3. 勤務時間外の連絡「つながらない権利」はどこまで実現可能？営業時間短縮などで生産性向上の中小企業、一方で「もっと働きたい」の声も(ABEMA TIMES)
 
 *社会*
 
-Source: [Yahoo!ニュース 国内](https://news.yahoo.co.jp/articles/3a1f09337af8cafb3ac844dcb22cbdf386e1f6b6?source=rss) · 🕒 2026-12-20T22:30:35+00:00 · ⏱️ 2 min read
+Source: [Yahoo!ニュース 国内](https://news.yahoo.co.jp/articles/3ee1d32f721c23c5dc065e80d1a1b22489552354?source=rss) · 🕒 2026-12-21T22:15:35+00:00 · ⏱️ 2 min read
 
-> **TL;DR:** 10代から20代の若者の間で、身体機能が低下する「虚弱」の傾向が見られると専門家が指摘しています。
+> **TL;DR:** 厚生労働省が勤務時間外の連絡に応じなくてよい「つながらない権利」の法制化検討を進める中、現場の働き方に対する賛否が議論を呼んでいます。
 
 **Why it matters**
 
-若い世代での体力低下や疲れやすさが問題視されており、幼少期の経験との相関性が指摘されるなど、健康管理の観点から注目されています。
+労働者の健康維持やワークライフバランスの向上に寄与する一方、業務の柔軟性や個人の希望との間でバランスを取る難しさが浮き彫りになっています。
 
 **Key Context**
 
-- 両腕を真上に上げられない大学生などもいる。
-- 小学校低学年の経験との相関性が指摘されている。
+- 労働者の健康確保と生産性向上の両立が課題
+- 一方で「もっと働きたい」といった多様な声も存在
 
-[Read Original Article ↗](https://news.yahoo.co.jp/articles/3a1f09337af8cafb3ac844dcb22cbdf386e1f6b6?source=rss)
+[Read Original Article ↗](https://news.yahoo.co.jp/articles/3ee1d32f721c23c5dc065e80d1a1b22489552354?source=rss)
 
 ---
 
-*Curated from Japanese news RSS feeds for 2026-12-21. Generated at `2026-12-20T23:04:52Z`.*
+## 4. 「部下たちがお世話になっています」初対面で頭を下げた“ルフィ事件・ボス”の素顔…「私は渡邉教の信者です」人心掌握術と栗田シメイ氏が指摘する“悪の才能”(ABEMA TIMES)
+
+*社会*
+
+Source: [Yahoo!ニュース 国内](https://news.yahoo.co.jp/articles/6e75b406e05ef43b67bb7dad72626f3b0ae82469?source=rss) · 🕒 2026-12-21T22:51:18+00:00 · ⏱️ 2 min read
+
+> **TL;DR:** 一連の広域強盗事件「ルフィ事件」で死刑判決を受けた渡邉優樹被告の人物像や人心掌握術について、専門家による指摘が報じられています。
+
+**Why it matters**
+
+社会に大きな衝撃を与えた犯罪の背景や、組織的な指示系統がどのように形成されたのかを理解する上で重要な情報です。
+
+**Key Context**
+
+- 事件の中心人物としての被告の特異な人物像に迫る内容
+- 組織内での人心掌握術について取材・解説されている
+
+[Read Original Article ↗](https://news.yahoo.co.jp/articles/6e75b406e05ef43b67bb7dad72626f3b0ae82469?source=rss)
+
+---
+
+## 5. 歳出150兆円、税収90兆円、新規国債40兆円で計算は合うか(NRI研究員の時事解説)
+
+*経済*
+
+Source: [Yahoo!ニュース 経済](https://news.yahoo.co.jp/articles/8f58f9ac0eed3b5aa89b04533aa1a2dffb3f5aea?source=rss) · 🕒 2026-12-21T22:31:53+00:00 · ⏱️ 2 min read
+
+> **TL;DR:** 政府が2027年度予算案の一般会計歳出総額を150兆円超とする方向で調整を進めており、財政健全化や財源確保の妥当性が議論されています。
+
+**Why it matters**
+
+国の財政規模や税収、新規国債の発行額に直結するため、今後の経済政策や国民生活への影響が非常に大きい問題です。
+
+**Key Context**
+
+- 歳出が150兆円規模に達する見通し
+- 税収や国債発行額とのバランス計算が焦点
+
+[Read Original Article ↗](https://news.yahoo.co.jp/articles/8f58f9ac0eed3b5aa89b04533aa1a2dffb3f5aea?source=rss)
+
+---
+
+## 6. 《まるで魔法のよう》愛子さまが放った鴨が虹色にきらめく奇跡の瞬間…シックな“ローズピンク”コーデで彩った3度目の鴨場接待(NEWSポストセブン)
+
+*社会*
+
+Source: [Yahoo!ニュース 国内](https://news.yahoo.co.jp/articles/15349aae9c0523b995c1108bcdc269900ef9cfbb?source=rss) · 🕒 2026-12-21T22:15:00+00:00 · ⏱️ 1 min read
+
+> **TL;DR:** 天皇家の長女・愛子さまが新浜鴨場で駐日大使らをもてなされ、皇室の伝統文化である鴨場接待に臨まれました。
+
+**Why it matters**
+
+皇室の国際親善活動の一環であり、愛子さまの公務における穏やかなご様子や外交団との交流が広く注目を集めています。
+
+**Key Context**
+
+- 千葉県市川市の新浜鴨場での実施
+- 各国駐日大使らを招いた外交・親善の場
+
+[Read Original Article ↗](https://news.yahoo.co.jp/articles/15349aae9c0523b995c1108bcdc269900ef9cfbb?source=rss)
+
+---
+
+*Curated from Japanese news RSS feeds for 2026-12-22. Generated at `2026-12-21T23:01:40Z`.*
