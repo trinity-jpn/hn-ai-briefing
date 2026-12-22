@@ -1,129 +1,135 @@
-# Good Morning — World Briefing (Tuesday, December 22)
+# Good Morning — World Briefing (Wednesday, December 23)
 
 *Top international news today*
 
-**Date:** `2026-12-22` · **5 stories** · ~7 min read · 🔥 2 Hot
+**Date:** `2026-12-23` · **5 stories** · ~8 min read · 🔥 2 Hot
 
 ## Today's Pulse
 
-> Global developments highlight major legislative rebukes on AI export controls, diplomatic strain at the UN, and international security measures amid regional conflicts.
+> High-stakes international diplomacy and conflict developments define the current news cycle as new leadership engages with geopolitical tensions.
 
 ## At a Glance
 
-1. `Hot Topic` **[US House unanimously passes export-control bill in emphatic rebuke to Trump](https://www.theguardian.com/us-news/2026/dec/21/congress-china-exports-ai-chips)** — The Guardian
-2. `Hot Topic` **[UN forced to appoint caretaker secretary general as UK row with UAE deepens](https://www.theguardian.com/world/2026/dec/21/un-caretaker-secretary-general-uk-row-uae-lana-nusseibeh)** — The Guardian
-3. **[Greenland's PM says plan made in case he was seized by US](https://www.bbc.co.uk/news/articles/c6reed4zxn88o)** — BBC World
-4. **[Five children among 19 dead after flash flood engulfs Ecuadorean coastal town](https://www.bbc.co.uk/news/articles/c8y5542lpp35o)** — BBC World
-5. **[Large mosaic unearthed at school where Aristotle taught Alexander the Great](https://www.bbc.co.uk/news/articles/c9j3356xl2rno)** — BBC World
+1. `Hot Topic` **[Trump meets with Israel’s new prime minister Gadi Eisenkot at Mar-a-Lago – US politics live](https://www.theguardian.com/us-news/live/2026/dec/22/ai-chip-export-controls-china-trump-eisenkot-meeting-israel-red-cross-latest-news-updates)** — The Guardian
+2. `Hot Topic` **[At least six killed in Zaporizhzhia by Russian attacks as Kyiv also hit](https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit)** — The Guardian
+3. **[SpaceX’s Starship fully caught upon Earth re-entry for first time: ‘It could not have been more perfect’](https://www.theguardian.com/science/2026/dec/22/spacex-starship-full-capture)** — The Guardian
+4. **[Trump says cut-price deal to sell American Red Cross HQ will expand White House](https://www.theguardian.com/us-news/2026/dec/22/trump-red-cross-headquarters-sale)** — The Guardian
+5. **[12-day-old boy dies in Gaza as UN says Eisenkot government still blocking aid](https://www.theguardian.com/world/2026/dec/22/israel-gaza-aid-blockade-un-hypothermia-cold-children)** — The Guardian
 
 ---
 
-## 1. US House unanimously passes export-control bill in emphatic rebuke to Trump
+## 1. Trump meets with Israel’s new prime minister Gadi Eisenkot at Mar-a-Lago – US politics live
 
 **🔥 Hot Topic** · *Politics*
 
-Source: [The Guardian](https://www.theguardian.com/us-news/2026/dec/21/congress-china-exports-ai-chips) · 🕒 2026-12-21T21:56:24+00:00 · ⏱️ 2 min read
+Source: [The Guardian](https://www.theguardian.com/us-news/live/2026/dec/22/ai-chip-export-controls-china-trump-eisenkot-meeting-israel-red-cross-latest-news-updates) · 🕒 2026-12-22T22:32:49+00:00 · ⏱️ 2 min read
 
-> **TL;DR:** The US House unanimously passed the Export-contrast Modernization Act to block China’s access to sensitive AI technology following a recent Nvidia scandal.
-
-**Why it matters**
-
-The unanimous legislative move marks a rare, emphatic rebuke of Donald Trump's administration and aims to tighten national security over critical emerging technologies.
-
-**Key Context**
-
-- The legislation passed the House unanimously after securing similar unanimous support in the Senate.
-- Lawmakers acted in response to a recent scandal involving chipmaker Nvidia.
-- The law specifically targets China's access to advanced American artificial intelligence technology.
-
-[Read Original Article ↗](https://www.theguardian.com/us-news/2026/dec/21/congress-china-exports-ai-chips)
-
----
-
-## 2. UN forced to appoint caretaker secretary general as UK row with UAE deepens
-
-**🔥 Hot Topic** · *Politics*
-
-Source: [The Guardian](https://www.theguardian.com/world/2026/dec/21/un-caretaker-secretary-general-uk-row-uae-lana-nusseibeh) · 🕒 2026-12-21T21:56:46+00:00 · ⏱️ 2 min read
-
-> **TL;DR:** The UN Security Council appointed a caretaker secretary general for two months as a diplomatic row brewed between the UK and the UAE.
+> **TL;DR:** New Israeli Prime Minister Gadi Eisenkot has arrived at Mar-a-Lago for a high-level meeting with Donald Trump, with Iran serving as the primary focus.
 
 **Why it matters**
 
-The friction exposes deep geopolitical divisions inside the UN following Britain's decision to block the Emirati candidate Lana Nusseibeh.
+This meeting is critical as it sets the tone for the bilateral relationship between the new Israeli government and the current US administration. Discussions on Iran could significantly impact regional security policies in the Middle East.
 
 **Key Context**
 
-- Catherine Pollard, the undersecretary general for budget, compliance and management, was appointed to the caretaker role.
-- The appointment lasts for an initial two months.
-- Tensions arose because the UK blocked the nomination of the UAE candidate Lana Nusseibeh.
+- Eisenkot's visit is his first to the US since taking office.
+- The summit precedes potential legislative scrutiny regarding the hosting of the G20 at Trump's Florida resort.
+- Iran remains the top agenda item for both leaders.
 
-[Read Original Article ↗](https://www.theguardian.com/world/2026/dec/21/un-caretaker-secretary-general-uk-row-uae-lana-nusseibeh)
+**Key Terms**
+
+- **Emoluments Clause:** A provision in the US Constitution that prohibits federal officials from receiving gifts, titles, or payments from foreign states without congressional consent.
+
+[Read Original Article ↗](https://www.theguardian.com/us-news/live/2026/dec/22/ai-chip-export-controls-china-trump-eisenkot-meeting-israel-red-cross-latest-news-updates)
 
 ---
 
-## 3. Greenland's PM says plan made in case he was seized by US
+## 2. At least six killed in Zaporizhzhia by Russian attacks as Kyiv also hit
 
-*Conflict*
+**🔥 Hot Topic** · *Conflict*
 
-Source: [BBC World](https://www.bbc.co.uk/news/articles/c6reed4zxn88o) · 🕒 2026-12-21T16:47:35+00:00 · ⏱️ 1 min read
+Source: [The Guardian](https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit) · 🕒 2026-12-22T21:33:45+00:00 · ⏱️ 2 min read
 
-> **TL;DR:** Greenland's Prime Minister revealed that an emergency plan was established in case he was seized by the United States.
+> **TL;DR:** Russian aerial strikes on the city of Zaporizhzhia have resulted in at least six deaths and nine injuries, causing significant destruction to critical infrastructure.
 
 **Why it matters**
 
-Jens-Frederik Nielsen confirmed the contingency measures were drafted out of fears sparked by the US capture of Venezuela's leader.
+The intensifying bombardment of Zaporizhzhia suggests a strategic effort to divide the city by targeting its river crossings. These attacks are occurring alongside reports of increased strikes on bridges by both sides ahead of a potential Christmas ceasefire.
 
 **Key Context**
 
-- Jens-Frederik Nielsen made the disclosure regarding the contingency plan.
-- Fears were triggered after the US operation that captured Venezuela's leader.
+- The city is located on the Dnipro River near the active frontline.
+- Casualties included children injured in the bombardment.
+- President Zelenskyy claims the goal of the strikes is to isolate parts of the city by destroying bridge infrastructure.
 
-[Read Original Article ↗](https://www.bbc.co.uk/news/articles/c6reed4zxn88o)
+[Read Original Article ↗](https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit)
 
 ---
 
-## 4. Five children among 19 dead after flash flood engulfs Ecuadorean coastal town
+## 3. SpaceX’s Starship fully caught upon Earth re-entry for first time: ‘It could not have been more perfect’
 
 *Science*
 
-Source: [BBC World](https://www.bbc.co.uk/news/articles/c8y5542lpp35o) · 🕒 2026-12-21T12:47:35+00:00 · ⏱️ 1 min read
+Source: [The Guardian](https://www.theguardian.com/science/2026/dec/22/spacex-starship-full-capture) · 🕒 2026-12-22T21:31:11+00:00 · ⏱️ 2 min read
 
-> **TL;DR:** A devastating flash flood in the coastal town of San Vicente, Ecuador, has left 19 people dead, including five children.
-
-**Why it matters**
-
-Torrential rains linked to El Niño caused rivers to overflow, demonstrating the extreme local impacts of severe weather phenomena.
-
-**Key Context**
-
-- The disaster struck the Ecuadorean coastal town of San Vicente.
-- Nineteen people died, including five children.
-- The flash floods were caused by torrential rains associated with El Niño.
-
-[Read Original Article ↗](https://www.bbc.co.uk/news/articles/c8y5542lpp35o)
-
----
-
-## 5. Large mosaic unearthed at school where Aristotle taught Alexander the Great
-
-*Science*
-
-Source: [BBC World](https://www.bbc.co.uk/news/articles/c9j3356xl2rno) · 🕒 2026-12-21T17:59:27+00:00 · ⏱️ 1 min read
-
-> **TL;DR:** Archaeologists in Greece have unearthed a large, beautifully preserved Classical-era mosaic at the school where Aristotle taught Alexander the Great.
+> **TL;DR:** SpaceX successfully caught both stages of its Starship rocket simultaneously upon Earth re-entry for the first time.
 
 **Why it matters**
 
-The historic discovery offers new insights into ancient Greek art and the legendary site of learning.
+This breakthrough represents a major technological advancement in rocket reusability, which is fundamental to Elon Musk's goal of drastically reducing the cost of orbital launches.
 
 **Key Context**
 
-- Greece's culture minister described the find as one of the most beautiful mosaics from the Classical era.
-- The excavation took place at the historical school site linked to Aristotle and Alexander the Great.
+- The catch occurred at a launch pad in Texas using steel tower arms.
+- This is the first time both parts of an orbital rocket have been captured in flight.
+- The feat is viewed as a critical step toward fully reusable spacecraft.
 
-[Read Original Article ↗](https://www.bbc.co.uk/news/articles/c9j3356xl2rno)
+[Read Original Article ↗](https://www.theguardian.com/science/2026/dec/22/spacex-starship-full-capture)
 
 ---
 
-*Curated from international news RSS feeds for 2026-12-22. Generated at `2026-12-21T23:01:40Z`.*
+## 4. Trump says cut-price deal to sell American Red Cross HQ will expand White House
+
+*Politics*
+
+Source: [The Guardian](https://www.theguardian.com/us-news/2026/dec/22/trump-red-cross-headquarters-sale) · 🕒 2026-12-22T20:09:51+00:00 · ⏱️ 1 min read
+
+> **TL;DR:** The Trump administration is selling the American Red Cross headquarters in Washington DC for $25 million to a private library foundation.
+
+**Why it matters**
+
+The sale has drawn criticism for its low valuation compared to the property's market value and claims that the site will be used to expand the White House footprint.
+
+**Key Context**
+
+- The buyer is a foundation established by Donald Trump for his post-presidency library.
+- Critics describe the $25m price tag as a fraction of the actual value of the Red Cross site.
+- The US administration justifies the move as a means to expand the White House.
+
+[Read Original Article ↗](https://www.theguardian.com/us-news/2026/dec/22/trump-red-cross-headquarters-sale)
+
+---
+
+## 5. 12-day-old boy dies in Gaza as UN says Eisenkot government still blocking aid
+
+*Humanitarian*
+
+Source: [The Guardian](https://www.theguardian.com/world/2026/dec/22/israel-gaza-aid-blockade-un-hypothermia-cold-children) · 🕒 2026-12-22T18:01:51+00:00 · ⏱️ 1 min read
+
+> **TL;DR:** A 12-day-old infant has died from hypothermia in Gaza as aid access remains restricted by the new Israeli government.
+
+**Why it matters**
+
+The continued blockade of aid is fueling a deepening humanitarian crisis as winter conditions worsen, leading to deaths among vulnerable populations in Gaza.
+
+**Key Context**
+
+- This marks the fifth child death attributed to hypothermia in Gaza this winter.
+- UN officials state that the Eisenkot administration has failed to ease the existing aid blockade.
+- Government ministers have acknowledged the tragedy but maintain the current border restrictions.
+
+[Read Original Article ↗](https://www.theguardian.com/world/2026/dec/22/israel-gaza-aid-blockade-un-hypothermia-cold-children)
+
+---
+
+*Curated from international news RSS feeds for 2026-12-23. Generated at `2026-12-22T22:58:58Z`.*

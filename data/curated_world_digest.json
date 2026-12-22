@@ -1,19 +1,19 @@
 {
-  "date": "2026-12-22",
-  "display_date": "Tuesday, December 22",
-  "generated_at": "2026-12-21T23:01:40Z",
+  "date": "2026-12-23",
+  "display_date": "Wednesday, December 23",
+  "generated_at": "2026-12-22T22:58:58Z",
   "lang": "en",
   "source_type": "rss",
   "status": "ok",
   "greeting": "Good Morning",
   "subtitle": "Top international news today",
-  "hot_theme_summary": "Global developments highlight major legislative rebukes on AI export controls, diplomatic strain at the UN, and international security measures amid regional conflicts.",
+  "hot_theme_summary": "High-stakes international diplomacy and conflict developments define the current news cycle as new leadership engages with geopolitical tensions.",
   "stories": [
     {
-      "id": 88627078085054,
+      "id": 197526494808534,
       "rank": 1,
-      "title": "US House unanimously passes export-control bill in emphatic rebuke to Trump",
-      "url": "https://www.theguardian.com/us-news/2026/dec/21/congress-china-exports-ai-chips",
+      "title": "Trump meets with Israel’s new prime minister Gadi Eisenkot at Mar-a-Lago – US politics live",
+      "url": "https://www.theguardian.com/us-news/live/2026/dec/22/ai-chip-export-controls-china-trump-eisenkot-meeting-israel-red-cross-latest-news-updates",
       "domain": "theguardian.com",
       "hn_url": "",
       "points": 0,
@@ -26,194 +26,208 @@
       "labels": [
         "Hot Topic"
       ],
-      "tldr": "The US House unanimously passed the Export-contrast Modernization Act to block China’s access to sensitive AI technology following a recent Nvidia scandal.",
-      "why_it_matters": "The unanimous legislative move marks a rare, emphatic rebuke of Donald Trump's administration and aims to tighten national security over critical emerging technologies.",
+      "tldr": "New Israeli Prime Minister Gadi Eisenkot has arrived at Mar-a-Lago for a high-level meeting with Donald Trump, with Iran serving as the primary focus.",
+      "why_it_matters": "This meeting is critical as it sets the tone for the bilateral relationship between the new Israeli government and the current US administration. Discussions on Iran could significantly impact regional security policies in the Middle East.",
       "hn_takeaways": [
-        "The legislation passed the House unanimously after securing similar unanimous support in the Senate.",
-        "Lawmakers acted in response to a recent scandal involving chipmaker Nvidia.",
-        "The law specifically targets China's access to advanced American artificial intelligence technology."
+        "Eisenkot's visit is his first to the US since taking office.",
+        "The summit precedes potential legislative scrutiny regarding the hosting of the G20 at Trump's Florida resort.",
+        "Iran remains the top agenda item for both leaders."
       ],
-      "jargon_buster": [],
+      "jargon_buster": [
+        {
+          "term": "Emoluments Clause",
+          "meaning": "A provision in the US Constitution that prohibits federal officials from receiving gifts, titles, or payments from foreign states without congressional consent."
+        }
+      ],
       "lang": "en",
       "source_type": "rss",
       "source_name": "The Guardian",
-      "published_at_iso": "2026-12-21T21:56:24+00:00",
+      "published_at_iso": "2026-12-22T22:32:49+00:00",
       "translations": {
         "ja": {
-          "title": "米下院、輸出管理法案を全会一致で可決 トランプ氏への異例の反発",
-          "category": "Politics",
-          "tldr": "米下院は、NVIDIAをめぐる最近の不祥事を受け、中国が機微なAI技術にアクセスするのを阻止するため、「輸出管理近代化法」を全会一致で可決しました。",
-          "why_it_matters": "この全会一致での立法措置は、ドナルド・トランプ政権に対する異例かつ強い反発を示すものであり、重要新興技術における国家安全保障の引き締めを目的としています。",
+          "title": "トランプ氏、イスラエルの新首相ガディ・アイゼンコット氏とマール・ア・ラーゴで会談",
+          "category": "政治",
+          "tldr": "イスラエルの新首相ガディ・アイゼンコット氏がマール・ア・ラーゴに到着し、ドナルド・トランプ氏とイラン問題を主要テーマとした高官レベルの会談を行いました。",
+          "why_it_matters": "この会談は、イスラエルの新政権と米政権間の二国間関係の方向性を決定づける重要なものです。イランに関する議論は、中東の地域安全保障政策に大きな影響を与える可能性があります。",
           "hn_takeaways": [
-            "同法案は、上院での同様の全会一致による支持に続き、下院でも満場一致で可決されました。",
-            "議員らは、半導体大手NVIDIAに関連する最近の不祥事を受けて行動を起こしました。",
-            "この法律は、中国による米国の先進人工知能（AI）技術へのアクセスを特に標的にしています。"
+            "アイゼンコット氏にとって就任後初の訪米。",
+            "今回の会談は、トランプ氏のリゾートでのG20開催を巡る議会調査の可能性を前に実施された。",
+            "イラン情勢が双方の最優先議題となっている。"
           ],
-          "jargon_buster": []
+          "jargon_buster": [
+            {
+              "term": "Emoluments Clause (報酬条項)",
+              "meaning": "連邦政府の職員が、議会の同意なしに外国政府から贈り物や肩書き、金銭を受け取ることを禁止する米国憲法の規定。"
+            }
+          ]
         }
       }
     },
     {
-      "id": 5001748317711,
+      "id": 216679499083477,
       "rank": 2,
-      "title": "UN forced to appoint caretaker secretary general as UK row with UAE deepens",
-      "url": "https://www.theguardian.com/world/2026/dec/21/un-caretaker-secretary-general-uk-row-uae-lana-nusseibeh",
+      "title": "At least six killed in Zaporizhzhia by Russian attacks as Kyiv also hit",
+      "url": "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit",
       "domain": "theguardian.com",
       "hn_url": "",
       "points": 0,
       "comments_count": 0,
       "is_rising": false,
       "reading_time_min": 2,
-      "category": "Politics",
+      "category": "Conflict",
       "is_hot": true,
       "is_advanced": false,
       "labels": [
         "Hot Topic"
       ],
-      "tldr": "The UN Security Council appointed a caretaker secretary general for two months as a diplomatic row brewed between the UK and the UAE.",
-      "why_it_matters": "The friction exposes deep geopolitical divisions inside the UN following Britain's decision to block the Emirati candidate Lana Nusseibeh.",
+      "tldr": "Russian aerial strikes on the city of Zaporizhzhia have resulted in at least six deaths and nine injuries, causing significant destruction to critical infrastructure.",
+      "why_it_matters": "The intensifying bombardment of Zaporizhzhia suggests a strategic effort to divide the city by targeting its river crossings. These attacks are occurring alongside reports of increased strikes on bridges by both sides ahead of a potential Christmas ceasefire.",
       "hn_takeaways": [
-        "Catherine Pollard, the undersecretary general for budget, compliance and management, was appointed to the caretaker role.",
-        "The appointment lasts for an initial two months.",
-        "Tensions arose because the UK blocked the nomination of the UAE candidate Lana Nusseibeh."
+        "The city is located on the Dnipro River near the active frontline.",
+        "Casualties included children injured in the bombardment.",
+        "President Zelenskyy claims the goal of the strikes is to isolate parts of the city by destroying bridge infrastructure."
       ],
       "jargon_buster": [],
       "lang": "en",
       "source_type": "rss",
       "source_name": "The Guardian",
-      "published_at_iso": "2026-12-21T21:56:46+00:00",
+      "published_at_iso": "2026-12-22T21:33:45+00:00",
       "translations": {
         "ja": {
-          "title": "英・UAEの対立激化を受け、国連が暫定事務総長の任命を余儀なくされる",
-          "category": "Politics",
-          "tldr": "国連安全保障理事会は、英国とUAEの間で外交上の対立がくすぶる中、2ヶ月間の暫定事務総長を任命しました。",
-          "why_it_matters": "この確執は、アラブ首長国連邦（UAE）の候補者であるラナ・ヌセイベ氏の就任を英国が拒否したことを受け、国連内部の深刻な地政学的分断を露呈しています。",
+          "title": "ザポリージャへのロシア軍攻撃で少なくとも6人死亡、キエフも被災",
+          "category": "紛争",
+          "tldr": "ロシアによるザポリージャ市への空爆により、少なくとも6人が死亡、9人が負傷し、重要なインフラが大きな被害を受けました。",
+          "why_it_matters": "ザポリージャに対する爆撃の激化は、河川の横断ポイントを狙うことで都市を分断しようとする戦略的な意図が示唆されています。クリスマス停戦の可能性を前に、両陣営による橋梁への攻撃が増加しています。",
           "hn_takeaways": [
-            "予算・コンプライアンス・管理担当事務次長のキャサリン・ポラード氏が暫定職に任命されました。",
-            "任命期間は最初の2ヶ月間です。",
-            "緊張が高まったのは、英国がUAEの候補者であるラナ・ヌセイベ氏の指名をブロックしたためです。"
+            "同市は前線に近いドニプロ川沿いに位置する。",
+            "爆撃により子供を含む死傷者が出た。",
+            "ゼレンスキー大統領は、橋梁インフラを破壊することで都市の一部を孤立させるのが狙いだと主張している。"
           ],
           "jargon_buster": []
         }
       }
     },
     {
-      "id": 52446818050639,
+      "id": 274320164175733,
       "rank": 3,
-      "title": "Greenland's PM says plan made in case he was seized by US",
-      "url": "https://www.bbc.co.uk/news/articles/c6reed4zxn88o",
-      "domain": "bbc.co.uk",
+      "title": "SpaceX’s Starship fully caught upon Earth re-entry for first time: ‘It could not have been more perfect’",
+      "url": "https://www.theguardian.com/science/2026/dec/22/spacex-starship-full-capture",
+      "domain": "theguardian.com",
       "hn_url": "",
       "points": 0,
       "comments_count": 0,
       "is_rising": false,
-      "reading_time_min": 1,
-      "category": "Conflict",
+      "reading_time_min": 2,
+      "category": "Science",
       "is_hot": false,
       "is_advanced": false,
       "labels": [],
-      "tldr": "Greenland's Prime Minister revealed that an emergency plan was established in case he was seized by the United States.",
-      "why_it_matters": "Jens-Frederik Nielsen confirmed the contingency measures were drafted out of fears sparked by the US capture of Venezuela's leader.",
+      "tldr": "SpaceX successfully caught both stages of its Starship rocket simultaneously upon Earth re-entry for the first time.",
+      "why_it_matters": "This breakthrough represents a major technological advancement in rocket reusability, which is fundamental to Elon Musk's goal of drastically reducing the cost of orbital launches.",
       "hn_takeaways": [
-        "Jens-Frederik Nielsen made the disclosure regarding the contingency plan.",
-        "Fears were triggered after the US operation that captured Venezuela's leader."
+        "The catch occurred at a launch pad in Texas using steel tower arms.",
+        "This is the first time both parts of an orbital rocket have been captured in flight.",
+        "The feat is viewed as a critical step toward fully reusable spacecraft."
       ],
       "jargon_buster": [],
       "lang": "en",
       "source_type": "rss",
-      "source_name": "BBC World",
-      "published_at_iso": "2026-12-21T16:47:35+00:00",
+      "source_name": "The Guardian",
+      "published_at_iso": "2026-12-22T21:31:11+00:00",
       "translations": {
         "ja": {
-          "title": "グリーンランド首相、米国による拘束に備えた計画の存在を明かす",
-          "category": "Conflict",
-          "tldr": "グリーンランドの首相は、米国に拘束された場合に備えた緊急時計画が策定されていたことを明らかにしました。",
-          "why_it_matters": "イェンス＝フレデリック・ニールセン氏は、ベネズエラの指導者が米国に拘束された事件から生じた懸念を受けて、偶発時対応措置が起草されたことを認めました。",
+          "title": "スペースXのスターシップ、地球再突入時に完全回収へ「これ以上ない完璧さ」",
+          "category": "科学",
+          "tldr": "スペースXは、地球再突入時にスターシップ・ロケットの両段を同時に回収することに初めて成功しました。",
+          "why_it_matters": "このブレイクスルーはロケットの再利用性における技術的飛躍であり、イーロン・マスク氏が掲げる軌道投入コストの劇的な削減という目標の根幹をなすものです。",
           "hn_takeaways": [
-            "イェンス＝フレデリック・ニールセン氏が緊急時計画に関する事実を公表しました。",
-            "ベネズエラの指導者を拘束した米国の作戦を受け、懸念が高まっていました。"
+            "テキサスの発射台において、鋼鉄製のタワーアームを使用して回収が行われた。",
+            "軌道ロケットの両パーツが飛行中に回収されたのは今回が初。",
+            "完全再利用型宇宙船に向けた重要な一歩と見なされている。"
           ],
           "jargon_buster": []
         }
       }
     },
     {
-      "id": 69435094704511,
+      "id": 23291320038930,
       "rank": 4,
-      "title": "Five children among 19 dead after flash flood engulfs Ecuadorean coastal town",
-      "url": "https://www.bbc.co.uk/news/articles/c8y5542lpp35o",
-      "domain": "bbc.co.uk",
+      "title": "Trump says cut-price deal to sell American Red Cross HQ will expand White House",
+      "url": "https://www.theguardian.com/us-news/2026/dec/22/trump-red-cross-headquarters-sale",
+      "domain": "theguardian.com",
       "hn_url": "",
       "points": 0,
       "comments_count": 0,
       "is_rising": false,
       "reading_time_min": 1,
-      "category": "Science",
+      "category": "Politics",
       "is_hot": false,
       "is_advanced": false,
       "labels": [],
-      "tldr": "A devastating flash flood in the coastal town of San Vicente, Ecuador, has left 19 people dead, including five children.",
-      "why_it_matters": "Torrential rains linked to El Niño caused rivers to overflow, demonstrating the extreme local impacts of severe weather phenomena.",
+      "tldr": "The Trump administration is selling the American Red Cross headquarters in Washington DC for $25 million to a private library foundation.",
+      "why_it_matters": "The sale has drawn criticism for its low valuation compared to the property's market value and claims that the site will be used to expand the White House footprint.",
       "hn_takeaways": [
-        "The disaster struck the Ecuadorean coastal town of San Vicente.",
-        "Nineteen people died, including five children.",
-        "The flash floods were caused by torrential rains associated with El Niño."
+        "The buyer is a foundation established by Donald Trump for his post-presidency library.",
+        "Critics describe the $25m price tag as a fraction of the actual value of the Red Cross site.",
+        "The US administration justifies the move as a means to expand the White House."
       ],
       "jargon_buster": [],
       "lang": "en",
       "source_type": "rss",
-      "source_name": "BBC World",
-      "published_at_iso": "2026-12-21T12:47:35+00:00",
+      "source_name": "The Guardian",
+      "published_at_iso": "2026-12-22T20:09:51+00:00",
       "translations": {
         "ja": {
-          "title": "エクアドルの沿岸部で鉄砲水、子供5人含む19人が死亡",
-          "category": "Science",
-          "tldr": "エクアドルの沿岸部サンビセンテで発生した壊滅的な鉄砲水により、子供5人を含む19人が死亡しました。",
-          "why_it_matters": "エルニーニョ現象に関連する豪雨により川が氾濫し、激しい気象現象が地域社会に与える極端な影響を物語っています。",
+          "title": "トランプ氏、米国赤十字社本部を格安で売却へ、ホワイトハウス拡張の一環と説明",
+          "category": "政治",
+          "tldr": "トランプ政権は、ワシントンDCにある米国赤十字社本部を2,500万ドルで民間の図書館財団に売却することになりました。",
+          "why_it_matters": "この売却は、物件の市場価値と比較して極めて安価であることや、跡地がホワイトハウスの敷地拡大に使われるという主張に対し批判を浴びています。",
           "hn_takeaways": [
-            "災害はエクアドルの沿岸都市サンビセンテを襲いました。",
-            "子供5人を含む19人が死亡しました。",
-            "鉄砲水はエルニーニョ現象に関連する豪雨によって引き起こされました。"
+            "購入者は、ドナルド・トランプ氏が退任後の図書館のために設立した財団。",
+            "批判者は、2,500万ドルという価格は赤十字社本部の真の価値の数分の一に過ぎないと指摘している。",
+            "米政府はこの売却をホワイトハウス拡張の手段として正当化している。"
           ],
           "jargon_buster": []
         }
       }
     },
     {
-      "id": 72729581100752,
+      "id": 116227963743279,
       "rank": 5,
-      "title": "Large mosaic unearthed at school where Aristotle taught Alexander the Great",
-      "url": "https://www.bbc.co.uk/news/articles/c9j3356xl2rno",
-      "domain": "bbc.co.uk",
+      "title": "12-day-old boy dies in Gaza as UN says Eisenkot government still blocking aid",
+      "url": "https://www.theguardian.com/world/2026/dec/22/israel-gaza-aid-blockade-un-hypothermia-cold-children",
+      "domain": "theguardian.com",
       "hn_url": "",
       "points": 0,
       "comments_count": 0,
       "is_rising": false,
       "reading_time_min": 1,
-      "category": "Science",
+      "category": "Humanitarian",
       "is_hot": false,
       "is_advanced": false,
       "labels": [],
-      "tldr": "Archaeologists in Greece have unearthed a large, beautifully preserved Classical-era mosaic at the school where Aristotle taught Alexander the Great.",
-      "why_it_matters": "The historic discovery offers new insights into ancient Greek art and the legendary site of learning.",
+      "tldr": "A 12-day-old infant has died from hypothermia in Gaza as aid access remains restricted by the new Israeli government.",
+      "why_it_matters": "The continued blockade of aid is fueling a deepening humanitarian crisis as winter conditions worsen, leading to deaths among vulnerable populations in Gaza.",
       "hn_takeaways": [
-        "Greece's culture minister described the find as one of the most beautiful mosaics from the Classical era.",
-        "The excavation took place at the historical school site linked to Aristotle and Alexander the Great."
+        "This marks the fifth child death attributed to hypothermia in Gaza this winter.",
+        "UN officials state that the Eisenkot administration has failed to ease the existing aid blockade.",
+        "Government ministers have acknowledged the tragedy but maintain the current border restrictions."
       ],
       "jargon_buster": [],
       "lang": "en",
       "source_type": "rss",
-      "source_name": "BBC World",
-      "published_at_iso": "2026-12-21T17:59:27+00:00",
+      "source_name": "The Guardian",
+      "published_at_iso": "2026-12-22T18:01:51+00:00",
       "translations": {
         "ja": {
-          "title": "アリストテレスがアレクサンドロス大王を教えた学校跡で大規模なモザイクが出土",
-          "category": "Science",
-          "tldr": "ギリシャの考古学者らが、アリストテレスがアレクサンドロス大王を教えた学校跡で、古典古代の美しく保存された大規模なモザイクを発掘しました。",
-          "why_it_matters": "この歴史的発見は、古代ギリシャ美術や伝説的な学び舎について新たな知見をもたらします。",
+          "title": "ガザで生後12日の男児が死亡、UNはアイゼンコット政権が依然として人道支援を遮断していると警告",
+          "category": "人道支援",
+          "tldr": "ガザ地区にて、イスラエル新政権による支援アクセスの制限が続く中、生後12日の乳児が低体温症で死亡しました。",
+          "why_it_matters": "支援物資の封鎖が継続されていることで人道危機は深刻化しており、冬の寒さの中でガザの脆弱な層の人々が命を落としています。",
           "hn_takeaways": [
-            "ギリシャ文化相は、この発見を古典期における最も美しいモザイクの一つであると称賛しました。",
-            "発掘調査は、アリストテレスやアレクサンドロス大王にゆかりのある歴史的な学校の敷地で行われました。"
+            "今冬、ガザで低体温症が原因とされる子供の死亡はこれで5人目。",
+            "国連関係者は、アイゼンコット政権が既存の支援封鎖を緩和していないと述べている。",
+            "政府閣僚はこの悲劇を認識しつつも、現状の国境制限を維持する姿勢を見せている。"
           ],
           "jargon_buster": []
         }
@@ -222,7 +236,7 @@
   ],
   "translations": {
     "ja": {
-      "hot_theme_summary": "世界的な動向として、AIの輸出管理に関する超党派の法案可決、国連での外交摩擦、地域紛争にともなう国際的な安全保障措置が浮き彫りになっています。"
+      "hot_theme_summary": "国際外交と紛争を巡る動向が現在のニュースの中心となっており、新たな指導者が地政学的な緊張関係に対処する局面を迎えています。"
     }
   }
 }

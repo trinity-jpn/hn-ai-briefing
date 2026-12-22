@@ -1,0 +1,242 @@
+{
+  "date": "2026-12-23",
+  "display_date": "Wednesday, December 23",
+  "generated_at": "2026-12-22T22:58:58Z",
+  "lang": "en",
+  "source_type": "rss",
+  "status": "ok",
+  "greeting": "Good Morning",
+  "subtitle": "Top international news today",
+  "hot_theme_summary": "High-stakes international diplomacy and conflict developments define the current news cycle as new leadership engages with geopolitical tensions.",
+  "stories": [
+    {
+      "id": 197526494808534,
+      "rank": 1,
+      "title": "Trump meets with Israel’s new prime minister Gadi Eisenkot at Mar-a-Lago – US politics live",
+      "url": "https://www.theguardian.com/us-news/live/2026/dec/22/ai-chip-export-controls-china-trump-eisenkot-meeting-israel-red-cross-latest-news-updates",
+      "domain": "theguardian.com",
+      "hn_url": "",
+      "points": 0,
+      "comments_count": 0,
+      "is_rising": false,
+      "reading_time_min": 2,
+      "category": "Politics",
+      "is_hot": true,
+      "is_advanced": false,
+      "labels": [
+        "Hot Topic"
+      ],
+      "tldr": "New Israeli Prime Minister Gadi Eisenkot has arrived at Mar-a-Lago for a high-level meeting with Donald Trump, with Iran serving as the primary focus.",
+      "why_it_matters": "This meeting is critical as it sets the tone for the bilateral relationship between the new Israeli government and the current US administration. Discussions on Iran could significantly impact regional security policies in the Middle East.",
+      "hn_takeaways": [
+        "Eisenkot's visit is his first to the US since taking office.",
+        "The summit precedes potential legislative scrutiny regarding the hosting of the G20 at Trump's Florida resort.",
+        "Iran remains the top agenda item for both leaders."
+      ],
+      "jargon_buster": [
+        {
+          "term": "Emoluments Clause",
+          "meaning": "A provision in the US Constitution that prohibits federal officials from receiving gifts, titles, or payments from foreign states without congressional consent."
+        }
+      ],
+      "lang": "en",
+      "source_type": "rss",
+      "source_name": "The Guardian",
+      "published_at_iso": "2026-12-22T22:32:49+00:00",
+      "translations": {
+        "ja": {
+          "title": "トランプ氏、イスラエルの新首相ガディ・アイゼンコット氏とマール・ア・ラーゴで会談",
+          "category": "政治",
+          "tldr": "イスラエルの新首相ガディ・アイゼンコット氏がマール・ア・ラーゴに到着し、ドナルド・トランプ氏とイラン問題を主要テーマとした高官レベルの会談を行いました。",
+          "why_it_matters": "この会談は、イスラエルの新政権と米政権間の二国間関係の方向性を決定づける重要なものです。イランに関する議論は、中東の地域安全保障政策に大きな影響を与える可能性があります。",
+          "hn_takeaways": [
+            "アイゼンコット氏にとって就任後初の訪米。",
+            "今回の会談は、トランプ氏のリゾートでのG20開催を巡る議会調査の可能性を前に実施された。",
+            "イラン情勢が双方の最優先議題となっている。"
+          ],
+          "jargon_buster": [
+            {
+              "term": "Emoluments Clause (報酬条項)",
+              "meaning": "連邦政府の職員が、議会の同意なしに外国政府から贈り物や肩書き、金銭を受け取ることを禁止する米国憲法の規定。"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 216679499083477,
+      "rank": 2,
+      "title": "At least six killed in Zaporizhzhia by Russian attacks as Kyiv also hit",
+      "url": "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit",
+      "domain": "theguardian.com",
+      "hn_url": "",
+      "points": 0,
+      "comments_count": 0,
+      "is_rising": false,
+      "reading_time_min": 2,
+      "category": "Conflict",
+      "is_hot": true,
+      "is_advanced": false,
+      "labels": [
+        "Hot Topic"
+      ],
+      "tldr": "Russian aerial strikes on the city of Zaporizhzhia have resulted in at least six deaths and nine injuries, causing significant destruction to critical infrastructure.",
+      "why_it_matters": "The intensifying bombardment of Zaporizhzhia suggests a strategic effort to divide the city by targeting its river crossings. These attacks are occurring alongside reports of increased strikes on bridges by both sides ahead of a potential Christmas ceasefire.",
+      "hn_takeaways": [
+        "The city is located on the Dnipro River near the active frontline.",
+        "Casualties included children injured in the bombardment.",
+        "President Zelenskyy claims the goal of the strikes is to isolate parts of the city by destroying bridge infrastructure."
+      ],
+      "jargon_buster": [],
+      "lang": "en",
+      "source_type": "rss",
+      "source_name": "The Guardian",
+      "published_at_iso": "2026-12-22T21:33:45+00:00",
+      "translations": {
+        "ja": {
+          "title": "ザポリージャへのロシア軍攻撃で少なくとも6人死亡、キエフも被災",
+          "category": "紛争",
+          "tldr": "ロシアによるザポリージャ市への空爆により、少なくとも6人が死亡、9人が負傷し、重要なインフラが大きな被害を受けました。",
+          "why_it_matters": "ザポリージャに対する爆撃の激化は、河川の横断ポイントを狙うことで都市を分断しようとする戦略的な意図が示唆されています。クリスマス停戦の可能性を前に、両陣営による橋梁への攻撃が増加しています。",
+          "hn_takeaways": [
+            "同市は前線に近いドニプロ川沿いに位置する。",
+            "爆撃により子供を含む死傷者が出た。",
+            "ゼレンスキー大統領は、橋梁インフラを破壊することで都市の一部を孤立させるのが狙いだと主張している。"
+          ],
+          "jargon_buster": []
+        }
+      }
+    },
+    {
+      "id": 274320164175733,
+      "rank": 3,
+      "title": "SpaceX’s Starship fully caught upon Earth re-entry for first time: ‘It could not have been more perfect’",
+      "url": "https://www.theguardian.com/science/2026/dec/22/spacex-starship-full-capture",
+      "domain": "theguardian.com",
+      "hn_url": "",
+      "points": 0,
+      "comments_count": 0,
+      "is_rising": false,
+      "reading_time_min": 2,
+      "category": "Science",
+      "is_hot": false,
+      "is_advanced": false,
+      "labels": [],
+      "tldr": "SpaceX successfully caught both stages of its Starship rocket simultaneously upon Earth re-entry for the first time.",
+      "why_it_matters": "This breakthrough represents a major technological advancement in rocket reusability, which is fundamental to Elon Musk's goal of drastically reducing the cost of orbital launches.",
+      "hn_takeaways": [
+        "The catch occurred at a launch pad in Texas using steel tower arms.",
+        "This is the first time both parts of an orbital rocket have been captured in flight.",
+        "The feat is viewed as a critical step toward fully reusable spacecraft."
+      ],
+      "jargon_buster": [],
+      "lang": "en",
+      "source_type": "rss",
+      "source_name": "The Guardian",
+      "published_at_iso": "2026-12-22T21:31:11+00:00",
+      "translations": {
+        "ja": {
+          "title": "スペースXのスターシップ、地球再突入時に完全回収へ「これ以上ない完璧さ」",
+          "category": "科学",
+          "tldr": "スペースXは、地球再突入時にスターシップ・ロケットの両段を同時に回収することに初めて成功しました。",
+          "why_it_matters": "このブレイクスルーはロケットの再利用性における技術的飛躍であり、イーロン・マスク氏が掲げる軌道投入コストの劇的な削減という目標の根幹をなすものです。",
+          "hn_takeaways": [
+            "テキサスの発射台において、鋼鉄製のタワーアームを使用して回収が行われた。",
+            "軌道ロケットの両パーツが飛行中に回収されたのは今回が初。",
+            "完全再利用型宇宙船に向けた重要な一歩と見なされている。"
+          ],
+          "jargon_buster": []
+        }
+      }
+    },
+    {
+      "id": 23291320038930,
+      "rank": 4,
+      "title": "Trump says cut-price deal to sell American Red Cross HQ will expand White House",
+      "url": "https://www.theguardian.com/us-news/2026/dec/22/trump-red-cross-headquarters-sale",
+      "domain": "theguardian.com",
+      "hn_url": "",
+      "points": 0,
+      "comments_count": 0,
+      "is_rising": false,
+      "reading_time_min": 1,
+      "category": "Politics",
+      "is_hot": false,
+      "is_advanced": false,
+      "labels": [],
+      "tldr": "The Trump administration is selling the American Red Cross headquarters in Washington DC for $25 million to a private library foundation.",
+      "why_it_matters": "The sale has drawn criticism for its low valuation compared to the property's market value and claims that the site will be used to expand the White House footprint.",
+      "hn_takeaways": [
+        "The buyer is a foundation established by Donald Trump for his post-presidency library.",
+        "Critics describe the $25m price tag as a fraction of the actual value of the Red Cross site.",
+        "The US administration justifies the move as a means to expand the White House."
+      ],
+      "jargon_buster": [],
+      "lang": "en",
+      "source_type": "rss",
+      "source_name": "The Guardian",
+      "published_at_iso": "2026-12-22T20:09:51+00:00",
+      "translations": {
+        "ja": {
+          "title": "トランプ氏、米国赤十字社本部を格安で売却へ、ホワイトハウス拡張の一環と説明",
+          "category": "政治",
+          "tldr": "トランプ政権は、ワシントンDCにある米国赤十字社本部を2,500万ドルで民間の図書館財団に売却することになりました。",
+          "why_it_matters": "この売却は、物件の市場価値と比較して極めて安価であることや、跡地がホワイトハウスの敷地拡大に使われるという主張に対し批判を浴びています。",
+          "hn_takeaways": [
+            "購入者は、ドナルド・トランプ氏が退任後の図書館のために設立した財団。",
+            "批判者は、2,500万ドルという価格は赤十字社本部の真の価値の数分の一に過ぎないと指摘している。",
+            "米政府はこの売却をホワイトハウス拡張の手段として正当化している。"
+          ],
+          "jargon_buster": []
+        }
+      }
+    },
+    {
+      "id": 116227963743279,
+      "rank": 5,
+      "title": "12-day-old boy dies in Gaza as UN says Eisenkot government still blocking aid",
+      "url": "https://www.theguardian.com/world/2026/dec/22/israel-gaza-aid-blockade-un-hypothermia-cold-children",
+      "domain": "theguardian.com",
+      "hn_url": "",
+      "points": 0,
+      "comments_count": 0,
+      "is_rising": false,
+      "reading_time_min": 1,
+      "category": "Humanitarian",
+      "is_hot": false,
+      "is_advanced": false,
+      "labels": [],
+      "tldr": "A 12-day-old infant has died from hypothermia in Gaza as aid access remains restricted by the new Israeli government.",
+      "why_it_matters": "The continued blockade of aid is fueling a deepening humanitarian crisis as winter conditions worsen, leading to deaths among vulnerable populations in Gaza.",
+      "hn_takeaways": [
+        "This marks the fifth child death attributed to hypothermia in Gaza this winter.",
+        "UN officials state that the Eisenkot administration has failed to ease the existing aid blockade.",
+        "Government ministers have acknowledged the tragedy but maintain the current border restrictions."
+      ],
+      "jargon_buster": [],
+      "lang": "en",
+      "source_type": "rss",
+      "source_name": "The Guardian",
+      "published_at_iso": "2026-12-22T18:01:51+00:00",
+      "translations": {
+        "ja": {
+          "title": "ガザで生後12日の男児が死亡、UNはアイゼンコット政権が依然として人道支援を遮断していると警告",
+          "category": "人道支援",
+          "tldr": "ガザ地区にて、イスラエル新政権による支援アクセスの制限が続く中、生後12日の乳児が低体温症で死亡しました。",
+          "why_it_matters": "支援物資の封鎖が継続されていることで人道危機は深刻化しており、冬の寒さの中でガザの脆弱な層の人々が命を落としています。",
+          "hn_takeaways": [
+            "今冬、ガザで低体温症が原因とされる子供の死亡はこれで5人目。",
+            "国連関係者は、アイゼンコット政権が既存の支援封鎖を緩和していないと述べている。",
+            "政府閣僚はこの悲劇を認識しつつも、現状の国境制限を維持する姿勢を見せている。"
+          ],
+          "jargon_buster": []
+        }
+      }
+    }
+  ],
+  "translations": {
+    "ja": {
+      "hot_theme_summary": "国際外交と紛争を巡る動向が現在のニュースの中心となっており、新たな指導者が地政学的な緊張関係に対処する局面を迎えています。"
+    }
+  }
+}

@@ -1,0 +1,242 @@
+{
+  "date": "2026-12-23",
+  "display_date": "Wednesday, December 23",
+  "generated_at": "2026-12-22T22:58:58Z",
+  "lang": "ja",
+  "source_type": "rss",
+  "status": "ok",
+  "greeting": "おはようございます",
+  "subtitle": "今日の日本の主要ニュース",
+  "hot_theme_summary": "陸上自衛官死亡事件における文民統制の在り方と、公共の安全・社会的な不適切発言を巡る議論が焦点となっています。",
+  "stories": [
+    {
+      "id": 234997607244879,
+      "rank": 1,
+      "title": "「人生終わらせるため」小学生7人はねた男が動機に初めて言及 西成暴走で懲役20年求刑(産経新聞)",
+      "url": "https://news.yahoo.co.jp/articles/8664961bdfe4640726d9401865eedb7759efb9d3?source=rss",
+      "domain": "news.yahoo.co.jp",
+      "hn_url": "",
+      "points": 0,
+      "comments_count": 0,
+      "is_rising": false,
+      "reading_time_min": 1,
+      "category": "社会",
+      "is_hot": false,
+      "is_advanced": false,
+      "labels": [],
+      "tldr": "大阪市の路上で小学生7人をはねた殺人未遂事件で、被告が初めて「人生を終わらせるため」と動機に言及しました。",
+      "why_it_matters": "無差別に児童を巻き込んだ重大な凶行の背景が裁判を通じて明かされました。社会的な安全性と精神的背景が問われる公判となります。",
+      "hn_takeaways": [
+        "殺人未遂罪に問われた矢沢勇希被告の論告求刑公判。",
+        "被告人質問で犯行の動機について初めて言及。"
+      ],
+      "jargon_buster": [],
+      "lang": "ja",
+      "source_type": "rss",
+      "source_name": "Yahoo!ニュース 国内",
+      "published_at_iso": "2026-12-22T22:45:19+00:00",
+      "translations": {
+        "en": {
+          "title": "Defendant in Osaka Nishinari hit-and-run trial mentions 'ending his life' as motive for first time; prosecutors seek 20-year sentence",
+          "category": "Society",
+          "tldr": "In the attempted murder case involving a man who struck seven elementary school students with his vehicle on an Osaka street, the defendant cited his desire to \"end his life\" as his motive for the first time.",
+          "why_it_matters": "The trial has shed light on the motives behind a grave, indiscriminate act against children. It raises critical questions regarding public safety and the mental state of the perpetrator.",
+          "hn_takeaways": [
+            "The sentencing hearing for defendant Yuki Yazawa, who faces charges of attempted murder.",
+            "The defendant provided his first testimony regarding his criminal intent during questioning."
+          ],
+          "jargon_buster": []
+        }
+      }
+    },
+    {
+      "id": 219021790216125,
+      "rank": 2,
+      "title": "国交省、「ETCセキュリティ規格」を変更 旧規格の車載器は2027年4月に新規セットアップ受付停止 2031年度末までに買い替えを(日刊自動車新聞)",
+      "url": "https://news.yahoo.co.jp/articles/d5c8da4b61fc2301bc47096f940428b44787e566?source=rss",
+      "domain": "news.yahoo.co.jp",
+      "hn_url": "",
+      "points": 0,
+      "comments_count": 0,
+      "is_rising": false,
+      "reading_time_min": 1,
+      "category": "経済",
+      "is_hot": false,
+      "is_advanced": false,
+      "labels": [],
+      "tldr": "国土交通省は2031年度末をもって、旧セキュリティ規格のETC車載器の利用を不可とすることを決定しました。",
+      "why_it_matters": "高速道路利用者の利便性と安全性に関わる重要な変更です。対象者は今後数年かけて機器の買い替えが必要となります。",
+      "hn_takeaways": [
+        "2027年4月には旧規格車載器の新規セットアップが停止。",
+        "2031年度末までに新規格への移行が求められる。"
+      ],
+      "jargon_buster": [
+        {
+          "term": "ETCセキュリティ規格",
+          "meaning": "ETCシステムにおける情報漏洩や改ざんを防ぐための暗号化等の通信安全基準。"
+        }
+      ],
+      "lang": "ja",
+      "source_type": "rss",
+      "source_name": "Yahoo!ニュース 経済",
+      "published_at_iso": "2026-12-22T22:55:24+00:00",
+      "translations": {
+        "en": {
+          "title": "Ministry of Land, Infrastructure, Transport and Tourism to update ETC security standards; new setups for old devices to end April 2027",
+          "category": "Economy",
+          "tldr": "The Ministry of Land, Infrastructure, Transport and Tourism has decided to phase out the use of Electronic Toll Collection (ETC) devices with older security standards by the end of fiscal year 2031.",
+          "why_it_matters": "This is a significant policy change affecting the convenience and security of expressway users; owners will need to replace their equipment within the coming years.",
+          "hn_takeaways": [
+            "New setup registrations for old-standard devices will be discontinued in April 2027.",
+            "Users are required to transition to the new standard by the end of fiscal year 2031."
+          ],
+          "jargon_buster": [
+            {
+              "term": "ETC security standards",
+              "meaning": "Encryption and communication safety protocols designed to prevent data leakage and tampering within the ETC system."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 185769863112568,
+      "rank": 3,
+      "title": "不登校の子供ら巡り協議中に「ポンコツ」発言 持田知恵市議に問責決議 兵庫・宝塚市議会(産経新聞)",
+      "url": "https://news.yahoo.co.jp/articles/e54f1fed98bc805684a31a760703901549b550e8?source=rss",
+      "domain": "news.yahoo.co.jp",
+      "hn_url": "",
+      "points": 0,
+      "comments_count": 0,
+      "is_rising": false,
+      "reading_time_min": 1,
+      "category": "社会",
+      "is_hot": false,
+      "is_advanced": false,
+      "labels": [],
+      "tldr": "兵庫県宝塚市議会は、不登校児らに関する会議で「ポンコツ」と発言した市議に対し、問責決議を可決しました。",
+      "why_it_matters": "議員の公的な言動が福祉や教育行政の信頼性を損なうとして、議会としての責任追及がなされました。",
+      "hn_takeaways": [
+        "持田知恵市議による不適切な発言が問題視された。",
+        "議会内での発言の重さと公人としての資質が改めて問われている。"
+      ],
+      "jargon_buster": [],
+      "lang": "ja",
+      "source_type": "rss",
+      "source_name": "Yahoo!ニュース 国内",
+      "published_at_iso": "2026-12-22T22:34:40+00:00",
+      "translations": {
+        "en": {
+          "title": "Takarazuka City Assembly passes resolution of censure against Councilmember Chie Mochida for 'ponkotsu' remark during discussion on truant children",
+          "category": "Society",
+          "tldr": "The Takarazuka City Assembly in Hyogo Prefecture has passed a censure resolution against a city councilmember who referred to children experiencing truancy as \"ponkotsu\" (useless/junk) during a meeting.",
+          "why_it_matters": "The assembly sought to hold the councilmember accountable, arguing that such public conduct by an elected official undermines trust in welfare and educational administration.",
+          "hn_takeaways": [
+            "Councilmember Chie Mochida's derogatory remarks sparked the controversy.",
+            "The incident has sparked renewed debate over the weight of language used in government assemblies and the qualifications required for public office."
+          ],
+          "jargon_buster": []
+        }
+      }
+    },
+    {
+      "id": 47415710472391,
+      "rank": 4,
+      "title": "小泉防衛相「情報量なかった」繰り返す 事件の可能性示す３通の報告メール内容判明も、答弁踏襲(日刊スポーツ)",
+      "url": "https://news.yahoo.co.jp/articles/c3c954e3edabfd397ea10d96f4c9f81a8b5b6a41?source=rss",
+      "domain": "news.yahoo.co.jp",
+      "hn_url": "",
+      "points": 0,
+      "comments_count": 0,
+      "is_rising": false,
+      "reading_time_min": 2,
+      "category": "政治",
+      "is_hot": true,
+      "is_advanced": false,
+      "labels": [
+        "Hot Topic"
+      ],
+      "tldr": "陸上自衛官の死亡事件に関し、小泉防衛相は報告メールの内容が判明しているにもかかわらず「情報量はなかった」との答弁を繰り返しました。",
+      "why_it_matters": "防衛省の内部報告プロセスと閣僚の認識の乖離が露呈しています。国民の命を預かる組織の透明性に深刻な疑問が投げかけられています。",
+      "hn_takeaways": [
+        "司法解剖の結果、人為的な行為の可能性が示唆されていたことが判明。",
+        "野党や国民からの防衛省の組織対応への不信感が増している。"
+      ],
+      "jargon_buster": [
+        {
+          "term": "文民統制 (シビリアンコントロール)",
+          "meaning": "軍隊を民主的に選ばれた政府（国民の代表者）がコントロールする仕組み。"
+        }
+      ],
+      "lang": "ja",
+      "source_type": "rss",
+      "source_name": "Yahoo!ニュース 国内",
+      "published_at_iso": "2026-12-22T22:30:02+00:00",
+      "translations": {
+        "en": {
+          "title": "Defense Minister Koizumi repeats 'no information' stance despite revelations of emails suggesting incident occurred",
+          "category": "Politics",
+          "tldr": "Regarding the death of a Ground Self-Defense Force member, Defense Minister Koizumi has continued to claim there was \"no information,\" despite evidence surfacing from three internal report emails suggesting foul play.",
+          "why_it_matters": "The discrepancy between internal Ministry of Defense reporting processes and the Minister's statements has sparked serious questions regarding transparency within the organization tasked with protecting citizens.",
+          "hn_takeaways": [
+            "A judicial autopsy revealed evidence suggesting the possibility of human intervention.",
+            "Public and opposition distrust in the Ministry of Defense's handling of the case is intensifying."
+          ],
+          "jargon_buster": [
+            {
+              "term": "Civilian control",
+              "meaning": "The principle that the military must be subordinate to and controlled by a democratically elected government representing the people."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 256497378707087,
+      "rank": 5,
+      "title": "川崎重工、鴻海系の広宇科技と台湾でロボット合弁へ 出資は川崎49％、鴻海側51％(ビジネス＋IT)",
+      "url": "https://news.yahoo.co.jp/articles/22ca7b8e80b3c1f299fb47a8a4292be7a0c53a16?source=rss",
+      "domain": "news.yahoo.co.jp",
+      "hn_url": "",
+      "points": 0,
+      "comments_count": 0,
+      "is_rising": false,
+      "reading_time_min": 1,
+      "category": "経済",
+      "is_hot": true,
+      "is_advanced": false,
+      "labels": [
+        "Hot Topic"
+      ],
+      "tldr": "川崎重工業は台湾の鴻海科技グループと提携し、AIロボティクス分野の合弁会社を設立することを発表しました。",
+      "why_it_matters": "製造業のデジタル化とAI化が加速する中、日台の大手企業が協力して次世代ロボット市場を狙う動きとして注目されます。",
+      "hn_takeaways": [
+        "出資比率は鴻海側が51％、川崎重工が49％。",
+        "産業用ロボット分野における技術協力と市場拡大を図る。"
+      ],
+      "jargon_buster": [],
+      "lang": "ja",
+      "source_type": "rss",
+      "source_name": "Yahoo!ニュース 経済",
+      "published_at_iso": "2026-12-22T22:55:06+00:00",
+      "translations": {
+        "en": {
+          "title": "Kawasaki Heavy Industries to form robot joint venture in Taiwan with Foxconn subsidiary; ownership split 49-51",
+          "category": "Economy",
+          "tldr": "Kawasaki Heavy Industries announced a partnership with Taiwan's Hon Hai Technology Group (Foxconn) to establish a joint venture specializing in AI robotics.",
+          "why_it_matters": "As the digitalization and AI-integration of manufacturing accelerate, this move highlights collaboration between major Japanese and Taiwanese firms to capture the next-generation robotics market.",
+          "hn_takeaways": [
+            "The equity split is 51% for Foxconn and 49% for Kawasaki Heavy Industries.",
+            "The venture aims to foster technical cooperation and market expansion in the industrial robotics sector."
+          ],
+          "jargon_buster": []
+        }
+      }
+    }
+  ],
+  "translations": {
+    "en": {
+      "hot_theme_summary": "The discourse focuses on the state of civilian control in the wake of a Ground Self-Defense Force (GSDF) death, alongside ongoing debates regarding public safety and inappropriate conduct by public officials."
+    }
+  }
+}
