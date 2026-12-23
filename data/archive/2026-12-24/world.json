@@ -1,0 +1,222 @@
+{
+  "date": "2026-12-24",
+  "display_date": "Thursday, December 24",
+  "generated_at": "2026-12-23T23:03:20Z",
+  "lang": "en",
+  "source_type": "rss",
+  "status": "ok",
+  "greeting": "Good Morning",
+  "subtitle": "Top international news today",
+  "hot_theme_summary": "Global conflicts and diplomatic talks take center stage as severe weather disruptions impact major holiday travel across regions.",
+  "stories": [
+    {
+      "id": 208609045126975,
+      "rank": 1,
+      "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
+      "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo",
+      "domain": "bbc.co.uk",
+      "hn_url": "",
+      "points": 0,
+      "comments_count": 0,
+      "is_rising": false,
+      "reading_time_min": 2,
+      "category": "Conflict",
+      "is_hot": true,
+      "is_advanced": false,
+      "labels": [
+        "Hot Topic"
+      ],
+      "tldr": "Russian strikes killed at least 14 people across Ukraine, including a family in Zaporizhzhia, while a sustained attack on Kyiv cut power to thousands just as a Christmas ceasefire approached.",
+      "why_it_matters": "The deadly escalations highlight the persistent vulnerability of Ukrainian civilians to infrastructure and residential attacks even as holiday ceasefires are discussed. These developments continue to test international resolve and defensive capabilities as diplomatic pressures mount.",
+      "hn_takeaways": [
+        "At least 14 people were killed in the latest strikes, including a mother and her two daughters in Zaporizhzhia.",
+        "A sustained attack on Kyiv damaged homes and a kindergarten, cutting power to thousands ahead of a potential ceasefire."
+      ],
+      "jargon_buster": [],
+      "lang": "en",
+      "source_type": "rss",
+      "source_name": "BBC World",
+      "published_at_iso": "2026-12-23T18:43:15+00:00",
+      "translations": {
+        "ja": {
+          "title": "クリスマス停戦の接近中、ロシア軍の攻撃によりウクライナで少なくとも14人が死亡",
+          "category": "Conflict",
+          "tldr": "クリスマス停戦が近づく中、ウクライナ各地でロシア軍の攻撃によりザポリージャの家族を含む少なくとも14人が死亡し、キエフへの継続的な攻撃により数千世帯で停電が発生しました。",
+          "why_it_matters": "この致命的なエスカレーションは、ホリデー停戦の議論が行われている最中でも、ウクライナの民間人がインフラや住宅への攻撃に対して依然として脆弱であることを浮き彫りにしています。外交的圧力が強まる中、これらの動向は国際社会の決意と防衛能力を引き続き試すものとなっています。",
+          "hn_takeaways": [
+            "最新の攻撃により、ザポリージャの母親と2人の娘を含む少なくとも14人が死亡しました。",
+            "キエフへの執拗な攻撃により住宅や幼稚園が損壊し、停戦の可能性を前に数千世帯が停電しました。"
+          ],
+          "jargon_buster": []
+        }
+      }
+    },
+    {
+      "id": 211280823556517,
+      "rank": 2,
+      "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+      "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o",
+      "domain": "bbc.co.uk",
+      "hn_url": "",
+      "points": 0,
+      "comments_count": 0,
+      "is_rising": false,
+      "reading_time_min": 2,
+      "category": "Politics",
+      "is_hot": true,
+      "is_advanced": false,
+      "labels": [
+        "Hot Topic"
+      ],
+      "tldr": "US President Trump stated there are no immediate plans for further military action in Iran following his first meeting with Israel's new prime minister, Gadi Eisenkot.",
+      "why_it_matters": "The high-level meeting between the US president and Israel's new premier directly shapes regional security dynamics in the Middle East. President Trump's remarks about pausing further military steps offer a brief window of stability amid ongoing regional tensions.",
+      "hn_takeaways": [
+        "Israeli Prime Minister Gadi Eisenkot met with Donald Trump for the first time since taking office.",
+        "Eisenkot described Trump as the 'best friend of Israel' during their discussions."
+      ],
+      "jargon_buster": [],
+      "lang": "en",
+      "source_type": "rss",
+      "source_name": "BBC World",
+      "published_at_iso": "2026-12-23T15:26:37+00:00",
+      "translations": {
+        "ja": {
+          "title": "アイゼンコット氏との会談後、イランに対する追加の軍事行動の即時計画はないとトランプ氏が表明",
+          "category": "Politics",
+          "tldr": "トランプ米大統領は、イスラエルの新首相ガディ・アイゼンコット氏との初会談後、イランに対するさらなる軍事行動の即時計画はないと述べました。",
+          "why_it_matters": "米大統領とイスラエルの新首相による高官会談は、中東の地域安全保障の動向を直接形作るものです。さらなる軍事措置を一時停止するというトランプ大統領の発言は、緊迫する地域情勢の中で一時的な安定の窓口を提供しています。",
+          "hn_takeaways": [
+            "イスラエルのガディ・アイゼンコット首相が、就任以来初めてドナルド・トランプ氏と会談しました。",
+            "アイゼンコット氏は協議の中で、トランプ氏を「イスラエルの最高の友人」と表現しました。"
+          ],
+          "jargon_buster": []
+        }
+      }
+    },
+    {
+      "id": 35108559524772,
+      "rank": 3,
+      "title": "Severe weather sweeps across US on busiest travel day before Christmas",
+      "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo",
+      "domain": "bbc.co.uk",
+      "hn_url": "",
+      "points": 0,
+      "comments_count": 0,
+      "is_rising": false,
+      "reading_time_min": 1,
+      "category": "Science",
+      "is_hot": false,
+      "is_advanced": false,
+      "labels": [],
+      "tldr": "Severe weather systems, including blizzard warnings in the central US and the threat of tornadoes in the south, disrupted travel on the busiest day before Christmas.",
+      "why_it_matters": "Holiday logistics and public safety are severely impacted when major weather events hit during peak travel windows. Millions of travelers face delays and hazardous conditions as meteorologists track overlapping winter storms and severe storm threats.",
+      "hn_takeaways": [
+        "Blizzard warnings affect large portions of the central United States.",
+        "The southern region faces risks of flash flooding and tornadoes on the busiest travel day of the year."
+      ],
+      "jargon_buster": [],
+      "lang": "en",
+      "source_type": "rss",
+      "source_name": "BBC World",
+      "published_at_iso": "2026-12-23T22:16:20+00:00",
+      "translations": {
+        "ja": {
+          "title": "クリスマスイブ直前の最大の移動日に、全米で悪天候が猛威",
+          "category": "Science",
+          "tldr": "米国中心部での吹雪警報や南部での竜巻の脅威など、厳しい気象システムにより、クリスマス前の最も混雑する日の移動が混乱しました。",
+          "why_it_matters": "ピーク時の移動期間に大規模な気象イベントが発生すると、ホリデールジスティクスや公共の安全に深刻な影響が及びます。気象学者が重なり合う冬の嵐や悪天候の脅威を追跡する中、何百万人もの旅行者が遅延や危険な状況に直面しています。",
+          "hn_takeaways": [
+            "米国中部の大規模な地域に吹雪警報が発令されています。",
+            "南部地域では、年間で最も混雑する移動日に急な洪水や竜巻のリスクに直面しています。"
+          ],
+          "jargon_buster": []
+        }
+      }
+    },
+    {
+      "id": 65682055156007,
+      "rank": 4,
+      "title": "SpaceX says it slowed Starlink in Ukraine over unauthorised drone use",
+      "url": "https://www.theguardian.com/science/2026/dec/23/spacex-starlink-ukraine-drone-use",
+      "domain": "theguardian.com",
+      "hn_url": "",
+      "points": 0,
+      "comments_count": 0,
+      "is_rising": false,
+      "reading_time_min": 2,
+      "category": "Technology",
+      "is_hot": false,
+      "is_advanced": false,
+      "labels": [],
+      "tldr": "SpaceX confirmed it temporarily slowed Ukraine's access to Starlink satellite internet in October due to unauthorized drone usage.",
+      "why_it_matters": "The dispute underscores the complex operational and political challenges of relying on commercial satellite networks for military applications. It highlights the sensitive boundary between commercial service provisions and sovereign wartime operations.",
+      "hn_takeaways": [
+        "SpaceX imposed speed limits on Starlink connections over unauthorized drone use.",
+        "The restrictions triggered a diplomatic and public dispute involving Volodymyr Zelenskyy, the White House, and Elon Musk."
+      ],
+      "jargon_buster": [],
+      "lang": "en",
+      "source_type": "rss",
+      "source_name": "The Guardian",
+      "published_at_iso": "2026-12-23T19:28:27+00:00",
+      "translations": {
+        "ja": {
+          "title": "スペースX、ウクライナでの無断ドローン使用を受けスターリンクを減速させたと発表",
+          "category": "Technology",
+          "tldr": "スペースXは、ウクライナによる無許可のドローン使用のため、10月にスターリンク衛星インターネットへの同国のアクセスを一時的に制限したことを確認しました。",
+          "why_it_matters": "この問題は、軍事利用のために商業衛星ネットワークに依存することの複雑な運用上および政治的課題を浮き彫りにしています。商業サービスの提供と主権国家の戦時中の運用との間の微妙な境界線を際立たせています。",
+          "hn_takeaways": [
+            "スペースXは、無許可のドローン使用をめぐり、スターリンクの接続に速度制限を課しました。",
+            "この制限措置により、ウラジーミル・ゼレンスキー氏、ホワイトハウス、イーロン・マスク氏を巻き込んだ外交的および公的な論争を引き起こしました。"
+          ],
+          "jargon_buster": []
+        }
+      }
+    },
+    {
+      "id": 145597706696381,
+      "rank": 5,
+      "title": "Kenya declares itself free of Ebola after 42 days with no new cases",
+      "url": "https://www.bbc.co.uk/news/articles/cqm22902kn23o",
+      "domain": "bbc.co.uk",
+      "hn_url": "",
+      "points": 0,
+      "comments_count": 0,
+      "is_rising": false,
+      "reading_time_min": 1,
+      "category": "Health",
+      "is_hot": false,
+      "is_advanced": false,
+      "labels": [],
+      "tldr": "Kenya officially declared itself free of Ebola after passing 42 days without recording any new cases.",
+      "why_it_matters": "Successfully containing an outbreak demonstrates the effectiveness of coordinated public health responses and monitoring protocols in preventing widespread epidemics. Kenya's outbreak ultimately totaled nine cases and two deaths, all linked to the initial infection.",
+      "hn_takeaways": [
+        "Kenya reached the crucial 42-day milestone with zero new Ebola infections.",
+        "The total outbreak was limited to nine cases and two deaths."
+      ],
+      "jargon_buster": [],
+      "lang": "en",
+      "source_type": "rss",
+      "source_name": "BBC World",
+      "published_at_iso": "2026-12-23T11:09:01+00:00",
+      "translations": {
+        "ja": {
+          "title": "ケニア、新規感染者ゼロが42日続きエボラ出血熱からの脱却を宣言",
+          "category": "Health",
+          "tldr": "ケニアは、新規感染者の記録がないまま42日間が経過し、公式にエボラ出血熱からの解放を宣言しました。",
+          "why_it_matters": "流行の封鎖に成功したことは、広範な流行を防ぐ上での協調的な公衆衛生対応とモニタリングプロトコルの有効性を示しています。ケニアでの今回の流行は、最終的に最初の感染に関連した合計9人の感染と2人の死亡にとどまりました。",
+          "hn_takeaways": [
+            "ケニアは新規のエボラ感染者ゼロという重要な42日間のマイルストーンを達成しました。",
+            "今回の流行は合計9人の感染と2人の死亡にとどまりました。"
+          ],
+          "jargon_buster": []
+        }
+      }
+    }
+  ],
+  "translations": {
+    "ja": {
+      "hot_theme_summary": "世界各地で紛争や外交交渉が注目を集める中、悪天候がホリデーシーズンの大がかりな移動に深刻な影響を与えています。"
+    }
+  }
+}

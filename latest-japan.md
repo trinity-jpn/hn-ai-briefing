@@ -1,134 +1,126 @@
-# おはようございます — Japan Briefing (Wednesday, December 23)
+# おはようございます — Japan Briefing (Thursday, December 24)
 
 *今日の日本の主要ニュース*
 
-**Date:** `2026-12-23` · **5 stories** · ~6 min read · 🔥 2 Hot
+**Date:** `2026-12-24` · **5 stories** · ~7 min read · 🔥 2 Hot
 
 ## Today's Pulse
 
-> 陸上自衛官死亡事件における文民統制の在り方と、公共の安全・社会的な不適切発言を巡る議論が焦点となっています。
+> 本日は、自動車業界の大型工場改修や防衛・政治問題に関する重大なニュースから、地域行政や文化・社会の話題まで幅広い国内の動向が報じられています。
 
 ## At a Glance
 
-1. **[「人生終わらせるため」小学生7人はねた男が動機に初めて言及 西成暴走で懲役20年求刑(産経新聞)](https://news.yahoo.co.jp/articles/8664961bdfe4640726d9401865eedb7759efb9d3?source=rss)** — Yahoo!ニュース 国内
-2. **[国交省、「ETCセキュリティ規格」を変更 旧規格の車載器は2027年4月に新規セットアップ受付停止 2031年度末までに買い替えを(日刊自動車新聞)](https://news.yahoo.co.jp/articles/d5c8da4b61fc2301bc47096f940428b44787e566?source=rss)** — Yahoo!ニュース 経済
-3. **[不登校の子供ら巡り協議中に「ポンコツ」発言 持田知恵市議に問責決議 兵庫・宝塚市議会(産経新聞)](https://news.yahoo.co.jp/articles/e54f1fed98bc805684a31a760703901549b550e8?source=rss)** — Yahoo!ニュース 国内
-4. `Hot Topic` **[小泉防衛相「情報量なかった」繰り返す 事件の可能性示す３通の報告メール内容判明も、答弁踏襲(日刊スポーツ)](https://news.yahoo.co.jp/articles/c3c954e3edabfd397ea10d96f4c9f81a8b5b6a41?source=rss)** — Yahoo!ニュース 国内
-5. `Hot Topic` **[川崎重工、鴻海系の広宇科技と台湾でロボット合弁へ 出資は川崎49％、鴻海側51％(ビジネス＋IT)](https://news.yahoo.co.jp/articles/22ca7b8e80b3c1f299fb47a8a4292be7a0c53a16?source=rss)** — Yahoo!ニュース 経済
+1. `Hot Topic` **[トヨタが元町工場を「老朽革新」、2029年に生産を停止し再開は2033年(MONOist)](https://news.yahoo.co.jp/articles/d0abc387a86d5d74e1ef10292967943f7360e7b7?source=rss)** — Yahoo!ニュース 経済
+2. `Hot Topic` **[石破前首相、自衛隊の厳しい訓練に...「実戦に耐えられないと考える人もいるなら、訓練全体を見直す必要がある」(J-CASTニュース)](https://news.yahoo.co.jp/articles/ff4ea4517db4b473e0aaded6a3e3f6a654b083f1?source=rss)** — Yahoo!ニュース 国内
+3. **[富山・立山町 入湯税未徴収問題 町議会が町長のパワハラ認定(テレビ朝日系（ANN）)](https://news.yahoo.co.jp/articles/b9b31282efe0303f9c50e89c6b22386f820a7d68?source=rss)** — Yahoo!ニュース 国内
+4. **[【東京首都圏】週末また雪か...東京・神奈川・千葉・埼玉・茨城など関東甲信地方29日（火）にかけて3時間ごとの雪と雨のシミュレーション(RSK山陽放送)](https://news.yahoo.co.jp/articles/91f90c40baf27460c650f13d11e67373e464ceac?source=rss)** — Yahoo!ニュース 国内
+5. **[「食べチョク」のビビッドガーデン、異業種企業の農業参入を支援 品目選定から商品化・販路開拓まで伴走(日本ネット経済新聞)](https://news.yahoo.co.jp/articles/707949fe2a3cd61f50a31b9007b1d398e20395f7?source=rss)** — Yahoo!ニュース 経済
 
 ---
 
-## 1. 「人生終わらせるため」小学生7人はねた男が動機に初めて言及 西成暴走で懲役20年求刑(産経新聞)
-
-*社会*
-
-Source: [Yahoo!ニュース 国内](https://news.yahoo.co.jp/articles/8664961bdfe4640726d9401865eedb7759efb9d3?source=rss) · 🕒 2026-12-22T22:45:19+00:00 · ⏱️ 1 min read
-
-> **TL;DR:** 大阪市の路上で小学生7人をはねた殺人未遂事件で、被告が初めて「人生を終わらせるため」と動機に言及しました。
-
-**Why it matters**
-
-無差別に児童を巻き込んだ重大な凶行の背景が裁判を通じて明かされました。社会的な安全性と精神的背景が問われる公判となります。
-
-**Key Context**
-
-- 殺人未遂罪に問われた矢沢勇希被告の論告求刑公判。
-- 被告人質問で犯行の動機について初めて言及。
-
-[Read Original Article ↗](https://news.yahoo.co.jp/articles/8664961bdfe4640726d9401865eedb7759efb9d3?source=rss)
-
----
-
-## 2. 国交省、「ETCセキュリティ規格」を変更 旧規格の車載器は2027年4月に新規セットアップ受付停止 2031年度末までに買い替えを(日刊自動車新聞)
-
-*経済*
-
-Source: [Yahoo!ニュース 経済](https://news.yahoo.co.jp/articles/d5c8da4b61fc2301bc47096f940428b44787e566?source=rss) · 🕒 2026-12-22T22:55:24+00:00 · ⏱️ 1 min read
-
-> **TL;DR:** 国土交通省は2031年度末をもって、旧セキュリティ規格のETC車載器の利用を不可とすることを決定しました。
-
-**Why it matters**
-
-高速道路利用者の利便性と安全性に関わる重要な変更です。対象者は今後数年かけて機器の買い替えが必要となります。
-
-**Key Context**
-
-- 2027年4月には旧規格車載器の新規セットアップが停止。
-- 2031年度末までに新規格への移行が求められる。
-
-**Key Terms**
-
-- **ETCセキュリティ規格:** ETCシステムにおける情報漏洩や改ざんを防ぐための暗号化等の通信安全基準。
-
-[Read Original Article ↗](https://news.yahoo.co.jp/articles/d5c8da4b61fc2301bc47096f940428b44787e566?source=rss)
-
----
-
-## 3. 不登校の子供ら巡り協議中に「ポンコツ」発言 持田知恵市議に問責決議 兵庫・宝塚市議会(産経新聞)
-
-*社会*
-
-Source: [Yahoo!ニュース 国内](https://news.yahoo.co.jp/articles/e54f1fed98bc805684a31a760703901549b550e8?source=rss) · 🕒 2026-12-22T22:34:40+00:00 · ⏱️ 1 min read
-
-> **TL;DR:** 兵庫県宝塚市議会は、不登校児らに関する会議で「ポンコツ」と発言した市議に対し、問責決議を可決しました。
-
-**Why it matters**
-
-議員の公的な言動が福祉や教育行政の信頼性を損なうとして、議会としての責任追及がなされました。
-
-**Key Context**
-
-- 持田知恵市議による不適切な発言が問題視された。
-- 議会内での発言の重さと公人としての資質が改めて問われている。
-
-[Read Original Article ↗](https://news.yahoo.co.jp/articles/e54f1fed98bc805684a31a760703901549b550e8?source=rss)
-
----
-
-## 4. 小泉防衛相「情報量なかった」繰り返す 事件の可能性示す３通の報告メール内容判明も、答弁踏襲(日刊スポーツ)
-
-**🔥 Hot Topic** · *政治*
-
-Source: [Yahoo!ニュース 国内](https://news.yahoo.co.jp/articles/c3c954e3edabfd397ea10d96f4c9f81a8b5b6a41?source=rss) · 🕒 2026-12-22T22:30:02+00:00 · ⏱️ 2 min read
-
-> **TL;DR:** 陸上自衛官の死亡事件に関し、小泉防衛相は報告メールの内容が判明しているにもかかわらず「情報量はなかった」との答弁を繰り返しました。
-
-**Why it matters**
-
-防衛省の内部報告プロセスと閣僚の認識の乖離が露呈しています。国民の命を預かる組織の透明性に深刻な疑問が投げかけられています。
-
-**Key Context**
-
-- 司法解剖の結果、人為的な行為の可能性が示唆されていたことが判明。
-- 野党や国民からの防衛省の組織対応への不信感が増している。
-
-**Key Terms**
-
-- **文民統制 (シビリアンコントロール):** 軍隊を民主的に選ばれた政府（国民の代表者）がコントロールする仕組み。
-
-[Read Original Article ↗](https://news.yahoo.co.jp/articles/c3c954e3edabfd397ea10d96f4c9f81a8b5b6a41?source=rss)
-
----
-
-## 5. 川崎重工、鴻海系の広宇科技と台湾でロボット合弁へ 出資は川崎49％、鴻海側51％(ビジネス＋IT)
+## 1. トヨタが元町工場を「老朽革新」、2029年に生産を停止し再開は2033年(MONOist)
 
 **🔥 Hot Topic** · *経済*
 
-Source: [Yahoo!ニュース 経済](https://news.yahoo.co.jp/articles/22ca7b8e80b3c1f299fb47a8a4292be7a0c53a16?source=rss) · 🕒 2026-12-22T22:55:06+00:00 · ⏱️ 1 min read
+Source: [Yahoo!ニュース 経済](https://news.yahoo.co.jp/articles/d0abc387a86d5d74e1ef10292967943f7360e7b7?source=rss) · 🕒 2026-12-23T23:00:16+00:00 · ⏱️ 2 min read
 
-> **TL;DR:** 川崎重工業は台湾の鴻海科技グループと提携し、AIロボティクス分野の合弁会社を設立することを発表しました。
+> **TL;DR:** トヨタ自動車は中核工場の1つである元町工場の量産ライン全面改修を決定し、2029年に生産を一時停止すると発表しました。
 
 **Why it matters**
 
-製造業のデジタル化とAI化が加速する中、日台の大手企業が協力して次世代ロボット市場を狙う動きとして注目されます。
+トヨタの中核拠点である元町工場の大規模な老朽革新は、将来的な生産体制や電動化・次世代車への対応に向けた重要な布石となります。2033年の再開予定まで長期間の停止を伴うため、サプライチェーンや地域経済への影響も注目されます。
 
 **Key Context**
 
-- 出資比率は鴻海側が51％、川崎重工が49％。
-- 産業用ロボット分野における技術協力と市場拡大を図る。
+- 2026年12月23日にトヨタ自動車が正式に発表した内容です。
+- 2029年に生産を停止し、2033年の再開を予定しています。
 
-[Read Original Article ↗](https://news.yahoo.co.jp/articles/22ca7b8e80b3c1f299fb47a8a4292be7a0c53a16?source=rss)
+[Read Original Article ↗](https://news.yahoo.co.jp/articles/d0abc387a86d5d74e1ef10292967943f7360e7b7?source=rss)
 
 ---
 
-*Curated from Japanese news RSS feeds for 2026-12-23. Generated at `2026-12-22T22:58:58Z`.*
+## 2. 石破前首相、自衛隊の厳しい訓練に...「実戦に耐えられないと考える人もいるなら、訓練全体を見直す必要がある」(J-CASTニュース)
+
+**🔥 Hot Topic** · *政治*
+
+Source: [Yahoo!ニュース 国内](https://news.yahoo.co.jp/articles/ff4ea4517db4b473e0aaded6a3e3f6a654b083f1?source=rss) · 🕒 2026-12-23T22:30:00+00:00 · ⏱️ 2 min read
+
+> **TL;DR:** 石破前首相はテレビ番組に出演し、自衛隊の厳しい訓練で3等陸尉が死亡した事件に関連して訓練全体の見直しが必要だとの考えを示しました。
+
+**Why it matters**
+
+自衛隊の訓練のあり方や安全管理についての議論が深まる中、元首相の発言は今後の防衛政策や組織のガバナンスにおける大きな論点となります。実戦を想定した過酷な訓練と隊員の安全確保のバランスが問われています。
+
+**Key Context**
+
+- 長野県山中での私的訓練で3等陸尉が死亡した事件が背景にあります。
+- 石破茂前首相がBS-TBSの報道番組で言及しました。
+
+[Read Original Article ↗](https://news.yahoo.co.jp/articles/ff4ea4517db4b473e0aaded6a3e3f6a654b083f1?source=rss)
+
+---
+
+## 3. 富山・立山町 入湯税未徴収問題 町議会が町長のパワハラ認定(テレビ朝日系（ANN）)
+
+*社会*
+
+Source: [Yahoo!ニュース 国内](https://news.yahoo.co.jp/articles/b9b31282efe0303f9c50e89c6b22386f820a7d68?source=rss) · 🕒 2026-12-23T22:23:36+00:00 · ⏱️ 1 min read
+
+> **TL;DR:** 富山県立山町の入湯税未徴収問題をめぐり、町長による職員への発言が町議会によってパワハラと認定されました。
+
+**Why it matters**
+
+長期間にわたる税金の未徴収問題に加え、議会による町長のパワハラ認定に発展したことで、地方自治体のガバナンスやトップのリーダーシップのあり方が厳しく問われています。
+
+**Key Context**
+
+- 町の温泉施設で24年間入湯税の一部が未徴収となっていた問題が発端です。
+- 立山町議会が23日にパワハラを認定しました。
+
+[Read Original Article ↗](https://news.yahoo.co.jp/articles/b9b31282efe0303f9c50e89c6b22386f820a7d68?source=rss)
+
+---
+
+## 4. 【東京首都圏】週末また雪か...東京・神奈川・千葉・埼玉・茨城など関東甲信地方29日（火）にかけて3時間ごとの雪と雨のシミュレーション(RSK山陽放送)
+
+*社会*
+
+Source: [Yahoo!ニュース 国内](https://news.yahoo.co.jp/articles/91f90c40baf27460c650f13d11e67373e464ceac?source=rss) · 🕒 2026-12-23T22:51:17+00:00 · ⏱️ 1 min read
+
+> **TL;DR:** 気象庁によると関東甲信地方では週末にかけて低気圧の影響で雪や雨が予想され、警戒が呼びかけられています。
+
+**Why it matters**
+
+年末の忙しい時期や移動の多いタイミングでの天候悪化は、交通網や日常生活に大きな影響を与えるため、事前の備えと最新の気象情報の確認が重要になります。
+
+**Key Context**
+
+- 伊豆諸島付近の低気圧が東北東へ進んでいます。
+- 29日にかけて東京首都圏などで雪や雨のシミュレーションが出ています。
+
+[Read Original Article ↗](https://news.yahoo.co.jp/articles/91f90c40baf27460c650f13d11e67373e464ceac?source=rss)
+
+---
+
+## 5. 「食べチョク」のビビッドガーデン、異業種企業の農業参入を支援 品目選定から商品化・販路開拓まで伴走(日本ネット経済新聞)
+
+*経済*
+
+Source: [Yahoo!ニュース 経済](https://news.yahoo.co.jp/articles/707949fe2a3cd61f50a31b9007b1d398e20395f7?source=rss) · 🕒 2026-12-23T23:00:00+00:00 · ⏱️ 1 min read
+
+> **TL;DR:** 産直通販サイト「食べチョク」を運営するビビッドガーデンが、異業種企業の農業参入を支援する新サービスの提供を開始しました。
+
+**Why it matters**
+
+人手不足や高齢化が続く日本の農業において、異業種からの参入支援が進むことで、新たな販路開拓や産業の活性化につながる可能性が期待されています。
+
+**Key Context**
+
+- 2026年12月21日に発表・提供が開始されました。
+- 品目選定から商品化、販路開拓まで伴走する支援内容となっています。
+
+[Read Original Article ↗](https://news.yahoo.co.jp/articles/707949fe2a3cd61f50a31b9007b1d398e20395f7?source=rss)
+
+---
+
+*Curated from Japanese news RSS feeds for 2026-12-24. Generated at `2026-12-23T23:03:20Z`.*

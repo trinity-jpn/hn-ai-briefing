@@ -1,149 +1,61 @@
 {
-  "date": "2026-12-23",
-  "display_date": "Wednesday, December 23",
-  "generated_at": "2026-12-22T22:58:58Z",
+  "date": "2026-12-24",
+  "display_date": "Thursday, December 24",
+  "generated_at": "2026-12-23T23:03:20Z",
   "lang": "ja",
   "source_type": "rss",
   "status": "ok",
   "greeting": "おはようございます",
   "subtitle": "今日の日本の主要ニュース",
-  "hot_theme_summary": "陸上自衛官死亡事件における文民統制の在り方と、公共の安全・社会的な不適切発言を巡る議論が焦点となっています。",
+  "hot_theme_summary": "本日は、自動車業界の大型工場改修や防衛・政治問題に関する重大なニュースから、地域行政や文化・社会の話題まで幅広い国内の動向が報じられています。",
   "stories": [
     {
-      "id": 234997607244879,
+      "id": 279282005107712,
       "rank": 1,
-      "title": "「人生終わらせるため」小学生7人はねた男が動機に初めて言及 西成暴走で懲役20年求刑(産経新聞)",
-      "url": "https://news.yahoo.co.jp/articles/8664961bdfe4640726d9401865eedb7759efb9d3?source=rss",
+      "title": "トヨタが元町工場を「老朽革新」、2029年に生産を停止し再開は2033年(MONOist)",
+      "url": "https://news.yahoo.co.jp/articles/d0abc387a86d5d74e1ef10292967943f7360e7b7?source=rss",
       "domain": "news.yahoo.co.jp",
       "hn_url": "",
       "points": 0,
       "comments_count": 0,
       "is_rising": false,
-      "reading_time_min": 1,
-      "category": "社会",
-      "is_hot": false,
+      "reading_time_min": 2,
+      "category": "経済",
+      "is_hot": true,
       "is_advanced": false,
-      "labels": [],
-      "tldr": "大阪市の路上で小学生7人をはねた殺人未遂事件で、被告が初めて「人生を終わらせるため」と動機に言及しました。",
-      "why_it_matters": "無差別に児童を巻き込んだ重大な凶行の背景が裁判を通じて明かされました。社会的な安全性と精神的背景が問われる公判となります。",
+      "labels": [
+        "Hot Topic"
+      ],
+      "tldr": "トヨタ自動車は中核工場の1つである元町工場の量産ライン全面改修を決定し、2029年に生産を一時停止すると発表しました。",
+      "why_it_matters": "トヨタの中核拠点である元町工場の大規模な老朽革新は、将来的な生産体制や電動化・次世代車への対応に向けた重要な布石となります。2033年の再開予定まで長期間の停止を伴うため、サプライチェーンや地域経済への影響も注目されます。",
       "hn_takeaways": [
-        "殺人未遂罪に問われた矢沢勇希被告の論告求刑公判。",
-        "被告人質問で犯行の動機について初めて言及。"
+        "2026年12月23日にトヨタ自動車が正式に発表した内容です。",
+        "2029年に生産を停止し、2033年の再開を予定しています。"
       ],
       "jargon_buster": [],
-      "lang": "ja",
-      "source_type": "rss",
-      "source_name": "Yahoo!ニュース 国内",
-      "published_at_iso": "2026-12-22T22:45:19+00:00",
-      "translations": {
-        "en": {
-          "title": "Defendant in Osaka Nishinari hit-and-run trial mentions 'ending his life' as motive for first time; prosecutors seek 20-year sentence",
-          "category": "Society",
-          "tldr": "In the attempted murder case involving a man who struck seven elementary school students with his vehicle on an Osaka street, the defendant cited his desire to \"end his life\" as his motive for the first time.",
-          "why_it_matters": "The trial has shed light on the motives behind a grave, indiscriminate act against children. It raises critical questions regarding public safety and the mental state of the perpetrator.",
-          "hn_takeaways": [
-            "The sentencing hearing for defendant Yuki Yazawa, who faces charges of attempted murder.",
-            "The defendant provided his first testimony regarding his criminal intent during questioning."
-          ],
-          "jargon_buster": []
-        }
-      }
-    },
-    {
-      "id": 219021790216125,
-      "rank": 2,
-      "title": "国交省、「ETCセキュリティ規格」を変更 旧規格の車載器は2027年4月に新規セットアップ受付停止 2031年度末までに買い替えを(日刊自動車新聞)",
-      "url": "https://news.yahoo.co.jp/articles/d5c8da4b61fc2301bc47096f940428b44787e566?source=rss",
-      "domain": "news.yahoo.co.jp",
-      "hn_url": "",
-      "points": 0,
-      "comments_count": 0,
-      "is_rising": false,
-      "reading_time_min": 1,
-      "category": "経済",
-      "is_hot": false,
-      "is_advanced": false,
-      "labels": [],
-      "tldr": "国土交通省は2031年度末をもって、旧セキュリティ規格のETC車載器の利用を不可とすることを決定しました。",
-      "why_it_matters": "高速道路利用者の利便性と安全性に関わる重要な変更です。対象者は今後数年かけて機器の買い替えが必要となります。",
-      "hn_takeaways": [
-        "2027年4月には旧規格車載器の新規セットアップが停止。",
-        "2031年度末までに新規格への移行が求められる。"
-      ],
-      "jargon_buster": [
-        {
-          "term": "ETCセキュリティ規格",
-          "meaning": "ETCシステムにおける情報漏洩や改ざんを防ぐための暗号化等の通信安全基準。"
-        }
-      ],
       "lang": "ja",
       "source_type": "rss",
       "source_name": "Yahoo!ニュース 経済",
-      "published_at_iso": "2026-12-22T22:55:24+00:00",
+      "published_at_iso": "2026-12-23T23:00:16+00:00",
       "translations": {
         "en": {
-          "title": "Ministry of Land, Infrastructure, Transport and Tourism to update ETC security standards; new setups for old devices to end April 2027",
+          "title": "Toyota to overhaul Motomachi plant, suspending production in 2029 with restart slated for 2033 (MONOist)",
           "category": "Economy",
-          "tldr": "The Ministry of Land, Infrastructure, Transport and Tourism has decided to phase out the use of Electronic Toll Collection (ETC) devices with older security standards by the end of fiscal year 2031.",
-          "why_it_matters": "This is a significant policy change affecting the convenience and security of expressway users; owners will need to replace their equipment within the coming years.",
+          "tldr": "Toyota Motor Corporation has decided to completely overhaul the mass-production lines at its core Motomachi plant, announcing a temporary suspension of production in 2029.",
+          "why_it_matters": "This major modernization of the Motomachi plant, a key Toyota facility, serves as a crucial stepping stone for future production systems and the transition to electrification and next-generation vehicles. Because it involves a long-term suspension until the planned restart in 2033, its impact on the supply chain and local economy is drawing significant attention.",
           "hn_takeaways": [
-            "New setup registrations for old-standard devices will be discontinued in April 2027.",
-            "Users are required to transition to the new standard by the end of fiscal year 2031."
-          ],
-          "jargon_buster": [
-            {
-              "term": "ETC security standards",
-              "meaning": "Encryption and communication safety protocols designed to prevent data leakage and tampering within the ETC system."
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": 185769863112568,
-      "rank": 3,
-      "title": "不登校の子供ら巡り協議中に「ポンコツ」発言 持田知恵市議に問責決議 兵庫・宝塚市議会(産経新聞)",
-      "url": "https://news.yahoo.co.jp/articles/e54f1fed98bc805684a31a760703901549b550e8?source=rss",
-      "domain": "news.yahoo.co.jp",
-      "hn_url": "",
-      "points": 0,
-      "comments_count": 0,
-      "is_rising": false,
-      "reading_time_min": 1,
-      "category": "社会",
-      "is_hot": false,
-      "is_advanced": false,
-      "labels": [],
-      "tldr": "兵庫県宝塚市議会は、不登校児らに関する会議で「ポンコツ」と発言した市議に対し、問責決議を可決しました。",
-      "why_it_matters": "議員の公的な言動が福祉や教育行政の信頼性を損なうとして、議会としての責任追及がなされました。",
-      "hn_takeaways": [
-        "持田知恵市議による不適切な発言が問題視された。",
-        "議会内での発言の重さと公人としての資質が改めて問われている。"
-      ],
-      "jargon_buster": [],
-      "lang": "ja",
-      "source_type": "rss",
-      "source_name": "Yahoo!ニュース 国内",
-      "published_at_iso": "2026-12-22T22:34:40+00:00",
-      "translations": {
-        "en": {
-          "title": "Takarazuka City Assembly passes resolution of censure against Councilmember Chie Mochida for 'ponkotsu' remark during discussion on truant children",
-          "category": "Society",
-          "tldr": "The Takarazuka City Assembly in Hyogo Prefecture has passed a censure resolution against a city councilmember who referred to children experiencing truancy as \"ponkotsu\" (useless/junk) during a meeting.",
-          "why_it_matters": "The assembly sought to hold the councilmember accountable, arguing that such public conduct by an elected official undermines trust in welfare and educational administration.",
-          "hn_takeaways": [
-            "Councilmember Chie Mochida's derogatory remarks sparked the controversy.",
-            "The incident has sparked renewed debate over the weight of language used in government assemblies and the qualifications required for public office."
+            "This was officially announced by Toyota Motor Corporation on December 23, 2026.",
+            "Production is set to be suspended in 2029, with operations scheduled to resume in 2033."
           ],
           "jargon_buster": []
         }
       }
     },
     {
-      "id": 47415710472391,
-      "rank": 4,
-      "title": "小泉防衛相「情報量なかった」繰り返す 事件の可能性示す３通の報告メール内容判明も、答弁踏襲(日刊スポーツ)",
-      "url": "https://news.yahoo.co.jp/articles/c3c954e3edabfd397ea10d96f4c9f81a8b5b6a41?source=rss",
+      "id": 91124128172676,
+      "rank": 2,
+      "title": "石破前首相、自衛隊の厳しい訓練に...「実戦に耐えられないと考える人もいるなら、訓練全体を見直す必要がある」(J-CASTニュース)",
+      "url": "https://news.yahoo.co.jp/articles/ff4ea4517db4b473e0aaded6a3e3f6a654b083f1?source=rss",
       "domain": "news.yahoo.co.jp",
       "hn_url": "",
       "points": 0,
@@ -156,46 +68,116 @@
       "labels": [
         "Hot Topic"
       ],
-      "tldr": "陸上自衛官の死亡事件に関し、小泉防衛相は報告メールの内容が判明しているにもかかわらず「情報量はなかった」との答弁を繰り返しました。",
-      "why_it_matters": "防衛省の内部報告プロセスと閣僚の認識の乖離が露呈しています。国民の命を預かる組織の透明性に深刻な疑問が投げかけられています。",
+      "tldr": "石破前首相はテレビ番組に出演し、自衛隊の厳しい訓練で3等陸尉が死亡した事件に関連して訓練全体の見直しが必要だとの考えを示しました。",
+      "why_it_matters": "自衛隊の訓練のあり方や安全管理についての議論が深まる中、元首相の発言は今後の防衛政策や組織のガバナンスにおける大きな論点となります。実戦を想定した過酷な訓練と隊員の安全確保のバランスが問われています。",
       "hn_takeaways": [
-        "司法解剖の結果、人為的な行為の可能性が示唆されていたことが判明。",
-        "野党や国民からの防衛省の組織対応への不信感が増している。"
+        "長野県山中での私的訓練で3等陸尉が死亡した事件が背景にあります。",
+        "石破茂前首相がBS-TBSの報道番組で言及しました。"
       ],
-      "jargon_buster": [
-        {
-          "term": "文民統制 (シビリアンコントロール)",
-          "meaning": "軍隊を民主的に選ばれた政府（国民の代表者）がコントロールする仕組み。"
-        }
-      ],
+      "jargon_buster": [],
       "lang": "ja",
       "source_type": "rss",
       "source_name": "Yahoo!ニュース 国内",
-      "published_at_iso": "2026-12-22T22:30:02+00:00",
+      "published_at_iso": "2026-12-23T22:30:00+00:00",
       "translations": {
         "en": {
-          "title": "Defense Minister Koizumi repeats 'no information' stance despite revelations of emails suggesting incident occurred",
+          "title": "Former Prime Minister Ishiba on harsh SDF training: \"If some believe it cannot withstand actual combat, training overall needs to be reviewed\" (J-CAST News)",
           "category": "Politics",
-          "tldr": "Regarding the death of a Ground Self-Defense Force member, Defense Minister Koizumi has continued to claim there was \"no information,\" despite evidence surfacing from three internal report emails suggesting foul play.",
-          "why_it_matters": "The discrepancy between internal Ministry of Defense reporting processes and the Minister's statements has sparked serious questions regarding transparency within the organization tasked with protecting citizens.",
+          "tldr": "Appearing on a television program, former Prime Minister Ishiba expressed his view that training全体 must be reviewed in connection with an incident where a Ground Self-Defense Force lieutenant died during harsh training.",
+          "why_it_matters": "As discussions deepen regarding the nature of Self-Defense Force training and safety management, the former prime minister's remarks become a major talking point for future defense policy and organizational governance. It raises questions about the balance between severe combat-oriented training and ensuring the safety of personnel.",
           "hn_takeaways": [
-            "A judicial autopsy revealed evidence suggesting the possibility of human intervention.",
-            "Public and opposition distrust in the Ministry of Defense's handling of the case is intensifying."
+            "The background involves an incident where a third lieutenant died during private training in the mountains of Nagano Prefecture.",
+            "Former Prime Minister Shigeru Ishiba made the remarks on a BS-TBS news program."
           ],
-          "jargon_buster": [
-            {
-              "term": "Civilian control",
-              "meaning": "The principle that the military must be subordinate to and controlled by a democratically elected government representing the people."
-            }
-          ]
+          "jargon_buster": []
         }
       }
     },
     {
-      "id": 256497378707087,
+      "id": 62006722250611,
+      "rank": 3,
+      "title": "富山・立山町 入湯税未徴収問題 町議会が町長のパワハラ認定(テレビ朝日系（ANN）)",
+      "url": "https://news.yahoo.co.jp/articles/b9b31282efe0303f9c50e89c6b22386f820a7d68?source=rss",
+      "domain": "news.yahoo.co.jp",
+      "hn_url": "",
+      "points": 0,
+      "comments_count": 0,
+      "is_rising": false,
+      "reading_time_min": 1,
+      "category": "社会",
+      "is_hot": false,
+      "is_advanced": false,
+      "labels": [],
+      "tldr": "富山県立山町の入湯税未徴収問題をめぐり、町長による職員への発言が町議会によってパワハラと認定されました。",
+      "why_it_matters": "長期間にわたる税金の未徴収問題に加え、議会による町長のパワハラ認定に発展したことで、地方自治体のガバナンスやトップのリーダーシップのあり方が厳しく問われています。",
+      "hn_takeaways": [
+        "町の温泉施設で24年間入湯税の一部が未徴収となっていた問題が発端です。",
+        "立山町議会が23日にパワハラを認定しました。"
+      ],
+      "jargon_buster": [],
+      "lang": "ja",
+      "source_type": "rss",
+      "source_name": "Yahoo!ニュース 国内",
+      "published_at_iso": "2026-12-23T22:23:36+00:00",
+      "translations": {
+        "en": {
+          "title": "Tateyama Town, Toyama: Uncollected hot spring tax issue leads town council to recognize mayor's power harassment (TV Asahi / ANN)",
+          "category": "Society",
+          "tldr": "Regarding the uncollected hot spring tax issue in Tateyama Town, Toyama Prefecture, remarks made by the mayor toward staff members were recognized as workplace harassment by the town council.",
+          "why_it_matters": "Combined with the long-running failure to collect taxes, the escalation into a power harassment ruling by the council strictly calls into question the governance of local municipalities and the leadership style of top officials.",
+          "hn_takeaways": [
+            "The issue originated from a hot spring facility in the town where a portion of the hot spring tax went uncollected for 24 years.",
+            "The Tateyama Town Council recognized the power harassment on the 23rd."
+          ],
+          "jargon_buster": []
+        }
+      }
+    },
+    {
+      "id": 77104520067862,
+      "rank": 4,
+      "title": "【東京首都圏】週末また雪か...東京・神奈川・千葉・埼玉・茨城など関東甲信地方29日（火）にかけて3時間ごとの雪と雨のシミュレーション(RSK山陽放送)",
+      "url": "https://news.yahoo.co.jp/articles/91f90c40baf27460c650f13d11e67373e464ceac?source=rss",
+      "domain": "news.yahoo.co.jp",
+      "hn_url": "",
+      "points": 0,
+      "comments_count": 0,
+      "is_rising": false,
+      "reading_time_min": 1,
+      "category": "社会",
+      "is_hot": false,
+      "is_advanced": false,
+      "labels": [],
+      "tldr": "気象庁によると関東甲信地方では週末にかけて低気圧の影響で雪や雨が予想され、警戒が呼びかけられています。",
+      "why_it_matters": "年末の忙しい時期や移動の多いタイミングでの天候悪化は、交通網や日常生活に大きな影響を与えるため、事前の備えと最新の気象情報の確認が重要になります。",
+      "hn_takeaways": [
+        "伊豆諸島付近の低気圧が東北東へ進んでいます。",
+        "29日にかけて東京首都圏などで雪や雨のシミュレーションが出ています。"
+      ],
+      "jargon_buster": [],
+      "lang": "ja",
+      "source_type": "rss",
+      "source_name": "Yahoo!ニュース 国内",
+      "published_at_iso": "2026-12-23T22:51:17+00:00",
+      "translations": {
+        "en": {
+          "title": "Tokyo Metropolitan Area: Snow again this weekend? 3-hour snow and rain simulation through Tuesday the 29th for Kanto-Koshin regions including Tokyo, Kanagawa, Chiba, Saitama, and Ibaraki (RSK Sanyo Broadcasting)",
+          "category": "Society",
+          "tldr": "According to the Japan Meteorological Agency, snow and rain are expected across the Kanto-Koshin region due to low pressure heading into the weekend, prompting calls for caution.",
+          "why_it_matters": "Deteriorating weather during busy year-end periods and heavy travel times can severely impact transportation networks and daily life, making advance preparation and checking the latest weather information essential.",
+          "hn_takeaways": [
+            "A low-pressure system near the Izu Islands is moving east-northeast.",
+            "Simulations show snow and rain expected in the Tokyo metropolitan area and other regions through the 29th."
+          ],
+          "jargon_buster": []
+        }
+      }
+    },
+    {
+      "id": 157596964411629,
       "rank": 5,
-      "title": "川崎重工、鴻海系の広宇科技と台湾でロボット合弁へ 出資は川崎49％、鴻海側51％(ビジネス＋IT)",
-      "url": "https://news.yahoo.co.jp/articles/22ca7b8e80b3c1f299fb47a8a4292be7a0c53a16?source=rss",
+      "title": "「食べチョク」のビビッドガーデン、異業種企業の農業参入を支援 品目選定から商品化・販路開拓まで伴走(日本ネット経済新聞)",
+      "url": "https://news.yahoo.co.jp/articles/707949fe2a3cd61f50a31b9007b1d398e20395f7?source=rss",
       "domain": "news.yahoo.co.jp",
       "hn_url": "",
       "points": 0,
@@ -203,31 +185,29 @@
       "is_rising": false,
       "reading_time_min": 1,
       "category": "経済",
-      "is_hot": true,
+      "is_hot": false,
       "is_advanced": false,
-      "labels": [
-        "Hot Topic"
-      ],
-      "tldr": "川崎重工業は台湾の鴻海科技グループと提携し、AIロボティクス分野の合弁会社を設立することを発表しました。",
-      "why_it_matters": "製造業のデジタル化とAI化が加速する中、日台の大手企業が協力して次世代ロボット市場を狙う動きとして注目されます。",
+      "labels": [],
+      "tldr": "産直通販サイト「食べチョク」を運営するビビッドガーデンが、異業種企業の農業参入を支援する新サービスの提供を開始しました。",
+      "why_it_matters": "人手不足や高齢化が続く日本の農業において、異業種からの参入支援が進むことで、新たな販路開拓や産業の活性化につながる可能性が期待されています。",
       "hn_takeaways": [
-        "出資比率は鴻海側が51％、川崎重工が49％。",
-        "産業用ロボット分野における技術協力と市場拡大を図る。"
+        "2026年12月21日に発表・提供が開始されました。",
+        "品目選定から商品化、販路開拓まで伴走する支援内容となっています。"
       ],
       "jargon_buster": [],
       "lang": "ja",
       "source_type": "rss",
       "source_name": "Yahoo!ニュース 経済",
-      "published_at_iso": "2026-12-22T22:55:06+00:00",
+      "published_at_iso": "2026-12-23T23:00:00+00:00",
       "translations": {
         "en": {
-          "title": "Kawasaki Heavy Industries to form robot joint venture in Taiwan with Foxconn subsidiary; ownership split 49-51",
+          "title": "Tabechoku operator Vivid Garden supports cross-industry agricultural entry, providing end-to-end guidance from item selection to commercialization and market development (Japan Net Economy Shimbun)",
           "category": "Economy",
-          "tldr": "Kawasaki Heavy Industries announced a partnership with Taiwan's Hon Hai Technology Group (Foxconn) to establish a joint venture specializing in AI robotics.",
-          "why_it_matters": "As the digitalization and AI-integration of manufacturing accelerate, this move highlights collaboration between major Japanese and Taiwanese firms to capture the next-generation robotics market.",
+          "tldr": "Vivid Garden, operator of the direct-to-consumer agriculture site \"Tabechoku,\" has launched a new service supporting cross-industry companies entering the agricultural sector.",
+          "why_it_matters": "In Japan's agricultural sector, which continues to face labor shortages and an aging population, support for entry from other industries is expected to help develop new sales channels and revitalize the industry.",
           "hn_takeaways": [
-            "The equity split is 51% for Foxconn and 49% for Kawasaki Heavy Industries.",
-            "The venture aims to foster technical cooperation and market expansion in the industrial robotics sector."
+            "The service was announced and launched on December 21, 2026.",
+            "The support structure provides hands-on guidance from item selection to commercialization and market development."
           ],
           "jargon_buster": []
         }
@@ -236,7 +216,7 @@
   ],
   "translations": {
     "en": {
-      "hot_theme_summary": "The discourse focuses on the state of civilian control in the wake of a Ground Self-Defense Force (GSDF) death, alongside ongoing debates regarding public safety and inappropriate conduct by public officials."
+      "hot_theme_summary": "Today's domestic reports cover a broad range of developments, spanning major automotive plant renovations, defense and political issues, as well as local government administration, culture, and society."
     }
   }
 }

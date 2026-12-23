@@ -1,0 +1,222 @@
+{
+  "date": "2026-12-24",
+  "display_date": "Thursday, December 24",
+  "generated_at": "2026-12-23T23:03:20Z",
+  "lang": "ja",
+  "source_type": "rss",
+  "status": "ok",
+  "greeting": "おはようございます",
+  "subtitle": "今日の日本の主要ニュース",
+  "hot_theme_summary": "本日は、自動車業界の大型工場改修や防衛・政治問題に関する重大なニュースから、地域行政や文化・社会の話題まで幅広い国内の動向が報じられています。",
+  "stories": [
+    {
+      "id": 279282005107712,
+      "rank": 1,
+      "title": "トヨタが元町工場を「老朽革新」、2029年に生産を停止し再開は2033年(MONOist)",
+      "url": "https://news.yahoo.co.jp/articles/d0abc387a86d5d74e1ef10292967943f7360e7b7?source=rss",
+      "domain": "news.yahoo.co.jp",
+      "hn_url": "",
+      "points": 0,
+      "comments_count": 0,
+      "is_rising": false,
+      "reading_time_min": 2,
+      "category": "経済",
+      "is_hot": true,
+      "is_advanced": false,
+      "labels": [
+        "Hot Topic"
+      ],
+      "tldr": "トヨタ自動車は中核工場の1つである元町工場の量産ライン全面改修を決定し、2029年に生産を一時停止すると発表しました。",
+      "why_it_matters": "トヨタの中核拠点である元町工場の大規模な老朽革新は、将来的な生産体制や電動化・次世代車への対応に向けた重要な布石となります。2033年の再開予定まで長期間の停止を伴うため、サプライチェーンや地域経済への影響も注目されます。",
+      "hn_takeaways": [
+        "2026年12月23日にトヨタ自動車が正式に発表した内容です。",
+        "2029年に生産を停止し、2033年の再開を予定しています。"
+      ],
+      "jargon_buster": [],
+      "lang": "ja",
+      "source_type": "rss",
+      "source_name": "Yahoo!ニュース 経済",
+      "published_at_iso": "2026-12-23T23:00:16+00:00",
+      "translations": {
+        "en": {
+          "title": "Toyota to overhaul Motomachi plant, suspending production in 2029 with restart slated for 2033 (MONOist)",
+          "category": "Economy",
+          "tldr": "Toyota Motor Corporation has decided to completely overhaul the mass-production lines at its core Motomachi plant, announcing a temporary suspension of production in 2029.",
+          "why_it_matters": "This major modernization of the Motomachi plant, a key Toyota facility, serves as a crucial stepping stone for future production systems and the transition to electrification and next-generation vehicles. Because it involves a long-term suspension until the planned restart in 2033, its impact on the supply chain and local economy is drawing significant attention.",
+          "hn_takeaways": [
+            "This was officially announced by Toyota Motor Corporation on December 23, 2026.",
+            "Production is set to be suspended in 2029, with operations scheduled to resume in 2033."
+          ],
+          "jargon_buster": []
+        }
+      }
+    },
+    {
+      "id": 91124128172676,
+      "rank": 2,
+      "title": "石破前首相、自衛隊の厳しい訓練に...「実戦に耐えられないと考える人もいるなら、訓練全体を見直す必要がある」(J-CASTニュース)",
+      "url": "https://news.yahoo.co.jp/articles/ff4ea4517db4b473e0aaded6a3e3f6a654b083f1?source=rss",
+      "domain": "news.yahoo.co.jp",
+      "hn_url": "",
+      "points": 0,
+      "comments_count": 0,
+      "is_rising": false,
+      "reading_time_min": 2,
+      "category": "政治",
+      "is_hot": true,
+      "is_advanced": false,
+      "labels": [
+        "Hot Topic"
+      ],
+      "tldr": "石破前首相はテレビ番組に出演し、自衛隊の厳しい訓練で3等陸尉が死亡した事件に関連して訓練全体の見直しが必要だとの考えを示しました。",
+      "why_it_matters": "自衛隊の訓練のあり方や安全管理についての議論が深まる中、元首相の発言は今後の防衛政策や組織のガバナンスにおける大きな論点となります。実戦を想定した過酷な訓練と隊員の安全確保のバランスが問われています。",
+      "hn_takeaways": [
+        "長野県山中での私的訓練で3等陸尉が死亡した事件が背景にあります。",
+        "石破茂前首相がBS-TBSの報道番組で言及しました。"
+      ],
+      "jargon_buster": [],
+      "lang": "ja",
+      "source_type": "rss",
+      "source_name": "Yahoo!ニュース 国内",
+      "published_at_iso": "2026-12-23T22:30:00+00:00",
+      "translations": {
+        "en": {
+          "title": "Former Prime Minister Ishiba on harsh SDF training: \"If some believe it cannot withstand actual combat, training overall needs to be reviewed\" (J-CAST News)",
+          "category": "Politics",
+          "tldr": "Appearing on a television program, former Prime Minister Ishiba expressed his view that training全体 must be reviewed in connection with an incident where a Ground Self-Defense Force lieutenant died during harsh training.",
+          "why_it_matters": "As discussions deepen regarding the nature of Self-Defense Force training and safety management, the former prime minister's remarks become a major talking point for future defense policy and organizational governance. It raises questions about the balance between severe combat-oriented training and ensuring the safety of personnel.",
+          "hn_takeaways": [
+            "The background involves an incident where a third lieutenant died during private training in the mountains of Nagano Prefecture.",
+            "Former Prime Minister Shigeru Ishiba made the remarks on a BS-TBS news program."
+          ],
+          "jargon_buster": []
+        }
+      }
+    },
+    {
+      "id": 62006722250611,
+      "rank": 3,
+      "title": "富山・立山町 入湯税未徴収問題 町議会が町長のパワハラ認定(テレビ朝日系（ANN）)",
+      "url": "https://news.yahoo.co.jp/articles/b9b31282efe0303f9c50e89c6b22386f820a7d68?source=rss",
+      "domain": "news.yahoo.co.jp",
+      "hn_url": "",
+      "points": 0,
+      "comments_count": 0,
+      "is_rising": false,
+      "reading_time_min": 1,
+      "category": "社会",
+      "is_hot": false,
+      "is_advanced": false,
+      "labels": [],
+      "tldr": "富山県立山町の入湯税未徴収問題をめぐり、町長による職員への発言が町議会によってパワハラと認定されました。",
+      "why_it_matters": "長期間にわたる税金の未徴収問題に加え、議会による町長のパワハラ認定に発展したことで、地方自治体のガバナンスやトップのリーダーシップのあり方が厳しく問われています。",
+      "hn_takeaways": [
+        "町の温泉施設で24年間入湯税の一部が未徴収となっていた問題が発端です。",
+        "立山町議会が23日にパワハラを認定しました。"
+      ],
+      "jargon_buster": [],
+      "lang": "ja",
+      "source_type": "rss",
+      "source_name": "Yahoo!ニュース 国内",
+      "published_at_iso": "2026-12-23T22:23:36+00:00",
+      "translations": {
+        "en": {
+          "title": "Tateyama Town, Toyama: Uncollected hot spring tax issue leads town council to recognize mayor's power harassment (TV Asahi / ANN)",
+          "category": "Society",
+          "tldr": "Regarding the uncollected hot spring tax issue in Tateyama Town, Toyama Prefecture, remarks made by the mayor toward staff members were recognized as workplace harassment by the town council.",
+          "why_it_matters": "Combined with the long-running failure to collect taxes, the escalation into a power harassment ruling by the council strictly calls into question the governance of local municipalities and the leadership style of top officials.",
+          "hn_takeaways": [
+            "The issue originated from a hot spring facility in the town where a portion of the hot spring tax went uncollected for 24 years.",
+            "The Tateyama Town Council recognized the power harassment on the 23rd."
+          ],
+          "jargon_buster": []
+        }
+      }
+    },
+    {
+      "id": 77104520067862,
+      "rank": 4,
+      "title": "【東京首都圏】週末また雪か...東京・神奈川・千葉・埼玉・茨城など関東甲信地方29日（火）にかけて3時間ごとの雪と雨のシミュレーション(RSK山陽放送)",
+      "url": "https://news.yahoo.co.jp/articles/91f90c40baf27460c650f13d11e67373e464ceac?source=rss",
+      "domain": "news.yahoo.co.jp",
+      "hn_url": "",
+      "points": 0,
+      "comments_count": 0,
+      "is_rising": false,
+      "reading_time_min": 1,
+      "category": "社会",
+      "is_hot": false,
+      "is_advanced": false,
+      "labels": [],
+      "tldr": "気象庁によると関東甲信地方では週末にかけて低気圧の影響で雪や雨が予想され、警戒が呼びかけられています。",
+      "why_it_matters": "年末の忙しい時期や移動の多いタイミングでの天候悪化は、交通網や日常生活に大きな影響を与えるため、事前の備えと最新の気象情報の確認が重要になります。",
+      "hn_takeaways": [
+        "伊豆諸島付近の低気圧が東北東へ進んでいます。",
+        "29日にかけて東京首都圏などで雪や雨のシミュレーションが出ています。"
+      ],
+      "jargon_buster": [],
+      "lang": "ja",
+      "source_type": "rss",
+      "source_name": "Yahoo!ニュース 国内",
+      "published_at_iso": "2026-12-23T22:51:17+00:00",
+      "translations": {
+        "en": {
+          "title": "Tokyo Metropolitan Area: Snow again this weekend? 3-hour snow and rain simulation through Tuesday the 29th for Kanto-Koshin regions including Tokyo, Kanagawa, Chiba, Saitama, and Ibaraki (RSK Sanyo Broadcasting)",
+          "category": "Society",
+          "tldr": "According to the Japan Meteorological Agency, snow and rain are expected across the Kanto-Koshin region due to low pressure heading into the weekend, prompting calls for caution.",
+          "why_it_matters": "Deteriorating weather during busy year-end periods and heavy travel times can severely impact transportation networks and daily life, making advance preparation and checking the latest weather information essential.",
+          "hn_takeaways": [
+            "A low-pressure system near the Izu Islands is moving east-northeast.",
+            "Simulations show snow and rain expected in the Tokyo metropolitan area and other regions through the 29th."
+          ],
+          "jargon_buster": []
+        }
+      }
+    },
+    {
+      "id": 157596964411629,
+      "rank": 5,
+      "title": "「食べチョク」のビビッドガーデン、異業種企業の農業参入を支援 品目選定から商品化・販路開拓まで伴走(日本ネット経済新聞)",
+      "url": "https://news.yahoo.co.jp/articles/707949fe2a3cd61f50a31b9007b1d398e20395f7?source=rss",
+      "domain": "news.yahoo.co.jp",
+      "hn_url": "",
+      "points": 0,
+      "comments_count": 0,
+      "is_rising": false,
+      "reading_time_min": 1,
+      "category": "経済",
+      "is_hot": false,
+      "is_advanced": false,
+      "labels": [],
+      "tldr": "産直通販サイト「食べチョク」を運営するビビッドガーデンが、異業種企業の農業参入を支援する新サービスの提供を開始しました。",
+      "why_it_matters": "人手不足や高齢化が続く日本の農業において、異業種からの参入支援が進むことで、新たな販路開拓や産業の活性化につながる可能性が期待されています。",
+      "hn_takeaways": [
+        "2026年12月21日に発表・提供が開始されました。",
+        "品目選定から商品化、販路開拓まで伴走する支援内容となっています。"
+      ],
+      "jargon_buster": [],
+      "lang": "ja",
+      "source_type": "rss",
+      "source_name": "Yahoo!ニュース 経済",
+      "published_at_iso": "2026-12-23T23:00:00+00:00",
+      "translations": {
+        "en": {
+          "title": "Tabechoku operator Vivid Garden supports cross-industry agricultural entry, providing end-to-end guidance from item selection to commercialization and market development (Japan Net Economy Shimbun)",
+          "category": "Economy",
+          "tldr": "Vivid Garden, operator of the direct-to-consumer agriculture site \"Tabechoku,\" has launched a new service supporting cross-industry companies entering the agricultural sector.",
+          "why_it_matters": "In Japan's agricultural sector, which continues to face labor shortages and an aging population, support for entry from other industries is expected to help develop new sales channels and revitalize the industry.",
+          "hn_takeaways": [
+            "The service was announced and launched on December 21, 2026.",
+            "The support structure provides hands-on guidance from item selection to commercialization and market development."
+          ],
+          "jargon_buster": []
+        }
+      }
+    }
+  ],
+  "translations": {
+    "en": {
+      "hot_theme_summary": "Today's domestic reports cover a broad range of developments, spanning major automotive plant renovations, defense and political issues, as well as local government administration, culture, and society."
+    }
+  }
+}
