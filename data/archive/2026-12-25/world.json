@@ -1,0 +1,294 @@
+{
+  "date": "2026-12-25",
+  "display_date": "Friday, December 25",
+  "generated_at": "2026-12-24T23:06:16Z",
+  "lang": "en",
+  "source_type": "rss",
+  "status": "ok",
+  "greeting": "Good Morning",
+  "subtitle": "Top international news today",
+  "hot_theme_summary": "Global developments include a largely holding Christmas ceasefire in Ukraine amid ongoing vigilance, and major US policy announcements on trade, AI chip restrictions, and military support for ICE.",
+  "stories": [
+    {
+      "id": 138404376988495,
+      "rank": 1,
+      "title": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
+      "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno",
+      "domain": "bbc.co.uk",
+      "hn_url": "",
+      "points": 0,
+      "comments_count": 0,
+      "is_rising": false,
+      "reading_time_min": 2,
+      "category": "Conflict",
+      "is_hot": true,
+      "is_advanced": false,
+      "labels": [
+        "Hot Topic"
+      ],
+      "tldr": "Both Ukrainian and Russian leadership report that a Christmas ceasefire is largely holding despite minor violations, prompting calls for an extension.",
+      "why_it_matters": "The tentative holiday truce offers a brief humanitarian reprieve to war-weary citizens and troops along the frontline. Sustaining or extending such a ceasefire could pave the way for more substantive diplomatic negotiations.",
+      "hn_takeaways": [
+        "Ukrainian President Volodymyr Zelenskyy and Russian President Vladimir Putin both acknowledged the truce is mostly respected.",
+        "Zelenskyy described the situation as calm in most sectors, while Putin noted minor violations of no significant consequence.",
+        "Ukraine and its allies are actively calling for an extension of the current ceasefire arrangement."
+      ],
+      "jargon_buster": [],
+      "lang": "en",
+      "source_type": "rss",
+      "source_name": "BBC World",
+      "published_at_iso": "2026-12-24T17:14:35+00:00",
+      "translations": {
+        "ja": {
+          "title": "ウクライナと同盟国による延長の呼びかけの中、ゼレンスキー氏とプーチン氏は休戦が概ね維持されていると表明",
+          "category": "紛争",
+          "tldr": "ウクライナとロシアの指導部は、小規模な違反はあるものの、クリスマス停戦が概ね維持されていると報告し、休戦の延長を求める声が上がっています。",
+          "why_it_matters": "この暫定的な休戦は、戦争に疲弊した前線の市民や軍人に一時的な人道的休息をもたらしています。このような停戦を維持または延長することは、より実質的な外交交渉への道を開く可能性があります。",
+          "hn_takeaways": [
+            "ウクライナのボロディミル・ゼレンスキー大統領とロシアのウラジーミル・プーチン大統領の双方が、休戦が概ね尊重されていることを認めた。",
+            "ゼレンスキー氏はほとんどの地域で状況が平穏であると述べ、プーチン氏は重大な影響のない小規模な違反があったと指摘した。",
+            "ウクライナとその同盟国は、現在の停戦合意の延長を積極的に求めている。"
+          ],
+          "jargon_buster": []
+        }
+      }
+    },
+    {
+      "id": 202263331792186,
+      "rank": 2,
+      "title": "Trump says he will approve crackdown on Chinese access to advanced AI chips",
+      "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military",
+      "domain": "theguardian.com",
+      "hn_url": "",
+      "points": 0,
+      "comments_count": 0,
+      "is_rising": false,
+      "reading_time_min": 2,
+      "category": "Economy",
+      "is_hot": true,
+      "is_advanced": false,
+      "labels": [
+        "Hot Topic"
+      ],
+      "tldr": "President Donald Trump announced he will approve a congressional bill tightening export restrictions on advanced AI chips and chipmaking equipment to China.",
+      "why_it_matters": "This move marks a significant escalation in the ongoing technology and trade rivalry between the US and China, directly targeting critical semiconductor supply chains. It follows intense scrutiny over industry practices and aims to curb Beijing's access to sensitive American tech.",
+      "hn_takeaways": [
+        "The new restrictions on AI chips and equipment were unanimously approved by Congress.",
+        "The legislative push was partly prompted by a recent controversy involving Nvidia CEO Jensen Huang.",
+        "Trump stated he will not veto the bipartisan bill."
+      ],
+      "jargon_buster": [
+        {
+          "term": "AI chips",
+          "meaning": "Specialized semiconductor processors designed to efficiently handle heavy computational tasks required for artificial intelligence and machine learning."
+        }
+      ],
+      "lang": "en",
+      "source_type": "rss",
+      "source_name": "The Guardian",
+      "published_at_iso": "2026-12-24T21:41:34+00:00",
+      "translations": {
+        "ja": {
+          "title": "トランプ氏、中国による高度AIチップへのアクセスを取り締まる法案を承認すると表明",
+          "category": "経済",
+          "tldr": "ドナルド・トランプ大統領は、中国に対する高度なAIチップおよびチップ製造装置の輸出規制を強化する議会法案を承認すると発表しました。",
+          "why_it_matters": "この動きは、米中間の技術・貿易競争における重大なエスカレーションを意味し、重要な半導体サプライチェーンを直接標的にしています。これは、業界慣行に対する激しい監視を受けた後のものであり、米国機密技術への北京のアクセスの抑制を目的としています。",
+          "hn_takeaways": [
+            "AIチップと装置に関する新たな規制は、議会で全会一致で可決された。",
+            "今回の法案提出の背景には、エヌビディア（Nvidia）のジェンスン・フアンCEOをめぐる最近の論争が一部あった。",
+            "トランプ氏は超党派の法案に拒否権を発動しないと述べた。"
+          ],
+          "jargon_buster": [
+            {
+              "term": "AI chips",
+              "meaning": "人工知能や機械学習に必要な高負荷の計算タスクを効率的に処理するために設計された、特殊な半導体プロセッサ。"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 165852550387484,
+      "rank": 3,
+      "title": "Hegseth reportedly approves Pentagon support for ICE deportation flights",
+      "url": "https://www.theguardian.com/us-news/2026/dec/24/hegseth-pentagon-support-for-ice-deportation-flights",
+      "domain": "theguardian.com",
+      "hn_url": "",
+      "points": 0,
+      "comments_count": 0,
+      "is_rising": false,
+      "reading_time_min": 1,
+      "category": "Politics",
+      "is_hot": false,
+      "is_advanced": false,
+      "labels": [],
+      "tldr": "US Defense Secretary Pete Hegseth reportedly approved 800 flight mission hours of Pentagon support for upcoming ICE deportation flights.",
+      "why_it_matters": "Using military aviation assets for domestic immigration enforcement represents a notable intersection of defense resources and civil immigration policy. The internal memo highlights the administration's coordinated efforts to scale up deportation operations next year.",
+      "hn_takeaways": [
+        "An internal Pentagon memo obtained by media outlets confirmed the approval.",
+        "The military brass has sanctioned 800 flight mission hours for transportation support.",
+        "The support is slated to begin next year for US Immigration and Customs Enforcement operations."
+      ],
+      "jargon_buster": [],
+      "lang": "en",
+      "source_type": "rss",
+      "source_name": "The Guardian",
+      "published_at_iso": "2026-12-24T22:56:45+00:00",
+      "translations": {
+        "ja": {
+          "title": "ヘグセス氏、ICE強制送還フライトに対する国防総省の支援を承認したと報じられる",
+          "category": "政治",
+          "tldr": "ピート・ヘグセス米国防長官は、今後のICEの強制送還フライトに対し、国防総省による800飛行時間分の支援を承認したと報じられています。",
+          "why_it_matters": "国内の移民執行に軍の航空資産を使用することは、防衛資源と民間移民政策の顕著な交差点を示しています。この内部メモは、来年の強制送還作戦を拡大するための政権の協調的な取り組みを浮き彫りにしています。",
+          "hn_takeaways": [
+            "メディアが入手した国防総省の内部メモによって承認が確認された。",
+            "軍幹部は輸送支援のために800の飛行ミッション時間を認可した。",
+            "この支援は、米国移民税関捜査局（ICE）の作戦向けに来年から開始される予定である。"
+          ],
+          "jargon_buster": []
+        }
+      }
+    },
+    {
+      "id": 119369115713549,
+      "rank": 4,
+      "title": "Christmas storm brings snow and rain and threatens US holiday travelers",
+      "url": "https://www.theguardian.com/us-news/2026/dec/24/christmas-storm-us",
+      "domain": "theguardian.com",
+      "hn_url": "",
+      "points": 0,
+      "comments_count": 0,
+      "is_rising": false,
+      "reading_time_min": 1,
+      "category": "Science",
+      "is_hot": false,
+      "is_advanced": false,
+      "labels": [],
+      "tldr": "A powerful Christmas Eve storm caused widespread travel chaos across the US, delaying tens of thousands of flights and threatening holiday travelers with heavy rain and blizzard conditions.",
+      "why_it_matters": "Severe weather during major holiday travel windows severely impacts millions of citizens, testing the resilience of national transportation infrastructure. In addition to flight cancellations, the storm brings localized flooding risks to the north-east.",
+      "hn_takeaways": [
+        "Tens of thousands of flights were delayed nationwide due to the stormy conditions.",
+        "The midwest faced blizzard-like conditions while the north-east braced for heavy rain and potential flooding.",
+        "The disruptions hit during one of the busiest travel periods of the year."
+      ],
+      "jargon_buster": [],
+      "lang": "en",
+      "source_type": "rss",
+      "source_name": "The Guardian",
+      "published_at_iso": "2026-12-24T22:30:27+00:00",
+      "translations": {
+        "ja": {
+          "title": "クリスマス嵐が雪と雨をもたらし、米国のホリデー旅行者に脅威",
+          "category": "科学",
+          "tldr": "クリスマスイブの強力な嵐により、全米で広範囲にわたる旅行の混乱が発生し、数万便のフライトが遅延したほか、大雨や吹雪がホリデー旅行者を脅かしています。",
+          "why_it_matters": "主要なホリデー旅行シーズン中の悪天候は数百万人の市民に深刻な影響を与え、国の交通インフラの回復力を試します。フライトの欠航に加え、この嵐は北東部において局地的な洪水のリスクをもたらしています。",
+          "hn_takeaways": [
+            "荒天のため、全米で数万便のフライトに遅延が生じた。",
+            "中西部が吹雪に見舞われる一方、北東部は大雨と洪水への警戒を強いられた。",
+            "今回の混乱は、年間で最も混雑する旅行期間の一つに発生した。"
+          ],
+          "jargon_buster": []
+        }
+      }
+    },
+    {
+      "id": 170126847879451,
+      "rank": 5,
+      "title": "26 Bolivian miners trapped by El Niño floods rescued after two days underground",
+      "url": "https://www.theguardian.com/world/2026/dec/24/bolivian-miners-trapped-by-el-nino-floods-rescued-after-two-days-underground",
+      "domain": "theguardian.com",
+      "hn_url": "",
+      "points": 0,
+      "comments_count": 0,
+      "is_rising": false,
+      "reading_time_min": 2,
+      "category": "Economy",
+      "is_hot": false,
+      "is_advanced": false,
+      "labels": [],
+      "tldr": "Twenty-six Bolivian miners were successfully rescued after spending two days trapped underground by El Niño-driven flash floods, though one miner tragically died.",
+      "why_it_matters": "Extreme weather events linked to climate patterns like El Niño continue to pose severe safety risks to industrial workers in vulnerable regions. The incident underscores the dangers rising floodwaters present to subterranean operations.",
+      "hn_takeaways": [
+        "Military divers helped rescue the trapped workers from the San Lorenzo de Luriacani mine in Sorata.",
+        "The goldmine flooded after a nearby river overflowed due to heavy rains.",
+        "The miners were trapped for nearly two days before being brought to safety."
+      ],
+      "jargon_buster": [
+        {
+          "term": "El Niño",
+          "meaning": "A climate pattern characterized by the warming of surface waters in the eastern Pacific Ocean, which heavily influences global weather patterns and precipitation."
+        }
+      ],
+      "lang": "en",
+      "source_type": "rss",
+      "source_name": "The Guardian",
+      "published_at_iso": "2026-12-24T15:23:55+00:00",
+      "translations": {
+        "ja": {
+          "title": "エルニーニョ現象による洪水で地下に閉じ込められていたボリビアの鉱山労働者26人、2日ぶりに救出",
+          "category": "経済",
+          "tldr": "エルニーニョ現象による鉄砲水で地下に2日間閉じ込められていたボリビアの鉱山労働者26人が無事救出されましたが、残念ながら1人が死亡しました。",
+          "why_it_matters": "エルニーニョのような気候パターンに関連する極端な気象イベントは、脆弱な地域の産業労働者に深刻な安全上のリスクをもたらし続けています。この事件は、増水する洪水が地下作業にもたらす危険性を浮き彫りにしています。",
+          "hn_takeaways": [
+            "軍のダイバーが、ソラタにあるサン・ロレンソ・デ・ルリアカニ鉱山から閉じ込められた労働者の救助を支援した。",
+            "大雨により近隣の川が氾濫し、金鉱が浸水した。",
+            "鉱山労働者たちは安全な場所に連れ出されるまで約2日間閉じ込められていた。"
+          ],
+          "jargon_buster": [
+            {
+              "term": "El Niño",
+              "meaning": "太平洋東部の水温上昇を特徴とする気候パターンであり、世界の気候や降水量に大きな影響を与えます。"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 72129733844537,
+      "rank": 6,
+      "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
+      "url": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo",
+      "domain": "bbc.co.uk",
+      "hn_url": "",
+      "points": 0,
+      "comments_count": 0,
+      "is_rising": false,
+      "reading_time_min": 1,
+      "category": "Conflict",
+      "is_hot": false,
+      "is_advanced": false,
+      "labels": [],
+      "tldr": "At least 19 people were killed in a suicide bombing targeting a funeral in Pakistan's Khyber Pakhtunkhwa province.",
+      "why_it_matters": "The deadly attack highlights persistent security challenges and extremist violence in Pakistan's border regions. Local authorities fear the casualty count may rise as rescue operations and investigations continue.",
+      "hn_takeaways": [
+        "The explosion occurred during a funeral gathering in the Khyber Pakhtunkhwa province.",
+        "At least 19 people have been confirmed dead.",
+        "Local media reports indicate the death toll could increase."
+      ],
+      "jargon_buster": [],
+      "lang": "en",
+      "source_type": "rss",
+      "source_name": "BBC World",
+      "published_at_iso": "2026-12-24T15:31:12+00:00",
+      "translations": {
+        "ja": {
+          "title": "パキスタンの葬儀での自爆テロにより、少なくとも19人が死亡",
+          "category": "紛争",
+          "tldr": "パキスタンのカイバル・パクトゥンクワ州で行われていた葬儀を狙った自爆テロにより、少なくとも19人が死亡しました。",
+          "why_it_matters": "この致命的な攻撃は、パキスタンの国境地域における根強い治安上の課題と過激派の暴力を浮き彫りにしています。救助活動や調査が継続される中、地元当局は死者数がさらに増加することを懸念しています。",
+          "hn_takeaways": [
+            "爆発はカイバル・パクトゥンクワ州の葬儀の参列中に発生した。",
+            "少なくとも19人の死亡が確認されている。",
+            "現地メディアの報道によると、死者数はさらに増加する可能性がある。"
+          ],
+          "jargon_buster": []
+        }
+      }
+    }
+  ],
+  "translations": {
+    "ja": {
+      "hot_theme_summary": "ウクライナにおけるクリスマス停戦の概ねの遵守と警戒態勢の継続に加え、貿易、AIチップ規制、ICE（移民税関捜査局）への軍事支援に関する米国の主要な政策発表が世界的な動向となっています。"
+    }
+  }
+}

@@ -1,19 +1,19 @@
 {
-  "date": "2026-12-24",
-  "display_date": "Thursday, December 24",
-  "generated_at": "2026-12-23T23:03:20Z",
+  "date": "2026-12-25",
+  "display_date": "Friday, December 25",
+  "generated_at": "2026-12-24T23:06:16Z",
   "lang": "en",
   "source_type": "rss",
   "status": "ok",
   "greeting": "Good Morning",
   "subtitle": "Top international news today",
-  "hot_theme_summary": "Global conflicts and diplomatic talks take center stage as severe weather disruptions impact major holiday travel across regions.",
+  "hot_theme_summary": "Global developments include a largely holding Christmas ceasefire in Ukraine amid ongoing vigilance, and major US policy announcements on trade, AI chip restrictions, and military support for ICE.",
   "stories": [
     {
-      "id": 208609045126975,
+      "id": 138404376988495,
       "rank": 1,
-      "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
-      "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo",
+      "title": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
+      "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno",
       "domain": "bbc.co.uk",
       "hn_url": "",
       "points": 0,
@@ -26,79 +26,135 @@
       "labels": [
         "Hot Topic"
       ],
-      "tldr": "Russian strikes killed at least 14 people across Ukraine, including a family in Zaporizhzhia, while a sustained attack on Kyiv cut power to thousands just as a Christmas ceasefire approached.",
-      "why_it_matters": "The deadly escalations highlight the persistent vulnerability of Ukrainian civilians to infrastructure and residential attacks even as holiday ceasefires are discussed. These developments continue to test international resolve and defensive capabilities as diplomatic pressures mount.",
+      "tldr": "Both Ukrainian and Russian leadership report that a Christmas ceasefire is largely holding despite minor violations, prompting calls for an extension.",
+      "why_it_matters": "The tentative holiday truce offers a brief humanitarian reprieve to war-weary citizens and troops along the frontline. Sustaining or extending such a ceasefire could pave the way for more substantive diplomatic negotiations.",
       "hn_takeaways": [
-        "At least 14 people were killed in the latest strikes, including a mother and her two daughters in Zaporizhzhia.",
-        "A sustained attack on Kyiv damaged homes and a kindergarten, cutting power to thousands ahead of a potential ceasefire."
+        "Ukrainian President Volodymyr Zelenskyy and Russian President Vladimir Putin both acknowledged the truce is mostly respected.",
+        "Zelenskyy described the situation as calm in most sectors, while Putin noted minor violations of no significant consequence.",
+        "Ukraine and its allies are actively calling for an extension of the current ceasefire arrangement."
       ],
       "jargon_buster": [],
       "lang": "en",
       "source_type": "rss",
       "source_name": "BBC World",
-      "published_at_iso": "2026-12-23T18:43:15+00:00",
+      "published_at_iso": "2026-12-24T17:14:35+00:00",
       "translations": {
         "ja": {
-          "title": "クリスマス停戦の接近中、ロシア軍の攻撃によりウクライナで少なくとも14人が死亡",
-          "category": "Conflict",
-          "tldr": "クリスマス停戦が近づく中、ウクライナ各地でロシア軍の攻撃によりザポリージャの家族を含む少なくとも14人が死亡し、キエフへの継続的な攻撃により数千世帯で停電が発生しました。",
-          "why_it_matters": "この致命的なエスカレーションは、ホリデー停戦の議論が行われている最中でも、ウクライナの民間人がインフラや住宅への攻撃に対して依然として脆弱であることを浮き彫りにしています。外交的圧力が強まる中、これらの動向は国際社会の決意と防衛能力を引き続き試すものとなっています。",
+          "title": "ウクライナと同盟国による延長の呼びかけの中、ゼレンスキー氏とプーチン氏は休戦が概ね維持されていると表明",
+          "category": "紛争",
+          "tldr": "ウクライナとロシアの指導部は、小規模な違反はあるものの、クリスマス停戦が概ね維持されていると報告し、休戦の延長を求める声が上がっています。",
+          "why_it_matters": "この暫定的な休戦は、戦争に疲弊した前線の市民や軍人に一時的な人道的休息をもたらしています。このような停戦を維持または延長することは、より実質的な外交交渉への道を開く可能性があります。",
           "hn_takeaways": [
-            "最新の攻撃により、ザポリージャの母親と2人の娘を含む少なくとも14人が死亡しました。",
-            "キエフへの執拗な攻撃により住宅や幼稚園が損壊し、停戦の可能性を前に数千世帯が停電しました。"
+            "ウクライナのボロディミル・ゼレンスキー大統領とロシアのウラジーミル・プーチン大統領の双方が、休戦が概ね尊重されていることを認めた。",
+            "ゼレンスキー氏はほとんどの地域で状況が平穏であると述べ、プーチン氏は重大な影響のない小規模な違反があったと指摘した。",
+            "ウクライナとその同盟国は、現在の停戦合意の延長を積極的に求めている。"
           ],
           "jargon_buster": []
         }
       }
     },
     {
-      "id": 211280823556517,
+      "id": 202263331792186,
       "rank": 2,
-      "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
-      "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o",
-      "domain": "bbc.co.uk",
+      "title": "Trump says he will approve crackdown on Chinese access to advanced AI chips",
+      "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military",
+      "domain": "theguardian.com",
       "hn_url": "",
       "points": 0,
       "comments_count": 0,
       "is_rising": false,
       "reading_time_min": 2,
-      "category": "Politics",
+      "category": "Economy",
       "is_hot": true,
       "is_advanced": false,
       "labels": [
         "Hot Topic"
       ],
-      "tldr": "US President Trump stated there are no immediate plans for further military action in Iran following his first meeting with Israel's new prime minister, Gadi Eisenkot.",
-      "why_it_matters": "The high-level meeting between the US president and Israel's new premier directly shapes regional security dynamics in the Middle East. President Trump's remarks about pausing further military steps offer a brief window of stability amid ongoing regional tensions.",
+      "tldr": "President Donald Trump announced he will approve a congressional bill tightening export restrictions on advanced AI chips and chipmaking equipment to China.",
+      "why_it_matters": "This move marks a significant escalation in the ongoing technology and trade rivalry between the US and China, directly targeting critical semiconductor supply chains. It follows intense scrutiny over industry practices and aims to curb Beijing's access to sensitive American tech.",
       "hn_takeaways": [
-        "Israeli Prime Minister Gadi Eisenkot met with Donald Trump for the first time since taking office.",
-        "Eisenkot described Trump as the 'best friend of Israel' during their discussions."
+        "The new restrictions on AI chips and equipment were unanimously approved by Congress.",
+        "The legislative push was partly prompted by a recent controversy involving Nvidia CEO Jensen Huang.",
+        "Trump stated he will not veto the bipartisan bill."
+      ],
+      "jargon_buster": [
+        {
+          "term": "AI chips",
+          "meaning": "Specialized semiconductor processors designed to efficiently handle heavy computational tasks required for artificial intelligence and machine learning."
+        }
+      ],
+      "lang": "en",
+      "source_type": "rss",
+      "source_name": "The Guardian",
+      "published_at_iso": "2026-12-24T21:41:34+00:00",
+      "translations": {
+        "ja": {
+          "title": "トランプ氏、中国による高度AIチップへのアクセスを取り締まる法案を承認すると表明",
+          "category": "経済",
+          "tldr": "ドナルド・トランプ大統領は、中国に対する高度なAIチップおよびチップ製造装置の輸出規制を強化する議会法案を承認すると発表しました。",
+          "why_it_matters": "この動きは、米中間の技術・貿易競争における重大なエスカレーションを意味し、重要な半導体サプライチェーンを直接標的にしています。これは、業界慣行に対する激しい監視を受けた後のものであり、米国機密技術への北京のアクセスの抑制を目的としています。",
+          "hn_takeaways": [
+            "AIチップと装置に関する新たな規制は、議会で全会一致で可決された。",
+            "今回の法案提出の背景には、エヌビディア（Nvidia）のジェンスン・フアンCEOをめぐる最近の論争が一部あった。",
+            "トランプ氏は超党派の法案に拒否権を発動しないと述べた。"
+          ],
+          "jargon_buster": [
+            {
+              "term": "AI chips",
+              "meaning": "人工知能や機械学習に必要な高負荷の計算タスクを効率的に処理するために設計された、特殊な半導体プロセッサ。"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 165852550387484,
+      "rank": 3,
+      "title": "Hegseth reportedly approves Pentagon support for ICE deportation flights",
+      "url": "https://www.theguardian.com/us-news/2026/dec/24/hegseth-pentagon-support-for-ice-deportation-flights",
+      "domain": "theguardian.com",
+      "hn_url": "",
+      "points": 0,
+      "comments_count": 0,
+      "is_rising": false,
+      "reading_time_min": 1,
+      "category": "Politics",
+      "is_hot": false,
+      "is_advanced": false,
+      "labels": [],
+      "tldr": "US Defense Secretary Pete Hegseth reportedly approved 800 flight mission hours of Pentagon support for upcoming ICE deportation flights.",
+      "why_it_matters": "Using military aviation assets for domestic immigration enforcement represents a notable intersection of defense resources and civil immigration policy. The internal memo highlights the administration's coordinated efforts to scale up deportation operations next year.",
+      "hn_takeaways": [
+        "An internal Pentagon memo obtained by media outlets confirmed the approval.",
+        "The military brass has sanctioned 800 flight mission hours for transportation support.",
+        "The support is slated to begin next year for US Immigration and Customs Enforcement operations."
       ],
       "jargon_buster": [],
       "lang": "en",
       "source_type": "rss",
-      "source_name": "BBC World",
-      "published_at_iso": "2026-12-23T15:26:37+00:00",
+      "source_name": "The Guardian",
+      "published_at_iso": "2026-12-24T22:56:45+00:00",
       "translations": {
         "ja": {
-          "title": "アイゼンコット氏との会談後、イランに対する追加の軍事行動の即時計画はないとトランプ氏が表明",
-          "category": "Politics",
-          "tldr": "トランプ米大統領は、イスラエルの新首相ガディ・アイゼンコット氏との初会談後、イランに対するさらなる軍事行動の即時計画はないと述べました。",
-          "why_it_matters": "米大統領とイスラエルの新首相による高官会談は、中東の地域安全保障の動向を直接形作るものです。さらなる軍事措置を一時停止するというトランプ大統領の発言は、緊迫する地域情勢の中で一時的な安定の窓口を提供しています。",
+          "title": "ヘグセス氏、ICE強制送還フライトに対する国防総省の支援を承認したと報じられる",
+          "category": "政治",
+          "tldr": "ピート・ヘグセス米国防長官は、今後のICEの強制送還フライトに対し、国防総省による800飛行時間分の支援を承認したと報じられています。",
+          "why_it_matters": "国内の移民執行に軍の航空資産を使用することは、防衛資源と民間移民政策の顕著な交差点を示しています。この内部メモは、来年の強制送還作戦を拡大するための政権の協調的な取り組みを浮き彫りにしています。",
           "hn_takeaways": [
-            "イスラエルのガディ・アイゼンコット首相が、就任以来初めてドナルド・トランプ氏と会談しました。",
-            "アイゼンコット氏は協議の中で、トランプ氏を「イスラエルの最高の友人」と表現しました。"
+            "メディアが入手した国防総省の内部メモによって承認が確認された。",
+            "軍幹部は輸送支援のために800の飛行ミッション時間を認可した。",
+            "この支援は、米国移民税関捜査局（ICE）の作戦向けに来年から開始される予定である。"
           ],
           "jargon_buster": []
         }
       }
     },
     {
-      "id": 35108559524772,
-      "rank": 3,
-      "title": "Severe weather sweeps across US on busiest travel day before Christmas",
-      "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo",
-      "domain": "bbc.co.uk",
+      "id": 119369115713549,
+      "rank": 4,
+      "title": "Christmas storm brings snow and rain and threatens US holiday travelers",
+      "url": "https://www.theguardian.com/us-news/2026/dec/24/christmas-storm-us",
+      "domain": "theguardian.com",
       "hn_url": "",
       "points": 0,
       "comments_count": 0,
@@ -108,106 +164,122 @@
       "is_hot": false,
       "is_advanced": false,
       "labels": [],
-      "tldr": "Severe weather systems, including blizzard warnings in the central US and the threat of tornadoes in the south, disrupted travel on the busiest day before Christmas.",
-      "why_it_matters": "Holiday logistics and public safety are severely impacted when major weather events hit during peak travel windows. Millions of travelers face delays and hazardous conditions as meteorologists track overlapping winter storms and severe storm threats.",
+      "tldr": "A powerful Christmas Eve storm caused widespread travel chaos across the US, delaying tens of thousands of flights and threatening holiday travelers with heavy rain and blizzard conditions.",
+      "why_it_matters": "Severe weather during major holiday travel windows severely impacts millions of citizens, testing the resilience of national transportation infrastructure. In addition to flight cancellations, the storm brings localized flooding risks to the north-east.",
       "hn_takeaways": [
-        "Blizzard warnings affect large portions of the central United States.",
-        "The southern region faces risks of flash flooding and tornadoes on the busiest travel day of the year."
+        "Tens of thousands of flights were delayed nationwide due to the stormy conditions.",
+        "The midwest faced blizzard-like conditions while the north-east braced for heavy rain and potential flooding.",
+        "The disruptions hit during one of the busiest travel periods of the year."
       ],
       "jargon_buster": [],
       "lang": "en",
       "source_type": "rss",
-      "source_name": "BBC World",
-      "published_at_iso": "2026-12-23T22:16:20+00:00",
+      "source_name": "The Guardian",
+      "published_at_iso": "2026-12-24T22:30:27+00:00",
       "translations": {
         "ja": {
-          "title": "クリスマスイブ直前の最大の移動日に、全米で悪天候が猛威",
-          "category": "Science",
-          "tldr": "米国中心部での吹雪警報や南部での竜巻の脅威など、厳しい気象システムにより、クリスマス前の最も混雑する日の移動が混乱しました。",
-          "why_it_matters": "ピーク時の移動期間に大規模な気象イベントが発生すると、ホリデールジスティクスや公共の安全に深刻な影響が及びます。気象学者が重なり合う冬の嵐や悪天候の脅威を追跡する中、何百万人もの旅行者が遅延や危険な状況に直面しています。",
+          "title": "クリスマス嵐が雪と雨をもたらし、米国のホリデー旅行者に脅威",
+          "category": "科学",
+          "tldr": "クリスマスイブの強力な嵐により、全米で広範囲にわたる旅行の混乱が発生し、数万便のフライトが遅延したほか、大雨や吹雪がホリデー旅行者を脅かしています。",
+          "why_it_matters": "主要なホリデー旅行シーズン中の悪天候は数百万人の市民に深刻な影響を与え、国の交通インフラの回復力を試します。フライトの欠航に加え、この嵐は北東部において局地的な洪水のリスクをもたらしています。",
           "hn_takeaways": [
-            "米国中部の大規模な地域に吹雪警報が発令されています。",
-            "南部地域では、年間で最も混雑する移動日に急な洪水や竜巻のリスクに直面しています。"
+            "荒天のため、全米で数万便のフライトに遅延が生じた。",
+            "中西部が吹雪に見舞われる一方、北東部は大雨と洪水への警戒を強いられた。",
+            "今回の混乱は、年間で最も混雑する旅行期間の一つに発生した。"
           ],
           "jargon_buster": []
         }
       }
     },
     {
-      "id": 65682055156007,
-      "rank": 4,
-      "title": "SpaceX says it slowed Starlink in Ukraine over unauthorised drone use",
-      "url": "https://www.theguardian.com/science/2026/dec/23/spacex-starlink-ukraine-drone-use",
+      "id": 170126847879451,
+      "rank": 5,
+      "title": "26 Bolivian miners trapped by El Niño floods rescued after two days underground",
+      "url": "https://www.theguardian.com/world/2026/dec/24/bolivian-miners-trapped-by-el-nino-floods-rescued-after-two-days-underground",
       "domain": "theguardian.com",
       "hn_url": "",
       "points": 0,
       "comments_count": 0,
       "is_rising": false,
       "reading_time_min": 2,
-      "category": "Technology",
+      "category": "Economy",
       "is_hot": false,
       "is_advanced": false,
       "labels": [],
-      "tldr": "SpaceX confirmed it temporarily slowed Ukraine's access to Starlink satellite internet in October due to unauthorized drone usage.",
-      "why_it_matters": "The dispute underscores the complex operational and political challenges of relying on commercial satellite networks for military applications. It highlights the sensitive boundary between commercial service provisions and sovereign wartime operations.",
+      "tldr": "Twenty-six Bolivian miners were successfully rescued after spending two days trapped underground by El Niño-driven flash floods, though one miner tragically died.",
+      "why_it_matters": "Extreme weather events linked to climate patterns like El Niño continue to pose severe safety risks to industrial workers in vulnerable regions. The incident underscores the dangers rising floodwaters present to subterranean operations.",
       "hn_takeaways": [
-        "SpaceX imposed speed limits on Starlink connections over unauthorized drone use.",
-        "The restrictions triggered a diplomatic and public dispute involving Volodymyr Zelenskyy, the White House, and Elon Musk."
+        "Military divers helped rescue the trapped workers from the San Lorenzo de Luriacani mine in Sorata.",
+        "The goldmine flooded after a nearby river overflowed due to heavy rains.",
+        "The miners were trapped for nearly two days before being brought to safety."
       ],
-      "jargon_buster": [],
+      "jargon_buster": [
+        {
+          "term": "El Niño",
+          "meaning": "A climate pattern characterized by the warming of surface waters in the eastern Pacific Ocean, which heavily influences global weather patterns and precipitation."
+        }
+      ],
       "lang": "en",
       "source_type": "rss",
       "source_name": "The Guardian",
-      "published_at_iso": "2026-12-23T19:28:27+00:00",
+      "published_at_iso": "2026-12-24T15:23:55+00:00",
       "translations": {
         "ja": {
-          "title": "スペースX、ウクライナでの無断ドローン使用を受けスターリンクを減速させたと発表",
-          "category": "Technology",
-          "tldr": "スペースXは、ウクライナによる無許可のドローン使用のため、10月にスターリンク衛星インターネットへの同国のアクセスを一時的に制限したことを確認しました。",
-          "why_it_matters": "この問題は、軍事利用のために商業衛星ネットワークに依存することの複雑な運用上および政治的課題を浮き彫りにしています。商業サービスの提供と主権国家の戦時中の運用との間の微妙な境界線を際立たせています。",
+          "title": "エルニーニョ現象による洪水で地下に閉じ込められていたボリビアの鉱山労働者26人、2日ぶりに救出",
+          "category": "経済",
+          "tldr": "エルニーニョ現象による鉄砲水で地下に2日間閉じ込められていたボリビアの鉱山労働者26人が無事救出されましたが、残念ながら1人が死亡しました。",
+          "why_it_matters": "エルニーニョのような気候パターンに関連する極端な気象イベントは、脆弱な地域の産業労働者に深刻な安全上のリスクをもたらし続けています。この事件は、増水する洪水が地下作業にもたらす危険性を浮き彫りにしています。",
           "hn_takeaways": [
-            "スペースXは、無許可のドローン使用をめぐり、スターリンクの接続に速度制限を課しました。",
-            "この制限措置により、ウラジーミル・ゼレンスキー氏、ホワイトハウス、イーロン・マスク氏を巻き込んだ外交的および公的な論争を引き起こしました。"
+            "軍のダイバーが、ソラタにあるサン・ロレンソ・デ・ルリアカニ鉱山から閉じ込められた労働者の救助を支援した。",
+            "大雨により近隣の川が氾濫し、金鉱が浸水した。",
+            "鉱山労働者たちは安全な場所に連れ出されるまで約2日間閉じ込められていた。"
           ],
-          "jargon_buster": []
+          "jargon_buster": [
+            {
+              "term": "El Niño",
+              "meaning": "太平洋東部の水温上昇を特徴とする気候パターンであり、世界の気候や降水量に大きな影響を与えます。"
+            }
+          ]
         }
       }
     },
     {
-      "id": 145597706696381,
-      "rank": 5,
-      "title": "Kenya declares itself free of Ebola after 42 days with no new cases",
-      "url": "https://www.bbc.co.uk/news/articles/cqm22902kn23o",
+      "id": 72129733844537,
+      "rank": 6,
+      "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
+      "url": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo",
       "domain": "bbc.co.uk",
       "hn_url": "",
       "points": 0,
       "comments_count": 0,
       "is_rising": false,
       "reading_time_min": 1,
-      "category": "Health",
+      "category": "Conflict",
       "is_hot": false,
       "is_advanced": false,
       "labels": [],
-      "tldr": "Kenya officially declared itself free of Ebola after passing 42 days without recording any new cases.",
-      "why_it_matters": "Successfully containing an outbreak demonstrates the effectiveness of coordinated public health responses and monitoring protocols in preventing widespread epidemics. Kenya's outbreak ultimately totaled nine cases and two deaths, all linked to the initial infection.",
+      "tldr": "At least 19 people were killed in a suicide bombing targeting a funeral in Pakistan's Khyber Pakhtunkhwa province.",
+      "why_it_matters": "The deadly attack highlights persistent security challenges and extremist violence in Pakistan's border regions. Local authorities fear the casualty count may rise as rescue operations and investigations continue.",
       "hn_takeaways": [
-        "Kenya reached the crucial 42-day milestone with zero new Ebola infections.",
-        "The total outbreak was limited to nine cases and two deaths."
+        "The explosion occurred during a funeral gathering in the Khyber Pakhtunkhwa province.",
+        "At least 19 people have been confirmed dead.",
+        "Local media reports indicate the death toll could increase."
       ],
       "jargon_buster": [],
       "lang": "en",
       "source_type": "rss",
       "source_name": "BBC World",
-      "published_at_iso": "2026-12-23T11:09:01+00:00",
+      "published_at_iso": "2026-12-24T15:31:12+00:00",
       "translations": {
         "ja": {
-          "title": "ケニア、新規感染者ゼロが42日続きエボラ出血熱からの脱却を宣言",
-          "category": "Health",
-          "tldr": "ケニアは、新規感染者の記録がないまま42日間が経過し、公式にエボラ出血熱からの解放を宣言しました。",
-          "why_it_matters": "流行の封鎖に成功したことは、広範な流行を防ぐ上での協調的な公衆衛生対応とモニタリングプロトコルの有効性を示しています。ケニアでの今回の流行は、最終的に最初の感染に関連した合計9人の感染と2人の死亡にとどまりました。",
+          "title": "パキスタンの葬儀での自爆テロにより、少なくとも19人が死亡",
+          "category": "紛争",
+          "tldr": "パキスタンのカイバル・パクトゥンクワ州で行われていた葬儀を狙った自爆テロにより、少なくとも19人が死亡しました。",
+          "why_it_matters": "この致命的な攻撃は、パキスタンの国境地域における根強い治安上の課題と過激派の暴力を浮き彫りにしています。救助活動や調査が継続される中、地元当局は死者数がさらに増加することを懸念しています。",
           "hn_takeaways": [
-            "ケニアは新規のエボラ感染者ゼロという重要な42日間のマイルストーンを達成しました。",
-            "今回の流行は合計9人の感染と2人の死亡にとどまりました。"
+            "爆発はカイバル・パクトゥンクワ州の葬儀の参列中に発生した。",
+            "少なくとも19人の死亡が確認されている。",
+            "現地メディアの報道によると、死者数はさらに増加する可能性がある。"
           ],
           "jargon_buster": []
         }
@@ -216,7 +288,7 @@
   ],
   "translations": {
     "ja": {
-      "hot_theme_summary": "世界各地で紛争や外交交渉が注目を集める中、悪天候がホリデーシーズンの大がかりな移動に深刻な影響を与えています。"
+      "hot_theme_summary": "ウクライナにおけるクリスマス停戦の概ねの遵守と警戒態勢の継続に加え、貿易、AIチップ規制、ICE（移民税関捜査局）への軍事支援に関する米国の主要な政策発表が世界的な動向となっています。"
     }
   }
 }

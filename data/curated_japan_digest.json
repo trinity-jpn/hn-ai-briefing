@@ -1,61 +1,63 @@
 {
-  "date": "2026-12-24",
-  "display_date": "Thursday, December 24",
-  "generated_at": "2026-12-23T23:03:20Z",
+  "date": "2026-12-25",
+  "display_date": "Friday, December 25",
+  "generated_at": "2026-12-24T23:06:16Z",
   "lang": "ja",
   "source_type": "rss",
   "status": "ok",
   "greeting": "おはようございます",
   "subtitle": "今日の日本の主要ニュース",
-  "hot_theme_summary": "本日は、自動車業界の大型工場改修や防衛・政治問題に関する重大なニュースから、地域行政や文化・社会の話題まで幅広い国内の動向が報じられています。",
+  "hot_theme_summary": "本日は、国土交通省による置き配のガイドライン公表に伴う利用者リスクの議論や、陸上自衛隊員死亡事件をめぐる政治・社会的な波紋、そして冬型の気圧配置による全国的な寒波や為替動向など、国内の重要ニュースが多岐にわたって報じられています。",
   "stories": [
     {
-      "id": 279282005107712,
+      "id": 247144156005103,
       "rank": 1,
-      "title": "トヨタが元町工場を「老朽革新」、2029年に生産を停止し再開は2033年(MONOist)",
-      "url": "https://news.yahoo.co.jp/articles/d0abc387a86d5d74e1ef10292967943f7360e7b7?source=rss",
+      "title": "置き配「配達済み」なのに荷物がない…盗難や破損も原則利用者リスクへ 国交省指針は“自己責任”重視も、現場では「誤配・写真なし」トラブル発生の実態(弁護士JPニュース)",
+      "url": "https://news.yahoo.co.jp/articles/e7aa8aa98eaa25db6d880abbeb1249e51cc38527?source=rss",
       "domain": "news.yahoo.co.jp",
       "hn_url": "",
       "points": 0,
       "comments_count": 0,
       "is_rising": false,
       "reading_time_min": 2,
-      "category": "経済",
+      "category": "社会",
       "is_hot": true,
       "is_advanced": false,
       "labels": [
         "Hot Topic"
       ],
-      "tldr": "トヨタ自動車は中核工場の1つである元町工場の量産ライン全面改修を決定し、2029年に生産を一時停止すると発表しました。",
-      "why_it_matters": "トヨタの中核拠点である元町工場の大規模な老朽革新は、将来的な生産体制や電動化・次世代車への対応に向けた重要な布石となります。2033年の再開予定まで長期間の停止を伴うため、サプライチェーンや地域経済への影響も注目されます。",
+      "tldr": "国土交通省が発表した「置き配」に関するガイドラインで、盗難や破損が原則として利用者リスクとなる方針が示され、現場でのトラブルや自己責任論をめぐり議論を呼んでいます。",
+      "why_it_matters": "ネット通販の普及により日常のインフラとなった置き配において、トラブル発生時の責任の所在が明確化される一方で、現場の実態との乖離や利用者への負担増が懸念されています。今後の運送業界と消費者の双方に大きな影響を与える重要な指針となります。",
       "hn_takeaways": [
-        "2026年12月23日にトヨタ自動車が正式に発表した内容です。",
-        "2029年に生産を停止し、2033年の再開を予定しています。"
+        "国土交通省が発表した新しい置き配ガイドラインのポイント",
+        "「配達完了」の通知や画像があっても荷物がない場合のトラブル実態",
+        "原則として利用者リスクとされることに対する現場や専門家の見方"
       ],
       "jargon_buster": [],
       "lang": "ja",
       "source_type": "rss",
-      "source_name": "Yahoo!ニュース 経済",
-      "published_at_iso": "2026-12-23T23:00:16+00:00",
+      "source_name": "Yahoo!ニュース 国内",
+      "published_at_iso": "2026-12-24T22:43:00+00:00",
       "translations": {
         "en": {
-          "title": "Toyota to overhaul Motomachi plant, suspending production in 2029 with restart slated for 2033 (MONOist)",
-          "category": "Economy",
-          "tldr": "Toyota Motor Corporation has decided to completely overhaul the mass-production lines at its core Motomachi plant, announcing a temporary suspension of production in 2029.",
-          "why_it_matters": "This major modernization of the Motomachi plant, a key Toyota facility, serves as a crucial stepping stone for future production systems and the transition to electrification and next-generation vehicles. Because it involves a long-term suspension until the planned restart in 2033, its impact on the supply chain and local economy is drawing significant attention.",
+          "title": "Package marked 'delivered' but missing: theft and damage to generally become user risk under new Ministry of Land, Infrastructure, Transport and Tourism guidelines prioritizing 'self-responsibility,' amid reality of on-the-ground issues like misdeliveries and missing photos",
+          "category": "Society",
+          "tldr": "New guidelines issued by the Ministry of Land, Infrastructure, Transport and Tourism regarding unattended deliveries state that theft and damage will, as a principle, be treated as user risk, sparking debate over on-the-ground friction and the emphasis on personal responsibility.",
+          "why_it_matters": "As unattended deliveries have become a daily infrastructure necessity due to the proliferation of e-commerce, the clarification of liability when problems occur raises concerns over divergence from actual field realities and increased burdens on consumers. This is an important guideline that will significantly impact both the logistics industry and shoppers.",
           "hn_takeaways": [
-            "This was officially announced by Toyota Motor Corporation on December 23, 2026.",
-            "Production is set to be suspended in 2029, with operations scheduled to resume in 2033."
+            "Key points of the new unattended delivery guidelines announced by the Ministry of Land, Infrastructure, Transport and Tourism",
+            "The reality of troubles where packages are missing despite 'delivery complete' notifications or photos",
+            "Perspectives from the field and experts regarding the principle that risks fall on the user"
           ],
           "jargon_buster": []
         }
       }
     },
     {
-      "id": 91124128172676,
+      "id": 95745804011257,
       "rank": 2,
-      "title": "石破前首相、自衛隊の厳しい訓練に...「実戦に耐えられないと考える人もいるなら、訓練全体を見直す必要がある」(J-CASTニュース)",
-      "url": "https://news.yahoo.co.jp/articles/ff4ea4517db4b473e0aaded6a3e3f6a654b083f1?source=rss",
+      "title": "小泉防衛相の「底の浅さが露呈」 陸自隊員死亡事件で揺らぐ“首相への道”…かつてのライバル・高市首相の「思惑」は(AERA DIGITAL)",
+      "url": "https://news.yahoo.co.jp/articles/746a37c168e34bf0750748e0304549f01fb854ac?source=rss",
       "domain": "news.yahoo.co.jp",
       "hn_url": "",
       "points": 0,
@@ -68,36 +70,38 @@
       "labels": [
         "Hot Topic"
       ],
-      "tldr": "石破前首相はテレビ番組に出演し、自衛隊の厳しい訓練で3等陸尉が死亡した事件に関連して訓練全体の見直しが必要だとの考えを示しました。",
-      "why_it_matters": "自衛隊の訓練のあり方や安全管理についての議論が深まる中、元首相の発言は今後の防衛政策や組織のガバナンスにおける大きな論点となります。実戦を想定した過酷な訓練と隊員の安全確保のバランスが問われています。",
+      "tldr": "陸上自衛隊の隊員が死亡した事件をめぐり、小泉防衛相の対応の遅さに非難が集まっており、政界の勢力図や今後の政権運営への影響が注目されています。",
+      "why_it_matters": "実力組織である自衛隊の不祥事や事故に対する政治家のガバナンスと責任追及は、政権の信頼性に直結する重要な問題です。総裁選を戦ったライバルとの力関係や今後の党内情勢にも波紋を広げています。",
       "hn_takeaways": [
-        "長野県山中での私的訓練で3等陸尉が死亡した事件が背景にあります。",
-        "石破茂前首相がBS-TBSの報道番組で言及しました。"
+        "陸上自衛隊員が私的訓練後に死亡した事件と関係者の逮捕",
+        "小泉防衛相の対応をめぐる批判と政治的責任",
+        "高市首相をはじめとする党内勢力とのパワーバランスへの影響"
       ],
       "jargon_buster": [],
       "lang": "ja",
       "source_type": "rss",
       "source_name": "Yahoo!ニュース 国内",
-      "published_at_iso": "2026-12-23T22:30:00+00:00",
+      "published_at_iso": "2026-12-24T22:30:35+00:00",
       "translations": {
         "en": {
-          "title": "Former Prime Minister Ishiba on harsh SDF training: \"If some believe it cannot withstand actual combat, training overall needs to be reviewed\" (J-CAST News)",
+          "title": "Defense Minister Koizumi's 'superficiality exposed': the shaky 'path to the premiership' over the Ground Self-Defense Force member death incident, and the strategic calculations of former rival Prime Minister Takaichi",
           "category": "Politics",
-          "tldr": "Appearing on a television program, former Prime Minister Ishiba expressed his view that training全体 must be reviewed in connection with an incident where a Ground Self-Defense Force lieutenant died during harsh training.",
-          "why_it_matters": "As discussions deepen regarding the nature of Self-Defense Force training and safety management, the former prime minister's remarks become a major talking point for future defense policy and organizational governance. It raises questions about the balance between severe combat-oriented training and ensuring the safety of personnel.",
+          "tldr": "Criticism is mounting over Defense Minister Koizumi's delayed response to the incident involving the death of a Ground Self-Defense Force member, drawing attention to its potential impact on the political power map and future governance.",
+          "why_it_matters": "Political accountability and governance regarding scandals and accidents in a uniformed service like the Self-Defense Forces are critical issues directly tied to the administration's credibility. It has also sent ripples through power dynamics with rivals from the leadership race and future intra-party factional politics.",
           "hn_takeaways": [
-            "The background involves an incident where a third lieutenant died during private training in the mountains of Nagano Prefecture.",
-            "Former Prime Minister Shigeru Ishiba made the remarks on a BS-TBS news program."
+            "The incident involving the death of a Ground Self-Defense Force member after private training and the subsequent arrests",
+            "Criticism and political responsibility surrounding Defense Minister Koizumi's response",
+            "Impact on the power balance with intra-party factions, including Prime Minister Takaichi"
           ],
           "jargon_buster": []
         }
       }
     },
     {
-      "id": 62006722250611,
+      "id": 254122238026082,
       "rank": 3,
-      "title": "富山・立山町 入湯税未徴収問題 町議会が町長のパワハラ認定(テレビ朝日系（ANN）)",
-      "url": "https://news.yahoo.co.jp/articles/b9b31282efe0303f9c50e89c6b22386f820a7d68?source=rss",
+      "title": "【動画】25日の天気 - 広い範囲で冷たい雨や雪 関東など一気に真冬の寒さに 夜から風も強まる（25日7時更新）(ウェザーマップ)",
+      "url": "https://news.yahoo.co.jp/articles/d5b4e505761fcae1e3b03866beb4e73f859d34a7?source=rss",
       "domain": "news.yahoo.co.jp",
       "hn_url": "",
       "points": 0,
@@ -108,76 +112,36 @@
       "is_hot": false,
       "is_advanced": false,
       "labels": [],
-      "tldr": "富山県立山町の入湯税未徴収問題をめぐり、町長による職員への発言が町議会によってパワハラと認定されました。",
-      "why_it_matters": "長期間にわたる税金の未徴収問題に加え、議会による町長のパワハラ認定に発展したことで、地方自治体のガバナンスやトップのリーダーシップのあり方が厳しく問われています。",
+      "tldr": "広い範囲で冷たい雨や雪が降り、北日本を中心に荒れた天気となるほか、関東などでも一気に真冬の厳しい寒さとなります。",
+      "why_it_matters": "前日からの急激な気温の変化は、体調管理や交通機関への影響など、日々の生活に直接関わる問題です。年末に向けた外出や移動の際にも十分な注意が必要となります。",
       "hn_takeaways": [
-        "町の温泉施設で24年間入湯税の一部が未徴収となっていた問題が発端です。",
-        "立山町議会が23日にパワハラを認定しました。"
+        "全国的な冷たい雨や雪、北日本を中心とした荒れた天気の予報",
+        "前日からの気温急低下による関東などの厳しい寒さ"
       ],
       "jargon_buster": [],
       "lang": "ja",
       "source_type": "rss",
       "source_name": "Yahoo!ニュース 国内",
-      "published_at_iso": "2026-12-23T22:23:36+00:00",
+      "published_at_iso": "2026-12-24T22:41:12+00:00",
       "translations": {
         "en": {
-          "title": "Tateyama Town, Toyama: Uncollected hot spring tax issue leads town council to recognize mayor's power harassment (TV Asahi / ANN)",
+          "title": "Weather video for the 25th: Cold rain and snow over a wide area, abrupt plunge into midwinter cold in Kanto and other regions, with winds strengthening from the evening",
           "category": "Society",
-          "tldr": "Regarding the uncollected hot spring tax issue in Tateyama Town, Toyama Prefecture, remarks made by the mayor toward staff members were recognized as workplace harassment by the town council.",
-          "why_it_matters": "Combined with the long-running failure to collect taxes, the escalation into a power harassment ruling by the council strictly calls into question the governance of local municipalities and the leadership style of top officials.",
+          "tldr": "Cold rain and snow are falling across a wide area, bringing stormy weather primarily to northern Japan, while Kanto and other regions face an abrupt plunge into severe midwinter cold.",
+          "why_it_matters": "The rapid temperature drop from the previous day directly affects daily life, impacting health management and public transportation. Adequate caution is required for outings and travel as the year-end approaches.",
           "hn_takeaways": [
-            "The issue originated from a hot spring facility in the town where a portion of the hot spring tax went uncollected for 24 years.",
-            "The Tateyama Town Council recognized the power harassment on the 23rd."
+            "Forecasts for nationwide cold rain and snow, with stormy conditions centered on northern Japan",
+            "Severe cold in Kanto and other regions driven by a sudden temperature drop from the previous day"
           ],
           "jargon_buster": []
         }
       }
     },
     {
-      "id": 77104520067862,
+      "id": 225170712753154,
       "rank": 4,
-      "title": "【東京首都圏】週末また雪か...東京・神奈川・千葉・埼玉・茨城など関東甲信地方29日（火）にかけて3時間ごとの雪と雨のシミュレーション(RSK山陽放送)",
-      "url": "https://news.yahoo.co.jp/articles/91f90c40baf27460c650f13d11e67373e464ceac?source=rss",
-      "domain": "news.yahoo.co.jp",
-      "hn_url": "",
-      "points": 0,
-      "comments_count": 0,
-      "is_rising": false,
-      "reading_time_min": 1,
-      "category": "社会",
-      "is_hot": false,
-      "is_advanced": false,
-      "labels": [],
-      "tldr": "気象庁によると関東甲信地方では週末にかけて低気圧の影響で雪や雨が予想され、警戒が呼びかけられています。",
-      "why_it_matters": "年末の忙しい時期や移動の多いタイミングでの天候悪化は、交通網や日常生活に大きな影響を与えるため、事前の備えと最新の気象情報の確認が重要になります。",
-      "hn_takeaways": [
-        "伊豆諸島付近の低気圧が東北東へ進んでいます。",
-        "29日にかけて東京首都圏などで雪や雨のシミュレーションが出ています。"
-      ],
-      "jargon_buster": [],
-      "lang": "ja",
-      "source_type": "rss",
-      "source_name": "Yahoo!ニュース 国内",
-      "published_at_iso": "2026-12-23T22:51:17+00:00",
-      "translations": {
-        "en": {
-          "title": "Tokyo Metropolitan Area: Snow again this weekend? 3-hour snow and rain simulation through Tuesday the 29th for Kanto-Koshin regions including Tokyo, Kanagawa, Chiba, Saitama, and Ibaraki (RSK Sanyo Broadcasting)",
-          "category": "Society",
-          "tldr": "According to the Japan Meteorological Agency, snow and rain are expected across the Kanto-Koshin region due to low pressure heading into the weekend, prompting calls for caution.",
-          "why_it_matters": "Deteriorating weather during busy year-end periods and heavy travel times can severely impact transportation networks and daily life, making advance preparation and checking the latest weather information essential.",
-          "hn_takeaways": [
-            "A low-pressure system near the Izu Islands is moving east-northeast.",
-            "Simulations show snow and rain expected in the Tokyo metropolitan area and other regions through the 29th."
-          ],
-          "jargon_buster": []
-        }
-      }
-    },
-    {
-      "id": 157596964411629,
-      "rank": 5,
-      "title": "「食べチョク」のビビッドガーデン、異業種企業の農業参入を支援 品目選定から商品化・販路開拓まで伴走(日本ネット経済新聞)",
-      "url": "https://news.yahoo.co.jp/articles/707949fe2a3cd61f50a31b9007b1d398e20395f7?source=rss",
+      "title": "NY円、162円近辺(共同通信)",
+      "url": "https://news.yahoo.co.jp/articles/97ae7219bbbede23da1dca2af4c2e9d1fc90f407?source=rss",
       "domain": "news.yahoo.co.jp",
       "hn_url": "",
       "points": 0,
@@ -188,26 +152,66 @@
       "is_hot": false,
       "is_advanced": false,
       "labels": [],
-      "tldr": "産直通販サイト「食べチョク」を運営するビビッドガーデンが、異業種企業の農業参入を支援する新サービスの提供を開始しました。",
-      "why_it_matters": "人手不足や高齢化が続く日本の農業において、異業種からの参入支援が進むことで、新たな販路開拓や産業の活性化につながる可能性が期待されています。",
+      "tldr": "ニューヨーク外国為替市場の円相場は、1ドル＝161円台後半から162円近辺で推移しています。",
+      "why_it_matters": "円安水準の継続は、輸入物価の上昇やエネルギーコストなどを通じて国内経済や家計の負担に直接影響を与えます。為替市場の動向は日本国内の景気を占う上で欠かせない指標です。",
       "hn_takeaways": [
-        "2026年12月21日に発表・提供が開始されました。",
-        "品目選定から商品化、販路開拓まで伴走する支援内容となっています。"
+        "24日のニューヨーク外国為替市場での円安ドル高の進行",
+        "1ドル＝162円近辺での推移と市場の状況"
       ],
       "jargon_buster": [],
       "lang": "ja",
       "source_type": "rss",
       "source_name": "Yahoo!ニュース 経済",
-      "published_at_iso": "2026-12-23T23:00:00+00:00",
+      "published_at_iso": "2026-12-24T23:01:45+00:00",
       "translations": {
         "en": {
-          "title": "Tabechoku operator Vivid Garden supports cross-industry agricultural entry, providing end-to-end guidance from item selection to commercialization and market development (Japan Net Economy Shimbun)",
+          "title": "NY yen trades around the 162 level",
           "category": "Economy",
-          "tldr": "Vivid Garden, operator of the direct-to-consumer agriculture site \"Tabechoku,\" has launched a new service supporting cross-industry companies entering the agricultural sector.",
-          "why_it_matters": "In Japan's agricultural sector, which continues to face labor shortages and an aging population, support for entry from other industries is expected to help develop new sales channels and revitalize the industry.",
+          "tldr": "The yen exchange rate on the New York foreign exchange market has been fluctuating in the upper 161 to 162 yen range against the US dollar.",
+          "why_it_matters": "The continuation of a weak yen directly impacts the domestic economy and household burdens through rising import prices and energy costs. Foreign exchange trends are an indispensable indicator for forecasting Japan's economic outlook.",
           "hn_takeaways": [
-            "The service was announced and launched on December 21, 2026.",
-            "The support structure provides hands-on guidance from item selection to commercialization and market development."
+            "Progress of the weak yen and strong dollar on the New York foreign exchange market on the 24th",
+            "Fluctuations around the 162 yen per dollar level and market conditions"
+          ],
+          "jargon_buster": []
+        }
+      }
+    },
+    {
+      "id": 204377101545301,
+      "rank": 5,
+      "title": "保守分裂の可能性高まる中…来年2月の愛知県知事選挙 自民・西村選対委員長と県連幹部が対応を協議も結論持ち越し(東海テレビ)",
+      "url": "https://news.yahoo.co.jp/articles/a41166bd0e9187a34d5779da62ea0dcec1cddc41?source=rss",
+      "domain": "news.yahoo.co.jp",
+      "hn_url": "",
+      "points": 0,
+      "comments_count": 0,
+      "is_rising": false,
+      "reading_time_min": 2,
+      "category": "政治",
+      "is_hot": false,
+      "is_advanced": false,
+      "labels": [],
+      "tldr": "保守分裂の可能性が高まっている来年2月の愛知県知事選をめぐり、自民党本部と県連幹部が対応を協議しましたが、結論は持ち越されました。",
+      "why_it_matters": "地方選挙における保守分裂は、国政政党の地方組織の求心力や今後の選挙協力のあり方に大きな影響を及ぼします。党本部の調整が難航していることで、今後の動向がさらに注目されます。",
+      "hn_takeaways": [
+        "愛知県知事選における保守分裂の懸念と党本部の対応",
+        "自民党の西村選対委員長と県連幹部による協議の経緯"
+      ],
+      "jargon_buster": [],
+      "lang": "ja",
+      "source_type": "rss",
+      "source_name": "Yahoo!ニュース 国内",
+      "published_at_iso": "2026-12-24T22:02:21+00:00",
+      "translations": {
+        "en": {
+          "title": "Possibility of conservative split grows: LDP Election Strategy Committee Chairman Nishimura and prefectural chapter executives hold talks on February's Aichi gubernatorial election, but carry over a conclusion",
+          "category": "Politics",
+          "tldr": "Executives from LDP headquarters and the prefectural chapter held talks regarding the response to February's Aichi gubernatorial election, where the likelihood of a conservative split is growing, but left the final decision pending.",
+          "why_it_matters": "A conservative split in local elections significantly impacts the centripetal force of a national political party's local organization and future electoral cooperation. The difficulties faced by party headquarters in coordinating are drawing further attention to future developments.",
+          "hn_takeaways": [
+            "Concerns over a conservative split in the Aichi gubernatorial election and the response of party headquarters",
+            "The course of discussions between LDP Election Strategy Committee Chairman Nishimura and prefectural chapter executives"
           ],
           "jargon_buster": []
         }
@@ -216,7 +220,7 @@
   ],
   "translations": {
     "en": {
-      "hot_theme_summary": "Today's domestic reports cover a broad range of developments, spanning major automotive plant renovations, defense and political issues, as well as local government administration, culture, and society."
+      "hot_theme_summary": "Today's major domestic news spans a wide range of topics, including discussions on user risks following new Ministry of Land, Infrastructure, Transport and Tourism guidelines for doorstep deliveries without personal contact, the political and social ripples caused by the Ground Self-Defense Force member death incident, a nationwide cold wave driven by winter pressure patterns, and foreign exchange market trends."
     }
   }
 }

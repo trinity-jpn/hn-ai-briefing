@@ -1,126 +1,162 @@
-# Good Morning — World Briefing (Thursday, December 24)
+# Good Morning — World Briefing (Friday, December 25)
 
 *Top international news today*
 
-**Date:** `2026-12-24` · **5 stories** · ~8 min read · 🔥 2 Hot
+**Date:** `2026-12-25` · **6 stories** · ~9 min read · 🔥 2 Hot
 
 ## Today's Pulse
 
-> Global conflicts and diplomatic talks take center stage as severe weather disruptions impact major holiday travel across regions.
+> Global developments include a largely holding Christmas ceasefire in Ukraine amid ongoing vigilance, and major US policy announcements on trade, AI chip restrictions, and military support for ICE.
 
 ## At a Glance
 
-1. `Hot Topic` **[Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches](https://www.bbc.co.uk/news/articles/cqgkk722013zo)** — BBC World
-2. `Hot Topic` **[No immediate plan for further military action in Iran, says Trump after Eisenkot meeting](https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o)** — BBC World
-3. **[Severe weather sweeps across US on busiest travel day before Christmas](https://www.bbc.co.uk/news/articles/ckgjj77x61neo)** — BBC World
-4. **[SpaceX says it slowed Starlink in Ukraine over unauthorised drone use](https://www.theguardian.com/science/2026/dec/23/spacex-starlink-ukraine-drone-use)** — The Guardian
-5. **[Kenya declares itself free of Ebola after 42 days with no new cases](https://www.bbc.co.uk/news/articles/cqm22902kn23o)** — BBC World
+1. `Hot Topic` **[Zelensky and Putin say truce largely holding as Ukraine and allies call for extension](https://www.bbc.co.uk/news/articles/cmvggevxrdzno)** — BBC World
+2. `Hot Topic` **[Trump says he will approve crackdown on Chinese access to advanced AI chips](https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military)** — The Guardian
+3. **[Hegseth reportedly approves Pentagon support for ICE deportation flights](https://www.theguardian.com/us-news/2026/dec/24/hegseth-pentagon-support-for-ice-deportation-flights)** — The Guardian
+4. **[Christmas storm brings snow and rain and threatens US holiday travelers](https://www.theguardian.com/us-news/2026/dec/24/christmas-storm-us)** — The Guardian
+5. **[26 Bolivian miners trapped by El Niño floods rescued after two days underground](https://www.theguardian.com/world/2026/dec/24/bolivian-miners-trapped-by-el-nino-floods-rescued-after-two-days-underground)** — The Guardian
+6. **[At least 19 people killed in suicide bombing at Pakistan funeral](https://www.bbc.co.uk/news/articles/c3j44v14x8wzo)** — BBC World
 
 ---
 
-## 1. Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches
+## 1. Zelensky and Putin say truce largely holding as Ukraine and allies call for extension
 
 **🔥 Hot Topic** · *Conflict*
 
-Source: [BBC World](https://www.bbc.co.uk/news/articles/cqgkk722013zo) · 🕒 2026-12-23T18:43:15+00:00 · ⏱️ 2 min read
+Source: [BBC World](https://www.bbc.co.uk/news/articles/cmvggevxrdzno) · 🕒 2026-12-24T17:14:35+00:00 · ⏱️ 2 min read
 
-> **TL;DR:** Russian strikes killed at least 14 people across Ukraine, including a family in Zaporizhzhia, while a sustained attack on Kyiv cut power to thousands just as a Christmas ceasefire approached.
-
-**Why it matters**
-
-The deadly escalations highlight the persistent vulnerability of Ukrainian civilians to infrastructure and residential attacks even as holiday ceasefires are discussed. These developments continue to test international resolve and defensive capabilities as diplomatic pressures mount.
-
-**Key Context**
-
-- At least 14 people were killed in the latest strikes, including a mother and her two daughters in Zaporizhzhia.
-- A sustained attack on Kyiv damaged homes and a kindergarten, cutting power to thousands ahead of a potential ceasefire.
-
-[Read Original Article ↗](https://www.bbc.co.uk/news/articles/cqgkk722013zo)
-
----
-
-## 2. No immediate plan for further military action in Iran, says Trump after Eisenkot meeting
-
-**🔥 Hot Topic** · *Politics*
-
-Source: [BBC World](https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o) · 🕒 2026-12-23T15:26:37+00:00 · ⏱️ 2 min read
-
-> **TL;DR:** US President Trump stated there are no immediate plans for further military action in Iran following his first meeting with Israel's new prime minister, Gadi Eisenkot.
+> **TL;DR:** Both Ukrainian and Russian leadership report that a Christmas ceasefire is largely holding despite minor violations, prompting calls for an extension.
 
 **Why it matters**
 
-The high-level meeting between the US president and Israel's new premier directly shapes regional security dynamics in the Middle East. President Trump's remarks about pausing further military steps offer a brief window of stability amid ongoing regional tensions.
+The tentative holiday truce offers a brief humanitarian reprieve to war-weary citizens and troops along the frontline. Sustaining or extending such a ceasefire could pave the way for more substantive diplomatic negotiations.
 
 **Key Context**
 
-- Israeli Prime Minister Gadi Eisenkot met with Donald Trump for the first time since taking office.
-- Eisenkot described Trump as the 'best friend of Israel' during their discussions.
+- Ukrainian President Volodymyr Zelenskyy and Russian President Vladimir Putin both acknowledged the truce is mostly respected.
+- Zelenskyy described the situation as calm in most sectors, while Putin noted minor violations of no significant consequence.
+- Ukraine and its allies are actively calling for an extension of the current ceasefire arrangement.
 
-[Read Original Article ↗](https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o)
+[Read Original Article ↗](https://www.bbc.co.uk/news/articles/cmvggevxrdzno)
 
 ---
 
-## 3. Severe weather sweeps across US on busiest travel day before Christmas
+## 2. Trump says he will approve crackdown on Chinese access to advanced AI chips
+
+**🔥 Hot Topic** · *Economy*
+
+Source: [The Guardian](https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military) · 🕒 2026-12-24T21:41:34+00:00 · ⏱️ 2 min read
+
+> **TL;DR:** President Donald Trump announced he will approve a congressional bill tightening export restrictions on advanced AI chips and chipmaking equipment to China.
+
+**Why it matters**
+
+This move marks a significant escalation in the ongoing technology and trade rivalry between the US and China, directly targeting critical semiconductor supply chains. It follows intense scrutiny over industry practices and aims to curb Beijing's access to sensitive American tech.
+
+**Key Context**
+
+- The new restrictions on AI chips and equipment were unanimously approved by Congress.
+- The legislative push was partly prompted by a recent controversy involving Nvidia CEO Jensen Huang.
+- Trump stated he will not veto the bipartisan bill.
+
+**Key Terms**
+
+- **AI chips:** Specialized semiconductor processors designed to efficiently handle heavy computational tasks required for artificial intelligence and machine learning.
+
+[Read Original Article ↗](https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military)
+
+---
+
+## 3. Hegseth reportedly approves Pentagon support for ICE deportation flights
+
+*Politics*
+
+Source: [The Guardian](https://www.theguardian.com/us-news/2026/dec/24/hegseth-pentagon-support-for-ice-deportation-flights) · 🕒 2026-12-24T22:56:45+00:00 · ⏱️ 1 min read
+
+> **TL;DR:** US Defense Secretary Pete Hegseth reportedly approved 800 flight mission hours of Pentagon support for upcoming ICE deportation flights.
+
+**Why it matters**
+
+Using military aviation assets for domestic immigration enforcement represents a notable intersection of defense resources and civil immigration policy. The internal memo highlights the administration's coordinated efforts to scale up deportation operations next year.
+
+**Key Context**
+
+- An internal Pentagon memo obtained by media outlets confirmed the approval.
+- The military brass has sanctioned 800 flight mission hours for transportation support.
+- The support is slated to begin next year for US Immigration and Customs Enforcement operations.
+
+[Read Original Article ↗](https://www.theguardian.com/us-news/2026/dec/24/hegseth-pentagon-support-for-ice-deportation-flights)
+
+---
+
+## 4. Christmas storm brings snow and rain and threatens US holiday travelers
 
 *Science*
 
-Source: [BBC World](https://www.bbc.co.uk/news/articles/ckgjj77x61neo) · 🕒 2026-12-23T22:16:20+00:00 · ⏱️ 1 min read
+Source: [The Guardian](https://www.theguardian.com/us-news/2026/dec/24/christmas-storm-us) · 🕒 2026-12-24T22:30:27+00:00 · ⏱️ 1 min read
 
-> **TL;DR:** Severe weather systems, including blizzard warnings in the central US and the threat of tornadoes in the south, disrupted travel on the busiest day before Christmas.
-
-**Why it matters**
-
-Holiday logistics and public safety are severely impacted when major weather events hit during peak travel windows. Millions of travelers face delays and hazardous conditions as meteorologists track overlapping winter storms and severe storm threats.
-
-**Key Context**
-
-- Blizzard warnings affect large portions of the central United States.
-- The southern region faces risks of flash flooding and tornadoes on the busiest travel day of the year.
-
-[Read Original Article ↗](https://www.bbc.co.uk/news/articles/ckgjj77x61neo)
-
----
-
-## 4. SpaceX says it slowed Starlink in Ukraine over unauthorised drone use
-
-*Technology*
-
-Source: [The Guardian](https://www.theguardian.com/science/2026/dec/23/spacex-starlink-ukraine-drone-use) · 🕒 2026-12-23T19:28:27+00:00 · ⏱️ 2 min read
-
-> **TL;DR:** SpaceX confirmed it temporarily slowed Ukraine's access to Starlink satellite internet in October due to unauthorized drone usage.
+> **TL;DR:** A powerful Christmas Eve storm caused widespread travel chaos across the US, delaying tens of thousands of flights and threatening holiday travelers with heavy rain and blizzard conditions.
 
 **Why it matters**
 
-The dispute underscores the complex operational and political challenges of relying on commercial satellite networks for military applications. It highlights the sensitive boundary between commercial service provisions and sovereign wartime operations.
+Severe weather during major holiday travel windows severely impacts millions of citizens, testing the resilience of national transportation infrastructure. In addition to flight cancellations, the storm brings localized flooding risks to the north-east.
 
 **Key Context**
 
-- SpaceX imposed speed limits on Starlink connections over unauthorized drone use.
-- The restrictions triggered a diplomatic and public dispute involving Volodymyr Zelenskyy, the White House, and Elon Musk.
+- Tens of thousands of flights were delayed nationwide due to the stormy conditions.
+- The midwest faced blizzard-like conditions while the north-east braced for heavy rain and potential flooding.
+- The disruptions hit during one of the busiest travel periods of the year.
 
-[Read Original Article ↗](https://www.theguardian.com/science/2026/dec/23/spacex-starlink-ukraine-drone-use)
+[Read Original Article ↗](https://www.theguardian.com/us-news/2026/dec/24/christmas-storm-us)
 
 ---
 
-## 5. Kenya declares itself free of Ebola after 42 days with no new cases
+## 5. 26 Bolivian miners trapped by El Niño floods rescued after two days underground
 
-*Health*
+*Economy*
 
-Source: [BBC World](https://www.bbc.co.uk/news/articles/cqm22902kn23o) · 🕒 2026-12-23T11:09:01+00:00 · ⏱️ 1 min read
+Source: [The Guardian](https://www.theguardian.com/world/2026/dec/24/bolivian-miners-trapped-by-el-nino-floods-rescued-after-two-days-underground) · 🕒 2026-12-24T15:23:55+00:00 · ⏱️ 2 min read
 
-> **TL;DR:** Kenya officially declared itself free of Ebola after passing 42 days without recording any new cases.
+> **TL;DR:** Twenty-six Bolivian miners were successfully rescued after spending two days trapped underground by El Niño-driven flash floods, though one miner tragically died.
 
 **Why it matters**
 
-Successfully containing an outbreak demonstrates the effectiveness of coordinated public health responses and monitoring protocols in preventing widespread epidemics. Kenya's outbreak ultimately totaled nine cases and two deaths, all linked to the initial infection.
+Extreme weather events linked to climate patterns like El Niño continue to pose severe safety risks to industrial workers in vulnerable regions. The incident underscores the dangers rising floodwaters present to subterranean operations.
 
 **Key Context**
 
-- Kenya reached the crucial 42-day milestone with zero new Ebola infections.
-- The total outbreak was limited to nine cases and two deaths.
+- Military divers helped rescue the trapped workers from the San Lorenzo de Luriacani mine in Sorata.
+- The goldmine flooded after a nearby river overflowed due to heavy rains.
+- The miners were trapped for nearly two days before being brought to safety.
 
-[Read Original Article ↗](https://www.bbc.co.uk/news/articles/cqm22902kn23o)
+**Key Terms**
+
+- **El Niño:** A climate pattern characterized by the warming of surface waters in the eastern Pacific Ocean, which heavily influences global weather patterns and precipitation.
+
+[Read Original Article ↗](https://www.theguardian.com/world/2026/dec/24/bolivian-miners-trapped-by-el-nino-floods-rescued-after-two-days-underground)
 
 ---
 
-*Curated from international news RSS feeds for 2026-12-24. Generated at `2026-12-23T23:03:20Z`.*
+## 6. At least 19 people killed in suicide bombing at Pakistan funeral
+
+*Conflict*
+
+Source: [BBC World](https://www.bbc.co.uk/news/articles/c3j44v14x8wzo) · 🕒 2026-12-24T15:31:12+00:00 · ⏱️ 1 min read
+
+> **TL;DR:** At least 19 people were killed in a suicide bombing targeting a funeral in Pakistan's Khyber Pakhtunkhwa province.
+
+**Why it matters**
+
+The deadly attack highlights persistent security challenges and extremist violence in Pakistan's border regions. Local authorities fear the casualty count may rise as rescue operations and investigations continue.
+
+**Key Context**
+
+- The explosion occurred during a funeral gathering in the Khyber Pakhtunkhwa province.
+- At least 19 people have been confirmed dead.
+- Local media reports indicate the death toll could increase.
+
+[Read Original Article ↗](https://www.bbc.co.uk/news/articles/c3j44v14x8wzo)
+
+---
+
+*Curated from international news RSS feeds for 2026-12-25. Generated at `2026-12-24T23:06:16Z`.*

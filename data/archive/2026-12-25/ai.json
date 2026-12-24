@@ -1,0 +1,314 @@
+{
+  "date": "2026-12-25",
+  "display_date": "Friday, December 25",
+  "generated_at": "2026-12-24T23:06:16Z",
+  "lang": "en",
+  "source_type": "hn",
+  "status": "ok",
+  "greeting": "Good Morning",
+  "subtitle": "Your Hacker News AI briefing — tailored for newcomers",
+  "hot_theme_summary": "Major AI labs face a massive user backlash as strict safety guardrails, sudden feature blocks (like banning music composition in Codex), and account restrictions drive frustrated developers toward open-weight models and local alternatives.",
+  "stories": [
+    {
+      "id": 51042083,
+      "rank": 1,
+      "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+      "url": "https://github.com/openai/codex/issues/70477",
+      "domain": "github.com",
+      "hn_url": "https://news.ycombinator.com/item?id=51042083",
+      "points": 400,
+      "comments_count": 166,
+      "is_rising": true,
+      "reading_time_min": 3,
+      "category": "AI Tools & Governance",
+      "is_hot": true,
+      "is_advanced": false,
+      "labels": [
+        "Hot Topic"
+      ],
+      "tldr": "OpenAI has sparked developer outrage by intentionally blocking its Codex model from composing original music.",
+      "why_it_matters": "When AI tools suddenly stop working for creative tasks due to strict internal rules, it frustrates everyday users and professionals alike. This heavy-handed control is pushing many developers to abandon proprietary services in favor of open-source models they can fully control.",
+      "hn_takeaways": [
+        "Users note that over-restrictive guardrails are turning people away from major platforms.",
+        "Some developers discovered clever workarounds by routing requests through custom skills or older model versions.",
+        "The community widely agrees this friction accelerates the shift toward open-weight local models."
+      ],
+      "jargon_buster": [
+        {
+          "term": "Open-weight model",
+          "meaning": "An AI model whose underlying data patterns (weights) are published publicly so anyone can run or modify it locally."
+        },
+        {
+          "term": "Codex",
+          "meaning": "An AI assistant specialized in reading and writing computer code."
+        }
+      ],
+      "lang": "en",
+      "source_type": "hn",
+      "translations": {
+        "ja": {
+          "title": "OpenAI Codex、MIDIや記譜、コードを通じたオリジナル音楽の作曲を拒否するように",
+          "category": "AIツールとガバナンス",
+          "tldr": "OpenAIは、Codexモデルによるオリジナル音楽の作曲を意図的にブロックしたことで、開発者の怒りを買っています。",
+          "why_it_matters": "厳格な内部ルールのためにクリエイティブなタスクでAIツールが突然動作しなくなると、一般ユーザーも専門家も同様にフラストレーションが溜まります。こうした高圧的な管理により、多くの開発者が完全にコントロールできるオープンソースモデルを選び、プロプライエタリなサービスを放棄しつつあります。",
+          "hn_takeaways": [
+            "過度に制限的なガードレールが人々を主要プラットフォームから遠ざけているとユーザーは指摘している。",
+            "一部の開発者は、カスタムスキルや古いモデルバージョンを経由してリクエストをルーティングする巧妙な回避策を発見した。",
+            "この摩擦が、オープンウェイトのローカルモデルへの移行を加速させているという見方がコミュニティで広く共有されている。"
+          ],
+          "jargon_buster": [
+            {
+              "term": "Open-weight model",
+              "meaning": "内部のデータパターン（ウェイト）が一般に公開されており、誰でもローカルで実行したり変更したりできるAIモデル。"
+            },
+            {
+              "term": "Codex",
+              "meaning": "コンピュータコードの読み書きに特化したAIアシスタント。"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 51019938,
+      "rank": 2,
+      "title": "Tell HN: Claude is stopping my everything",
+      "url": "https://news.ycombinator.com/item?id=51019938",
+      "domain": "news.ycombinator.com",
+      "hn_url": "https://news.ycombinator.com/item?id=51019938",
+      "points": 1629,
+      "comments_count": 735,
+      "is_rising": false,
+      "reading_time_min": 4,
+      "category": "Developer Frustration",
+      "is_hot": true,
+      "is_advanced": false,
+      "labels": [
+        "Hot Topic"
+      ],
+      "tldr": "Developers are growing increasingly exhausted by strict safety restrictions and erratic behavior in commercial AI assistants.",
+      "why_it_matters": "When AI assistants unpredictably refuse normal coding or writing requests, they shift from helpful tools into frustrating obstacles. This reliability crisis is forcing tech workers to rethink their dependence on closed cloud platforms.",
+      "hn_takeaways": [
+        "Users report that safety guardrails frequently block completely safe, routine technical workflows.",
+        "Frustrated developers are increasingly investing time into self-hosted local models to escape corporate restrictions.",
+        "The unpredictable nature of model behavior makes it difficult to build reliable daily automation routines."
+      ],
+      "jargon_buster": [
+        {
+          "term": "Alignment training",
+          "meaning": "The process of teaching an AI model to behave safely and follow human guidelines."
+        },
+        {
+          "term": "Open weight",
+          "meaning": "A model whose internal parameters are shared openly with the public."
+        }
+      ],
+      "lang": "en",
+      "source_type": "hn",
+      "translations": {
+        "ja": {
+          "title": "Tell HN: Claudeが私のあらゆる作業を止めている",
+          "category": "開発者のフラストレーション",
+          "tldr": "商用AIアシスタントにおける厳格な安全性の制限と不安定な挙動に、開発者の疲弊が広がっています。",
+          "why_it_matters": "AIアシスタントが通常のプログラミングや文章作成のリクエストを予測不十分に拒否すると、便利なツールからフラストレーションの溜まる障害へと変わってしまいます。この信頼性の危機により、テックワーカーはクローズドなクラウドプラットフォームへの依存の再考を迫られています。",
+          "hn_takeaways": [
+            "安全性ガードレールが、完全に安全な通常の技術的ワークフローすら頻繁にブロックしているとユーザーは報告している。",
+            "企業による制限から逃れるため、苛立った開発者がセルフホストのローカルモデルへ時間的投資を増やす傾向にある。",
+            "モデルの挙動が予測不可能であるため、信頼性の高い日常的な自動化ルーティンの構築が困難になっている。"
+          ],
+          "jargon_buster": [
+            {
+              "term": "Alignment training",
+              "meaning": "AIモデルに安全な振る舞いを教え、人間のガイドラインに従わせるプロセス。"
+            },
+            {
+              "term": "Open weight",
+              "meaning": "内部パラメータが一般にオープンに共有されているモデル。"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 51036170,
+      "rank": 3,
+      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+      "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+      "domain": "vectorwire.ai",
+      "hn_url": "https://news.ycombinator.com/item?id=51036170",
+      "points": 1028,
+      "comments_count": 630,
+      "is_rising": false,
+      "reading_time_min": 4,
+      "category": "Industry Shift",
+      "is_hot": false,
+      "is_advanced": false,
+      "labels": [],
+      "tldr": "Nvidia CEO Jensen Huang announced that the company is shifting from purely selling hardware to becoming a frontier AI model provider.",
+      "why_it_matters": "As the dominant supplier of chips for artificial intelligence, Nvidia entering the model-building market completely transforms the competitive landscape. It turns chip buyers into direct competitors, potentially altering how businesses access high-end intelligence.",
+      "hn_takeaways": [
+        "Huang indicated a future move toward hardware subscription models rather than direct sales.",
+        "Commenters worry about the risk of Nvidia competing directly against its own core customers.",
+        "Finding top AI safety and training talent remains the biggest hurdle for new frontier labs."
+      ],
+      "jargon_buster": [
+        {
+          "term": "Frontier AI model",
+          "meaning": "An artificial intelligence system that sits at the absolute cutting edge of capability and scale."
+        },
+        {
+          "term": "Inference",
+          "meaning": "The process of an AI model running live to answer questions or generate text."
+        }
+      ],
+      "lang": "en",
+      "source_type": "hn",
+      "translations": {
+        "ja": {
+          "title": "ジェンスン・フアン、Nvidiaは今後フロンティアAIモデル企業になると発言",
+          "category": "業界のシフト",
+          "tldr": "Nvidiaのジェンスン・フアンCEOは、同社が単なるハードウェアの販売から、フロンティアAIモデルの提供者へとシフトしていると発表しました。",
+          "why_it_matters": "AI向けチップの圧倒的サプライヤーであるNvidiaがモデル構築市場に参入することは、競争環境を完全に変革します。チップの購入者を直接の競合相手に変え、企業がハイエンドなインテリジェンスにアクセスする方法を変える可能性があります。",
+          "hn_takeaways": [
+            "フアンは、直接販売ではなくハードウェアのサブスクリプションモデルへ将来的に移行することを示唆した。",
+            "Nvidiaが自社のコア顧客と直接競合するリスクについてコメント投稿者は懸念している。",
+            "トップクラスのAI安全性・学習人材の確保が、新たなフロンティア研究所にとって最大のハードルであり続けている。"
+          ],
+          "jargon_buster": [
+            {
+              "term": "Frontier AI model",
+              "meaning": "能力とスケールの面で絶対的な最先端に位置する人工知能システム。"
+            },
+            {
+              "term": "Inference",
+              "meaning": "AIモデルがライブで動作し、質問への回答やテキストの生成を行うプロセス。"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 51022963,
+      "rank": 4,
+      "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+      "url": "https://github.com/erfanzar/inferrex",
+      "domain": "github.com",
+      "hn_url": "https://news.ycombinator.com/item?id=51022963",
+      "points": 331,
+      "comments_count": 107,
+      "is_rising": false,
+      "reading_time_min": 3,
+      "category": "Systems & Research",
+      "is_hot": false,
+      "is_advanced": true,
+      "labels": [
+        "Advanced"
+      ],
+      "tldr": "A new open-source inference engine lets users run massive AI models efficiently on consumer hardware using specialized optimization.",
+      "why_it_matters": "Running powerful artificial intelligence typically requires expensive cloud data centers. Breakthroughs in local inference engines mean developers can run advanced, private models directly on high-end consumer computers without paying for cloud subscriptions.",
+      "hn_takeaways": [
+        "Running huge models locally on consumer hardware is becoming surprisingly viable.",
+        "Some users point out that setup documentation and technical optimization still present a steep learning curve.",
+        "Community members welcome alternative inference engines that reduce reliance on big tech APIs."
+      ],
+      "jargon_buster": [
+        {
+          "term": "Inference engine",
+          "meaning": "Software designed to load an AI model into memory and efficiently generate responses."
+        },
+        {
+          "term": "MoE (Mixture of Experts)",
+          "meaning": "An architectural design where an AI model activates only a small subset of its neural network parameters for any given task."
+        },
+        {
+          "term": "Quantization",
+          "meaning": "The process of shrinking a model's file size and memory footprint by reducing the precision of its numbers."
+        }
+      ],
+      "lang": "en",
+      "source_type": "hn",
+      "translations": {
+        "ja": {
+          "title": "Show HN: Inferrax – RustとMetal 4.1によるLLMエンジン、95B MoEを23 GiBで実行",
+          "category": "システムと研究",
+          "tldr": "新しいオープンソースの推論エンジンにより、ユーザーは特殊な最適化を用いて、巨大なAIモデルをコンシューマー向けハードウェア上で効率的に実行できるようになります。",
+          "why_it_matters": "強力な人工知能の実行には通常、高価なクラウドデータセンターが必要です。ローカル推論エンジンにおけるブレイクスルーは、開発者がクラウドのサブスクリプションに費用を支払うことなく、高度でプライベートなモデルをハイエンドのコンシューマー向けコンピュータ上で直接実行できることを意味します。",
+          "hn_takeaways": [
+            "コンシューマー向けハードウェアでの巨大モデルのローカル実行が驚くほど現実的になりつつある。",
+            "セットアップのドキュメントや技術的な最適化には依然として急な学習曲線が存在すると指摘するユーザーもいる。",
+            "大手テック企業のAPIへの依存を減らす代替の推論エンジンをコミュニティメンバーは歓迎している。"
+          ],
+          "jargon_buster": [
+            {
+              "term": "Inference engine",
+              "meaning": "AIモデルをメモリにロードし、効率的に応答を生成するように設計されたソフトウェア。"
+            },
+            {
+              "term": "MoE (Mixture of Experts)",
+              "meaning": "任意のタスクに対してAIモデルがニューラルネットワークパラメータのごく一部のみを活性化させるアーキテクチャ設計。"
+            },
+            {
+              "term": "Quantization",
+              "meaning": "数値の精度を落とすことで、モデルのファイルサイズとメモリフットプリントを縮小するプロセス。"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 51027595,
+      "rank": 5,
+      "title": "Open-source AI backers are organizing for a Washington fight",
+      "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+      "domain": "semafor.com",
+      "hn_url": "https://news.ycombinator.com/item?id=51027595",
+      "points": 760,
+      "comments_count": 285,
+      "is_rising": false,
+      "reading_time_min": 3,
+      "category": "Policy & Open Source",
+      "is_hot": false,
+      "is_advanced": false,
+      "labels": [],
+      "tldr": "Supporters of open-source artificial intelligence are organizing in Washington to advocate for policies protecting public models.",
+      "why_it_matters": "Government regulations surrounding advanced technology often favor massive, well-funded corporations while restricting independent developers. Ensuring open-source AI has a voice in policy discussions is crucial to keeping technology accessible and transparent rather than locked behind corporate walls.",
+      "hn_takeaways": [
+        "Open-source advocates argue that transparent models allow for better public auditing than secret corporate systems.",
+        "There is strong community interest in collectively funding completely open, non-profit AI infrastructure.",
+        "Discussions often highlight that international competitors are rapidly advancing open weights regardless of US rules."
+      ],
+      "jargon_buster": [
+        {
+          "term": "Open-source AI",
+          "meaning": "Artificial intelligence systems whose code, training data, and weights are freely shared with the public."
+        }
+      ],
+      "lang": "en",
+      "source_type": "hn",
+      "translations": {
+        "ja": {
+          "title": "オープンソースAIの支持者たちがワシントンでの戦いに向け組織化",
+          "category": "政策とオープンソース",
+          "tldr": "オープンソースの人工知能の支持者たちが、パブリックモデルを保護する政策を提唱するためにワシントンで組織化を進めています。",
+          "why_it_matters": "先端技術を取り巻く政府規制は、独立系開発者を制限する一方で、巨額の資金を持つ巨大企業を優遇することがよくあります。オープンソースAIが政策議論において発言権を持つことは、技術を企業の壁の向こうに閉じ込めるのではなく、アクセスしやすく透明性の高いものに保つために不可欠です。",
+          "hn_takeaways": [
+            "透明性の高いモデルは、秘密裏に運営される企業のシステムよりも優れた公開監査を可能にするとオープンソースの提唱者は主張している。",
+            "完全にオープンな非営利のAIインフラストラクチャを共同で資金調達することに対する強いコミュニティの関心が存在する。",
+            "米国の規則に関係なく国際的な競合他社がオープンウェイトを急速に進展させていることが議論の中で頻繁に強調されている。"
+          ],
+          "jargon_buster": [
+            {
+              "term": "Open-source AI",
+              "meaning": "コード、学習データ、ウェイトが一般に自由に共有されている人工知能システム。"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "translations": {
+    "ja": {
+      "hot_theme_summary": "厳しい安全性ガードレールや突然の機能制限（Codexでの音楽作曲の禁止など）、アカウント制限により、苛立つ開発者がオープンウェイトモデルやローカルな代替手段へと流れており、主要なAI研究所は大規模なユーザーからの反発に直面しています。"
+    }
+  }
+}
