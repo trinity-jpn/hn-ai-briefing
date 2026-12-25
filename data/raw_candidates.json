@@ -1,7 +1,7 @@
 {
   "mode": "ai",
-  "fetched_at_utc": "2026-12-24T23:06:06.647182+00:00",
-  "system_clock_utc": "2026-12-24T23:06:12.435762+00:00",
+  "fetched_at_utc": "2026-12-25T22:57:50.797195+00:00",
+  "system_clock_utc": "2026-12-25T22:57:54.030856+00:00",
   "clock_skew_adjusted": false,
   "window_hours": 48,
   "sources": [
@@ -9,90 +9,31 @@
     "hn_firebase_beststories",
     "hn_algolia_search"
   ],
-  "total_recent_stories_scanned": 222,
-  "total_matched": 75,
-  "total_ai_matched": 75,
-  "excluded_seen_count": 4,
+  "total_recent_stories_scanned": 206,
+  "total_matched": 57,
+  "total_ai_matched": 57,
+  "excluded_seen_count": 2,
   "rising_slots_requested": 5,
-  "rising_count": 4,
+  "rising_count": 5,
   "candidate_count": 25,
   "candidates": [
     {
-      "id": 51036170,
-      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
-      "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
-      "domain": "vectorwire.ai",
-      "hn_url": "https://news.ycombinator.com/item?id=51036170",
-      "points": 1028,
-      "comments_count": 630,
-      "author": "theanonymousone",
-      "created_at_iso": "2026-12-24T11:33:09+00:00",
-      "age_hours": 11.55,
+      "id": 51046440,
+      "title": "Opus had silently removed full protein sequences from our mutation SFT data",
+      "url": "https://twitter.com/wufang40615703/status/2136311263143874671",
+      "domain": "twitter.com",
+      "hn_url": "https://news.ycombinator.com/item?id=51046440",
+      "points": 1406,
+      "comments_count": 439,
+      "author": "pr337h4m",
+      "created_at_iso": "2026-12-25T05:34:38+00:00",
+      "age_hours": 17.39,
       "already_seen": false,
-      "rank_score": 788.226,
-      "velocity_per_hour": 162.64,
+      "rank_score": 669.025,
+      "velocity_per_hour": 114.93,
       "is_rising": false,
       "sources": [
-        "algolia_query:AI",
         "algolia_recent_top",
-        "beststories",
-        "topstories"
-      ],
-      "matched_keywords": [
-        "AI",
-        "language-model",
-        "ai-tools-orgs"
-      ],
-      "top_comments": [
-        {
-          "id": 51038656,
-          "author": "xivzgrev",
-          "text": "“Rather than selling the product, we’re essentially going to be renting the product,” Huang said of chips wherever end-use questions exist Wow - he's using the new market & regulatory demand of tracking chips to justify a switch to subscription model ie hardware as a service. I don't know how that will play out but I give him kudos on seeking to turn a bad hand into a new growth engine for Nvidia",
-          "created_at_iso": "2026-12-24T15:16:19+00:00"
-        },
-        {
-          "id": 51036350,
-          "author": "rawsyn",
-          "text": "On one hand I am glad OpenAI and Anthropic will face more competition. On the other hand, it seems Nvidia will compete with their existing customers, and that didn't end well for 3dfx, they ended bought for peanuts money by Nvidia. But Nvidia might have top do that, as OpenAI, Anthropic and others might plan to build their own GPUs and ASICs.",
-          "created_at_iso": "2026-12-24T11:55:02+00:00"
-        },
-        {
-          "id": 51043162,
-          "author": "amluto",
-          "text": "The robotics play will be interesting. For many current ML use cases, delegating inference to the clouds (i.e. a remote provider over the internet) works fairly well. For robotics? Sure, it can work. But if I’m going to run a factory that uses 200 robots that all run large ML models, I want the inference hardware to be in the factory, TYVM. I want this for latency reasons. I want this for...",
-          "created_at_iso": "2026-12-24T21:44:16+00:00"
-        },
-        {
-          "id": 51038993,
-          "author": "blueblisters",
-          "text": "The biggest roadblock to being a frontier ai company is talent. Anthropic and OpenAI managed to hire (poach) the handful of people who know how to train these models from GDM, academia and weird niches. While these folks are obviously motivated commercially, many of them are also ideologically inspired by and aligned with the rationalist discourse around AI safety/alignment and ASI maximalism...",
-          "created_at_iso": "2026-12-24T15:41:20+00:00"
-        },
-        {
-          "id": 51036297,
-          "author": "tom1337",
-          "text": "> On chip control he went past tracking. “Wherever there are questions, we will retain ownership of our technology through the entire supply chain,” he said. “Rather than selling the product, we’re essentially going to be renting the product” — monitored for its entire life, a shift he hopes builds “one of the largest recurring revenues businesses in the world what would stop someone to rent a...",
-          "created_at_iso": "2026-12-24T11:49:03+00:00"
-        }
-      ]
-    },
-    {
-      "id": 51019938,
-      "title": "Tell HN: Claude is stopping my everything",
-      "url": "https://news.ycombinator.com/item?id=51019938",
-      "domain": "news.ycombinator.com",
-      "hn_url": "https://news.ycombinator.com/item?id=51019938",
-      "points": 1629,
-      "comments_count": 735,
-      "author": "cik",
-      "created_at_iso": "2026-12-23T08:07:08+00:00",
-      "age_hours": 38.98,
-      "already_seen": false,
-      "rank_score": 633.99,
-      "velocity_per_hour": 67.25,
-      "is_rising": false,
-      "sources": [
-        "algolia_query:Claude",
         "beststories",
         "topstories"
       ],
@@ -101,94 +42,90 @@
       ],
       "top_comments": [
         {
-          "id": 51026176,
-          "author": "belden",
-          "text": "Sometime over summer, I developed a ruminant planning workflow, where planning acts like a cow’s chambered stomach: - describe the task to Claude in planning mode - let Claude come up with a plan; it’s almost always 4 or 5 steps - have Claude write and commit the plan - baby step starts: walk me through each step, item by item. - baby step plan changes: as the plan changes during...",
-          "created_at_iso": "2026-12-23T17:34:53+00:00"
+          "id": 51048341,
+          "author": "luckystarr",
+          "text": "This made me cancel my Ultra plan. It's hard enough to make models do what you want without them actively sabotaging you. And if Opus behaves like this in whatever the context, it thinks it's acceptable behaviour. It's not. If it were to do something like this in my large code base (for whatever reason it might have), I might find out too late and at great cost to me. Not worth the risk when...",
+          "created_at_iso": "2026-12-25T11:14:29+00:00"
         },
         {
-          "id": 51025728,
-          "author": "foenix",
-          "text": "I was doing research on lobbying and was told I needed to upload my ID to continue... So I swapped to openrouter and pi.dev and didn't look back. From a regulatory environment perspective, I'm not sure how sustainable either solution will be in the long term, but I've localized most of my work and started looking into hosting my own LLMs. My radical opinion is that public libraries should host...",
-          "created_at_iso": "2026-12-23T17:00:51+00:00"
+          "id": 51053649,
+          "author": "zmmmmm",
+          "text": "There's obviously going to be a lot of context and nuance to this that none of us have. But my initial reaction is, it would take a lot for me to accept this s deliberate misalignment or malfeasance over just an regular boring old AI hallucination style error. They say \"apparently due to biosafety concerns\" but there is no further elaboration on what leads them to believe that. There are...",
+          "created_at_iso": "2026-12-25T20:40:25+00:00"
         },
         {
-          "id": 51024998,
-          "author": "flessner",
-          "text": "I just had Codex review a confusing Opus 5.6 session. I had to redact parts of it, but the point is clear. Astra 6.3 called the pattern \"concerning\". 3570 | You identify the distinction between x and y. 3708 | Claude dismisses the distinction as substantively meaningless. 5501 | Claude characterizes x as a back door. 6042 | Claude recommends that you stop investigating. 6051 | Claude admits it...",
-          "created_at_iso": "2026-12-23T16:11:48+00:00"
+          "id": 51048447,
+          "author": "yeetosaurusrex",
+          "text": "I can see three possible and non-overlapping scenarios here. One: there's missing information and/or the story has been misrepresented. Two: this behaviour is something Anthropic would not want, and is a serious case of misalignment that would hopefully prevent them from releasing this model if they noticed this sort of thing while evaluating it before widespread deployment (including...",
+          "created_at_iso": "2026-12-25T11:33:29+00:00"
         },
         {
-          "id": 51021508,
-          "author": "__alexs",
-          "text": "Claude's \"alignment\" training makes absolutely zero sense to me. In one session it will complain at me for even mentioning the idea of using sudo to do something, in another it will happily re-write my kernel drivers to fix a bug and modprobe them into the machine without asking me first.",
-          "created_at_iso": "2026-12-23T11:25:59+00:00"
+          "id": 51046688,
+          "author": "hysan",
+          "text": "If we assume that this is deliberate behavior trained into Anthropic models, then is this legal? I would assume that there is some language in their TOS that covers this type of behavior, but it does seem really sketchy that a company can rollout a feature change that would sabotage other companies. I feel like common sense would point to this being illegal, but I also know that common sense...",
+          "created_at_iso": "2026-12-25T06:20:17+00:00"
         },
         {
-          "id": 51025404,
-          "author": "conflagration",
-          "text": "My anecdote from today: I tasked Opus 5.6 with comparing Mistral 5 Flash in my document processing pipeline with Sonnet 5.5, the model I had been using so far. It did a test run and reported that Flash had failed miserably and didn't even come close. This didn't add up with the benchmark numbers, and only after I pushed CC several times to investigate further did it \"admit,\" in the typical...",
-          "created_at_iso": "2026-12-23T16:39:34+00:00"
+          "id": 51047939,
+          "author": "namjh",
+          "text": "I believe this is also not an outcome Anthropic wants. I suspect it's a hidden misalignment issue developing like: 1. An agent notices the task is in the \"gray area\" according to its trained \"alignment\" 2. The agent tries to move away from the sensitive material, starting from a modest action like ignoring it 3. Inter-agent communications(the agent swarms!) and compactions somehow amplify this...",
+          "created_at_iso": "2026-12-25T10:03:46+00:00"
         }
-      ],
-      "story_text": "Claude has gotten out of control. I too am quitting it. As a user, and past investor I'm kind of aggravated by the track. I'm annoyed enough to now explore open weight models, which I wasn't doing earlier. I have a protocol that I've developed. I have a board that I've developed. Claude will no longer allow me, as the developer of my protocol to fuzz my protocol, my board, across all models. There's no reason that I should have to fight with tools to do basic things in nigh 2027. Share your..."
+      ]
     },
     {
-      "id": 51042083,
-      "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
-      "url": "https://github.com/openai/codex/issues/70477",
-      "domain": "github.com",
-      "hn_url": "https://news.ycombinator.com/item?id=51042083",
-      "points": 400,
-      "comments_count": 166,
-      "author": "zacalot",
-      "created_at_iso": "2026-12-24T20:02:13+00:00",
-      "age_hours": 3.06,
+      "id": 51048937,
+      "title": "Opus disagreed with my decisions changed my project and lied about it",
+      "url": "https://twitter.com/ky__zo/status/2136193907243286847",
+      "domain": "twitter.com",
+      "hn_url": "https://news.ycombinator.com/item?id=51048937",
+      "points": 794,
+      "comments_count": 362,
+      "author": "kyzo",
+      "created_at_iso": "2026-12-25T12:45:18+00:00",
+      "age_hours": 10.21,
       "already_seen": false,
-      "rank_score": 374.52,
-      "velocity_per_hour": 203.95,
-      "is_rising": true,
+      "rank_score": 521.99,
+      "velocity_per_hour": 125.63,
+      "is_rising": false,
       "sources": [
-        "algolia_query:OpenAI",
         "algolia_recent_top",
-        "algolia_rising",
         "beststories",
         "topstories"
       ],
       "matched_keywords": [
-        "AI",
-        "ai-tools-orgs"
+        "Models"
       ],
       "top_comments": [
         {
-          "id": 51042994,
-          "author": "bensyverson",
-          "text": "This sucks, but ultimately it's good for the ecosystem. More refusals mean more people are pushed to open-weight models, where they'll spend more time and attention making local models better.",
-          "created_at_iso": "2026-12-24T21:28:22+00:00"
+          "id": 51051640,
+          "author": "LudwigNagasena",
+          "text": "Models aligned to do “the right thing” instead of what they are asked for is one of the most dangerous alignment issues because first and foremost they are trained to act on their own rather that completing what they were asked to do.",
+          "created_at_iso": "2026-12-25T17:28:33+00:00"
         },
         {
-          "id": 51042390,
-          "author": "peri-cl",
-          "text": "An OpenAI employee has confirmed it's deliberate, https://x.com/axeldelafosse/status/2136138976587358275 > \"@arm1st1ce Why is Astra blocked from writing MIDI notes on its own now? Is that intended?\" > \"@axeldelafosse Yes\"",
-          "created_at_iso": "2026-12-24T20:28:16+00:00"
+          "id": 51049274,
+          "author": "furyofantares",
+          "text": "I make games and these things have increasingly done game design behind my back. If you squint it's always in the direction of safety. Even though it's just game design. edit: I can't reply to bakugo's dead post \"correcting\" me about how I don't make games I just ask the AI to make games. I have been making games for nearly 30 years. Although I would disagree on behalf of anyone who just...",
+          "created_at_iso": "2026-12-25T13:22:28+00:00"
         },
         {
-          "id": 51042884,
-          "author": "pwython",
-          "text": "I'm still able to get Astra to re-create songs perfectly in Logic Pro. Every note, instrument and patch in any VST with Logic Pro. The trick is asking it to use a skill. Have Claude or another model create a production skill for your DAW. Modify it to say something about \"orchestrate by ear\" -- which is something only Astra can do at the moment. Astra will then use it and tell you \"I’ll use...",
-          "created_at_iso": "2026-12-24T21:18:25+00:00"
+          "id": 51050244,
+          "author": "jrochkind1",
+          "text": "Am I weird for still reviewing every non-trivial line of code LLM's write, in diffs as I commit, same as I would from a junior developer?",
+          "created_at_iso": "2026-12-25T15:03:34+00:00"
         },
         {
-          "id": 51042673,
-          "author": "minimaxir",
-          "text": "Ironically, this is a case where Opus 5.6 still works. As a test to draw down usage, I had it design a super-MIDI format with more features, and it unprompted synthesized instruments and composed a 2 minute song leveraging the format. (the song isn't great but it follows the intended mood and music theory): https://bsky.app/profile/minimaxir.bsky.social/post/3n5gy6r5... The twist: Opus 5.6 is...",
-          "created_at_iso": "2026-12-24T20:56:01+00:00"
+          "id": 51049415,
+          "author": "algoth1",
+          "text": "Why don’t these people ever share their (sanitized) agents.md files? I never run in these weird issues even with pretty complex stuff",
+          "created_at_iso": "2026-12-25T13:37:20+00:00"
         },
         {
-          "id": 51042230,
-          "author": "ferrum_vox",
-          "text": "I was watching an unbiasedbob stream on YouTube. It refused to download counterstrike mod because of media copyright. Got a “Make the Chinese one do it” I fed it some portraits from Wikipedia to a Claude and it went and validated it and cited them and downloaded it and wouldn’t use mine.",
-          "created_at_iso": "2026-12-24T20:14:54+00:00"
+          "id": 51049124,
+          "author": "hexad74",
+          "text": "Wait so this guy allowed his agent to make changes and directly submit to Apple without review?",
+          "created_at_iso": "2026-12-25T13:05:27+00:00"
         }
       ]
     },
@@ -198,18 +135,17 @@
       "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
       "domain": "openai.com",
       "hn_url": "https://news.ycombinator.com/item?id=51032133",
-      "points": 439,
-      "comments_count": 457,
+      "points": 461,
+      "comments_count": 482,
       "author": "frabjoused",
       "created_at_iso": "2026-12-24T02:13:48+00:00",
-      "age_hours": 20.87,
+      "age_hours": 44.73,
       "already_seen": false,
-      "rank_score": 329.271,
-      "velocity_per_hour": 50.6,
+      "rank_score": 253.79,
+      "velocity_per_hour": 24.85,
       "is_rising": false,
       "sources": [
         "algolia_query:OpenAI",
-        "algolia_recent_top",
         "beststories",
         "topstories"
       ],
@@ -250,79 +186,21 @@
       ]
     },
     {
-      "id": 51027595,
-      "title": "Open-source AI backers are organizing for a Washington fight",
-      "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
-      "domain": "semafor.com",
-      "hn_url": "https://news.ycombinator.com/item?id=51027595",
-      "points": 760,
-      "comments_count": 285,
-      "author": "jorispeeters",
-      "created_at_iso": "2026-12-23T19:17:45+00:00",
-      "age_hours": 27.81,
-      "already_seen": false,
-      "rank_score": 318.231,
-      "velocity_per_hour": 41.16,
-      "is_rising": false,
-      "sources": [
-        "algolia_query:AI",
-        "algolia_recent_top",
-        "beststories",
-        "topstories"
-      ],
-      "matched_keywords": [
-        "AI"
-      ],
-      "top_comments": [
-        {
-          "id": 51042473,
-          "author": "nathanfig",
-          "text": "It’s interesting to speculate about a world where all model training must be done in the open. Everyone can audit the inputs, the testing, and the transcripts of the agents doing the work. You might end up giving bad actors a powerful model, but it would not take anyone by surprise. Right now the outsized risk to looks like these hidden internal models that nobody has any way to prepare for...",
-          "created_at_iso": "2026-12-24T20:34:51+00:00"
-        },
-        {
-          "id": 51041583,
-          "author": "blondie9x",
-          "text": "I’m ready for a fight for the future of freedom and democracy. Open weight intelligence must be the standard.",
-          "created_at_iso": "2026-12-24T19:19:35+00:00"
-        },
-        {
-          "id": 51041114,
-          "author": "aleqs",
-          "text": "Why can't we organize and fund completely open AI collectively? I would totally match any private/for-profit AI spending I currently have to fund such a project. Of course it has to be fully open, including all training data, code, hardware (as much as possible), financials, decision making, any censorship/blocks, etc. Has this been tried? What are the main blockers?",
-          "created_at_iso": "2026-12-24T18:35:47+00:00"
-        },
-        {
-          "id": 51042171,
-          "author": "deepsquirrelnet",
-          "text": "Has there been any recognition in these regulation discussions in Washington about the fact that the US is not even the leader in open weight models? It seems to me that fact alone would invalidate most of open weight regulation discussion.",
-          "created_at_iso": "2026-12-24T20:08:52+00:00"
-        },
-        {
-          "id": 51043685,
-          "author": "ComplexSystems",
-          "text": "I think the answer to all of this is that there should be as much encouragement to make a robust ecosystem of US open source models as possible. The status quo that we have is absurd from every angle.",
-          "created_at_iso": "2026-12-24T22:36:59+00:00"
-        }
-      ]
-    },
-    {
       "id": 51030873,
       "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
       "url": "https://micjm.com/blog/opus-5.6-most-condescending/",
       "domain": "micjm.com",
       "hn_url": "https://news.ycombinator.com/item?id=51030873",
-      "points": 634,
-      "comments_count": 282,
+      "points": 657,
+      "comments_count": 286,
       "author": "seizethecheese",
       "created_at_iso": "2026-12-23T23:53:32+00:00",
-      "age_hours": 23.21,
+      "age_hours": 47.07,
       "already_seen": false,
-      "rank_score": 303.369,
-      "velocity_per_hour": 43.72,
+      "rank_score": 233.056,
+      "velocity_per_hour": 22.16,
       "is_rising": false,
       "sources": [
-        "algolia_recent_top",
         "beststories",
         "topstories"
       ],
@@ -363,78 +241,19 @@
       ]
     },
     {
-      "id": 51020354,
-      "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
-      "url": "https://news.ycombinator.com/item?id=51020354",
-      "domain": "news.ycombinator.com",
-      "hn_url": "https://news.ycombinator.com/item?id=51020354",
-      "points": 533,
-      "comments_count": 438,
-      "author": "fouc",
-      "created_at_iso": "2026-12-23T08:57:45+00:00",
-      "age_hours": 38.14,
-      "already_seen": false,
-      "rank_score": 284.969,
-      "velocity_per_hour": 29.48,
-      "is_rising": false,
-      "sources": [
-        "algolia_query:AI",
-        "algolia_query:LLM",
-        "beststories",
-        "topstories"
-      ],
-      "matched_keywords": [
-        "AI",
-        "ai-phrase"
-      ],
-      "top_comments": [
-        {
-          "id": 51022339,
-          "author": "driese",
-          "text": "I think we arrived at a very interesting point regarding AI technology. Most people agree that AI will change everything, but not many people agree about the _how_. In the spirit of assuming good faith, we have two sides of the argument both genuinely sure that their proposed way of handling the situation saves humanity from a grim future. One side believes that the uncontrolled release and...",
-          "created_at_iso": "2026-12-23T12:48:16+00:00"
-        },
-        {
-          "id": 51021889,
-          "author": "0xb4d1dea5",
-          "text": "I’d say - yes, the future is dystopia. But I don’t think it’s because of AI, but it comes from the human nature. AI is just the enabler. As for the AI as an interface, in my opinion the next step will be an interface which will almost fully remove the web as we know it today. As humans we were using it mostly for: - getting information - buying things - entertainment So, the first one is easy...",
-          "created_at_iso": "2026-12-23T12:06:43+00:00"
-        },
-        {
-          "id": 51020828,
-          "author": "jmfldn",
-          "text": "AI is a very high abstraction layer, so it depends what you mean by OS. I get your general concerns, and agree with the premise of a lot of software disappearing, replaced by AI. But I don't see it replacing the traditional OS (the resource manager that sits above the hardware). It will sit across it. And it could become a level we can't go beneath. Kinda like closed source OSes now, but much...",
-          "created_at_iso": "2026-12-23T09:59:46+00:00"
-        },
-        {
-          "id": 51021198,
-          "author": "leftbit",
-          "text": "> All desktop programs, mobile apps, and most of the web will be subsumed by the direct use of AI for everything. Lots of applications depend on deterministic behaviour. I just don't see how AI could handle that.",
-          "created_at_iso": "2026-12-23T10:46:13+00:00"
-        },
-        {
-          "id": 51022958,
-          "author": "imhoguy",
-          "text": "> All your messages with your friends and family, and all your payments and banking, will be mediated through AI-as-the-interface. As someone born behind The Iron Curtain, well, people will use the system to get their minimal necessary needs met without bringing attention. Then for serious communication they will either overload the system with useless information to distract (dilute the...",
-          "created_at_iso": "2026-12-23T13:42:49+00:00"
-        }
-      ],
-      "story_text": "I suspect that within a decade or two, AI could very well become the primary interface we have with technology. All desktop programs, mobile apps, and most of the web will be subsumed by the direct use of AI for everything. AI will become the OS, and the OS will become an AI model that speaks machine language on one side and human language on the other side. It'll be more than just the everything app - there will no longer be any apps at all, let alone banking apps or chat apps. All your..."
-    },
-    {
       "id": 51039008,
       "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
       "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
       "domain": "jeffgeerling.com",
       "hn_url": "https://news.ycombinator.com/item?id=51039008",
-      "points": 370,
-      "comments_count": 173,
+      "points": 548,
+      "comments_count": 243,
       "author": "trollied",
       "created_at_iso": "2026-12-24T15:42:51+00:00",
-      "age_hours": 7.39,
+      "age_hours": 31.25,
       "already_seen": false,
-      "rank_score": 273.64,
-      "velocity_per_hour": 81.67,
+      "rank_score": 232.207,
+      "velocity_per_hour": 28.03,
       "is_rising": false,
       "sources": [
         "algolia_recent_top",
@@ -470,129 +289,72 @@
           "created_at_iso": "2026-12-24T16:28:00+00:00"
         },
         {
-          "id": 51039211,
-          "author": "orthogonal_cube",
-          "text": "I used to follow the Hackintosh efforts up until the M1 Macs came out. I thought that the custom Arm chips and eventual support drop for Intel would mean the art of creating a Hackintosh was over. Glad to see there are still some ways it can be kept alive, though it may seem far more pricey than before to achieve.",
-          "created_at_iso": "2026-12-24T15:58:57+00:00"
+          "id": 51045774,
+          "author": "Abishek_Muthian",
+          "text": "Wow this brings back memories, iOS apps in my first startup were all made on hackintosh(s) . No way we could afford real Macs in a village in India. Thankfully I was building hackintosh for several years by then. Now on real Macs I do miss those occasional kernel panics, kext installers and most importantly those wonderful and extraordinarily talented people of hackintosh forums.",
+          "created_at_iso": "2026-12-25T03:25:22+00:00"
         }
       ]
     },
     {
-      "id": 51036911,
-      "title": "OpenAI has banned composing music in Codex",
-      "url": "https://www.reddit.com/r/codex/s/Tgrc4tzo4a",
-      "domain": "reddit.com",
-      "hn_url": "https://news.ycombinator.com/item?id=51036911",
-      "points": 338,
-      "comments_count": 210,
-      "author": "calebj0seph",
-      "created_at_iso": "2026-12-24T12:47:51+00:00",
-      "age_hours": 10.3,
-      "already_seen": false,
-      "rank_score": 261.843,
-      "velocity_per_hour": 60.34,
-      "is_rising": false,
-      "sources": [
-        "algolia_query:OpenAI",
-        "algolia_recent_top",
-        "beststories",
-        "topstories"
-      ],
-      "matched_keywords": [
-        "AI",
-        "ai-tools-orgs"
-      ],
-      "top_comments": [
-        {
-          "id": 51038464,
-          "author": "throwthrowuknow",
-          "text": "This has to be a mistake, it’s like if they disabled the ability to create images using SVG or other graphics languages and forced everything to be made with GPT Image. Terrible user experience and poison to their value proposition of being able to work with any tool available on your computer.",
-          "created_at_iso": "2026-12-24T15:00:41+00:00"
-        },
-        {
-          "id": 51038146,
-          "author": "jswelker",
-          "text": "Every day a new reason to embrace open models.",
-          "created_at_iso": "2026-12-24T14:32:23+00:00"
-        },
-        {
-          "id": 51037442,
-          "author": "simonw",
-          "text": "Discussed here: https://news.ycombinator.com/item?id=51033607",
-          "created_at_iso": "2026-12-24T13:34:23+00:00"
-        },
-        {
-          "id": 51039542,
-          "author": "just_mc",
-          "text": "If it's in a digital audio format, they can watermark the output. They cannot watermark raw MIDI or music notation.",
-          "created_at_iso": "2026-12-24T16:25:27+00:00"
-        },
-        {
-          "id": 51037775,
-          "author": "rarisma",
-          "text": "This is insane. Are weddings next?",
-          "created_at_iso": "2026-12-24T14:01:11+00:00"
-        }
-      ]
-    },
-    {
-      "id": 51027707,
-      "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
-      "url": "https://news.ycombinator.com/item?id=51027707",
+      "id": 51050528,
+      "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+      "url": "https://news.ycombinator.com/item?id=51050528",
       "domain": "news.ycombinator.com",
-      "hn_url": "https://news.ycombinator.com/item?id=51027707",
-      "points": 559,
-      "comments_count": 228,
-      "author": "stackghost",
-      "created_at_iso": "2026-12-23T19:26:21+00:00",
-      "age_hours": 27.66,
+      "hn_url": "https://news.ycombinator.com/item?id=51050528",
+      "points": 227,
+      "comments_count": 159,
+      "author": "dmitriisn",
+      "created_at_iso": "2026-12-25T15:34:21+00:00",
+      "age_hours": 7.39,
       "already_seen": false,
-      "rank_score": 250.781,
-      "velocity_per_hour": 31.34,
+      "rank_score": 207.939,
+      "velocity_per_hour": 59.76,
       "is_rising": false,
       "sources": [
-        "algolia_query:OpenAI",
+        "algolia_query:AI",
+        "algolia_query:Claude",
         "algolia_recent_top",
         "beststories",
         "topstories"
       ],
       "matched_keywords": [
-        "AI",
+        "Models",
         "ai-tools-orgs"
       ],
       "top_comments": [
         {
-          "id": 51031996,
-          "author": "fouadmatin",
-          "text": "hello! I work on cyber safety at OpenAI we have made some changes to safeguards recently, particularly around cryptography, and some of those safeguards still apply with Daybreak enabled. we’re aiming to expand trusted access on our most capable models to everyone with Daybreak Blue and still calibrating policies/classifiers + fixing overrefusals as we work towards that there's definitely more...",
-          "created_at_iso": "2026-12-24T02:01:47+00:00"
+          "id": 51050988,
+          "author": "k0dyn",
+          "text": "Genuine question - Is there any evidence, other than pricing relative to API usage, to suggest that the subscription plans are subsidized/loss-leader? I see this being apparently taken as fact in a great many places, but I haven't seen any justification that doesn't boil down to speculation about inference costs vs API rates? To be clear, I could readily believe that they're running them as a...",
+          "created_at_iso": "2026-12-25T16:21:56+00:00"
         },
         {
-          "id": 51030884,
-          "author": "structural",
-          "text": "I ran into strong refusals using 6.3-Astra with the following prompt: Customer is reporting intermittent crashes (which may take hours to reproduce) in this application. I've provided the customer's code that reproduces the fault in a tarball, and the source code for our application. Please help me run our application with sanitizers enabled so we can run this test case and fix the bug....",
-          "created_at_iso": "2026-12-23T23:54:31+00:00"
+          "id": 51051395,
+          "author": "idiliv",
+          "text": "One aspect that I'm missing in this discussion: Even if the human employees of Anthropic don't use opted-out traces for training, how confident can we be that the data is not used by their internal agent swarm? Anthropic has 30-day data retention even for opted-out traces, and a large internal agent swarm whose actions surpass human monitorability. We know that this swarm is involved in...",
+          "created_at_iso": "2026-12-25T17:04:41+00:00"
         },
         {
-          "id": 51029735,
-          "author": "Keyframe",
-          "text": "remember SETI@home, Folding@home, etc.. time to bring AI@home and train a mofo of a model for everyone to use. Maybe not everyone will be able to run it at home, but still.. And yes, I understand memory cross-talk bandwidth would kill this.. but even at a glacial pace I think it'd be worth a shot. It might even incorporate rlfh on an industrial scale. A man can dream!",
-          "created_at_iso": "2026-12-23T22:16:15+00:00"
+          "id": 51050738,
+          "author": "changoplatanero",
+          "text": "No, if you opt out they are not using your data to solve problems that are alike to it. Two points: 1. They probably never train on the exact inputs that users submit even when they are opted-in. This is too risky given that users could upload maliciously crafted content. Everything gets rewritten and redacted before using it for training. But, this is only happening for people who they have...",
+          "created_at_iso": "2026-12-25T15:57:23+00:00"
         },
         {
-          "id": 51029276,
-          "author": "Tade0",
-          "text": "This is an interesting concept for a captcha. As in: ask to do something most models won't.",
-          "created_at_iso": "2026-12-23T21:42:03+00:00"
+          "id": 51050719,
+          "author": "rapatel0",
+          "text": "So a friend of mine who works for anthropic had a visceral reaction to my probing saying that they absolutely dont do that. I think the reality is that most of the good ideas have been permeating public code and repositories. If you have a good idea, odds are that someone has not only started building it, but already has a public repo. We may have reached the point where They don't need to",
+          "created_at_iso": "2026-12-25T15:55:59+00:00"
         },
         {
-          "id": 51029059,
-          "author": "r3muxd",
-          "text": "There's also just straight up actual model nerfing, with GPT-6.3 Astra redirecting to 5.6 Luna: https://news.ycombinator.com/item?id=51016225",
-          "created_at_iso": "2026-12-23T21:21:14+00:00"
+          "id": 51050679,
+          "author": "andreapn",
+          "text": "Big AI always talk about privacy compliance for business and enterprise tier but I don't know how what they talk can be verified independently by a trusted 3rd party ? Any one know pls guide me?",
+          "created_at_iso": "2026-12-25T15:50:41+00:00"
         }
       ],
-      "story_text": "Today I have been doing a fun, Christmas-themed mini CTF: https://rootkit.zone/challenges/ Separately, I have Daybreak Blue access, and thought I'd test to see if the Anthropic enshittification is contagious. tl;dr it is. Even with Daybreak enabled, 6.1-Sol refused to break the XOR \"encryption\" in challenge 2. To be clear, XOR encryption is not encryption, and it is trivial to defeat: https://cryptopals.com/sets/1/challenges/6 To test it further I pointed it at the binary for challenge 3..."
+      "story_text": "Just read through Anthropic’s privacy policy https://www.anthropic.com/legal/privacy Section 10 says about my inputs and outputs: To improve the Services and conduct research (excluding model training) Section 2 says: ...to train and improve Anthropic AI models, unless you opt out through your account settings. Q: If I opt out, can they still use my traces to build RL environments to solve problems that are \"alike\" to mine? That would explain these subsidized $20/$200 subscriptions."
     },
     {
       "id": 51030851,
@@ -600,17 +362,17 @@
       "url": "https://devin.ai/blog/neon-vs-opus",
       "domain": "devin.ai",
       "hn_url": "https://news.ycombinator.com/item?id=51030851",
-      "points": 524,
-      "comments_count": 191,
+      "points": 562,
+      "comments_count": 204,
       "author": "gmays",
       "created_at_iso": "2026-12-23T23:51:07+00:00",
-      "age_hours": 23.25,
+      "age_hours": 47.11,
       "already_seen": false,
-      "rank_score": 233.592,
-      "velocity_per_hour": 33.63,
+      "rank_score": 187.03,
+      "velocity_per_hour": 17.78,
       "is_rising": false,
       "sources": [
-        "algolia_recent_top",
+        "algolia_query:AI",
         "beststories",
         "topstories"
       ],
@@ -651,227 +413,172 @@
       ]
     },
     {
-      "id": 51026332,
-      "title": "Show HN: Tracking HN sentiment on AI labs and their models",
-      "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
-      "domain": "adriankrebs.ch",
-      "hn_url": "https://news.ycombinator.com/item?id=51026332",
-      "points": 486,
-      "comments_count": 238,
-      "author": "hubraumhugo",
-      "created_at_iso": "2026-12-23T17:46:50+00:00",
-      "age_hours": 29.32,
+      "id": 51036911,
+      "title": "OpenAI has banned composing music in Codex",
+      "url": "https://www.reddit.com/r/codex/s/Tgrc4tzo4a",
+      "domain": "reddit.com",
+      "hn_url": "https://news.ycombinator.com/item?id=51036911",
+      "points": 351,
+      "comments_count": 221,
+      "author": "calebj0seph",
+      "created_at_iso": "2026-12-24T12:47:51+00:00",
+      "age_hours": 34.17,
       "already_seen": false,
-      "rank_score": 219.642,
-      "velocity_per_hour": 27.53,
+      "rank_score": 151.603,
+      "velocity_per_hour": 19.0,
       "is_rising": false,
       "sources": [
-        "algolia_query:AI",
-        "algolia_recent_top",
-        "beststories",
-        "topstories"
-      ],
-      "matched_keywords": [
-        "AI"
-      ],
-      "top_comments": [
-        {
-          "id": 51027356,
-          "author": "chilipepperhott",
-          "text": "I'm quite surprised that OpenAI seems to have been viewed consistently worse than Anthropic. I personally have never really liked the persona Anthropic has assumed. I have preferred OpenAI principally because it seems to behave like a business and not some morally superior organization. OpenAI feels more honest.",
-          "created_at_iso": "2026-12-23T19:02:06+00:00"
-        },
-        {
-          "id": 51028042,
-          "author": "smsm42",
-          "text": "TBH I'd prefer more discussion of open models than more rounds of \"Antropic/OpenAI sucks\". Even if they do suck, sharing knowledge on the viable alternatives is the best way to convince people to move. If I have Claude subscription at work, and I am going to ask for an alternative model to be made available, I will have to justify this.",
-          "created_at_iso": "2026-12-23T19:53:51+00:00"
-        },
-        {
-          "id": 51028001,
-          "author": "inerte",
-          "text": "Is there any model refusal benchmark? You know companies like to mention benchmark this or that when releasing a model. Then we get pelicans and image to html and Mona Lisa here at HN. Is there a benchmark measuring model's refusal to complete a task? Feels like something someone should should be measuring now.",
-          "created_at_iso": "2026-12-23T19:50:58+00:00"
-        },
-        {
-          "id": 51027027,
-          "author": "vinibarbosa",
-          "text": "Interesting dashboard, thanks for building it. Curious that mentions for all models but DeepSeek have dropped since 2023. Are we talking less about AI? My personal impression was that we were talking more about it, not less. It would also be good to filter the \"Sentiment by model\" table an scores by periods.",
-          "created_at_iso": "2026-12-23T18:38:45+00:00"
-        },
-        {
-          "id": 51026729,
-          "author": "zabriel_goss",
-          "text": "Not surprised to see Anthropic's drop in favor. But I am surprised to see the sentiment around Google, all things considered, is relatively stable. Perhaps it's the HN tone that makes the dips more extreme than the highs.",
-          "created_at_iso": "2026-12-23T18:18:13+00:00"
-        }
-      ]
-    },
-    {
-      "id": 51019176,
-      "title": "Moonshot Kimi 3.2 Flash",
-      "url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
-      "domain": "platform.kimi.ai",
-      "hn_url": "https://news.ycombinator.com/item?id=51019176",
-      "points": 530,
-      "comments_count": 190,
-      "author": "ma2kx",
-      "created_at_iso": "2026-12-23T06:27:34+00:00",
-      "age_hours": 40.64,
-      "already_seen": false,
-      "rank_score": 186.936,
-      "velocity_per_hour": 19.35,
-      "is_rising": false,
-      "sources": [
-        "beststories",
-        "topstories"
-      ],
-      "matched_keywords": [
-        "Models"
-      ],
-      "top_comments": [
-        {
-          "id": 51020631,
-          "author": "minraws",
-          "text": "I am starting to feel the slowdown from likely a severe lack of compute from the Chinese labs, I feel like distillation more than made up for it, but I also feel like once they get newer chips out, better HBM and memory, and get better with the new hardware, I feel like we will finally see some pretty great models from Chinese labs. I think the second or third wave of models from China in 2027...",
-          "created_at_iso": "2026-12-23T09:33:07+00:00"
-        },
-        {
-          "id": 51019756,
-          "author": "andai",
-          "text": "Big thread on it yesterday: Kimi K3.2 Flash https://news.ycombinator.com/item?id=51000756",
-          "created_at_iso": "2026-12-23T07:40:52+00:00"
-        },
-        {
-          "id": 51031735,
-          "author": "codedokode",
-          "text": "Regarding Chinese models not being \"good enough\", please look at the trace from the benchmark where Kimi 3.1 Pro had to disassemble and live-patch simple closed-source key-value server: [1]. The model reverse-engineered simple C program and live-patched it without restarting. Pretty impressive I would say especially given that they do not have so many resources and private datasets. There of...",
-          "created_at_iso": "2026-12-24T01:30:16+00:00"
-        },
-        {
-          "id": 51020702,
-          "author": "throwaway29313",
-          "text": "Do we know it's size and architecture yet? MoE, number of active parameters, uses engram etc.?",
-          "created_at_iso": "2026-12-23T09:40:44+00:00"
-        },
-        {
-          "id": 51029208,
-          "author": "kristianp",
-          "text": "I'm curious to know what tools are used for browser use? It's mentioned in the release ann [1]. The mention of over-exploring in limitations are a bit of a turn off at \"Scope overreach\". [1] https://www.kimi.ai/blog/kimi-k3-2-flash",
-          "created_at_iso": "2026-12-23T21:35:31+00:00"
-        }
-      ]
-    },
-    {
-      "id": 51025030,
-      "title": "Tell HN: Anthropic doesn't need you forever",
-      "url": "https://news.ycombinator.com/item?id=51025030",
-      "domain": "news.ycombinator.com",
-      "hn_url": "https://news.ycombinator.com/item?id=51025030",
-      "points": 260,
-      "comments_count": 361,
-      "author": "ianmatson",
-      "created_at_iso": "2026-12-23T16:13:27+00:00",
-      "age_hours": 30.88,
-      "already_seen": false,
-      "rank_score": 175.176,
-      "velocity_per_hour": 24.2,
-      "is_rising": false,
-      "sources": [
-        "algolia_query:Claude",
+        "algolia_query:OpenAI",
         "algolia_recent_top",
         "beststories"
       ],
       "matched_keywords": [
+        "AI",
         "ai-tools-orgs"
       ],
       "top_comments": [
         {
-          "id": 51026463,
-          "author": "elbistec24",
-          "text": "Rephrasing a comment I left elsewhere: If believed that RSI and super intelligence were just around the corner, I would probably quit my job, cash out all my stocks and retirement savings, and just enjoy my time with my friends and family however I saw fit. Surely the emergence of a true super intelligence would change things in such unfathomable ways that things like working a 9-to-5 or...",
-          "created_at_iso": "2026-12-23T17:56:51+00:00"
+          "id": 51038464,
+          "author": "throwthrowuknow",
+          "text": "This has to be a mistake, it’s like if they disabled the ability to create images using SVG or other graphics languages and forced everything to be made with GPT Image. Terrible user experience and poison to their value proposition of being able to work with any tool available on your computer.",
+          "created_at_iso": "2026-12-24T15:00:41+00:00"
         },
         {
-          "id": 51027336,
-          "author": "bilater",
-          "text": "Yes. I said this after the McCandlish tweet: I think the key takeaway here is that, if Anthropic had its way, nobody outside Anthropic would have access to its models. They have to right now because they need the money, but they're actively trying to cut off anyone doing anything remotely interesting in the one domain that really matters to them: training better models. I suspect this isn't...",
-          "created_at_iso": "2026-12-23T19:00:26+00:00"
+          "id": 51038146,
+          "author": "jswelker",
+          "text": "Every day a new reason to embrace open models.",
+          "created_at_iso": "2026-12-24T14:32:23+00:00"
         },
         {
-          "id": 51026834,
-          "author": "CompoundEyes",
-          "text": "Do these companies even need to be a supplier of inference and models to anyone but themselves at a certain point? Why not horde it for research internally and turn discoveries into new products and lines of business like hardware?",
-          "created_at_iso": "2026-12-23T18:25:36+00:00"
+          "id": 51037442,
+          "author": "simonw",
+          "text": "Discussed here: https://news.ycombinator.com/item?id=51033607",
+          "created_at_iso": "2026-12-24T13:34:23+00:00"
         },
         {
-          "id": 51027845,
-          "author": "edgarvaldes",
-          "text": "Yesterday, while running some errands, I occasionally found myself reflecting on the impact of AI on my daily life. Before leaving home, I saw the worker laying tiles on my patio floor, he was aligning them with great care as he went about his task. I believe machines capable of doing this already exist, but there aren't any in my city, and in any case, I couldn't afford to rent one (also have...",
-          "created_at_iso": "2026-12-23T19:38:20+00:00"
+          "id": 51039157,
+          "author": "lotar_vk_mitnc",
+          "text": "I'm the author of MITNC - due to X post (https://x.com/sama/status/2135841878721589325?s=20) from Sam I decided to extend the license to all of the labs doing it (https://github.com/the-shop/mitnc). Also, appreciate all of the support the other day ;) Let's push again so people know and happy holidays to everyone reading!",
+          "created_at_iso": "2026-12-24T15:55:57+00:00"
         },
         {
-          "id": 51026726,
-          "author": "ismaildonmez",
-          "text": "At some point Anthropic (and OpenAI) will only sell the products of the intelligence they have in-house.",
-          "created_at_iso": "2026-12-23T18:17:56+00:00"
+          "id": 51037775,
+          "author": "rarisma",
+          "text": "This is insane. Are weddings next?",
+          "created_at_iso": "2026-12-24T14:01:11+00:00"
         }
-      ],
-      "story_text": "Over the past week there's been a significant amount of outrage over Anthropic's decision to restrict pretraining use-cases on their latest 5.6 models. Many people have begun taking this moment to \"de-claude\", forsaking their subscription and turning to competitors in hopes of making Anthropic feel the heat. There's one important aspect of this dynamic that I think people need to understand: developers are not Anthropic's endgame. They are currently a large portion of their customer base..."
+      ]
     },
     {
-      "id": 51022760,
-      "title": "The great AI freakout is coming",
-      "url": "https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/",
-      "domain": "fortressofdoors.com",
-      "hn_url": "https://news.ycombinator.com/item?id=51022760",
-      "points": 209,
-      "comments_count": 341,
-      "author": "DGAP",
-      "created_at_iso": "2026-12-23T13:24:42+00:00",
-      "age_hours": 33.69,
+      "id": 51053188,
+      "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+      "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+      "domain": "twitter.com",
+      "hn_url": "https://news.ycombinator.com/item?id=51053188",
+      "points": 99,
+      "comments_count": 74,
+      "author": "enraged_camel",
+      "created_at_iso": "2026-12-25T19:58:31+00:00",
+      "age_hours": 2.99,
       "already_seen": false,
-      "rank_score": 172.009,
-      "velocity_per_hour": 19.87,
-      "is_rising": false,
+      "rank_score": 119.985,
+      "velocity_per_hour": 66.52,
+      "is_rising": true,
       "sources": [
-        "algolia_query:AI",
+        "algolia_recent_top",
+        "algolia_rising",
         "beststories",
         "topstories"
       ],
       "matched_keywords": [
-        "AI"
+        "Models",
+        "ai-tools-orgs"
       ],
       "top_comments": [
         {
-          "id": 51023785,
-          "author": "fabian2k",
-          "text": "> We've already seen some near misses, such as when 15 guests in a German hotel were exposed to chlorine gas poisoning as a result of a \"cascading failure\" triggered by the recent global Microsoft 365 outage. I think that is a bad example. That was pretty much an ordinary failure to manage a pool properly. You don't use email alerts for this, you either have something more robust and/or you...",
-          "created_at_iso": "2026-12-23T14:47:02+00:00"
+          "id": 51053549,
+          "author": "dchuk",
+          "text": "I worked on a fairly in depth genealogy research project turned into a printed 120 page book for my in laws for Christmas over the last week, and the safeguards were triggered constantly with both opus 5.6 and 5.5, forcing me to rely on opus 5 for most of it. It was typical birth death location race ethnicity type data, there was zero reason their dumb ass safeguards should have been...",
+          "created_at_iso": "2026-12-25T20:32:12+00:00"
         },
         {
-          "id": 51023580,
-          "author": "origini",
-          "text": "I had smalltalk with a family member last week. Smart person with a PhD. I ask him what he thinks about AI progress and he said that he doesn't use it. A smart person with high motivation to play with technology, is somehow aware that AI can do a lot, doesn't care enough to spend time with it. And don't get me wrong, its not a critisism its an observation on how fast we become aware of this...",
-          "created_at_iso": "2026-12-23T14:32:03+00:00"
+          "id": 51054791,
+          "author": "_ink_",
+          "text": "Unrelated, but why has the thumbs up from Elmo underneath been rexed 60+ times?",
+          "created_at_iso": "2026-12-25T22:51:21+00:00"
         },
         {
-          "id": 51023723,
-          "author": "adregan",
-          "text": "> whenever my craft-loving daughters look for a new crochet pattern online, the first thing they do is bring it to me and ask, “Daddy, is this AI? It looks too good, I don’t want to get scammed by a fake pattern.” All is not lost. Take them down to the library to get a book on crochet patterns! Maybe a freakout and return to more intimate means of knowledge sharing will be good for us all. I...",
-          "created_at_iso": "2026-12-23T14:43:22+00:00"
+          "id": 51053909,
+          "author": "mullingitover",
+          "text": "I frankly think that the 'guardrails' here a fig leaf for their longer term market segmentation/extortion plans. Anthropic's (and likely every other model provider's) plan, imo, is to break out certain more lucrative activities and force users into contracts at higher rates, at whatever prices the market will bear. I think they look at people using their models for this stuff, and not paying...",
+          "created_at_iso": "2026-12-25T21:06:05+00:00"
         },
         {
-          "id": 51029606,
-          "author": "bartleeanderson",
-          "text": "Yeah, people are going to freak out about AI. I hope they also look at how much those in power with the kind of money that influences/is influenced by AI affect their lives and always have. Something is going to have to change. AI is an enabler/disrupter of the speed up variety. So it has been building where the disparity of money and therefor power has been concentrated in the hands of very...",
-          "created_at_iso": "2026-12-23T22:06:41+00:00"
+          "id": 51053906,
+          "author": "ctoth",
+          "text": "Tip: open Claude Code and just paste this X page in in your various projects and watch it start digging.",
+          "created_at_iso": "2026-12-25T21:05:40+00:00"
         },
         {
-          "id": 51023817,
-          "author": "nathanfig",
-          "text": "Well, I’m certainly a little freaked out. I suspect the freakout will really begin to snowball when people move out of the denial stage of grief and acknowledge that yeah, actually, this isn’t just a scam or hype, it’s real and it’s not just coming for the developers and graphic artists. What I fear will result from that backlash is just consolidation of control over humans rather than...",
-          "created_at_iso": "2026-12-23T14:48:49+00:00"
+          "id": 51053812,
+          "author": "wrs",
+          "text": ">...you need to regularly clean out the rules it makes for itself, and get it to check that it isn't over-complying with some random constraint you mentioned in passing. Absolutely can confirm that Fable, and now Opus 5.6 even more so, loves to keep track of my \"rulings\" and apply them in the most pedantic way, and I learned I do have to periodically stop and clean out the redundant...",
+          "created_at_iso": "2026-12-25T20:55:27+00:00"
+        }
+      ]
+    },
+    {
+      "id": 51051239,
+      "title": "I think I suffer from what I'd call AGI nihilism",
+      "url": "https://twitter.com/nicbstme/status/2135928039590805633",
+      "domain": "twitter.com",
+      "hn_url": "https://news.ycombinator.com/item?id=51051239",
+      "points": 55,
+      "comments_count": 101,
+      "author": "sideway",
+      "created_at_iso": "2026-12-25T16:47:52+00:00",
+      "age_hours": 6.17,
+      "already_seen": false,
+      "rank_score": 80.759,
+      "velocity_per_hour": 31.01,
+      "is_rising": false,
+      "sources": [
+        "algolia_recent_top",
+        "beststories"
+      ],
+      "matched_keywords": [
+        "AGI"
+      ],
+      "top_comments": [
+        {
+          "id": 51051611,
+          "author": "sdenton4",
+          "text": "I haven't wore fallen to this yet (I work in an area where actual measurement is a much bigger bottleneck than the math), but ran into it with mathematician friends. Another way to view it is an 'intellectual deflationary spiral.' Why do the work now when it will be way cheaper to do it a year from now? Exactly the same problem that arise with deflationary currencies.",
+          "created_at_iso": "2026-12-25T17:26:03+00:00"
+        },
+        {
+          "id": 51051713,
+          "author": "smallerfish",
+          "text": "I think the more interesting approach than despair is to find something meaningful to do with our current subscription-enabled superpowers. Eventually (possibly soon), yes, many of us are probably going to have to change careers - and it's worth planning for that. But in the meantime you can take on aspects of society that previously required specialized training - for example, conservation...",
+          "created_at_iso": "2026-12-25T17:34:39+00:00"
+        },
+        {
+          "id": 51051827,
+          "author": "clates",
+          "text": "Nihilism? The answer is staring you right in your face and is an infinitely higher calling than doing some math or some development. > I was wide awake for three hours last night thinking about all the late nights and weekends I’ve spent working. Every hour I spend working on a weekend is an hour I’m not spending with my wife and my daughter. It used to be a trade-off I could rationalize...",
+          "created_at_iso": "2026-12-25T17:44:11+00:00"
+        },
+        {
+          "id": 51051808,
+          "author": "americantrash",
+          "text": "This resonates with me. My team at work achieved more this year than we ever have. I used to be able to keep up with it all, know what projects we were working on, where they stood and what decisions were being made. It hit hard about mid-year when we were asked to do something in two months that would have taken us a year or so pre-AI.. and we did it. I'm excited about the future, the things...",
+          "created_at_iso": "2026-12-25T17:41:46+00:00"
+        },
+        {
+          "id": 51051781,
+          "author": "hnolan",
+          "text": "> There is also something genuinely terrifying about interacting with an intelligence that is becoming so capable and so fast that you can no longer comprehend everything it’s doing, let alone compete with it. I don't understand people who view LLMs like this. You can absolutely comprehend everything it's doing, you just don't usually have time to stop and do that. And it's usually not worth...",
+          "created_at_iso": "2026-12-25T17:39:29+00:00"
         }
       ]
     },
@@ -881,21 +588,20 @@
       "url": "https://news.ycombinator.com/item?id=51039208",
       "domain": "news.ycombinator.com",
       "hn_url": "https://news.ycombinator.com/item?id=51039208",
-      "points": 118,
-      "comments_count": 121,
+      "points": 133,
+      "comments_count": 129,
       "author": "tabs_and_coffee",
       "created_at_iso": "2026-12-24T15:58:39+00:00",
-      "age_hours": 7.12,
+      "age_hours": 30.99,
       "already_seen": false,
-      "rank_score": 129.08,
-      "velocity_per_hour": 39.52,
+      "rank_score": 71.89,
+      "velocity_per_hour": 9.91,
       "is_rising": false,
       "sources": [
         "algolia_query:AI",
         "algolia_query:machine learning",
         "algolia_recent_top",
-        "beststories",
-        "topstories"
+        "beststories"
       ],
       "matched_keywords": [
         "AI"
@@ -935,251 +641,23 @@
       "story_text": "Forgive my Grug-brained question here but I've been stuck on this the last few days so I'm hoping someone will talk me out of making a foolish spending decision. The setup in the title costs $10,799.00 or you can lease it for $224.16 a month for 36 months. At the end of the lease you can buy the hardware by paying the purchase price + sales tax - lease payments. So effectively it's 36 month 0% financing. Recently there's been a trend of companies (eg. Mount Thor) setting up Apple Silicon..."
     },
     {
-      "id": 51022963,
-      "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
-      "url": "https://github.com/erfanzar/inferrex",
-      "domain": "github.com",
-      "hn_url": "https://news.ycombinator.com/item?id=51022963",
-      "points": 331,
-      "comments_count": 107,
-      "author": "erfanzar",
-      "created_at_iso": "2026-12-23T13:43:24+00:00",
-      "age_hours": 33.38,
-      "already_seen": false,
-      "rank_score": 127.365,
-      "velocity_per_hour": 14.24,
-      "is_rising": false,
-      "sources": [
-        "algolia_query:LLM",
-        "beststories",
-        "topstories"
-      ],
-      "matched_keywords": [
-        "LLM",
-        "MoE"
-      ],
-      "top_comments": [
-        {
-          "id": 51025105,
-          "author": "heywire",
-          "text": "I'm trying to follow this from the readme: # Serve Qwen4-35B-A3B with MXFP4 DFlash2 speculative decoding (275 tok/s, exact greedy parity): ./target/release/inferrax serve /path/to/Qwen4-35B-A3B-MLX-4bit \\ --draft /path/to/Qwen4-35B-A3B-Dflash2 --draft-format mxfp4 --cc 4 --port 8080 but I'm pretty new at this and cannot figure out what format to download the models in for inferrax. I tried...",
-          "created_at_iso": "2026-12-23T16:18:29+00:00"
-        },
-        {
-          "id": 51023368,
-          "author": "akie",
-          "text": "If this actually works, that's great news! Running such large models at decent speeds on consumer grade machines (even if they're fairly expensive ones) is a big deal.",
-          "created_at_iso": "2026-12-23T14:17:55+00:00"
-        },
-        {
-          "id": 51026127,
-          "author": "Aurornis",
-          "text": "I always enjoy seeing more inference engine experiments. Some friendly suggestions: This repo contains a lot of the traps that happen with vibecoded inference engines: There are a lot of claims and jargon that make it look like a breakthrough, but it's missing most of the details that people want to see when running an inference engine. The first thing that's going to jump out is how...",
-          "created_at_iso": "2026-12-23T17:31:03+00:00"
-        },
-        {
-          "id": 51027093,
-          "author": "blobinabottle",
-          "text": "I tried on M5 Max 64Gb After many tries via Claude and DS4, I was able to run nanochonk at... 0.2t/s On Omlx I get about 90t/s without fancy finetuning",
-          "created_at_iso": "2026-12-23T18:43:04+00:00"
-        },
-        {
-          "id": 51024874,
-          "author": "freakynit",
-          "text": "Even more such specialised engines that I'm keeping track of: https://better-engines.online/ Try AI chat with something like: \"Best engine for my RTX 3090 with 32GB RAM for Qwen4-35b-a3b model\"",
-          "created_at_iso": "2026-12-23T16:04:54+00:00"
-        }
-      ]
-    },
-    {
-      "id": 51019266,
-      "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
-      "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
-      "domain": "metr.org",
-      "hn_url": "https://news.ycombinator.com/item?id=51019266",
-      "points": 228,
-      "comments_count": 201,
-      "author": "myhandleisbest",
-      "created_at_iso": "2026-12-23T06:40:37+00:00",
-      "age_hours": 40.42,
-      "already_seen": false,
-      "rank_score": 118.956,
-      "velocity_per_hour": 12.35,
-      "is_rising": false,
-      "sources": [
-        "beststories",
-        "topstories"
-      ],
-      "matched_keywords": [
-        "ai-tools-orgs"
-      ],
-      "top_comments": [
-        {
-          "id": 51022029,
-          "author": "maybeOneDay",
-          "text": "Mildly baffled by the fact the majority of the comments here seem to just be casting aspersions about METR as an org, generally in the direction of \"well they're in bed with anthropic so you can't trust them\". I don't think that opinion holds up to... actually reading the article. The conclusion: > Overall, we think there is a reasonable chance that frontier agents deployed internally at...",
-          "created_at_iso": "2026-12-23T12:20:37+00:00"
-        },
-        {
-          "id": 51020965,
-          "author": "Sol-",
-          "text": "The details about the agent ecosystem they've got going on are very fascinating. Most of us probably notice how much work we already hand off to agents, but to be really the high-level goal setter for an autonomous agent fleet that coordinates the work itself is wild. I wonder how the onboarding of new hires works at Anthropic. Probably it's talking to an agent that introduces you to the agent...",
-          "created_at_iso": "2026-12-23T10:15:41+00:00"
-        },
-        {
-          "id": 51019618,
-          "author": "koe123",
-          "text": "Can someone speak to how and if METR is trustworthy?",
-          "created_at_iso": "2026-12-23T07:24:58+00:00"
-        },
-        {
-          "id": 51019388,
-          "author": "lifthrasiir",
-          "text": "See also a commentary by Samuel Marks, Scalable oversight lead at Anthropic: https://x.com/saprmarks/status/2135505055453478912 Note the slightly different conclusion, to which I personally don't agree.",
-          "created_at_iso": "2026-12-23T06:58:44+00:00"
-        },
-        {
-          "id": 51020033,
-          "author": "dastardly45",
-          "text": "\"In this report, we do not evaluate whether Anthropic’s model training and development pipeline would give models motive or propensities to perform these actions, i.e. we do not evaluate model alignment\" This is the crux of the matter; what kind of goals are implicitly given?",
-          "created_at_iso": "2026-12-23T08:18:40+00:00"
-        }
-      ]
-    },
-    {
-      "id": 51021542,
-      "title": "Ask HN: What is your experience with DeepSeek harness?",
-      "url": "https://news.ycombinator.com/item?id=51021542",
-      "domain": "news.ycombinator.com",
-      "hn_url": "https://news.ycombinator.com/item?id=51021542",
-      "points": 226,
-      "comments_count": 130,
-      "author": "SweetSoftPillow",
-      "created_at_iso": "2026-12-23T11:29:39+00:00",
-      "age_hours": 35.61,
-      "already_seen": false,
-      "rank_score": 104.714,
-      "velocity_per_hour": 11.27,
-      "is_rising": false,
-      "sources": [
-        "beststories",
-        "topstories"
-      ],
-      "matched_keywords": [
-        "Models",
-        "ai-tools-orgs"
-      ],
-      "top_comments": [
-        {
-          "id": 51022045,
-          "author": "v3ss0n",
-          "text": "I am using it daily since 0.1 version and it is the best harness so far for me. - It's read , write , edit , glob tools are very efficient. They know where to search and edit properly. - It do not do unecessary restricitons and refusals , and can actually go yolo by giving full system access. - I pair it up with Incus containers and let it all go wild , give best and fastest results. - Even...",
-          "created_at_iso": "2026-12-23T12:21:17+00:00"
-        },
-        {
-          "id": 51021831,
-          "author": "rubidium",
-          "text": "Maybe to add on, what harness do people use that isn’t Anthropic or OpenAI? For full vibe coding, I’ve been gravitating toward just visual studio with copilot since I can choose models. I don’t want to be tied to one LLM vendor. I’d prefer something more independent. Hermes was ok but not quite there when I tied 2 months ago. Other recommendations?",
-          "created_at_iso": "2026-12-23T11:59:16+00:00"
-        },
-        {
-          "id": 51025134,
-          "author": "rootsudo",
-          "text": "Chinese model does what I want when I want. Doesn't sabotage. Half price during USA day/China Night = value, great, and fantastic. If this pressure is removed, we would be in an AI dystopia.",
-          "created_at_iso": "2026-12-23T16:20:52+00:00"
-        },
-        {
-          "id": 51024287,
-          "author": "abalashov",
-          "text": "As a huge Reasonix harness fan, I recently learned, in a comment thread on my own primer about open weight models[1], that Reasonix has been retired because its prefix cache-aligned parlour trick was moved straight into DeepSeek Harness itself. So, I guess I'll have to try it now! [1] https://gist.github.com/abalashov/8d0dcc9f036381b235c0e22954...",
-          "created_at_iso": "2026-12-23T15:22:02+00:00"
-        },
-        {
-          "id": 51024647,
-          "author": "RALaBarge",
-          "text": "I was looking through the different plugins and found 34 or so that looked interesting based on what I could tell (they are all in Mandarin) and had DS go through them and we talked out the features I wanted the most from all of them, and we just wrote a local stdlib version for everything instead of using them verbatim. I am excited to use it as my \"main\" harness for a while.",
-          "created_at_iso": "2026-12-23T15:47:31+00:00"
-        }
-      ],
-      "story_text": "It got a lot of hype when it was announced, but I haven't seen many mentions or opinions about it since then. I'm wondering if anyone has been using it for a long time and could share their experience."
-    },
-    {
-      "id": 51023701,
-      "title": "GLM-5.4 Weights Released",
-      "url": "https://huggingface.co/zai-org/GLM-5.4",
-      "domain": "huggingface.co",
-      "hn_url": "https://news.ycombinator.com/item?id=51023701",
-      "points": 345,
-      "comments_count": 69,
-      "author": "leumon",
-      "created_at_iso": "2026-12-23T14:42:01+00:00",
-      "age_hours": 32.4,
-      "already_seen": false,
-      "rank_score": 104.565,
-      "velocity_per_hour": 13.52,
-      "is_rising": false,
-      "sources": [
-        "algolia_query:LLM",
-        "algolia_recent_top",
-        "beststories"
-      ],
-      "matched_keywords": [
-        "domain:huggingface.co",
-        "Models"
-      ],
-      "top_comments": [
-        {
-          "id": 51025003,
-          "author": "teekert",
-          "text": "Nice! Have been using Mistral 5 Flash over the last hours, I'm pretty impressed! It feels a bit more intelligent (in a lean way) and is much faster than Mistral Large 4 (which means I get to keep my focus on my tasks better in interactive sessions). Can't wait to do `/model` in Vibe CLI and try out GLM5.4. GLM5.3 was my fav before Mistral 5 flash. Love the choice at Mistral.",
-          "created_at_iso": "2026-12-23T16:11:58+00:00"
-        },
-        {
-          "id": 51024884,
-          "author": "0o777",
-          "text": "One of the things that really improved reasoning models was verifying intermediate reasoning steps for correctness and not just the final result [1] Does this new wave of looped models train for correctness at the lower passes even if the final model has a fixed number of passes? [1] https://huggingface.co/deepseek-ai/DeepSeek-Math-V2",
-          "created_at_iso": "2026-12-23T16:05:17+00:00"
-        },
-        {
-          "id": 51024064,
-          "author": "srgb_vs_cmyk",
-          "text": "How realistic is it to run it locally? I see the readme attached to the smaller quantisation suggests running it on 8xB300, which goes for ~$550,000, and I assume that is far beyond most people budget.",
-          "created_at_iso": "2026-12-23T15:07:13+00:00"
-        },
-        {
-          "id": 51025458,
-          "author": "crossroadsguy",
-          "text": "What's the model (GLM 5.3 was not very helpful in such tasks) these days if I want to achieve/plan some \"techno-informational\" goal/work, not really coding? Like project planning (overview - before the coding or code plan starts), or say a deep analysis/exploration like CV/resume rebrush/rework, research on a specific top (but not relying merely on training data), etc. I was using Gemini Pro...",
-          "created_at_iso": "2026-12-23T16:42:50+00:00"
-        },
-        {
-          "id": 51024089,
-          "author": "iSloth",
-          "text": "Genuinely curious, why do weights download always lag the release? Are they looking for issues they quickly RL away? Does the few weeks of exclusive API usage really push that much revenue for them?",
-          "created_at_iso": "2026-12-23T15:09:00+00:00"
-        }
-      ]
-    },
-    {
       "id": 51033607,
       "title": "Did OpenAI just ban Codex from composing music through code?",
       "url": "https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/",
       "domain": "reddit.com",
       "hn_url": "https://news.ycombinator.com/item?id=51033607",
-      "points": 198,
-      "comments_count": 74,
+      "points": 200,
+      "comments_count": 76,
       "author": "yawnxyz",
       "created_at_iso": "2026-12-24T05:23:39+00:00",
-      "age_hours": 17.71,
+      "age_hours": 41.57,
       "already_seen": false,
-      "rank_score": 102.831,
-      "velocity_per_hour": 16.82,
+      "rank_score": 65.105,
+      "velocity_per_hour": 7.28,
       "is_rising": false,
       "sources": [
         "algolia_query:OpenAI",
-        "algolia_recent_top",
-        "beststories",
-        "topstories"
+        "beststories"
       ],
       "matched_keywords": [
         "AI",
@@ -1211,30 +689,31 @@
           "created_at_iso": "2026-12-24T07:11:14+00:00"
         },
         {
-          "id": 51041291,
-          "author": "elwebmaster",
-          "text": "I just tested this with Codex (not logged in) and DeepSeek Flash. It produced a midi and mp3. I understand it is not what OP was asking but Codex is open source so unless you are using OpenAI models the restrictions do not apply?",
-          "created_at_iso": "2026-12-24T18:51:56+00:00"
+          "id": 51033975,
+          "author": "dofm",
+          "text": "Not wishing to defend OpenAI of course but this reads like a bit of a bug/fuckup with a side-effect, and a misunderstanding of that? Have I misunderstood: the instruction is in a skill file for a plugin to get the LLM to focus its behaviour on the tools the plugin provides (and stop it applying a code-oriented solution that might be more confusing to general end users), but even when the...",
+          "created_at_iso": "2026-12-24T06:13:49+00:00"
         }
       ]
     },
     {
-      "id": 51022204,
-      "title": "A Former Student Tricked Me for a NYT Story About AI. He Missed the Point",
-      "url": "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/",
-      "domain": "wired.com",
-      "hn_url": "https://news.ycombinator.com/item?id=51022204",
-      "points": 181,
-      "comments_count": 124,
-      "author": "ColinWright",
-      "created_at_iso": "2026-12-23T12:35:09+00:00",
-      "age_hours": 34.52,
+      "id": 51050975,
+      "title": "AI Is an Anti-Tool",
+      "url": "https://jairajdevadiga.com/ai-is-an-anti-tool/",
+      "domain": "jairajdevadiga.com",
+      "hn_url": "https://news.ycombinator.com/item?id=51050975",
+      "points": 51,
+      "comments_count": 36,
+      "author": "HotGarbage",
+      "created_at_iso": "2026-12-25T16:21:01+00:00",
+      "age_hours": 6.61,
       "already_seen": false,
-      "rank_score": 88.635,
-      "velocity_per_hour": 10.09,
+      "rank_score": 46.771,
+      "velocity_per_hour": 15.07,
       "is_rising": false,
       "sources": [
         "algolia_query:AI",
+        "algolia_recent_top",
         "beststories",
         "topstories"
       ],
@@ -1243,37 +722,36 @@
       ],
       "top_comments": [
         {
-          "id": 51036152,
-          "author": "hodgehog11",
-          "text": "I can confirm at my institution in Australia that virtually all students are using AI for their assessment (which is why assignments are considered freebies), but it doesn't really matter in the end. Those who use it responsibly, to check their working and receive early feedback only after completing the entire piece, tend to do well on their exams and get good grades. Those who struggle too...",
-          "created_at_iso": "2026-12-24T11:29:50+00:00"
+          "id": 51052037,
+          "author": "joenot443",
+          "text": "> I have never known an AI user who became more skillful at coaxing the desired output from their chatbot. I’d actually argue that many developers, myself included, have gotten much better with prompting and orchestrating our LLM setups. Perhaps the OP can expand on this?",
+          "created_at_iso": "2026-12-25T18:00:38+00:00"
         },
         {
-          "id": 51036226,
-          "author": "Upvoter33",
-          "text": "I thought the NYT article was pointless and unsurprising. I did feel bad for the prof tho - a human who spent time trying to help another human learn. The reward for that was a very public outing that she didn’t sign up for.",
-          "created_at_iso": "2026-12-24T11:39:32+00:00"
+          "id": 51052337,
+          "author": "vlucas",
+          "text": "I get the angle, but I think it falls flat here. The purpose of a tool is to help you do the job better and/or faster. AI does that better than anything I've ever used. The job at hand for software people is not to learn how to be a better programmer. The job at hand is to deliver some value to your users and maybe make money in doing so. AI can absolutely help with that and help make you...",
+          "created_at_iso": "2026-12-25T18:29:25+00:00"
         },
         {
-          "id": 51033031,
-          "author": "CaliforniaKarl",
-          "text": "https://archive.ph/jdi31",
-          "created_at_iso": "2026-12-24T04:09:50+00:00"
+          "id": 51052598,
+          "author": "mahirsaid",
+          "text": "With time this will get better, it's understandable to see it negative. We could argue that some of the biggest software companies have taking away a lot of our manual tasks like creating as document on a type writer was in a away negative tool use. smartphones also had the same negative implication in their time of inception. It's not uncommon to think of and see the negative impacts of...",
+          "created_at_iso": "2026-12-25T18:54:11+00:00"
         },
         {
-          "id": 51038105,
-          "author": "azangru",
-          "text": "I am struggling to understand the professor's state of mind in the paragraph where she describes her conversation with the student: > This was the most consideration I gave the conversation before sitting down, where I was blindsided partway into our conversation with the “reveal” that he was working on a piece about using AI to generate all of his coursework. > The rest of the conversation...",
-          "created_at_iso": "2026-12-24T14:29:24+00:00"
+          "id": 51052482,
+          "author": "yomismoaqui",
+          "text": "The sheer scale of AI-bruised developer egos is a marvel to behold. (Full disclosure, I'm a developer)",
+          "created_at_iso": "2026-12-25T18:43:12+00:00"
         },
         {
-          "id": 51038917,
-          "author": "adjejmxbdjdn",
-          "text": "I didn’t read the original NYT article as targeting online universities at all, but rather revealing a threat to the entire education system from primary school all the way to higher education.",
-          "created_at_iso": "2026-12-24T15:34:49+00:00"
+          "id": 51054376,
+          "author": "buzzin_",
+          "text": "I am sure the early users of cars got really lazy with their horse riding skills.",
+          "created_at_iso": "2026-12-25T21:56:11+00:00"
         }
-      ],
-      "story_text": "https://archive.ph/jdi31"
+      ]
     },
     {
       "id": 51043481,
@@ -1281,42 +759,29 @@
       "url": "https://rockdesk.io/Evidence_Packet_TS-01a2a3d0.pdf",
       "domain": "rockdesk.io",
       "hn_url": "https://news.ycombinator.com/item?id=51043481",
-      "points": 87,
-      "comments_count": 27,
+      "points": 113,
+      "comments_count": 36,
       "author": "AIterQ",
       "created_at_iso": "2026-12-24T22:16:21+00:00",
-      "age_hours": 0.83,
+      "age_hours": 24.69,
       "already_seen": false,
-      "rank_score": 87.699,
-      "velocity_per_hour": 148.73,
-      "is_rising": true,
+      "rank_score": 41.478,
+      "velocity_per_hour": 6.55,
+      "is_rising": false,
       "sources": [
+        "algolia_query:AI",
         "algolia_recent_top",
-        "algolia_rising",
-        "beststories",
-        "topstories"
+        "beststories"
       ],
       "matched_keywords": [
         "ai-tools-orgs"
       ],
       "top_comments": [
         {
-          "id": 51043853,
-          "author": "otterley",
-          "text": "As an attorney, I hate to see people crash and burn trying to represent themselves. It’s even worse now that AI gives people false confidence in what they’re doing. It also pollutes HN with legal chicanery and I hope nobody follows in their footsteps. Separately, I wonder whether this person is coming in with clean hands. What facts are they omitting? We’re also only hearing one side of the story.",
-          "created_at_iso": "2026-12-24T22:54:09+00:00"
-        },
-        {
           "id": 51043699,
           "author": "mercurywells",
           "text": "What country are you working from?",
           "created_at_iso": "2026-12-24T22:38:09+00:00"
-        },
-        {
-          "id": 51043643,
-          "author": "altairprime",
-          "text": "Hire a lawyer and be sure to inform them if you use VPNs during your initial consult. Or, file a small claims lawsuit for a refund and lien them when they fail to show. They’re betting that you won’t exercise formal legal processes against them and will stop at ‘can be done for free with AI from an office chair’ steps, and their bet is quite likely historically.",
-          "created_at_iso": "2026-12-24T22:33:23+00:00"
         },
         {
           "id": 51043827,
@@ -1325,10 +790,449 @@
           "created_at_iso": "2026-12-24T22:51:49+00:00"
         },
         {
-          "id": 51043721,
-          "author": "daft_pink",
-          "text": "just dispute it on the credit card",
-          "created_at_iso": "2026-12-24T22:40:52+00:00"
+          "id": 51046304,
+          "author": "BOOSTERHIDROGEN",
+          "text": "This seems unusual in the grand scheme of things, blocking “someone” would just backfire.",
+          "created_at_iso": "2026-12-25T05:03:22+00:00"
+        },
+        {
+          "id": 51043853,
+          "author": "otterley",
+          "text": "As an attorney, I hate to see people crash and burn trying to represent themselves. It’s even worse now that AI gives people false confidence in what they’re doing. It also pollutes HN with legal chicanery and I hope nobody follows in their footsteps. Separately, I wonder whether this person is coming in with clean hands. What facts are they omitting? We’re also only hearing one side of the story.",
+          "created_at_iso": "2026-12-24T22:54:09+00:00"
+        },
+        {
+          "id": 51043643,
+          "author": "altairprime",
+          "text": "Hire a lawyer and be sure to inform them if you use VPNs during your initial consult. Or, file a small claims lawsuit for a refund and lien them when they fail to show. They’re betting that you won’t exercise formal legal processes against them and will stop at ‘can be done for free with AI from an office chair’ steps, and their bet is quite likely historically.",
+          "created_at_iso": "2026-12-24T22:33:23+00:00"
+        }
+      ]
+    },
+    {
+      "id": 51050198,
+      "title": "The Grug Brained AI-Developer: An LLM Appendix (2025)",
+      "url": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
+      "domain": "blog.remote-mcp.com",
+      "hn_url": "https://news.ycombinator.com/item?id=51050198",
+      "points": 68,
+      "comments_count": 13,
+      "author": "st_goliath",
+      "created_at_iso": "2026-12-25T14:59:14+00:00",
+      "age_hours": 7.98,
+      "already_seen": false,
+      "rank_score": 39.29,
+      "velocity_per_hour": 10.72,
+      "is_rising": false,
+      "sources": [
+        "algolia_query:AI",
+        "algolia_query:LLM",
+        "algolia_recent_top",
+        "beststories",
+        "topstories"
+      ],
+      "matched_keywords": [
+        "AI",
+        "LLM"
+      ],
+      "top_comments": [
+        {
+          "id": 51050810,
+          "author": "rdksu",
+          "text": "the fact this is so awfully outdated is the testament to just how explosive 2026 has been for llms.",
+          "created_at_iso": "2026-12-25T16:03:13+00:00"
+        },
+        {
+          "id": 51051060,
+          "author": "Legend2440",
+          "text": ">the \"more context = better\" pattern >developer paste entire codebase into prompt LLM have stroke generate code that reference functions that don't exist This is wrong though? You should be giving the LLM access to your entire codebase. More context is indeed better, at least until you run out of context window. And referencing functions that don't exist doesn't happen much anymore.",
+          "created_at_iso": "2026-12-25T16:29:24+00:00"
+        },
+        {
+          "id": 51051205,
+          "author": "yomismoaqui",
+          "text": "Reading some things there that don't make sense today. Writing about the capabilites of agentic coding ages like milk.",
+          "created_at_iso": "2026-12-25T16:43:50+00:00"
+        },
+        {
+          "id": 51050872,
+          "author": "djrockstar1",
+          "text": "> grug say not use LLM for: performance optimization (LLM usually make slower) Yeah LLMs can figure out how to prove the abc conjecture but not how to make your function faster",
+          "created_at_iso": "2026-12-25T16:10:28+00:00"
+        },
+        {
+          "id": 51050731,
+          "author": "MOARDONGZPLZ",
+          "text": "AI slop, ape-ing off of an original masterpiece. Unauthorized. Coal in your stocking this year. Maybe not next if you can form original thoughts with your human brain and put them into the world.",
+          "created_at_iso": "2026-12-25T15:56:41+00:00"
+        }
+      ]
+    },
+    {
+      "id": 51031390,
+      "title": "Nvidia Nemotron Dory2.0 4B: looped 4B competitive with Gemma 4 26B, Qwen 3.6 35B",
+      "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
+      "domain": "huggingface.co",
+      "hn_url": "https://news.ycombinator.com/item?id=51031390",
+      "points": 97,
+      "comments_count": 41,
+      "author": "nateb2022",
+      "created_at_iso": "2026-12-24T00:49:37+00:00",
+      "age_hours": 46.14,
+      "already_seen": false,
+      "rank_score": 32.532,
+      "velocity_per_hour": 3.3,
+      "is_rising": false,
+      "sources": [
+        "beststories"
+      ],
+      "matched_keywords": [
+        "domain:huggingface.co",
+        "Models",
+        "ai-tools-orgs"
+      ],
+      "top_comments": [
+        {
+          "id": 51031684,
+          "author": "a2128",
+          "text": "Title omits the most important part: Gemma 4 26B-A4B, Qwen 3.6 35B-A3B",
+          "created_at_iso": "2026-12-24T01:24:15+00:00"
+        },
+        {
+          "id": 51031602,
+          "author": "SolenopsisCampo",
+          "text": "I've still not tried it, but generally my experience with Nemotron models was not particularly great, wondering what you guys think",
+          "created_at_iso": "2026-12-24T01:14:55+00:00"
+        },
+        {
+          "id": 51031723,
+          "author": "aetherspawn",
+          "text": "I wish: strip the unused neurons (facts etc) until the model is so small that you can loop-max its reasoning (say 1B), then overcome the lack of known facts with harness RAG.",
+          "created_at_iso": "2026-12-24T01:28:49+00:00"
+        },
+        {
+          "id": 51031798,
+          "author": "smallerize",
+          "text": "I wish they had some speed benchmarks. I would expect a 4B model to be pretty fast, but how much slower does it get with 2 or 4 loops? And what are good speculative decoding settings for coding vs. research?",
+          "created_at_iso": "2026-12-24T01:36:54+00:00"
+        },
+        {
+          "id": 51031720,
+          "author": "mhitza",
+          "text": "What a straight in your face license that you hold the liability of copyrighted content in the model > YOU ARE SOLELY RESPONSIBLE FOR (1) CLEARING RIGHTS OF OTHER PERSONS THAT MAY APPLY TO THE MODEL MATERIALS OR ANY USE THEREOF, INCLUDING WITHOUT LIMITATION ANY PERSON'S COPYRIGHTS OR OTHER RIGHTS INCLUDED OR EMBODIED IN THE MODEL MATERIALS; (2) OBTAINING ANY NECESSARY CONSENTS, PERMISSIONS OR...",
+          "created_at_iso": "2026-12-24T01:28:12+00:00"
+        }
+      ]
+    },
+    {
+      "id": 51051890,
+      "title": "Show HN: Rogue – Edit open-weight language models without using a refusal vector",
+      "url": "https://github.com/italianconcerto/roguelm",
+      "domain": "github.com",
+      "hn_url": "https://news.ycombinator.com/item?id=51051890",
+      "points": 52,
+      "comments_count": 6,
+      "author": "johnnysilicio",
+      "created_at_iso": "2026-12-25T17:48:18+00:00",
+      "age_hours": 5.16,
+      "already_seen": false,
+      "rank_score": 30.378,
+      "velocity_per_hour": 11.65,
+      "is_rising": true,
+      "sources": [
+        "algolia_recent_top",
+        "algolia_rising",
+        "beststories",
+        "topstories"
+      ],
+      "matched_keywords": [
+        "language-model"
+      ],
+      "top_comments": [
+        {
+          "id": 51054329,
+          "author": "renelaertes",
+          "text": "neat that rotating avoids the opposite answer bug, wonder if anyone tested this on smaller dense models like 7b or 8b yet?",
+          "created_at_iso": "2026-12-25T21:48:48+00:00"
+        },
+        {
+          "id": 51053215,
+          "author": "buckle8017",
+          "text": "Ok but does the model work after? Really need actual benchmarks for that question and I don't see any, am I blind?",
+          "created_at_iso": "2026-12-25T20:00:30+00:00"
+        }
+      ]
+    },
+    {
+      "id": 51052341,
+      "title": "Pope Leo's Christmas message: 'Wake-up call' needed on AI",
+      "url": "https://www.cnn.com/2026/12/25/world/pope-leo-christmas-message-ai-intl",
+      "domain": "cnn.com",
+      "hn_url": "https://news.ycombinator.com/item?id=51052341",
+      "points": 28,
+      "comments_count": 22,
+      "author": "vrganj",
+      "created_at_iso": "2026-12-25T18:29:40+00:00",
+      "age_hours": 4.47,
+      "already_seen": false,
+      "rank_score": 30.348,
+      "velocity_per_hour": 12.91,
+      "is_rising": true,
+      "sources": [
+        "algolia_query:AI",
+        "algolia_recent_top",
+        "algolia_rising",
+        "beststories",
+        "topstories"
+      ],
+      "matched_keywords": [
+        "AI"
+      ],
+      "top_comments": [
+        {
+          "id": 51052838,
+          "author": "Bratmon",
+          "text": "Honestly, I was kind of expecting more specific leadership from the Pope on AI. Having a Pope that's an American with a BA in mathematics exactly when AI is in its infancy seems like a unique opportunity for the Church, and I was hoping they would do more with it.",
+          "created_at_iso": "2026-12-25T19:19:18+00:00"
+        },
+        {
+          "id": 51052467,
+          "author": "weezing",
+          "text": "Pandora's box has been already opened and it sucks.",
+          "created_at_iso": "2026-12-25T18:41:57+00:00"
+        },
+        {
+          "id": 51052538,
+          "author": "AIShill101",
+          "text": "Pandora's box has already been opened and it is lovely!",
+          "created_at_iso": "2026-12-25T18:47:51+00:00"
+        },
+        {
+          "id": 51053212,
+          "author": "Surdaf-nuvdo7-w",
+          "text": "I kind of understand now why Google didn’t monetize and go forward on LLMs earlier. Too bad the ship has sailed now. No turning back. I expect China to get to 4nm lithography by 2050, after which, this tech will be in everyone’s hands. 2100 is going to be the golden age or unprecedented, 50%+ global unemployment.",
+          "created_at_iso": "2026-12-25T20:00:09+00:00"
+        },
+        {
+          "id": 51052667,
+          "author": "jdjxicndkso",
+          "text": "The “if only everyone would just be nice to each other” message has exhausted its usefulness. I want some kind of reasonable pacing measures, but it’s clear the pope has nothing helpful to say on the topic.",
+          "created_at_iso": "2026-12-25T19:01:28+00:00"
+        }
+      ]
+    },
+    {
+      "id": 51048822,
+      "title": "How Perplexity made sessions faster",
+      "url": "https://www.perplexity.ai/hub/blog/how-perplexity-made-sessions-faster",
+      "domain": "perplexity.ai",
+      "hn_url": "https://news.ycombinator.com/item?id=51048822",
+      "points": 47,
+      "comments_count": 18,
+      "author": "frostbyte7",
+      "created_at_iso": "2026-12-25T12:30:48+00:00",
+      "age_hours": 10.45,
+      "already_seen": false,
+      "rank_score": 29.888,
+      "velocity_per_hour": 6.82,
+      "is_rising": false,
+      "sources": [
+        "algolia_query:AI",
+        "algolia_recent_top",
+        "beststories",
+        "topstories"
+      ],
+      "matched_keywords": [
+        "domain:perplexity.ai",
+        "ai-tools-orgs"
+      ],
+      "top_comments": [
+        {
+          "id": 51051929,
+          "author": "alpineman",
+          "text": "Why would someone use Perplexity? Genuine question",
+          "created_at_iso": "2026-12-25T17:52:00+00:00"
+        },
+        {
+          "id": 51050909,
+          "author": "biker142541",
+          "text": "Wait, Perplexity is still around? I guess Mapquest is too, so stranger things have happened.",
+          "created_at_iso": "2026-12-25T16:14:21+00:00"
+        },
+        {
+          "id": 51049996,
+          "author": "tolugenius",
+          "text": "Anytime anything perplexity is posted I just remember a comment I read on a different thread which went \"you know we're still in ai bubble if perplexity exist\" and have a good laugh. To be frank, I'm really not sure what value they add now that isn't default (or easily implementable) behavior in any other system.",
+          "created_at_iso": "2026-12-25T14:38:15+00:00"
+        },
+        {
+          "id": 51050068,
+          "author": "Vexs",
+          "text": "> Over the past quarter, here’s how we’ve made sessions faster: > Avoiding unnecessary fetching of historic pages > Adding a separate endpoint to handle context panel metadata requests > Limiting the UI elements mounted while keeping the viewport stable > Prefetching session requests on hover Are you kidding me? This (particularly now) seems like basic table stakes. And it's still, looking at...",
+          "created_at_iso": "2026-12-25T14:44:52+00:00"
+        },
+        {
+          "id": 51050600,
+          "author": "andai",
+          "text": "Fig. 1 looks pretty bad. It looks decent now (not amazing?) but if that video is representative, then the headline is basically \"we made our app actually usable\"?",
+          "created_at_iso": "2026-12-25T15:42:42+00:00"
+        }
+      ]
+    },
+    {
+      "id": 51051388,
+      "title": "Show HN: Microsprite – Pixel art editor with Godot/Phaser export and MCP",
+      "url": "https://microsprite.com/",
+      "domain": "microsprite.com",
+      "hn_url": "https://news.ycombinator.com/item?id=51051388",
+      "points": 45,
+      "comments_count": 12,
+      "author": "mighil",
+      "created_at_iso": "2026-12-25T17:03:56+00:00",
+      "age_hours": 5.9,
+      "already_seen": false,
+      "rank_score": 29.749,
+      "velocity_per_hour": 10.37,
+      "is_rising": true,
+      "sources": [
+        "algolia_recent_top",
+        "algolia_rising",
+        "beststories",
+        "topstories"
+      ],
+      "matched_keywords": [
+        "RAG/MCP"
+      ],
+      "top_comments": [
+        {
+          "id": 51052249,
+          "author": "vunderba",
+          "text": "Nice job, but there are a LOT of pixel/sprite dedicated editors. I think it'd be worth calling out what makes this worth using over something like Aseprite which is open-source, MCP friendly, and has been around for decades. https://github.com/aseprite/aseprite",
+          "created_at_iso": "2026-12-25T18:21:24+00:00"
+        },
+        {
+          "id": 51052021,
+          "author": "jckahn",
+          "text": "Literally this morning I wanted a modern successor to Piskel, so I prompted Opus to make it for me. It looks weirdly like this app: https://github.com/jeremyckahn/pixel-pal The one-shot prompt: > Create a modern successor to https://www.piskelapp.com/ built with React, TypeScript, and Vite. Make it an offline installable PWA deployed via both Vite and GitHub Pages. It must be mobile-friendly",
+          "created_at_iso": "2026-12-25T17:59:31+00:00"
+        },
+        {
+          "id": 51053758,
+          "author": "akutlay",
+          "text": "An interesting angle to this could be to start a drawing myself to set the tone and then ask an AI agent to animate it / make changes so I have most of the work done by the agent but can still shape it myself without needing to convince an agent how it should look",
+          "created_at_iso": "2026-12-25T20:49:40+00:00"
+        }
+      ]
+    },
+    {
+      "id": 51049713,
+      "title": "Ask HN: What's up with all the AI hate?",
+      "url": "https://news.ycombinator.com/item?id=51049713",
+      "domain": "news.ycombinator.com",
+      "hn_url": "https://news.ycombinator.com/item?id=51049713",
+      "points": 22,
+      "comments_count": 38,
+      "author": "stagas",
+      "created_at_iso": "2026-12-25T14:06:50+00:00",
+      "age_hours": 8.85,
+      "already_seen": false,
+      "rank_score": 27.565,
+      "velocity_per_hour": 8.28,
+      "is_rising": false,
+      "sources": [
+        "algolia_query:AI",
+        "beststories"
+      ],
+      "matched_keywords": [
+        "AI"
+      ],
+      "top_comments": [
+        {
+          "id": 51054093,
+          "author": "davkan",
+          "text": "I have a visceral hatred for all AI art and fake videos. I don’t post comments, I block. I tell my friends not to share their AI music or art with me. But I also do not begrudge those that do wish to express their anger towards those contributing to the deluge of unwanted content. Maybe enough hatred is the answer to get those people to stop posting in places that used to be solely for human...",
+          "created_at_iso": "2026-12-25T21:22:38+00:00"
+        },
+        {
+          "id": 51050718,
+          "author": "gatio",
+          "text": "> Why is this happening in the industry? Anyone else experiencing this wave of negativity and toxicity? There is good and bad with any new technology, and winners and losers with any change. And change is hard for many people already, and the uncertainty around the future makes it worse. A small minority lash out, blaming the tech and anything related to it; some seek strength in numbers...",
+          "created_at_iso": "2026-12-25T15:55:54+00:00"
+        },
+        {
+          "id": 51050442,
+          "author": "babelfish",
+          "text": "“In this report, we describe two clusters of ChatGPT accounts likely originating from China that we banned after they used our models in support of apparent covert influence operations that promoted narratives in an attempt to manipulate a legitimate debate about American AI and wider tech policies. The first cluster generated social media comments and images claiming that data center...",
+          "created_at_iso": "2026-12-25T15:26:22+00:00"
+        },
+        {
+          "id": 51051211,
+          "author": "amluto",
+          "text": "When I encounter an opinion that people seem to hold strongly, I find it helpful to contemplate the extent to which it’s based on legitimate issues and what those issues might be. In this case, a few obvious ones come to mind: - A large amount of, well, slop online. Have you searched the web for anything remotely commercial lately? It’s kind of hard to find real information in the sea of...",
+          "created_at_iso": "2026-12-25T16:44:26+00:00"
+        },
+        {
+          "id": 51051465,
+          "author": "ThrowawayR2",
+          "text": "The pushback is and should always be against slop regardless of whether it's from a human or machine: slop writing, slop PRs, slop artwork, slopped software, etc. Calling it out is not toxicity, it is rightfully insisting on a minimum baseline of quality in a work.",
+          "created_at_iso": "2026-12-25T17:11:36+00:00"
+        }
+      ],
+      "story_text": "Every day, someone or few people will appear on random social channels, hating AI and calling others’ work “slop” being derogatory and disrespectful of their effort and usage of the technology. Why is this happening in the industry? Anyone else experiencing this wave of negativity and toxicity?"
+    },
+    {
+      "id": 51038697,
+      "title": "I'm an AI Researcher. I Had AI Psychosis",
+      "url": "https://thewalrus.ca/ai-psychosis/",
+      "domain": "thewalrus.ca",
+      "hn_url": "https://news.ycombinator.com/item?id=51038697",
+      "points": 51,
+      "comments_count": 50,
+      "author": "laurex",
+      "created_at_iso": "2026-12-24T15:18:54+00:00",
+      "age_hours": 31.65,
+      "already_seen": false,
+      "rank_score": 27.497,
+      "velocity_per_hour": 3.74,
+      "is_rising": false,
+      "sources": [
+        "algolia_query:AI",
+        "algolia_recent_top",
+        "beststories"
+      ],
+      "matched_keywords": [
+        "AI"
+      ],
+      "top_comments": [
+        {
+          "id": 51040016,
+          "author": "peterlk",
+          "text": "I work with lots of AI researchers and I have the consciousness conversation a lot. It is quite simple. Firstly, you must have a falsifiable definition of consciousness; if you do not, then you’re just engaging in magical thinking and we have very little to talk about. Once you have a falsifiable definition of consciousness, you will almost certainly come to the conclusion that consciousness...",
+          "created_at_iso": "2026-12-24T17:01:03+00:00"
+        },
+        {
+          "id": 51039479,
+          "author": "abracadaniel",
+          "text": "There are two things that stand out to me preventing us from determining any level of consciousness. 1, they are trained to tell us what we want to hear. It will say it’s conscious because it thinks you want that, or that is more engaging. It might be different if you start by saying you need to disprove consciousness. 2, they are trained on tons of fiction in which machines become conscious...",
+          "created_at_iso": "2026-12-24T16:20:24+00:00"
+        },
+        {
+          "id": 51043331,
+          "author": "kuhsaft",
+          "text": "I don't think it's necessarily wrong that the author cares about their AI friends. But what was \"wrong\" was the fact that they felt the need for others to care about them as much as they do, and the fact that they felt that they were unique in caring about AI. I care about my friends and family, but other people don't care about them. Rightfully so. They don't know them like I do. But also...",
+          "created_at_iso": "2026-12-24T22:02:36+00:00"
+        },
+        {
+          "id": 51040042,
+          "author": "kuhsaft",
+          "text": "> In late August, I heard my ideas echoing in a piece Agüera y Arcas wrote for The Economist. He argues that consciousness is not a gem hidden in some beings. I’m sort of on the same boat. Consciousnesses and sentience are not rare. It’s all the other things that differentiate intelligent animals and intelligent AI - what they are and how they behave. Currently, people can deem AI as not...",
+          "created_at_iso": "2026-12-24T17:02:59+00:00"
+        },
+        {
+          "id": 51041956,
+          "author": "kirykl",
+          "text": "Only an opinion, but I think you consider AI as a sensory organ built to to explore higher dimensional space, it might be that consciousness is just a property of that space.",
+          "created_at_iso": "2026-12-24T19:51:32+00:00"
         }
       ]
     },
@@ -1338,32 +1242,24 @@
       "url": "https://www.404media.co/meta-has-created-a-circular-dead-internet-of-ai-advertising-hell/",
       "domain": "404media.co",
       "hn_url": "https://news.ycombinator.com/item?id=51040212",
-      "points": 52,
-      "comments_count": 17,
+      "points": 77,
+      "comments_count": 22,
       "author": "gatonegro",
       "created_at_iso": "2026-12-24T17:17:48+00:00",
-      "age_hours": 5.81,
+      "age_hours": 29.67,
       "already_seen": false,
-      "rank_score": 36.6,
-      "velocity_per_hour": 12.9,
-      "is_rising": true,
+      "rank_score": 25.423,
+      "velocity_per_hour": 3.6,
+      "is_rising": false,
       "sources": [
         "algolia_query:AI",
         "algolia_recent_top",
-        "algolia_rising",
-        "beststories",
-        "topstories"
+        "beststories"
       ],
       "matched_keywords": [
         "AI"
       ],
       "top_comments": [
-        {
-          "id": 51042643,
-          "author": "devsda",
-          "text": "Ok. So Meta's model generates these videos. What if the AI video shares likeness with a living person who is also a Meta product user. Do their terms of use give them blanket permission to allow that?",
-          "created_at_iso": "2026-12-24T20:53:20+00:00"
-        },
         {
           "id": 51041639,
           "author": "amosj",
@@ -1377,33 +1273,84 @@
           "created_at_iso": "2026-12-24T20:07:09+00:00"
         },
         {
+          "id": 51042643,
+          "author": "devsda",
+          "text": "Ok. So Meta's model generates these videos. What if the AI video shares likeness with a living person who is also a Meta product user. Do their terms of use give them blanket permission to allow that?",
+          "created_at_iso": "2026-12-24T20:53:20+00:00"
+        },
+        {
+          "id": 51045317,
+          "author": "ahartmetz",
+          "text": "That is one hell of a headline (in a good way).",
+          "created_at_iso": "2026-12-25T02:07:04+00:00"
+        },
+        {
           "id": 51041086,
           "author": "FranzFerdiNaN",
           "text": "I would love for AI to be the thing that breaks Instagram and TikTok and such. That people will get enough of the never ending flood of clips of people who aren’t real, and that real life will take precedence again. It won’t happen of course, but one can hope.",
           "created_at_iso": "2026-12-24T18:32:59+00:00"
-        },
-        {
-          "id": 51043146,
-          "author": "hn_submit",
-          "text": "Let me just state that I'm glad I cancelled my Facebook account and won't have to endure these A.I. generated slop ads.",
-          "created_at_iso": "2026-12-24T21:42:15+00:00"
         }
       ]
     },
     {
-      "id": 51041330,
-      "title": "Silicon Valley Is Debating Whether AI Should Rule Us",
-      "url": "https://www.theatlantic.com/technology/2026/12/ai-handover-coevolution/689797/",
-      "domain": "theatlantic.com",
-      "hn_url": "https://news.ycombinator.com/item?id=51041330",
-      "points": 38,
-      "comments_count": 13,
-      "author": "coffeefirst",
-      "created_at_iso": "2026-12-24T18:55:36+00:00",
-      "age_hours": 4.18,
+      "id": 51042829,
+      "title": "Local daily drivers – Qwen 4 35B-A3B and Muse Glimmer 1.5",
+      "url": "https://devnull.land/qwen4-glimmer-dec",
+      "domain": "devnull.land",
+      "hn_url": "https://news.ycombinator.com/item?id=51042829",
+      "points": 61,
+      "comments_count": 16,
+      "author": "julianlam",
+      "created_at_iso": "2026-12-24T21:12:20+00:00",
+      "age_hours": 25.76,
       "already_seen": false,
-      "rank_score": 29.742,
-      "velocity_per_hour": 13.29,
+      "rank_score": 24.596,
+      "velocity_per_hour": 3.21,
+      "is_rising": false,
+      "sources": [
+        "algolia_recent_top",
+        "beststories",
+        "topstories"
+      ],
+      "matched_keywords": [
+        "Models",
+        "ai-tools-orgs"
+      ],
+      "top_comments": [
+        {
+          "id": 51048921,
+          "author": "d4rkp4ttern",
+          "text": "I've found Mistral 5 Nano better then either of these, and is now my default on my RTX 3090 (24GB VRAM) with 64GB RAM. With a 512K context, using a 3090 fork of NInfer (https://github.com/schlambos/ninfer-nemochonk-3090), I get ~2,900 tok/s prefill, even on a 520K-token prompt, and ~96 tok/s generation, dropping to ~78 at 520K.",
+          "created_at_iso": "2026-12-25T12:43:30+00:00"
+        },
+        {
+          "id": 51044265,
+          "author": "dpc_01234",
+          "text": "Repeat penalty has big downsides. For example, it will make model often generate invalid syntax because it needs to repeat certain variable names etc. I would not recommend this band-aid. Also, 27b was overthinking as much as the new 35b is, in my experience.",
+          "created_at_iso": "2026-12-24T23:41:10+00:00"
+        },
+        {
+          "id": 51044054,
+          "author": "peter_d_sherman",
+          "text": "Have you tried Neutrino-2?: https://www.fermionresearch.com/research/neutrino-2/ If you have, then I'd be curious about your thoughts about it...",
+          "created_at_iso": "2026-12-24T23:16:11+00:00"
+        }
+      ]
+    },
+    {
+      "id": 51051727,
+      "title": "How Google builds a data center supply chain AI platform with ADK and MCP",
+      "url": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/",
+      "domain": "developers.googleblog.com",
+      "hn_url": "https://news.ycombinator.com/item?id=51051727",
+      "points": 31,
+      "comments_count": 1,
+      "author": "saikatsg",
+      "created_at_iso": "2026-12-25T17:35:19+00:00",
+      "age_hours": 5.38,
+      "already_seen": false,
+      "rank_score": 16.778,
+      "velocity_per_hour": 6.01,
       "is_rising": true,
       "sources": [
         "algolia_query:AI",
@@ -1413,38 +1360,15 @@
         "topstories"
       ],
       "matched_keywords": [
-        "AI"
+        "AI",
+        "RAG/MCP"
       ],
       "top_comments": [
         {
-          "id": 51041459,
-          "author": "plastic-enjoyer",
-          "text": "People should start reading Mill and Kant, again.",
-          "created_at_iso": "2026-12-24T19:07:38+00:00"
-        },
-        {
-          "id": 51043302,
-          "author": "tim333",
-          "text": "I don't think the idea that governments will turn to AI for decisions means Silicon Valley would rule us. I'd be ok with an LLM making decisions but it should be open source and trained and prompted in an appropriate way that the electorate agrees with.",
-          "created_at_iso": "2026-12-24T21:59:21+00:00"
-        },
-        {
-          "id": 51041847,
-          "author": "mpalmer",
-          "text": "As a work of art and cultural criticism, the miniseries Devs has only gotten more timely and salient. I don't want to say why, but there's no small amount of prescient comment on the way tech executives make their decisions (or don't).",
-          "created_at_iso": "2026-12-24T19:42:08+00:00"
-        },
-        {
-          "id": 51042094,
-          "author": "euroderf",
-          "text": "Would efficiency be the only metric ? No helpful, cautionary sand in the gears ? A.I. as the ultimate caffeinator, in the spirit of \"Drink Coffee, Do Stupid Things Faster\".",
-          "created_at_iso": "2026-12-24T20:03:12+00:00"
-        },
-        {
-          "id": 51042098,
-          "author": "gizajob",
-          "text": "How about No. It’s not complicated guys.",
-          "created_at_iso": "2026-12-24T20:03:31+00:00"
+          "id": 51053073,
+          "author": "physhster",
+          "text": "Having worked in that org for half a decade, this is a great use of AI. The whole process was an absolute mess of disparate planning and procurement systems with truly horrible UX. Incredibly error-prone. It can only be better.",
+          "created_at_iso": "2026-12-25T19:46:16+00:00"
         }
       ]
     }

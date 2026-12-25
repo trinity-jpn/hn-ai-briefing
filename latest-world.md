@@ -1,162 +1,131 @@
-# Good Morning — World Briefing (Friday, December 25)
+# Good Morning — World Briefing (Saturday, December 26)
 
 *Top international news today*
 
-**Date:** `2026-12-25` · **6 stories** · ~9 min read · 🔥 2 Hot
+**Date:** `2026-12-26` · **5 stories** · ~10 min read · 🔥 2 Hot
 
 ## Today's Pulse
 
-> Global developments include a largely holding Christmas ceasefire in Ukraine amid ongoing vigilance, and major US policy announcements on trade, AI chip restrictions, and military support for ICE.
+> Major international headlines focus on the conclusion of a holiday truce between Russia and Ukraine, alongside widespread travel disruptions and power outages caused by severe US winter storms.
 
 ## At a Glance
 
-1. `Hot Topic` **[Zelensky and Putin say truce largely holding as Ukraine and allies call for extension](https://www.bbc.co.uk/news/articles/cmvggevxrdzno)** — BBC World
-2. `Hot Topic` **[Trump says he will approve crackdown on Chinese access to advanced AI chips](https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military)** — The Guardian
-3. **[Hegseth reportedly approves Pentagon support for ICE deportation flights](https://www.theguardian.com/us-news/2026/dec/24/hegseth-pentagon-support-for-ice-deportation-flights)** — The Guardian
-4. **[Christmas storm brings snow and rain and threatens US holiday travelers](https://www.theguardian.com/us-news/2026/dec/24/christmas-storm-us)** — The Guardian
-5. **[26 Bolivian miners trapped by El Niño floods rescued after two days underground](https://www.theguardian.com/world/2026/dec/24/bolivian-miners-trapped-by-el-nino-floods-rescued-after-two-days-underground)** — The Guardian
-6. **[At least 19 people killed in suicide bombing at Pakistan funeral](https://www.bbc.co.uk/news/articles/c3j44v14x8wzo)** — BBC World
+1. `Hot Topic` **[Russia and Ukraine ceasefire ends with accusations of breaches but no major strikes](https://www.theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations)** — The Guardian
+2. `Hot Topic` **[Potent US Christmas storm knocks out power and disrupts travel](https://www.theguardian.com/us-news/2026/dec/25/us-winter-storm-christmas)** — The Guardian
+3. **[New York governor extends moratorium on datacenters until end of 2027](https://www.theguardian.com/us-news/2026/dec/25/new-york-kathy-hochul-datacenters)** — The Guardian
+4. **[100,000 cancer patients kept waiting as nearly all hospital trusts in England miss key target](https://www.theguardian.com/society/2026/dec/25/hospitals-england-missing-key-cancer-target)** — The Guardian
+5. **[King’s Christmas address warns against letting ‘white heat’ of AI eclipse ‘light of humanity’](https://www.theguardian.com/uk-news/2026/dec/25/kings-christmas-address-warns-against-letting-white-heat-of-ai-eclipse-light-of-humanity)** — The Guardian
 
 ---
 
-## 1. Zelensky and Putin say truce largely holding as Ukraine and allies call for extension
+## 1. Russia and Ukraine ceasefire ends with accusations of breaches but no major strikes
 
 **🔥 Hot Topic** · *Conflict*
 
-Source: [BBC World](https://www.bbc.co.uk/news/articles/cmvggevxrdzno) · 🕒 2026-12-24T17:14:35+00:00 · ⏱️ 2 min read
+Source: [The Guardian](https://www.theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations) · 🕒 2026-12-25T21:54:32+00:00 · ⏱️ 2 min read
 
-> **TL;DR:** Both Ukrainian and Russian leadership report that a Christmas ceasefire is largely holding despite minor violations, prompting calls for an extension.
-
-**Why it matters**
-
-The tentative holiday truce offers a brief humanitarian reprieve to war-weary citizens and troops along the frontline. Sustaining or extending such a ceasefire could pave the way for more substantive diplomatic negotiations.
-
-**Key Context**
-
-- Ukrainian President Volodymyr Zelenskyy and Russian President Vladimir Putin both acknowledged the truce is mostly respected.
-- Zelenskyy described the situation as calm in most sectors, while Putin noted minor violations of no significant consequence.
-- Ukraine and its allies are actively calling for an extension of the current ceasefire arrangement.
-
-[Read Original Article ↗](https://www.bbc.co.uk/news/articles/cmvggevxrdzno)
-
----
-
-## 2. Trump says he will approve crackdown on Chinese access to advanced AI chips
-
-**🔥 Hot Topic** · *Economy*
-
-Source: [The Guardian](https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military) · 🕒 2026-12-24T21:41:34+00:00 · ⏱️ 2 min read
-
-> **TL;DR:** President Donald Trump announced he will approve a congressional bill tightening export restrictions on advanced AI chips and chipmaking equipment to China.
+> **TL;DR:** A short-lived Christmas truce between Russia and Ukraine has ended with mutual accusations of breaches and no major strikes reported.
 
 **Why it matters**
 
-This move marks a significant escalation in the ongoing technology and trade rivalry between the US and China, directly targeting critical semiconductor supply chains. It follows intense scrutiny over industry practices and aims to curb Beijing's access to sensitive American tech.
+The US-brokered ceasefire was intended to bring a brief respite to the prolonged conflict over the holidays. However, with Moscow already rejecting calls from Ukraine and European leaders to extend the truce, prospects for immediate peace talks remain dim.
 
 **Key Context**
 
-- The new restrictions on AI chips and equipment were unanimously approved by Congress.
-- The legislative push was partly prompted by a recent controversy involving Nvidia CEO Jensen Huang.
-- Trump stated he will not veto the bipartisan bill.
+- The short ceasefire was the first of three planned holiday truces brokered by the US covering Christmas, the New Year, and Orthodox Christmas.
+- Both sides accused each other of violating the agreement before it expired on Friday evening.
+- Russia formally rejected Ukrainian and European requests to extend the ceasefire duration.
 
-**Key Terms**
-
-- **AI chips:** Specialized semiconductor processors designed to efficiently handle heavy computational tasks required for artificial intelligence and machine learning.
-
-[Read Original Article ↗](https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military)
+[Read Original Article ↗](https://www.theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations)
 
 ---
 
-## 3. Hegseth reportedly approves Pentagon support for ICE deportation flights
+## 2. Potent US Christmas storm knocks out power and disrupts travel
 
-*Politics*
+**🔥 Hot Topic** · *Weather*
 
-Source: [The Guardian](https://www.theguardian.com/us-news/2026/dec/24/hegseth-pentagon-support-for-ice-deportation-flights) · 🕒 2026-12-24T22:56:45+00:00 · ⏱️ 1 min read
+Source: [The Guardian](https://www.theguardian.com/us-news/2026/dec/25/us-winter-storm-christmas) · 🕒 2026-12-25T15:00:48+00:00 · ⏱️ 2 min read
 
-> **TL;DR:** US Defense Secretary Pete Hegseth reportedly approved 800 flight mission hours of Pentagon support for upcoming ICE deportation flights.
+> **TL;DR:** A potent winter storm swept across the central and eastern US on Christmas Day, knocking out power to hundreds of thousands and delaying thousands of flights.
 
 **Why it matters**
 
-Using military aviation assets for domestic immigration enforcement represents a notable intersection of defense resources and civil immigration policy. The internal memo highlights the administration's coordinated efforts to scale up deportation operations next year.
+Severe holiday weather severely disrupts travel logistics and vital utility infrastructure for millions of citizens. In the storm's aftermath, forecasters warn of plummeting temperatures for roughly 170 million Americans.
 
 **Key Context**
 
-- An internal Pentagon memo obtained by media outlets confirmed the approval.
-- The military brass has sanctioned 800 flight mission hours for transportation support.
-- The support is slated to begin next year for US Immigration and Customs Enforcement operations.
+- More than 230,000 homes and businesses lost power in the American northeast on Christmas morning.
+- Thousands of flights across the country faced major delays or cancellations due to intense rain and subsequent cold fronts.
+- Meteorologists issued warnings of below-average temperatures following the heavy storm system.
 
-[Read Original Article ↗](https://www.theguardian.com/us-news/2026/dec/24/hegseth-pentagon-support-for-ice-deportation-flights)
-
----
-
-## 4. Christmas storm brings snow and rain and threatens US holiday travelers
-
-*Science*
-
-Source: [The Guardian](https://www.theguardian.com/us-news/2026/dec/24/christmas-storm-us) · 🕒 2026-12-24T22:30:27+00:00 · ⏱️ 1 min read
-
-> **TL;DR:** A powerful Christmas Eve storm caused widespread travel chaos across the US, delaying tens of thousands of flights and threatening holiday travelers with heavy rain and blizzard conditions.
-
-**Why it matters**
-
-Severe weather during major holiday travel windows severely impacts millions of citizens, testing the resilience of national transportation infrastructure. In addition to flight cancellations, the storm brings localized flooding risks to the north-east.
-
-**Key Context**
-
-- Tens of thousands of flights were delayed nationwide due to the stormy conditions.
-- The midwest faced blizzard-like conditions while the north-east braced for heavy rain and potential flooding.
-- The disruptions hit during one of the busiest travel periods of the year.
-
-[Read Original Article ↗](https://www.theguardian.com/us-news/2026/dec/24/christmas-storm-us)
+[Read Original Article ↗](https://www.theguardian.com/us-news/2026/dec/25/us-winter-storm-christmas)
 
 ---
 
-## 5. 26 Bolivian miners trapped by El Niño floods rescued after two days underground
+## 3. New York governor extends moratorium on datacenters until end of 2027
 
 *Economy*
 
-Source: [The Guardian](https://www.theguardian.com/world/2026/dec/24/bolivian-miners-trapped-by-el-nino-floods-rescued-after-two-days-underground) · 🕒 2026-12-24T15:23:55+00:00 · ⏱️ 2 min read
+Source: [The Guardian](https://www.theguardian.com/us-news/2026/dec/25/new-york-kathy-hochul-datacenters) · 🕒 2026-12-25T20:12:36+00:00 · ⏱️ 2 min read
 
-> **TL;DR:** Twenty-six Bolivian miners were successfully rescued after spending two days trapped underground by El Niño-driven flash floods, though one miner tragically died.
-
-**Why it matters**
-
-Extreme weather events linked to climate patterns like El Niño continue to pose severe safety risks to industrial workers in vulnerable regions. The incident underscores the dangers rising floodwaters present to subterranean operations.
-
-**Key Context**
-
-- Military divers helped rescue the trapped workers from the San Lorenzo de Luriacani mine in Sorata.
-- The goldmine flooded after a nearby river overflowed due to heavy rains.
-- The miners were trapped for nearly two days before being brought to safety.
-
-**Key Terms**
-
-- **El Niño:** A climate pattern characterized by the warming of surface waters in the eastern Pacific Ocean, which heavily influences global weather patterns and precipitation.
-
-[Read Original Article ↗](https://www.theguardian.com/world/2026/dec/24/bolivian-miners-trapped-by-el-nino-floods-rescued-after-two-days-underground)
-
----
-
-## 6. At least 19 people killed in suicide bombing at Pakistan funeral
-
-*Conflict*
-
-Source: [BBC World](https://www.bbc.co.uk/news/articles/c3j44v14x8wzo) · 🕒 2026-12-24T15:31:12+00:00 · ⏱️ 1 min read
-
-> **TL;DR:** At least 19 people were killed in a suicide bombing targeting a funeral in Pakistan's Khyber Pakhtunkhwa province.
+> **TL;DR:** New York Governor Kathy Hochul has extended the state's moratorium on new large datacenters until the end of 2027.
 
 **Why it matters**
 
-The deadly attack highlights persistent security challenges and extremist violence in Pakistan's border regions. Local authorities fear the casualty count may rise as rescue operations and investigations continue.
+As energy demands from artificial intelligence and cloud computing surge, local governments are stepping in to regulate power and environmental impacts. This policy introduces stricter renewable energy requirements and limits tax incentives for data facility operators.
 
 **Key Context**
 
-- The explosion occurred during a funeral gathering in the Khyber Pakhtunkhwa province.
-- At least 19 people have been confirmed dead.
-- Local media reports indicate the death toll could increase.
+- The newly extended executive order builds on an initial temporary ban issued in July.
+- The updated bill mandates that datacenters utilize 70% renewable energy by the year 2040.
+- Critics argue that the pause does not go far enough to curb immediate environmental strains.
 
-[Read Original Article ↗](https://www.bbc.co.uk/news/articles/c3j44v14x8wzo)
+[Read Original Article ↗](https://www.theguardian.com/us-news/2026/dec/25/new-york-kathy-hochul-datacenters)
 
 ---
 
-*Curated from international news RSS feeds for 2026-12-25. Generated at `2026-12-24T23:06:16Z`.*
+## 4. 100,000 cancer patients kept waiting as nearly all hospital trusts in England miss key target
+
+*Health*
+
+Source: [The Guardian](https://www.theguardian.com/society/2026/dec/25/hospitals-england-missing-key-cancer-target) · 🕒 2026-12-25T18:06:22+00:00 · ⏱️ 2 min read
+
+> **TL;DR:** An exclusive investigation reveals that nearly 91% of NHS hospital trusts in England missed key cancer treatment waiting-time targets over the past year.
+
+**Why it matters**
+
+Failing to meet statutory medical benchmarks places over 100,000 cancer patients at risk by delaying essential care. Experts have labelled these widespread systemic failures as entirely unacceptable.
+
+**Key Context**
+
+- The NHS benchmark requires at least 85% of patients to wait no more than 62 days from referral to treatment start.
+- Nearly every hospital trust in England failed to reach this target over the last year.
+- Over 100,000 patients were left waiting beyond the recommended timeframe.
+
+[Read Original Article ↗](https://www.theguardian.com/society/2026/dec/25/hospitals-england-missing-key-cancer-target)
+
+---
+
+## 5. King’s Christmas address warns against letting ‘white heat’ of AI eclipse ‘light of humanity’
+
+*Politics*
+
+Source: [The Guardian](https://www.theguardian.com/uk-news/2026/dec/25/kings-christmas-address-warns-against-letting-white-heat-of-ai-eclipse-light-of-humanity) · 🕒 2026-12-25T15:10:36+00:00 · ⏱️ 2 min read
+
+> **TL;DR:** In his Christmas address, King Charles warned that the rapid expansion of artificial intelligence must not eclipse fundamental human values.
+
+**Why it matters**
+
+Monarchical holiday addresses often set a moral tone for cultural debates; emphasizing the dual nature of AI reflects growing global anxieties over technology's societal footprint. The speech marked his first seasonal broadcast recorded at Highgrove House.
+
+**Key Context**
+
+- The King stated that AI carries the potential for both 'tremendous good and also great harm.'
+- He cautioned against letting the 'white heat of technology' overshadow the 'light of humanity.'
+- Queen Camilla missed the traditional Christmas Day service at Sandringham while recovering from the flu.
+
+[Read Original Article ↗](https://www.theguardian.com/uk-news/2026/dec/25/kings-christmas-address-warns-against-letting-white-heat-of-ai-eclipse-light-of-humanity)
+
+---
+
+*Curated from international news RSS feeds for 2026-12-26. Generated at `2026-12-25T22:57:56Z`.*

@@ -1,20 +1,20 @@
 {
-  "date": "2026-12-25",
-  "display_date": "Friday, December 25",
-  "generated_at": "2026-12-24T23:06:16Z",
+  "date": "2026-12-26",
+  "display_date": "Saturday, December 26",
+  "generated_at": "2026-12-25T22:57:56Z",
   "lang": "en",
   "source_type": "rss",
   "status": "ok",
   "greeting": "Good Morning",
   "subtitle": "Top international news today",
-  "hot_theme_summary": "Global developments include a largely holding Christmas ceasefire in Ukraine amid ongoing vigilance, and major US policy announcements on trade, AI chip restrictions, and military support for ICE.",
+  "hot_theme_summary": "Major international headlines focus on the conclusion of a holiday truce between Russia and Ukraine, alongside widespread travel disruptions and power outages caused by severe US winter storms.",
   "stories": [
     {
-      "id": 138404376988495,
+      "id": 220059159138862,
       "rank": 1,
-      "title": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
-      "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno",
-      "domain": "bbc.co.uk",
+      "title": "Russia and Ukraine ceasefire ends with accusations of breaches but no major strikes",
+      "url": "https://www.theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations",
+      "domain": "theguardian.com",
       "hn_url": "",
       "points": 0,
       "comments_count": 0,
@@ -26,38 +26,82 @@
       "labels": [
         "Hot Topic"
       ],
-      "tldr": "Both Ukrainian and Russian leadership report that a Christmas ceasefire is largely holding despite minor violations, prompting calls for an extension.",
-      "why_it_matters": "The tentative holiday truce offers a brief humanitarian reprieve to war-weary citizens and troops along the frontline. Sustaining or extending such a ceasefire could pave the way for more substantive diplomatic negotiations.",
+      "tldr": "A short-lived Christmas truce between Russia and Ukraine has ended with mutual accusations of breaches and no major strikes reported.",
+      "why_it_matters": "The US-brokered ceasefire was intended to bring a brief respite to the prolonged conflict over the holidays. However, with Moscow already rejecting calls from Ukraine and European leaders to extend the truce, prospects for immediate peace talks remain dim.",
       "hn_takeaways": [
-        "Ukrainian President Volodymyr Zelenskyy and Russian President Vladimir Putin both acknowledged the truce is mostly respected.",
-        "Zelenskyy described the situation as calm in most sectors, while Putin noted minor violations of no significant consequence.",
-        "Ukraine and its allies are actively calling for an extension of the current ceasefire arrangement."
+        "The short ceasefire was the first of three planned holiday truces brokered by the US covering Christmas, the New Year, and Orthodox Christmas.",
+        "Both sides accused each other of violating the agreement before it expired on Friday evening.",
+        "Russia formally rejected Ukrainian and European requests to extend the ceasefire duration."
       ],
       "jargon_buster": [],
       "lang": "en",
       "source_type": "rss",
-      "source_name": "BBC World",
-      "published_at_iso": "2026-12-24T17:14:35+00:00",
+      "source_name": "The Guardian",
+      "published_at_iso": "2026-12-25T21:54:32+00:00",
       "translations": {
         "ja": {
-          "title": "ウクライナと同盟国による延長の呼びかけの中、ゼレンスキー氏とプーチン氏は休戦が概ね維持されていると表明",
+          "title": "ロシアとウクライナの停電が終了、双方が違反を非難するも大規模な攻撃はなし",
           "category": "紛争",
-          "tldr": "ウクライナとロシアの指導部は、小規模な違反はあるものの、クリスマス停戦が概ね維持されていると報告し、休戦の延長を求める声が上がっています。",
-          "why_it_matters": "この暫定的な休戦は、戦争に疲弊した前線の市民や軍人に一時的な人道的休息をもたらしています。このような停戦を維持または延長することは、より実質的な外交交渉への道を開く可能性があります。",
+          "tldr": "ロシアとウクライナの間で短期間実施されたクリスマス休戦が終了し、双方が違反を非難し合っている。なお、大規模な攻撃は報告されていない。",
+          "why_it_matters": "米国が仲介したこの停電は、長期化する紛争の休日期間中に束の間の安らぎをもたらすことを目的としていた。しかし、モスクワがすでにウクライナや欧州首脳による休戦延長の呼びかけを拒否しているため、即座の和平交渉の見通しは依然として暗い。",
           "hn_takeaways": [
-            "ウクライナのボロディミル・ゼレンスキー大統領とロシアのウラジーミル・プーチン大統領の双方が、休戦が概ね尊重されていることを認めた。",
-            "ゼレンスキー氏はほとんどの地域で状況が平穏であると述べ、プーチン氏は重大な影響のない小規模な違反があったと指摘した。",
-            "ウクライナとその同盟国は、現在の停戦合意の延長を積極的に求めている。"
+            "今回の短期間の休戦は、クリスマス、新年、そして正教のクリスマスをカバーするために米国が仲介した、予定されている3回の休日休戦のうちの最初のものであった。",
+            "双方は、金曜日の夕方に協定が失効する前に、互いに合意違反を非難した。",
+            "ロシアは、ウクライナおよび欧州からの休戦期間延長の要請を公式に拒否した。"
           ],
           "jargon_buster": []
         }
       }
     },
     {
-      "id": 202263331792186,
+      "id": 152202901768250,
       "rank": 2,
-      "title": "Trump says he will approve crackdown on Chinese access to advanced AI chips",
-      "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military",
+      "title": "Potent US Christmas storm knocks out power and disrupts travel",
+      "url": "https://www.theguardian.com/us-news/2026/dec/25/us-winter-storm-christmas",
+      "domain": "theguardian.com",
+      "hn_url": "",
+      "points": 0,
+      "comments_count": 0,
+      "is_rising": false,
+      "reading_time_min": 2,
+      "category": "Weather",
+      "is_hot": true,
+      "is_advanced": false,
+      "labels": [
+        "Hot Topic"
+      ],
+      "tldr": "A potent winter storm swept across the central and eastern US on Christmas Day, knocking out power to hundreds of thousands and delaying thousands of flights.",
+      "why_it_matters": "Severe holiday weather severely disrupts travel logistics and vital utility infrastructure for millions of citizens. In the storm's aftermath, forecasters warn of plummeting temperatures for roughly 170 million Americans.",
+      "hn_takeaways": [
+        "More than 230,000 homes and businesses lost power in the American northeast on Christmas morning.",
+        "Thousands of flights across the country faced major delays or cancellations due to intense rain and subsequent cold fronts.",
+        "Meteorologists issued warnings of below-average temperatures following the heavy storm system."
+      ],
+      "jargon_buster": [],
+      "lang": "en",
+      "source_type": "rss",
+      "source_name": "The Guardian",
+      "published_at_iso": "2026-12-25T15:00:48+00:00",
+      "translations": {
+        "ja": {
+          "title": "米国の強力なクリスマスの嵐により、停電と交通の混乱が発生",
+          "category": "気象",
+          "tldr": "クリスマス当日にアメリカ中部と東部を強力な冬の嵐が通過し、何十万世帯が停電し、数千便のフライトに遅れが生じた。",
+          "why_it_matters": "厳しい休日の気象は、何百万人もの市民の移動物流や重要なインフラに深刻な混乱をもたらす。嵐が去った後、気象予報士は約1億7,000万人のアメリカ人に急激な気温低下への警戒を呼びかけている。",
+          "hn_takeaways": [
+            "クリスマスの朝、アメリカ北東部で23万戸以上の一般家庭や事業所が停電した。",
+            "激しい雨とその後の寒冷前線の影響で、全国の数千便のフライトが大幅な遅延や運航見合わせに見舞われた。",
+            "気象予報士は、大嵐の通過後に平年を下回る気温になるとして警報を発令した。"
+          ],
+          "jargon_buster": []
+        }
+      }
+    },
+    {
+      "id": 58378615180662,
+      "rank": 3,
+      "title": "New York governor extends moratorium on datacenters until end of 2027",
+      "url": "https://www.theguardian.com/us-news/2026/dec/25/new-york-kathy-hochul-datacenters",
       "domain": "theguardian.com",
       "hn_url": "",
       "points": 0,
@@ -65,221 +109,115 @@
       "is_rising": false,
       "reading_time_min": 2,
       "category": "Economy",
-      "is_hot": true,
+      "is_hot": false,
       "is_advanced": false,
-      "labels": [
-        "Hot Topic"
-      ],
-      "tldr": "President Donald Trump announced he will approve a congressional bill tightening export restrictions on advanced AI chips and chipmaking equipment to China.",
-      "why_it_matters": "This move marks a significant escalation in the ongoing technology and trade rivalry between the US and China, directly targeting critical semiconductor supply chains. It follows intense scrutiny over industry practices and aims to curb Beijing's access to sensitive American tech.",
+      "labels": [],
+      "tldr": "New York Governor Kathy Hochul has extended the state's moratorium on new large datacenters until the end of 2027.",
+      "why_it_matters": "As energy demands from artificial intelligence and cloud computing surge, local governments are stepping in to regulate power and environmental impacts. This policy introduces stricter renewable energy requirements and limits tax incentives for data facility operators.",
       "hn_takeaways": [
-        "The new restrictions on AI chips and equipment were unanimously approved by Congress.",
-        "The legislative push was partly prompted by a recent controversy involving Nvidia CEO Jensen Huang.",
-        "Trump stated he will not veto the bipartisan bill."
+        "The newly extended executive order builds on an initial temporary ban issued in July.",
+        "The updated bill mandates that datacenters utilize 70% renewable energy by the year 2040.",
+        "Critics argue that the pause does not go far enough to curb immediate environmental strains."
       ],
-      "jargon_buster": [
-        {
-          "term": "AI chips",
-          "meaning": "Specialized semiconductor processors designed to efficiently handle heavy computational tasks required for artificial intelligence and machine learning."
-        }
-      ],
+      "jargon_buster": [],
       "lang": "en",
       "source_type": "rss",
       "source_name": "The Guardian",
-      "published_at_iso": "2026-12-24T21:41:34+00:00",
+      "published_at_iso": "2026-12-25T20:12:36+00:00",
       "translations": {
         "ja": {
-          "title": "トランプ氏、中国による高度AIチップへのアクセスを取り締まる法案を承認すると表明",
+          "title": "ニューヨーク州知事、データセンターに対するモラトリアムを2027年末まで延長",
           "category": "経済",
-          "tldr": "ドナルド・トランプ大統領は、中国に対する高度なAIチップおよびチップ製造装置の輸出規制を強化する議会法案を承認すると発表しました。",
-          "why_it_matters": "この動きは、米中間の技術・貿易競争における重大なエスカレーションを意味し、重要な半導体サプライチェーンを直接標的にしています。これは、業界慣行に対する激しい監視を受けた後のものであり、米国機密技術への北京のアクセスの抑制を目的としています。",
+          "tldr": "ニューヨーク州のキャシー・ホークル知事は、新規の大規模データセンター建設に関する州のモラトリアム（一時停止）を2027年末まで延長した。",
+          "why_it_matters": "人工知能（AI）やクラウドコンピューティングによる電力需要が急増する中、地方自治体が電力および環境への影響を規制するために乗り出している。この政策により、より厳しい再生可能エネルギーの要件が導入され、データ施設運営者に対する税制優遇措置が制限される。",
           "hn_takeaways": [
-            "AIチップと装置に関する新たな規制は、議会で全会一致で可決された。",
-            "今回の法案提出の背景には、エヌビディア（Nvidia）のジェンスン・フアンCEOをめぐる最近の論争が一部あった。",
-            "トランプ氏は超党派の法案に拒否権を発動しないと述べた。"
+            "今回延長された大統領令（または行政命令）は、7月に発令された最初の一時的な禁止措置を基盤としている。",
+            "更新された法案では、データセンターに対し2040年までに70%の再生可能エネルギーを利用することを義務付けている。",
+            "批判派は、この一時停止措置では差し迫った環境負荷を抑えるのに十分ではないと主張している。"
           ],
-          "jargon_buster": [
-            {
-              "term": "AI chips",
-              "meaning": "人工知能や機械学習に必要な高負荷の計算タスクを効率的に処理するために設計された、特殊な半導体プロセッサ。"
-            }
-          ]
+          "jargon_buster": []
         }
       }
     },
     {
-      "id": 165852550387484,
-      "rank": 3,
-      "title": "Hegseth reportedly approves Pentagon support for ICE deportation flights",
-      "url": "https://www.theguardian.com/us-news/2026/dec/24/hegseth-pentagon-support-for-ice-deportation-flights",
+      "id": 64536007890142,
+      "rank": 4,
+      "title": "100,000 cancer patients kept waiting as nearly all hospital trusts in England miss key target",
+      "url": "https://www.theguardian.com/society/2026/dec/25/hospitals-england-missing-key-cancer-target",
       "domain": "theguardian.com",
       "hn_url": "",
       "points": 0,
       "comments_count": 0,
       "is_rising": false,
-      "reading_time_min": 1,
+      "reading_time_min": 2,
+      "category": "Health",
+      "is_hot": false,
+      "is_advanced": false,
+      "labels": [],
+      "tldr": "An exclusive investigation reveals that nearly 91% of NHS hospital trusts in England missed key cancer treatment waiting-time targets over the past year.",
+      "why_it_matters": "Failing to meet statutory medical benchmarks places over 100,000 cancer patients at risk by delaying essential care. Experts have labelled these widespread systemic failures as entirely unacceptable.",
+      "hn_takeaways": [
+        "The NHS benchmark requires at least 85% of patients to wait no more than 62 days from referral to treatment start.",
+        "Nearly every hospital trust in England failed to reach this target over the last year.",
+        "Over 100,000 patients were left waiting beyond the recommended timeframe."
+      ],
+      "jargon_buster": [],
+      "lang": "en",
+      "source_type": "rss",
+      "source_name": "The Guardian",
+      "published_at_iso": "2026-12-25T18:06:22+00:00",
+      "translations": {
+        "ja": {
+          "title": "イングランドのほぼすべての病院トラストが主要目標を達成できず、10万人ものがん患者が待たされる事態に",
+          "category": "医療",
+          "tldr": "独自の調査により、イングランドの国民保健サービス（NHS）病院トラストの約91%が、過去1年間にがん治療の主要な待機時間目標を達成できなかったことが明らかになった。",
+          "why_it_matters": "法定の医療基準を満たせないことは、不可欠なケアを遅らせることにより、10万人以上のがん患者を危険にさらすことになる。専門家は、こうした広範囲にわたるシステム上の欠陥を全く容認できないと非難している。",
+          "hn_takeaways": [
+            "NHSの基準では、紹介から治療開始まで62日を超えて待つ患者の割合を85%未満に抑えることが求められている。",
+            "イングランドのほぼすべての病院トラストが、過去1年間にこの目標を達成できなかった。",
+            "10万人以上の患者が推奨される期間を超えて待たされることになった。"
+          ],
+          "jargon_buster": []
+        }
+      }
+    },
+    {
+      "id": 255608558289679,
+      "rank": 5,
+      "title": "King’s Christmas address warns against letting ‘white heat’ of AI eclipse ‘light of humanity’",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/25/kings-christmas-address-warns-against-letting-white-heat-of-ai-eclipse-light-of-humanity",
+      "domain": "theguardian.com",
+      "hn_url": "",
+      "points": 0,
+      "comments_count": 0,
+      "is_rising": false,
+      "reading_time_min": 2,
       "category": "Politics",
       "is_hot": false,
       "is_advanced": false,
       "labels": [],
-      "tldr": "US Defense Secretary Pete Hegseth reportedly approved 800 flight mission hours of Pentagon support for upcoming ICE deportation flights.",
-      "why_it_matters": "Using military aviation assets for domestic immigration enforcement represents a notable intersection of defense resources and civil immigration policy. The internal memo highlights the administration's coordinated efforts to scale up deportation operations next year.",
+      "tldr": "In his Christmas address, King Charles warned that the rapid expansion of artificial intelligence must not eclipse fundamental human values.",
+      "why_it_matters": "Monarchical holiday addresses often set a moral tone for cultural debates; emphasizing the dual nature of AI reflects growing global anxieties over technology's societal footprint. The speech marked his first seasonal broadcast recorded at Highgrove House.",
       "hn_takeaways": [
-        "An internal Pentagon memo obtained by media outlets confirmed the approval.",
-        "The military brass has sanctioned 800 flight mission hours for transportation support.",
-        "The support is slated to begin next year for US Immigration and Customs Enforcement operations."
+        "The King stated that AI carries the potential for both 'tremendous good and also great harm.'",
+        "He cautioned against letting the 'white heat of technology' overshadow the 'light of humanity.'",
+        "Queen Camilla missed the traditional Christmas Day service at Sandringham while recovering from the flu."
       ],
       "jargon_buster": [],
       "lang": "en",
       "source_type": "rss",
       "source_name": "The Guardian",
-      "published_at_iso": "2026-12-24T22:56:45+00:00",
+      "published_at_iso": "2026-12-25T15:10:36+00:00",
       "translations": {
         "ja": {
-          "title": "ヘグセス氏、ICE強制送還フライトに対する国防総省の支援を承認したと報じられる",
+          "title": "チャールズ国王のクリスマス演説、AIの「白熱」が「人類の光」を曇らせないよう警告",
           "category": "政治",
-          "tldr": "ピート・ヘグセス米国防長官は、今後のICEの強制送還フライトに対し、国防総省による800飛行時間分の支援を承認したと報じられています。",
-          "why_it_matters": "国内の移民執行に軍の航空資産を使用することは、防衛資源と民間移民政策の顕著な交差点を示しています。この内部メモは、来年の強制送還作戦を拡大するための政権の協調的な取り組みを浮き彫りにしています。",
+          "tldr": "チャールズ国王はクリスマス演説の中で、人工知能（AI）の急速な拡大が基本的な人間的価値観を曇らせてはならないと警告した。",
+          "why_it_matters": "君主の休日の演説は文化的議論の道徳的指針となることが多く、AIの二面性を強調することは、テクノロジーが社会に与える影響に対する世界的な懸念の高まりを反映している。今回の演説は、ハイグローブ・ハウスで収録された初の季節の放送となった。",
           "hn_takeaways": [
-            "メディアが入手した国防総省の内部メモによって承認が確認された。",
-            "軍幹部は輸送支援のために800の飛行ミッション時間を認可した。",
-            "この支援は、米国移民税関捜査局（ICE）の作戦向けに来年から開始される予定である。"
-          ],
-          "jargon_buster": []
-        }
-      }
-    },
-    {
-      "id": 119369115713549,
-      "rank": 4,
-      "title": "Christmas storm brings snow and rain and threatens US holiday travelers",
-      "url": "https://www.theguardian.com/us-news/2026/dec/24/christmas-storm-us",
-      "domain": "theguardian.com",
-      "hn_url": "",
-      "points": 0,
-      "comments_count": 0,
-      "is_rising": false,
-      "reading_time_min": 1,
-      "category": "Science",
-      "is_hot": false,
-      "is_advanced": false,
-      "labels": [],
-      "tldr": "A powerful Christmas Eve storm caused widespread travel chaos across the US, delaying tens of thousands of flights and threatening holiday travelers with heavy rain and blizzard conditions.",
-      "why_it_matters": "Severe weather during major holiday travel windows severely impacts millions of citizens, testing the resilience of national transportation infrastructure. In addition to flight cancellations, the storm brings localized flooding risks to the north-east.",
-      "hn_takeaways": [
-        "Tens of thousands of flights were delayed nationwide due to the stormy conditions.",
-        "The midwest faced blizzard-like conditions while the north-east braced for heavy rain and potential flooding.",
-        "The disruptions hit during one of the busiest travel periods of the year."
-      ],
-      "jargon_buster": [],
-      "lang": "en",
-      "source_type": "rss",
-      "source_name": "The Guardian",
-      "published_at_iso": "2026-12-24T22:30:27+00:00",
-      "translations": {
-        "ja": {
-          "title": "クリスマス嵐が雪と雨をもたらし、米国のホリデー旅行者に脅威",
-          "category": "科学",
-          "tldr": "クリスマスイブの強力な嵐により、全米で広範囲にわたる旅行の混乱が発生し、数万便のフライトが遅延したほか、大雨や吹雪がホリデー旅行者を脅かしています。",
-          "why_it_matters": "主要なホリデー旅行シーズン中の悪天候は数百万人の市民に深刻な影響を与え、国の交通インフラの回復力を試します。フライトの欠航に加え、この嵐は北東部において局地的な洪水のリスクをもたらしています。",
-          "hn_takeaways": [
-            "荒天のため、全米で数万便のフライトに遅延が生じた。",
-            "中西部が吹雪に見舞われる一方、北東部は大雨と洪水への警戒を強いられた。",
-            "今回の混乱は、年間で最も混雑する旅行期間の一つに発生した。"
-          ],
-          "jargon_buster": []
-        }
-      }
-    },
-    {
-      "id": 170126847879451,
-      "rank": 5,
-      "title": "26 Bolivian miners trapped by El Niño floods rescued after two days underground",
-      "url": "https://www.theguardian.com/world/2026/dec/24/bolivian-miners-trapped-by-el-nino-floods-rescued-after-two-days-underground",
-      "domain": "theguardian.com",
-      "hn_url": "",
-      "points": 0,
-      "comments_count": 0,
-      "is_rising": false,
-      "reading_time_min": 2,
-      "category": "Economy",
-      "is_hot": false,
-      "is_advanced": false,
-      "labels": [],
-      "tldr": "Twenty-six Bolivian miners were successfully rescued after spending two days trapped underground by El Niño-driven flash floods, though one miner tragically died.",
-      "why_it_matters": "Extreme weather events linked to climate patterns like El Niño continue to pose severe safety risks to industrial workers in vulnerable regions. The incident underscores the dangers rising floodwaters present to subterranean operations.",
-      "hn_takeaways": [
-        "Military divers helped rescue the trapped workers from the San Lorenzo de Luriacani mine in Sorata.",
-        "The goldmine flooded after a nearby river overflowed due to heavy rains.",
-        "The miners were trapped for nearly two days before being brought to safety."
-      ],
-      "jargon_buster": [
-        {
-          "term": "El Niño",
-          "meaning": "A climate pattern characterized by the warming of surface waters in the eastern Pacific Ocean, which heavily influences global weather patterns and precipitation."
-        }
-      ],
-      "lang": "en",
-      "source_type": "rss",
-      "source_name": "The Guardian",
-      "published_at_iso": "2026-12-24T15:23:55+00:00",
-      "translations": {
-        "ja": {
-          "title": "エルニーニョ現象による洪水で地下に閉じ込められていたボリビアの鉱山労働者26人、2日ぶりに救出",
-          "category": "経済",
-          "tldr": "エルニーニョ現象による鉄砲水で地下に2日間閉じ込められていたボリビアの鉱山労働者26人が無事救出されましたが、残念ながら1人が死亡しました。",
-          "why_it_matters": "エルニーニョのような気候パターンに関連する極端な気象イベントは、脆弱な地域の産業労働者に深刻な安全上のリスクをもたらし続けています。この事件は、増水する洪水が地下作業にもたらす危険性を浮き彫りにしています。",
-          "hn_takeaways": [
-            "軍のダイバーが、ソラタにあるサン・ロレンソ・デ・ルリアカニ鉱山から閉じ込められた労働者の救助を支援した。",
-            "大雨により近隣の川が氾濫し、金鉱が浸水した。",
-            "鉱山労働者たちは安全な場所に連れ出されるまで約2日間閉じ込められていた。"
-          ],
-          "jargon_buster": [
-            {
-              "term": "El Niño",
-              "meaning": "太平洋東部の水温上昇を特徴とする気候パターンであり、世界の気候や降水量に大きな影響を与えます。"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": 72129733844537,
-      "rank": 6,
-      "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
-      "url": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo",
-      "domain": "bbc.co.uk",
-      "hn_url": "",
-      "points": 0,
-      "comments_count": 0,
-      "is_rising": false,
-      "reading_time_min": 1,
-      "category": "Conflict",
-      "is_hot": false,
-      "is_advanced": false,
-      "labels": [],
-      "tldr": "At least 19 people were killed in a suicide bombing targeting a funeral in Pakistan's Khyber Pakhtunkhwa province.",
-      "why_it_matters": "The deadly attack highlights persistent security challenges and extremist violence in Pakistan's border regions. Local authorities fear the casualty count may rise as rescue operations and investigations continue.",
-      "hn_takeaways": [
-        "The explosion occurred during a funeral gathering in the Khyber Pakhtunkhwa province.",
-        "At least 19 people have been confirmed dead.",
-        "Local media reports indicate the death toll could increase."
-      ],
-      "jargon_buster": [],
-      "lang": "en",
-      "source_type": "rss",
-      "source_name": "BBC World",
-      "published_at_iso": "2026-12-24T15:31:12+00:00",
-      "translations": {
-        "ja": {
-          "title": "パキスタンの葬儀での自爆テロにより、少なくとも19人が死亡",
-          "category": "紛争",
-          "tldr": "パキスタンのカイバル・パクトゥンクワ州で行われていた葬儀を狙った自爆テロにより、少なくとも19人が死亡しました。",
-          "why_it_matters": "この致命的な攻撃は、パキスタンの国境地域における根強い治安上の課題と過激派の暴力を浮き彫りにしています。救助活動や調査が継続される中、地元当局は死者数がさらに増加することを懸念しています。",
-          "hn_takeaways": [
-            "爆発はカイバル・パクトゥンクワ州の葬儀の参列中に発生した。",
-            "少なくとも19人の死亡が確認されている。",
-            "現地メディアの報道によると、死者数はさらに増加する可能性がある。"
+            "国王は、AIには「計り知れない利益と、大きな害の両方をもたらす」可能性があると述べた。",
+            "彼は、「テクノロジーの白熱」が「人類の光」を影に追いやることのないよう注意を促した。",
+            "カミラ王妃はインフルエンザからの回復途中のため、サンドリンガムでの伝統的なクリスマス礼拝を欠席した。"
           ],
           "jargon_buster": []
         }
@@ -288,7 +226,7 @@
   ],
   "translations": {
     "ja": {
-      "hot_theme_summary": "ウクライナにおけるクリスマス停戦の概ねの遵守と警戒態勢の継続に加え、貿易、AIチップ規制、ICE（移民税関捜査局）への軍事支援に関する米国の主要な政策発表が世界的な動向となっています。"
+      "hot_theme_summary": "ロシアとウクライナの間における休戦協定の終了に加え、米国全土を襲った猛烈な冬の嵐による大規模な交通障害や停電が、主要な国際ニュースの焦点となっている。"
     }
   }
 }
