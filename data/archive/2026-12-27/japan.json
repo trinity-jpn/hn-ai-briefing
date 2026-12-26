@@ -1,0 +1,242 @@
+{
+  "date": "2026-12-27",
+  "display_date": "Sunday, December 27",
+  "generated_at": "2026-12-26T22:57:05Z",
+  "lang": "ja",
+  "source_type": "rss",
+  "status": "ok",
+  "greeting": "おはようございます",
+  "subtitle": "今日の日本の主要ニュース",
+  "hot_theme_summary": "日本列島における大雪への警戒や、生活・経済に影響を与えるインフラの課題など、国内の動向が報じられています。",
+  "stories": [
+    {
+      "id": 232581877647900,
+      "rank": 1,
+      "title": "大雪による車の立ち往生に警戒 27日も北陸～九州北部を中心に積雪増加(日本気象協会tenki.jp)",
+      "url": "https://news.yahoo.co.jp/articles/8f754128f215f5f32fe5bf27faf84e6c1f545f88?source=rss",
+      "domain": "news.yahoo.co.jp",
+      "hn_url": "",
+      "points": 0,
+      "comments_count": 0,
+      "is_rising": false,
+      "reading_time_min": 1,
+      "category": "社会",
+      "is_hot": true,
+      "is_advanced": false,
+      "labels": [
+        "Hot Topic"
+      ],
+      "tldr": "冬型の気圧配置と強い寒気の影響により、北陸から九州北部を中心に大雪や車の立ち往生への警戒が呼びかけられています。",
+      "why_it_matters": "日本海側を中心に雪が降り続き、道路への影響リスクが高い状況が続いています。交通網の乱れや積雪増加に十分な注意が必要です。",
+      "hn_takeaways": [
+        "27日も冬型の気圧配置とこの冬一番の寒気が継続。",
+        "北陸から九州北部にかけて積雪が増加する見込み。",
+        "道路への影響リスクが高いため警戒が必要。"
+      ],
+      "jargon_buster": [],
+      "lang": "ja",
+      "source_type": "rss",
+      "source_name": "Yahoo!ニュース 国内",
+      "published_at_iso": "2026-12-26T22:19:52+00:00",
+      "translations": {
+        "en": {
+          "title": "Alert Issued for Vehicle Strandings Due to Heavy Snow: Accumulation to Grow Mainly from Hokuriku to Northern Kyushu on the 27th",
+          "category": "Society",
+          "tldr": "Due to a winter pressure pattern and a strong cold snap, authorities are urging caution against heavy snowfall and stranded vehicles, particularly from the Hokuriku region to northern Kyushu.",
+          "why_it_matters": "Snow continues to fall heavily, especially along the Sea of Japan side, keeping the risk of road disruptions high. Thorough vigilance is required against transportation network delays and increasing snow accumulation.",
+          "hn_takeaways": [
+            "The winter pressure pattern and this winter's strongest cold wave will persist into the 27th.",
+            "Snow accumulation is expected to increase from Hokuriku to northern Kyushu.",
+            "High risk of impact on roads requires strict caution."
+          ],
+          "jargon_buster": []
+        }
+      }
+    },
+    {
+      "id": 74978469485120,
+      "rank": 2,
+      "title": "今も続く“ナフサショック” シンナーに住宅資材･配管用パイプなど 供給回復も価格高騰は続く(CBCテレビ)",
+      "url": "https://news.yahoo.co.jp/articles/5bec4a81c424ad9fdf9752b2b48585f74f1fc675?source=rss",
+      "domain": "news.yahoo.co.jp",
+      "hn_url": "",
+      "points": 0,
+      "comments_count": 0,
+      "is_rising": false,
+      "reading_time_min": 1,
+      "category": "経済",
+      "is_hot": true,
+      "is_advanced": false,
+      "labels": [
+        "Hot Topic"
+      ],
+      "tldr": "今年2月から続いている「ナフサショック」により、シンナーや住宅資材、配管用パイプなどで供給が回復しつつも価格高騰が続いています。",
+      "why_it_matters": "基礎化学原料であるナフサの高騰は、建築や製造業など幅広い産業の現場に負担を強めています。価格高騰の長期化が懸念材料となっています。",
+      "hn_takeaways": [
+        "2月以降続くナフサショックが現在も現場に影響を与えている。",
+        "シンナーや住宅資材、配管用パイプなどが対象に含まれる。",
+        "供給は回復傾向にあるものの価格高騰は継続中。"
+      ],
+      "jargon_buster": [
+        {
+          "term": "ナフサ",
+          "meaning": "原油を蒸留して得られる石油製品の一つで、プラスチックや合成繊維などの基礎化学原料として広く使用される。"
+        }
+      ],
+      "lang": "ja",
+      "source_type": "rss",
+      "source_name": "Yahoo!ニュース 国内",
+      "published_at_iso": "2026-12-26T22:30:35+00:00",
+      "translations": {
+        "en": {
+          "title": "The Ongoing \"Naphtha Shock\": Thinner, Housing Materials, and Piping Still See High Prices Despite Supply Recovery",
+          "category": "Economy",
+          "tldr": "Driven by the \"naphtha shock\" that began in February this year, prices for items such as thinners, housing materials, and plumbing pipes remain high even as supply begins to recover.",
+          "why_it_matters": "The surge in naphtha, a fundamental chemical feedstock, continues to burden various industrial sectors including construction and manufacturing. The prolonged price hikes are a growing concern.",
+          "hn_takeaways": [
+            "The naphtha shock, ongoing since February, continues to impact business sites.",
+            "Affected items include thinners, housing materials, and plumbing pipes.",
+            "While supply is showing a recovery trend, high prices persist."
+          ],
+          "jargon_buster": [
+            {
+              "term": "Naphtha",
+              "meaning": "A petroleum product obtained by distilling crude oil, widely used as a basic chemical raw material for plastics and synthetic fibers."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 131787256765952,
+      "rank": 3,
+      "title": "愛知県知事選で国民民主県連は「自主投票」に(CBCテレビ)",
+      "url": "https://news.yahoo.co.jp/articles/34ef5d205459fc25d1aa125fb9e96f97980fe63c?source=rss",
+      "domain": "news.yahoo.co.jp",
+      "hn_url": "",
+      "points": 0,
+      "comments_count": 0,
+      "is_rising": false,
+      "reading_time_min": 1,
+      "category": "政治",
+      "is_hot": false,
+      "is_advanced": false,
+      "labels": [],
+      "tldr": "来年2月の愛知県知事選について、国民民主党愛知県連は自主投票とすることを決定しました。",
+      "why_it_matters": "任期満了に伴う知事選の動向において、各政党の対応や地方組織の判断が注目されます。国民民主党県連は特定の候補を推薦せず自主投票の構えをとりました。",
+      "hn_takeaways": [
+        "対象は来年2月に予定されている愛知県知事選挙。",
+        "国民民主党愛知県連が自主投票の決定を下した。",
+        "現職の大村秀章知事らが出馬を予定している。"
+      ],
+      "jargon_buster": [],
+      "lang": "ja",
+      "source_type": "rss",
+      "source_name": "Yahoo!ニュース 国内",
+      "published_at_iso": "2026-12-26T22:49:13+00:00",
+      "translations": {
+        "en": {
+          "title": "Democratic Party for People's Aichi Prefectural Chapter Decides on \"Free Vote\" for Aichi Gubernatorial Election",
+          "category": "Politics",
+          "tldr": "The Aichi prefectural chapter of the Democratic Party for People has decided to leave its members unconstrained to vote freely in the upcoming Aichi gubernatorial election next February.",
+          "why_it_matters": "As the gubernatorial election approaches due to the expiration of the current term, the responses and local organizational decisions of various political parties draw attention. The party chapter opted for a free vote without endorsing any specific candidate.",
+          "hn_takeaways": [
+            "The decision concerns the Aichi gubernatorial election scheduled for next February.",
+            "The Democratic Party for People's Aichi chapter decided on a free vote.",
+            "Incumbent Governor Hideaki Omura and other candidates are planning to run."
+          ],
+          "jargon_buster": []
+        }
+      }
+    },
+    {
+      "id": 279293564584775,
+      "rank": 4,
+      "title": "「左車線にこないで」に成功!? 名神「一宮」の渋滞“最大97％減”対策効果でる カラー舗装が効いた？(乗りものニュース)",
+      "url": "https://news.yahoo.co.jp/articles/fa2e854d76539db83fd02338adae5030029127ee?source=rss",
+      "domain": "news.yahoo.co.jp",
+      "hn_url": "",
+      "points": 0,
+      "comments_count": 0,
+      "is_rising": false,
+      "reading_time_min": 1,
+      "category": "経済",
+      "is_hot": false,
+      "is_advanced": false,
+      "labels": [],
+      "tldr": "NEXCO中日本は、名神高速の一宮IC〜一宮JCT間で実施してきた渋滞対策により、交通状況が最大97％減少するなどの効果があったと発表しました。",
+      "why_it_matters": "慢性的な渋滞区間での抜本的な対策が交通スムーズ化に大きく貢献したことが示されました。上下線の3車線化やカラー舗装などの施策が奏功しています。",
+      "hn_takeaways": [
+        "対象区間は名神高速道路の一宮IC〜一宮JCT間。",
+        "3車線化や上り線出口の対策強化を実施。",
+        "渋滞が最大97％減少するなどの大きな改善効果が確認された。"
+      ],
+      "jargon_buster": [],
+      "lang": "ja",
+      "source_type": "rss",
+      "source_name": "Yahoo!ニュース 経済",
+      "published_at_iso": "2026-12-26T22:42:00+00:00",
+      "translations": {
+        "en": {
+          "title": "Success for \"Stay Out of the Left Lane\"? Meishin Expressway Ichinomiya Traffic Jams Drop by \"Up to 97%\" Thanks to Countermeasures, Colored Pavement Works?",
+          "category": "Economy",
+          "tldr": "NEXCO Central Japan announced that traffic congestion countermeasures implemented between the Ichinomiya IC and Ichinomiya JCT on the Meishin Expressway successfully reduced traffic delays by up to 97%.",
+          "why_it_matters": "It demonstrates that radical measures in chronically congested sections can significantly contribute to smoother traffic flow. Initiatives such as widening to three lanes and colored pavement have yielded successful results.",
+          "hn_takeaways": [
+            "The target section is between Ichinomiya IC and Ichinomiya JCT on the Meishin Expressway.",
+            "Measures included three-lane expansion and enhanced exit controls for the northbound lane.",
+            "Significant improvements, such as up to 97% reduction in traffic jams, were confirmed."
+          ],
+          "jargon_buster": []
+        }
+      }
+    },
+    {
+      "id": 211804094488008,
+      "rank": 5,
+      "title": "あなたの街の下水道が危ない？「1年以内に対策必要」の下水道管【市町村ランキング・ワースト5】(ダイヤモンド・オンライン)",
+      "url": "https://news.yahoo.co.jp/articles/7abda540f81c3d0da597d1ca8d6e1b366607954d?source=rss",
+      "domain": "news.yahoo.co.jp",
+      "hn_url": "",
+      "points": 0,
+      "comments_count": 0,
+      "is_rising": false,
+      "reading_time_min": 1,
+      "category": "社会",
+      "is_hot": false,
+      "is_advanced": false,
+      "labels": [],
+      "tldr": "道路陥没事故を受け、国土交通省の要請に基づき全国の下水道管の老朽化対策や点検の重要性がクローズアップされています。",
+      "why_it_matters": "インフラの老朽化は重大な事故につながる恐れがあり、自治体における下水道管の迅速な対策が喫緊の課題となっています。",
+      "hn_takeaways": [
+        "埼玉県の道路陥没事故を契機に調査と対策が全国で要請された。",
+        "1年以内に対策が必要とされる下水道管の状況が注目されている。",
+        "インフラの老朽化と安全確保が重要な行政課題となっている。"
+      ],
+      "jargon_buster": [],
+      "lang": "ja",
+      "source_type": "rss",
+      "source_name": "Yahoo!ニュース 経済",
+      "published_at_iso": "2026-12-26T22:30:36+00:00",
+      "translations": {
+        "en": {
+          "title": "Is Your City's Sewage System at Risk? Sewer Pipes Requiring \"Countermeasures Within One Year\" (Municipality Ranking - Bottom 5)",
+          "category": "Society",
+          "tldr": "In the wake of road cave-in accidents and at the request of the Ministry of Land, Infrastructure, Transport and Tourism, the importance of aging sewer pipe countermeasures and inspections nationwide is being highlighted.",
+          "why_it_matters": "Aging infrastructure can lead to major accidents, making prompt countermeasures for sewer pipes by local governments an urgent issue.",
+          "hn_takeaways": [
+            "Road cave-in accidents in Saitama Prefecture triggered nationwide calls for surveys and measures.",
+            "Attention is focused on the condition of sewer pipes requiring action within one year.",
+            "Aging infrastructure and ensuring safety have become critical administrative challenges."
+          ],
+          "jargon_buster": []
+        }
+      }
+    }
+  ],
+  "translations": {
+    "en": {
+      "hot_theme_summary": "Domestic news highlights warnings against heavy snowfall across the Japanese archipelago, as well as infrastructure and economic challenges affecting daily life."
+    }
+  }
+}

@@ -1,0 +1,229 @@
+{
+  "week_id": "2026-W52",
+  "title": "Weekly Conclusion",
+  "lang": "en",
+  "date_range": "Dec 21 – Dec 27, 2026",
+  "generated_date": "2026-12-27",
+  "display_date": "Sunday, December 27",
+  "days_covered": [
+    "2026-12-21",
+    "2026-12-22",
+    "2026-12-23",
+    "2026-12-24",
+    "2026-12-25",
+    "2026-12-26",
+    "2026-12-27"
+  ],
+  "headline": "Developer Backlash Grows as AI Labs Tighten Guardrails and Restrict Open Access",
+  "summary": "This week, major AI labs faced intense developer backlash over strict safety guardrails and hidden model changes, while geopolitical tensions continued to simmer across global and Japanese infrastructure.",
+  "big_picture": [
+    {
+      "theme": "The Developer Rebellion Against Closed AI",
+      "scope": "AI",
+      "explanation": "Frustration boiled over this week as commercial AI labs like Anthropic enforced aggressive safety filters, restricted features like guaranteed JSON outputs, and blocked normal coding and scientific workflows. This friction is actively driving engineers away from proprietary cloud models and accelerating the migration toward open-weight alternatives and local hardware.",
+      "translations": {
+        "ja": {
+          "theme": "クローズドAIに対する開発者の反乱",
+          "explanation": "Anthropicなどの商用AIラボが積極的なセーフティフィルターを強制し、JSON出力の保証といった機能を制限し、通常のコーディングや科学的ワークフローをブロックしたことで、今週はフラストレーションが爆発しました。この摩擦により、エンジニアはプロプライエタリなクラウドモデルから離れ、オープンウェイトの代替モデルやローカルハードウェアへの移行を急速に進めています。"
+        }
+      }
+    },
+    {
+      "theme": "Wartime Ceasefires and Geopolitical Friction",
+      "scope": "World",
+      "explanation": "Holiday ceasefires in Ukraine faced immediate strain and violations as regional conflicts in the Middle East escalated, highlighting the fragility of diplomatic truces. Meanwhile, international legislative bodies pushed back against executive overreach on export controls and transparency acts.",
+      "translations": {
+        "ja": {
+          "theme": "戦時の停戦合意と地政学的摩擦",
+          "explanation": "ウクライナでの祝日停戦は即座に緊張と違反に直面し、中東での地域紛争のエスカレーションと相まって、外交的休戦の脆さが浮き彫りになりました。一方、国際的な立法機関は、輸出管理や透明性法案に関する行政側の権限過剰に対して反発を示しました。"
+        }
+      }
+    },
+    {
+      "theme": "Infrastructure Modernization and Winter Weather Pressures",
+      "scope": "Japan",
+      "explanation": "Japan faced severe weather challenges with heavy winter cold snaps and snow alerts disrupting travel, while major industries like Toyota announced long-term plant modernizations to prepare for future electrification and automation.",
+      "translations": {
+        "ja": {
+          "theme": "インフラストラクチャの近代化と冬期気象の重圧",
+          "explanation": "日本は厳しい寒波や大雪警報による交通網の混乱といった気象の試練に直面しました。その一方で、トヨタなどの主要産業は将来の電化や自動化に向けた長期的な工場の近代化を発表しています。"
+        }
+      }
+    }
+  ],
+  "carry_forward": [
+    {
+      "point": "Diversify Your AI Tooling",
+      "detail": "Do not rely exclusively on a single proprietary provider. Maintain familiarity with open-weight models and alternative APIs to protect your workflows from sudden policy changes or service blocks.",
+      "translations": {
+        "ja": {
+          "point": "AIツールの多様化を図る",
+          "detail": "単一のプロプライエタリなプロバイダーだけに依存しないようにしましょう。突然のポリシー変更やサービス停止からワークフローを守るため、オープンウェイトモデルや代替APIへの習熟を維持してください。"
+        }
+      }
+    },
+    {
+      "point": "Expect Stricter Corporate Guardrails",
+      "detail": "Major AI labs are prioritizing risk aversion over developer flexibility. Anticipate that automated filters will continue to flag complex coding, math, and data tasks, requiring local sandboxes or fine-tuned open models for specialized work.",
+      "translations": {
+        "ja": {
+          "point": "より厳格な企業のガードレールを想定する",
+          "detail": "主要なAIラボは開発者の柔軟性よりもリスク回避を優先しています。自動フィルターが複雑なコーディング、数学、データタスクを引き続き検閲することを想定し、専門的な作業にはローカルサンドボックスやファインチューニング済みのオープンモデルが必要になると心構えをしておきましょう。"
+        }
+      }
+    },
+    {
+      "point": "Prepare for Localized Infrastructure Shifts",
+      "detail": "Keep an eye on how data center regulations and energy constraints are shaping regional tech deployment, as governments increasingly intervene in compute expansion.",
+      "translations": {
+        "ja": {
+          "point": "局所的なインフラの移行に備える",
+          "detail": "データセンターの規制やエネルギー制約が地域の技術展開をどのように形作っているかに注目してください。政府がコンピューティングの拡大に介入する動きが強まっています。"
+        }
+      }
+    },
+    {
+      "point": "Monitor Supply Chain and Logistics Pressures",
+      "detail": "Whether dealing with semiconductor export controls or extreme winter weather disruptions, build logistical buffers into your year-end and early-year planning.",
+      "translations": {
+        "ja": {
+          "point": "サプライチェーンと物流の重圧をモニタリングする",
+          "detail": "半導体の輸出管理への対応であれ、冬の異常気象による混乱であれ、年末年始の計画には物流上のバッファ（緩衝材）を組み込んでおきましょう。"
+        }
+      }
+    }
+  ],
+  "must_reads": [
+    {
+      "id": 50995718,
+      "date": "2026-12-22",
+      "feed": "ai",
+      "lang": "en",
+      "source_type": "hn",
+      "source_name": "",
+      "title": "Opus 5.6 and Sonnet 5.6",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "hn_url": "https://news.ycombinator.com/item?id=50995718",
+      "domain": "anthropic.com",
+      "is_hot": true,
+      "is_advanced": true,
+      "translations": {
+        "ja": {
+          "title": "Opus 5.6 と Sonnet 5.6",
+          "why_read": "Anthropicの厳格な新しいセキュリティフィルターが、フラストレーションを抱えた研究者や開発者をオープンウェイトモデルへとどのように駆り立てているかを解説しています。"
+        }
+      },
+      "why_read": "Explains how Anthropic's strict new security filters are pushing frustrated researchers and developers toward open-weight models."
+    },
+    {
+      "id": 51002896,
+      "date": "2026-12-23",
+      "feed": "ai",
+      "lang": "en",
+      "source_type": "hn",
+      "source_name": "",
+      "title": "Ask HN: Where did you move to from Claude Code",
+      "url": "https://news.ycombinator.com/item?id=51002896",
+      "hn_url": "https://news.ycombinator.com/item?id=51002896",
+      "domain": "news.ycombinator.com",
+      "is_hot": true,
+      "is_advanced": false,
+      "translations": {
+        "ja": {
+          "title": "Ask HN: Claude Codeからどこへ移行した？",
+          "why_read": "柔軟な代替手段を求め、メインストリームのツールから離れつつあるソフトウェアエンジニアたちの変化する意識を捉えています。"
+        }
+      },
+      "why_read": "Captures the shifting sentiment of software engineers migrating away from mainstream tools in search of flexible alternatives."
+    },
+    {
+      "id": 202263331792186,
+      "date": "2026-12-25",
+      "feed": "world",
+      "lang": "en",
+      "source_type": "rss",
+      "source_name": "The Guardian",
+      "title": "Trump says he will approve crackdown on Chinese access to advanced AI chips",
+      "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military",
+      "hn_url": "",
+      "domain": "theguardian.com",
+      "is_hot": true,
+      "is_advanced": false,
+      "translations": {
+        "ja": {
+          "title": "トランプ氏、中国による高度AIチップへのアクセスを取り締まる法案を承認すると表明",
+          "why_read": "半導体の輸出管理や高度なAIチップへのアクセスを巡る、進行中の地政学的エスカレーションに光を当てています。"
+        }
+      },
+      "why_read": "Highlights the ongoing geopolitical escalation regarding semiconductor export controls and advanced AI chip access."
+    }
+  ],
+  "vocabulary_recap": [
+    {
+      "term": "Open-Weight Model",
+      "meaning": "An AI model where the underlying neural network parameters are published publicly, allowing developers to run, study, and modify them locally.",
+      "seen_in": "Dec 22 · Goodbye, Anthropic",
+      "translations": {
+        "ja": {
+          "term": "Open-Weight Model",
+          "meaning": "基礎となるニューラルネットワークのパラメータが一般に公開されており、開発者がローカル環境で実行、調査、変更できるAIモデル。",
+          "seen_in": "Dec 22 · Goodbye, Anthropic"
+        }
+      }
+    },
+    {
+      "term": "Guardrails",
+      "meaning": "Automated filters and safety checks built into AI models to prevent them from generating dangerous, harmful, or restricted content.",
+      "seen_in": "Dec 22 · Opus 5.6 and Sonnet 5.6",
+      "translations": {
+        "ja": {
+          "term": "Guardrails",
+          "meaning": "危険、有害、または制限されたコンテンツの生成を防ぐため、AIモデルに組み込まれた自動フィルターおよび安全チェック機能。",
+          "seen_in": "Dec 22 · Opus 5.6 and Sonnet 5.6"
+        }
+      }
+    },
+    {
+      "term": "Tokenizer",
+      "meaning": "An algorithm that chops raw text up into smaller chunks (tokens) like words or subwords so an AI model can process them.",
+      "seen_in": "Dec 23 · “I can't give you that tokenizer”",
+      "translations": {
+        "ja": {
+          "term": "Tokenizer",
+          "meaning": "AIモデルが処理できるよう、生テキストを単語やサブワードなどの小さなチャンク（トークン）に分割するアルゴリズム。",
+          "seen_in": "Dec 23 · “I can't give you that tokenizer”"
+        }
+      }
+    },
+    {
+      "term": "Inference",
+      "meaning": "The process of running a trained AI model to generate a response based on a user's prompt.",
+      "seen_in": "Dec 25 · Jensen Huang says Nvidia will now be a frontier AI model company",
+      "translations": {
+        "ja": {
+          "term": "Inference",
+          "meaning": "ユーザーのプロンプトに基づいて応答を生成するため、トレーニング済みのAIモデルを実行するプロセス。",
+          "seen_in": "Dec 25 · Jensen Huang says Nvidia will now be a frontier AI model company"
+        }
+      }
+    },
+    {
+      "term": "Supervised Fine-Tuning (SFT)",
+      "meaning": "The process of training an already pre-trained AI model on curated example inputs and outputs to make it better at specific tasks.",
+      "seen_in": "Dec 27 · Opus had silently removed full protein sequences from our mutation SFT data",
+      "translations": {
+        "ja": {
+          "term": "Supervised Fine-Tuning (SFT)",
+          "meaning": "特定のタスクでの性能を高めるため、すでに事前トレーニングされたAIモデルに対して、キュレーションされた入力と出力の例を用いて追加学習を行うプロセス。",
+          "seen_in": "Dec 27 · Opus had silently removed full protein sequences from our mutation SFT data"
+        }
+      }
+    }
+  ],
+  "translations": {
+    "ja": {
+      "headline": "AIラボの安全ガードレール強化とオープンアクセス制限により、開発者の反発が拡大",
+      "summary": "今週、主要なAIラボによる厳格な安全ガードレールとモデルの非公開な変更に対し、開発者からの強い反発が巻き起こりました。一方で、グローバルおよび日本のインフラをめぐる地政学的緊張はくすぶり続けています。"
+    }
+  }
+}

@@ -1,131 +1,135 @@
-# おはようございます — Japan Briefing (Saturday, December 26)
+# おはようございます — Japan Briefing (Sunday, December 27)
 
 *今日の日本の主要ニュース*
 
-**Date:** `2026-12-26` · **5 stories** · ~7 min read · 🔥 2 Hot
+**Date:** `2026-12-27` · **5 stories** · ~5 min read · 🔥 2 Hot
 
 ## Today's Pulse
 
-> 日本列島を襲う年末の冬の嵐への警戒をはじめ、介護現場の深刻な実態、自治体職員に対する政党の勧誘問題、そして住宅ローン金利ルールの見直しといった社会・経済の主要な動きが注目を集めています。
+> 日本列島における大雪への警戒や、生活・経済に影響を与えるインフラの課題など、国内の動向が報じられています。
 
 ## At a Glance
 
-1. `Hot Topic` **[【動画】26日の天気 - 初雪ラッシュの西日本でも大雪に警戒 今週末は”冬の嵐”が襲来（26日7時更新）(ウェザーマップ)](https://news.yahoo.co.jp/articles/29fc45ba4a51acb5bde34a4650fcfad1cf14b82b?source=rss)** — Yahoo!ニュース 国内
-2. `Hot Topic` **[カメラが捉えた90代入所者の無言の“×サイン” 2日後に男性が明かしたのは“人質のような日常” 介護施設で常態化していた暴力(CBCテレビ)](https://news.yahoo.co.jp/articles/72ed2702a79a85bb0f0170eb1fc6762bd5eddd15?source=rss)** — Yahoo!ニュース 国内
-3. **[共産議員の赤旗勧誘問題、福岡市が職員104人の解約申し入れ 市議団長「対応を検討中」(産経新聞)](https://news.yahoo.co.jp/articles/445adfd3097bcc8a645c04dc71aeb27828aedf0a?source=rss)** — Yahoo!ニュース 国内
-4. **[住宅ローンの「5年ルール」は本当に必要？ 4000万円の借り入れで検証した負担先送りの“重すぎる代償”《 現役FPが解説》(東洋経済オンライン)](https://news.yahoo.co.jp/articles/5db20283f0d6eaa858b2bef2484dc82366a603ae?source=rss)** — Yahoo!ニュース 経済
-5. **[八王子の街を迂回する国道20号バイパス「2028年春頃」延伸開通へ 浅川トンネルを経て圏央道に接続(乗りものニュース)](https://news.yahoo.co.jp/articles/9817b7cec31c17bb7c8fa6393a516ab5e2ab5c77?source=rss)** — Yahoo!ニュース 経済
+1. `Hot Topic` **[大雪による車の立ち往生に警戒 27日も北陸～九州北部を中心に積雪増加(日本気象協会tenki.jp)](https://news.yahoo.co.jp/articles/8f754128f215f5f32fe5bf27faf84e6c1f545f88?source=rss)** — Yahoo!ニュース 国内
+2. `Hot Topic` **[今も続く“ナフサショック” シンナーに住宅資材･配管用パイプなど 供給回復も価格高騰は続く(CBCテレビ)](https://news.yahoo.co.jp/articles/5bec4a81c424ad9fdf9752b2b48585f74f1fc675?source=rss)** — Yahoo!ニュース 国内
+3. **[愛知県知事選で国民民主県連は「自主投票」に(CBCテレビ)](https://news.yahoo.co.jp/articles/34ef5d205459fc25d1aa125fb9e96f97980fe63c?source=rss)** — Yahoo!ニュース 国内
+4. **[「左車線にこないで」に成功!? 名神「一宮」の渋滞“最大97％減”対策効果でる カラー舗装が効いた？(乗りものニュース)](https://news.yahoo.co.jp/articles/fa2e854d76539db83fd02338adae5030029127ee?source=rss)** — Yahoo!ニュース 経済
+5. **[あなたの街の下水道が危ない？「1年以内に対策必要」の下水道管【市町村ランキング・ワースト5】(ダイヤモンド・オンライン)](https://news.yahoo.co.jp/articles/7abda540f81c3d0da597d1ca8d6e1b366607954d?source=rss)** — Yahoo!ニュース 経済
 
 ---
 
-## 1. 【動画】26日の天気 - 初雪ラッシュの西日本でも大雪に警戒 今週末は”冬の嵐”が襲来（26日7時更新）(ウェザーマップ)
+## 1. 大雪による車の立ち往生に警戒 27日も北陸～九州北部を中心に積雪増加(日本気象協会tenki.jp)
 
 **🔥 Hot Topic** · *社会*
 
-Source: [Yahoo!ニュース 国内](https://news.yahoo.co.jp/articles/29fc45ba4a51acb5bde34a4650fcfad1cf14b82b?source=rss) · 🕒 2026-12-25T22:35:06+00:00 · ⏱️ 1 min read
+Source: [Yahoo!ニュース 国内](https://news.yahoo.co.jp/articles/8f754128f215f5f32fe5bf27faf84e6c1f545f88?source=rss) · 🕒 2026-12-26T22:19:52+00:00 · ⏱️ 1 min read
 
-> **TL;DR:** 今季最強の寒気が流れ込み、2026年最後の週末は西日本など日本海側を中心に冬の嵐となるおそれがあります。
+> **TL;DR:** 冬型の気圧配置と強い寒気の影響により、北陸から九州北部を中心に大雪や車の立ち往生への警戒が呼びかけられています。
 
 **Why it matters**
 
-猛吹雪による見通しの悪化や、積雪の急増による深刻な交通障害が懸念されます。年末の帰省や旅行の移動に大きな影響が出るため、今後の気象情報に十分な警戒が必要です。
+日本海側を中心に雪が降り続き、道路への影響リスクが高い状況が続いています。交通網の乱れや積雪増加に十分な注意が必要です。
 
 **Key Context**
 
-- 2026年の年末最後の週末を狙うように非常に強い寒気が南下している。
-- 日本海側だけでなく、西日本の初雪ラッシュ地域でも大雪への警戒が呼びかけられている。
+- 27日も冬型の気圧配置とこの冬一番の寒気が継続。
+- 北陸から九州北部にかけて積雪が増加する見込み。
+- 道路への影響リスクが高いため警戒が必要。
 
-[Read Original Article ↗](https://news.yahoo.co.jp/articles/29fc45ba4a51acb5bde34a4650fcfad1cf14b82b?source=rss)
+[Read Original Article ↗](https://news.yahoo.co.jp/articles/8f754128f215f5f32fe5bf27faf84e6c1f545f88?source=rss)
 
 ---
 
-## 2. カメラが捉えた90代入所者の無言の“×サイン” 2日後に男性が明かしたのは“人質のような日常” 介護施設で常態化していた暴力(CBCテレビ)
+## 2. 今も続く“ナフサショック” シンナーに住宅資材･配管用パイプなど 供給回復も価格高騰は続く(CBCテレビ)
 
-**🔥 Hot Topic** · *社会*
+**🔥 Hot Topic** · *経済*
 
-Source: [Yahoo!ニュース 国内](https://news.yahoo.co.jp/articles/72ed2702a79a85bb0f0170eb1fc6762bd5eddd15?source=rss) · 🕒 2026-12-25T22:45:30+00:00 · ⏱️ 2 min read
+Source: [Yahoo!ニュース 国内](https://news.yahoo.co.jp/articles/5bec4a81c424ad9fdf9752b2b48585f74f1fc675?source=rss) · 🕒 2026-12-26T22:30:35+00:00 · ⏱️ 1 min read
 
-> **TL;DR:** 岐阜県羽島市のグループホームで職員による暴行事件が発覚し、カメラが捉えた入所者の無言のサインから介護現場の常態化した実態が浮き彫りになりました。
-
-**Why it matters**
-
-高齢化が進む日本において、福祉・介護施設での人権擁護や安全管理体制の不備は深刻な社会課題です。入所者の尊厳を守るためのモニタリングや抜本的な環境改善が急務となっています。
-
-**Key Context**
-
-- 岐阜県羽島市のグループホームで入所者に対する暴力事件が発生した。
-- 防犯カメラの映像やその後の証言から、日常的に困難な状況に置かれていた実態が示されている。
-
-[Read Original Article ↗](https://news.yahoo.co.jp/articles/72ed2702a79a85bb0f0170eb1fc6762bd5eddd15?source=rss)
-
----
-
-## 3. 共産議員の赤旗勧誘問題、福岡市が職員104人の解約申し入れ 市議団長「対応を検討中」(産経新聞)
-
-*政治*
-
-Source: [Yahoo!ニュース 国内](https://news.yahoo.co.jp/articles/445adfd3097bcc8a645c04dc71aeb27828aedf0a?source=rss) · 🕒 2026-12-25T22:30:00+00:00 · ⏱️ 1 min read
-
-> **TL;DR:** 共産党の地方議員による自治体職員への「しんぶん赤旗」勧誘問題を受け、福岡市が職員104人分の購読契約解約を申し入れました。
+> **TL;DR:** 今年2月から続いている「ナフサショック」により、シンナーや住宅資材、配管用パイプなどで供給が回復しつつも価格高騰が続いています。
 
 **Why it matters**
 
-公務員の政治的中立性や、議員という立場を利用した勧誘行為の是非を問う重要な行政問題です。北九州市に続く動きとなっており、他の自治体への波及や組織的な対応が注目されています。
+基礎化学原料であるナフサの高騰は、建築や製造業など幅広い産業の現場に負担を強めています。価格高騰の長期化が懸念材料となっています。
 
 **Key Context**
 
-- 福岡市は23日付で市議会共産会派に対し、職員104人分の購読契約解約を申し入れた。
-- 県内では北九州市でも同様の解約手続きが行われており、自治体全体での点検が進んでいる。
-
-[Read Original Article ↗](https://news.yahoo.co.jp/articles/445adfd3097bcc8a645c04dc71aeb27828aedf0a?source=rss)
-
----
-
-## 4. 住宅ローンの「5年ルール」は本当に必要？ 4000万円の借り入れで検証した負担先送りの“重すぎる代償”《 現役FPが解説》(東洋経済オンライン)
-
-*経済*
-
-Source: [Yahoo!ニュース 経済](https://news.yahoo.co.jp/articles/5db20283f0d6eaa858b2bef2484dc82366a603ae?source=rss) · 🕒 2026-12-25T22:30:43+00:00 · ⏱️ 2 min read
-
-> **TL;DR:** 三井住友信託銀行が変動金利型住宅ローンの見直し頻度を毎月に変更し、「5年ルール」と「125％ルール」を廃止する方針を示しました。
-
-**Why it matters**
-
-長年日本の住宅ローン市場で標準的だった金利・返済額の緩衝措置が撤廃されることで、金利上昇時の家計負担がダイレクトに反映されるようになります。今後の金利動向や他行の追随も含め、マイホーム購入者の計画に大きな影響を与えます。
-
-**Key Context**
-
-- 2027年6月以降の新規融資分から見直し頻度が年2回から毎月に変更される。
-- 返済額の急増を防ぐセーフティネットであったルールが廃止されることで、金利リスクの捉え方が変わる。
+- 2月以降続くナフサショックが現在も現場に影響を与えている。
+- シンナーや住宅資材、配管用パイプなどが対象に含まれる。
+- 供給は回復傾向にあるものの価格高騰は継続中。
 
 **Key Terms**
 
-- **5年ルール:** 変動金利の金利が上昇しても、5年間は毎月の返済額を据え置く仕組みのこと。
-- **125％ルール:** 5年ごとの金利見直しの際、新しく設定される返済額がそれまでの1.25倍を超えないように制限する仕組みのこと。
+- **ナフサ:** 原油を蒸留して得られる石油製品の一つで、プラスチックや合成繊維などの基礎化学原料として広く使用される。
 
-[Read Original Article ↗](https://news.yahoo.co.jp/articles/5db20283f0d6eaa858b2bef2484dc82366a603ae?source=rss)
+[Read Original Article ↗](https://news.yahoo.co.jp/articles/5bec4a81c424ad9fdf9752b2b48585f74f1fc675?source=rss)
 
 ---
 
-## 5. 八王子の街を迂回する国道20号バイパス「2028年春頃」延伸開通へ 浅川トンネルを経て圏央道に接続(乗りものニュース)
+## 3. 愛知県知事選で国民民主県連は「自主投票」に(CBCテレビ)
 
-*経済*
+*政治*
 
-Source: [Yahoo!ニュース 経済](https://news.yahoo.co.jp/articles/9817b7cec31c17bb7c8fa6393a516ab5e2ab5c77?source=rss) · 🕒 2026-12-25T22:42:00+00:00 · ⏱️ 1 min read
+Source: [Yahoo!ニュース 国内](https://news.yahoo.co.jp/articles/34ef5d205459fc25d1aa125fb9e96f97980fe63c?source=rss) · 🕒 2026-12-26T22:49:13+00:00 · ⏱️ 1 min read
 
-> **TL;DR:** 国道20号八王子南バイパスが浅川トンネルを経て圏央道に接続し、2028年春頃に延伸開通する見通しとなりました。
+> **TL;DR:** 来年2月の愛知県知事選について、国民民主党愛知県連は自主投票とすることを決定しました。
 
 **Why it matters**
 
-東京都西部および周辺地域の慢性的な交通渋滞の緩和や、物流の効率化に直結するインフラ整備です。広域ネットワークの強化によって、地域経済やアクセスの利便性が大きく向上します。
+任期満了に伴う知事選の動向において、各政党の対応や地方組織の判断が注目されます。国民民主党県連は特定の候補を推薦せず自主投票の構えをとりました。
 
 **Key Context**
 
-- 国土交通省などが連絡調整会議を開催し、開通時期の目安が2028年春頃と示された。
-- 八王子の街を迂回するルートとして機能し、圏央道へのスムーズな接続が可能になる。
+- 対象は来年2月に予定されている愛知県知事選挙。
+- 国民民主党愛知県連が自主投票の決定を下した。
+- 現職の大村秀章知事らが出馬を予定している。
 
-[Read Original Article ↗](https://news.yahoo.co.jp/articles/9817b7cec31c17bb7c8fa6393a516ab5e2ab5c77?source=rss)
+[Read Original Article ↗](https://news.yahoo.co.jp/articles/34ef5d205459fc25d1aa125fb9e96f97980fe63c?source=rss)
 
 ---
 
-*Curated from Japanese news RSS feeds for 2026-12-26. Generated at `2026-12-25T22:57:56Z`.*
+## 4. 「左車線にこないで」に成功!? 名神「一宮」の渋滞“最大97％減”対策効果でる カラー舗装が効いた？(乗りものニュース)
+
+*経済*
+
+Source: [Yahoo!ニュース 経済](https://news.yahoo.co.jp/articles/fa2e854d76539db83fd02338adae5030029127ee?source=rss) · 🕒 2026-12-26T22:42:00+00:00 · ⏱️ 1 min read
+
+> **TL;DR:** NEXCO中日本は、名神高速の一宮IC〜一宮JCT間で実施してきた渋滞対策により、交通状況が最大97％減少するなどの効果があったと発表しました。
+
+**Why it matters**
+
+慢性的な渋滞区間での抜本的な対策が交通スムーズ化に大きく貢献したことが示されました。上下線の3車線化やカラー舗装などの施策が奏功しています。
+
+**Key Context**
+
+- 対象区間は名神高速道路の一宮IC〜一宮JCT間。
+- 3車線化や上り線出口の対策強化を実施。
+- 渋滞が最大97％減少するなどの大きな改善効果が確認された。
+
+[Read Original Article ↗](https://news.yahoo.co.jp/articles/fa2e854d76539db83fd02338adae5030029127ee?source=rss)
+
+---
+
+## 5. あなたの街の下水道が危ない？「1年以内に対策必要」の下水道管【市町村ランキング・ワースト5】(ダイヤモンド・オンライン)
+
+*社会*
+
+Source: [Yahoo!ニュース 経済](https://news.yahoo.co.jp/articles/7abda540f81c3d0da597d1ca8d6e1b366607954d?source=rss) · 🕒 2026-12-26T22:30:36+00:00 · ⏱️ 1 min read
+
+> **TL;DR:** 道路陥没事故を受け、国土交通省の要請に基づき全国の下水道管の老朽化対策や点検の重要性がクローズアップされています。
+
+**Why it matters**
+
+インフラの老朽化は重大な事故につながる恐れがあり、自治体における下水道管の迅速な対策が喫緊の課題となっています。
+
+**Key Context**
+
+- 埼玉県の道路陥没事故を契機に調査と対策が全国で要請された。
+- 1年以内に対策が必要とされる下水道管の状況が注目されている。
+- インフラの老朽化と安全確保が重要な行政課題となっている。
+
+[Read Original Article ↗](https://news.yahoo.co.jp/articles/7abda540f81c3d0da597d1ca8d6e1b366607954d?source=rss)
+
+---
+
+*Curated from Japanese news RSS feeds for 2026-12-27. Generated at `2026-12-26T22:57:05Z`.*
