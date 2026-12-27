@@ -1,0 +1,222 @@
+{
+  "date": "2026-12-28",
+  "display_date": "Monday, December 28",
+  "generated_at": "2026-12-27T22:59:14Z",
+  "lang": "ja",
+  "source_type": "rss",
+  "status": "ok",
+  "greeting": "おはようございます",
+  "subtitle": "今日の日本の主要ニュース",
+  "hot_theme_summary": "政府が閣議決定した2027年度予算案や、政治・社会における重要な動き、そしてAIの活用実態など注目のニュースを取り上げます。",
+  "stories": [
+    {
+      "id": 15025038633782,
+      "rank": 1,
+      "title": "2027年度予算案：消費税減税2年目の財源は示されず、新規国債40兆円以内でも財政の信認は得られない(NRI研究員の時事解説)",
+      "url": "https://news.yahoo.co.jp/articles/5199e178a8b107dd1f3d6308e75778cd0c6e1664?source=rss",
+      "domain": "news.yahoo.co.jp",
+      "hn_url": "",
+      "points": 0,
+      "comments_count": 0,
+      "is_rising": false,
+      "reading_time_min": 2,
+      "category": "経済",
+      "is_hot": true,
+      "is_advanced": false,
+      "labels": [
+        "Hot Topic"
+      ],
+      "tldr": "政府が閣議決定した2027年度予算案の一般会計総額は初めて150兆円を超えましたが、消費税減税2年目の財源は示されませんでした。",
+      "why_it_matters": "予算規模が過去最大に膨らむ一方で、財源の不透明さや財政信認への懸念が残る状況です。今後の国会論戦や経済政策の行方に大きな影響を与えます。",
+      "hn_takeaways": [
+        "2027年度予算案の一般会計総額は151兆6,587億円に達した。",
+        "消費税減税2年目の財源が示されておらず、新規国債40兆円以内でも財政の信認を得られないとの指摘がある。"
+      ],
+      "jargon_buster": [],
+      "lang": "ja",
+      "source_type": "rss",
+      "source_name": "Yahoo!ニュース 経済",
+      "published_at_iso": "2026-12-27T22:56:55+00:00",
+      "translations": {
+        "en": {
+          "title": "Fiscal 2027 Draft Budget: Funding Source for Second Year of Consumption Tax Cut Unspecified; Fiscal Credibility Unattainable Even Within 40 Trillion Yen in New Government Bonds (NRI Researcher Commentary)",
+          "category": "Economy",
+          "tldr": "The general account total of the draft budget for fiscal 2027 approved by the Cabinet exceeded 150 trillion yen for the first time, yet the funding source for the second year of the consumption tax cut was not presented.",
+          "why_it_matters": "While the budget scale swells to a record high, opaque funding sources and concerns over fiscal credibility remain. This casts a significant impact on upcoming Diet debates and the trajectory of economic policy.",
+          "hn_takeaways": [
+            "The general account total of the fiscal 2027 draft budget reached 151.6587 trillion yen.",
+            "Pointers suggest that fiscal credibility cannot be secured even with new government bonds kept under 40 trillion yen, given the lack of a specified revenue source for the second year of consumption tax cuts."
+          ],
+          "jargon_buster": []
+        }
+      }
+    },
+    {
+      "id": 17758989940124,
+      "rank": 2,
+      "title": "「正式会見」3か月以上ゼロの高市首相 Xには投稿しまくり...「一方通行の発信」と指摘されても止まらない(J-CASTニュース)",
+      "url": "https://news.yahoo.co.jp/articles/b45124dab6405082f159ca39ec007e394f52efd6?source=rss",
+      "domain": "news.yahoo.co.jp",
+      "hn_url": "",
+      "points": 0,
+      "comments_count": 0,
+      "is_rising": false,
+      "reading_time_min": 2,
+      "category": "政治",
+      "is_hot": true,
+      "is_advanced": false,
+      "labels": [
+        "Hot Topic"
+      ],
+      "tldr": "高市首相が3か月以上正式な記者会見を行わず、SNSを通じた情報発信に終始している姿勢に対して「一方通行の発信」との指摘が出ています。",
+      "why_it_matters": "国民やメディアに対する説明責任のあり方として、首相の直接的な記者会見の頻度や情報発信の方法が問われています。民主主義における透明性の観点からも注目される話題です。",
+      "hn_takeaways": [
+        "臨時国会が閉じた後も正式な会見を行わない状況が続いている。",
+        "X（旧Twitter）などのSNSを活用する一方で、記者からの直接の問い読みに応じる正式会見の欠如が指摘されている。"
+      ],
+      "jargon_buster": [],
+      "lang": "ja",
+      "source_type": "rss",
+      "source_name": "Yahoo!ニュース 国内",
+      "published_at_iso": "2026-12-27T22:30:00+00:00",
+      "translations": {
+        "en": {
+          "title": "Prime Minister Takaichi Goes Over 3 Months with Zero 'Formal Press Conferences' While Posting Constantly on X... Critics Point to 'One-Way Communication' That Shows No Signs of Stopping (J-CAST News)",
+          "category": "Politics",
+          "tldr": "Criticism has emerged regarding Prime Minister Takaichi's stance of relying solely on social media for information dissemination while failing to hold a formal press conference for over three months.",
+          "why_it_matters": "The frequency of direct press conferences by the prime minister and methods of information dissemination are being questioned in terms of accountability to the public and the media. It is also a topic drawing attention from the perspective of transparency in democracy.",
+          "hn_takeaways": [
+            "The situation of failing to hold formal press conferences continues even after the closure of the extraordinary Diet session.",
+            "While leveraging social media such as X (formerly Twitter), the lack of formal press conferences where questions from reporters can be directly addressed is being highlighted."
+          ],
+          "jargon_buster": []
+        }
+      }
+    },
+    {
+      "id": 224889971130024,
+      "rank": 3,
+      "title": "AIエージェント《2カ月がっつり使ってみた》買い物は2分で完了、でも暖房が一晩停止…使い勝手への“率直な感想”(東洋経済オンライン)",
+      "url": "https://news.yahoo.co.jp/articles/cc88a81c1d23deee871c5ccf9d064b4b30a1f925?source=rss",
+      "domain": "news.yahoo.co.jp",
+      "hn_url": "",
+      "points": 0,
+      "comments_count": 0,
+      "is_rising": false,
+      "reading_time_min": 2,
+      "category": "経済",
+      "is_hot": false,
+      "is_advanced": false,
+      "labels": [],
+      "tldr": "AIエージェントを2カ月間日常のメール作成や買い物などに活用したところ、効率化の一方でトラブルも経験したという使用感が報じられています。",
+      "why_it_matters": "AIエージェントの実用性が高まる中、日々の生活への浸透度や利便性とリスクのバランスを考える上で示唆に富む体験談です。",
+      "hn_takeaways": [
+        "メールの自動下書きや買い物の代行などをAIに任せる実験が行われた。",
+        "作業が大幅にスピードアップする一方で、意図しない誤作動への注意も必要であることが示された。"
+      ],
+      "jargon_buster": [],
+      "lang": "ja",
+      "source_type": "rss",
+      "source_name": "Yahoo!ニュース 経済",
+      "published_at_iso": "2026-12-27T22:46:15+00:00",
+      "translations": {
+        "en": {
+          "title": "AI Agents: 'Spent Two Solid Months Using Them' - Shopping Finished in 2 Minutes, But Heating Shut Down All Night... 'Frank Impressions' on Usability (Toyo Keizai Online)",
+          "category": "Economy",
+          "tldr": "User experiences with AI agents for daily email drafting and shopping over a two-month period reveal both efficiency gains and operational troubles.",
+          "why_it_matters": "As the practicality of AI agents grows, this is a thought-provoking firsthand account for considering the degree of integration into daily life as well as the balance between convenience and risk.",
+          "hn_takeaways": [
+            "Experiments were conducted entrusting AI with automated email draft generation and shopping errands.",
+            "While tasks sped up significantly, the experience illustrated the need for caution against unintended malfunctions."
+          ],
+          "jargon_buster": []
+        }
+      }
+    },
+    {
+      "id": 119189549636176,
+      "rank": 4,
+      "title": "北陸新幹線延伸、「千年の愚行」を巡る仁義なき攻防！ 事業費5兆円超、地下水の枯渇懸念、不可解な黒字算定に揺れる古都...(週プレNEWS)",
+      "url": "https://news.yahoo.co.jp/articles/3d01df10315555dff3c56ea79c12891bd52a7c73?source=rss",
+      "domain": "news.yahoo.co.jp",
+      "hn_url": "",
+      "points": 0,
+      "comments_count": 0,
+      "is_rising": false,
+      "reading_time_min": 2,
+      "category": "社会",
+      "is_hot": false,
+      "is_advanced": false,
+      "labels": [],
+      "tldr": "北陸新幹線の延伸計画（敦賀から新大阪）を巡り、事業費や環境への懸念から政治的・地域的な対立が深まっています。",
+      "why_it_matters": "巨額の事業費や地下水の枯渇懸念など、インフラ整備と環境・財政の両立を巡る議論の難しさを浮き彫りにしています。",
+      "hn_takeaways": [
+        "北陸新幹線の延伸ルートや事業費を巡る議論が紛糾している。",
+        "地下水の枯渇懸念や黒字算定の妥当性について各方面から疑問が呈されている。"
+      ],
+      "jargon_buster": [],
+      "lang": "ja",
+      "source_type": "rss",
+      "source_name": "Yahoo!ニュース 国内",
+      "published_at_iso": "2026-12-27T22:11:42+00:00",
+      "translations": {
+        "en": {
+          "title": "Hokuriku Shinkansen Extension: A Brutal Battle Over the 'Millennium Folly'! An Ancient Capital Shaken by Over 5 Trillion Yen in Project Costs, Groundwater Depletion Concerns, and Inscrutable Surplus Calculations (Weekly Playboy NEWS)",
+          "category": "Society",
+          "tldr": "Political and regional conflicts are deepening over the Hokuriku Shinkansen extension plan (from Tsuruga to Shin-Osaka) due to ballooning project costs and environmental concerns.",
+          "why_it_matters": "It highlights the difficulty of debates surrounding infrastructure development versus environmental and fiscal sustainability, such as massive project expenses and groundwater depletion concerns.",
+          "hn_takeaways": [
+            "Discussions regarding the extension route and project costs of the Hokuriku Shinkansen have become deadlocked.",
+            "Doubts have been raised from various quarters regarding concerns over groundwater depletion and the validity of surplus calculations."
+          ],
+          "jargon_buster": []
+        }
+      }
+    },
+    {
+      "id": 217628013987562,
+      "rank": 5,
+      "title": "「八田與一容疑者の事件の早期解決を」194キロで暴走する少年の車に命奪われた弟…「失った命は決して戻らない、後悔も謝罪も遺族は到底受け入れられるものではない」【大分194キロ暴走死亡事故/最終話】(RSK山陽放送)",
+      "url": "https://news.yahoo.co.jp/articles/93d5c1122cf87321c7c5c5b094a39579dff5551b?source=rss",
+      "domain": "news.yahoo.co.jp",
+      "hn_url": "",
+      "points": 0,
+      "comments_count": 0,
+      "is_rising": false,
+      "reading_time_min": 2,
+      "category": "社会",
+      "is_hot": false,
+      "is_advanced": false,
+      "labels": [],
+      "tldr": "大分で発生した194キロの暴走死亡事故を巡り、残された遺族が事件の早期解決や厳罰を訴える思いが伝えられています。",
+      "why_it_matters": "危険運転や重大事故における被害者遺族の苦しみ、そして法の裁きや事件解決の重要性を改めて社会に問いかける内容です。",
+      "hn_takeaways": [
+        "時速194キロの暴走事故で家族の平穏な暮らしが奪われた。",
+        "遺族は失われた命の重さと、容疑者の早期解決を強く求めている。"
+      ],
+      "jargon_buster": [],
+      "lang": "ja",
+      "source_type": "rss",
+      "source_name": "Yahoo!ニュース 国内",
+      "published_at_iso": "2026-12-27T22:00:34+00:00",
+      "translations": {
+        "en": {
+          "title": "'We Want a Swift Resolution to Suspect Yoi Hatta's Case': Younger Brother Whose Sibling's Life Was Snuffed Out by a Teen Driving Recklessly at 194 km/h Speaks Out - 'Lost Lives Never Return, and Bereaved Families Can Never Accept Regret or Apologies' [Oita 194 km/h Reckless Driving Fatal Accident / Final Episode] (RSK Sanyo Broadcasting)",
+          "category": "Society",
+          "tldr": "Amid the fatal reckless driving accident in Oita involving speeds of 194 km/h, the sentiments of surviving family members pleading for a swift resolution and severe punishment are conveyed.",
+          "why_it_matters": "It poses a renewed question to society regarding the suffering of bereaved families in dangerous driving and major accidents, as well as the importance of judicial punishment and resolving cases.",
+          "hn_takeaways": [
+            "A peaceful family life was stolen by a reckless driving accident at 194 km/h.",
+            "Bereaved families strongly demand recognition of the gravity of the lost life and a prompt resolution concerning the suspect."
+          ],
+          "jargon_buster": []
+        }
+      }
+    }
+  ],
+  "translations": {
+    "en": {
+      "hot_theme_summary": "Covering notable news including the fiscal 2027 draft budget approved by the Cabinet, key political and social developments, and the practical utilization of AI."
+    }
+  }
+}

@@ -1,135 +1,126 @@
-# おはようございます — Japan Briefing (Sunday, December 27)
+# おはようございます — Japan Briefing (Monday, December 28)
 
 *今日の日本の主要ニュース*
 
-**Date:** `2026-12-27` · **5 stories** · ~5 min read · 🔥 2 Hot
+**Date:** `2026-12-28` · **5 stories** · ~10 min read · 🔥 2 Hot
 
 ## Today's Pulse
 
-> 日本列島における大雪への警戒や、生活・経済に影響を与えるインフラの課題など、国内の動向が報じられています。
+> 政府が閣議決定した2027年度予算案や、政治・社会における重要な動き、そしてAIの活用実態など注目のニュースを取り上げます。
 
 ## At a Glance
 
-1. `Hot Topic` **[大雪による車の立ち往生に警戒 27日も北陸～九州北部を中心に積雪増加(日本気象協会tenki.jp)](https://news.yahoo.co.jp/articles/8f754128f215f5f32fe5bf27faf84e6c1f545f88?source=rss)** — Yahoo!ニュース 国内
-2. `Hot Topic` **[今も続く“ナフサショック” シンナーに住宅資材･配管用パイプなど 供給回復も価格高騰は続く(CBCテレビ)](https://news.yahoo.co.jp/articles/5bec4a81c424ad9fdf9752b2b48585f74f1fc675?source=rss)** — Yahoo!ニュース 国内
-3. **[愛知県知事選で国民民主県連は「自主投票」に(CBCテレビ)](https://news.yahoo.co.jp/articles/34ef5d205459fc25d1aa125fb9e96f97980fe63c?source=rss)** — Yahoo!ニュース 国内
-4. **[「左車線にこないで」に成功!? 名神「一宮」の渋滞“最大97％減”対策効果でる カラー舗装が効いた？(乗りものニュース)](https://news.yahoo.co.jp/articles/fa2e854d76539db83fd02338adae5030029127ee?source=rss)** — Yahoo!ニュース 経済
-5. **[あなたの街の下水道が危ない？「1年以内に対策必要」の下水道管【市町村ランキング・ワースト5】(ダイヤモンド・オンライン)](https://news.yahoo.co.jp/articles/7abda540f81c3d0da597d1ca8d6e1b366607954d?source=rss)** — Yahoo!ニュース 経済
+1. `Hot Topic` **[2027年度予算案：消費税減税2年目の財源は示されず、新規国債40兆円以内でも財政の信認は得られない(NRI研究員の時事解説)](https://news.yahoo.co.jp/articles/5199e178a8b107dd1f3d6308e75778cd0c6e1664?source=rss)** — Yahoo!ニュース 経済
+2. `Hot Topic` **[「正式会見」3か月以上ゼロの高市首相 Xには投稿しまくり...「一方通行の発信」と指摘されても止まらない(J-CASTニュース)](https://news.yahoo.co.jp/articles/b45124dab6405082f159ca39ec007e394f52efd6?source=rss)** — Yahoo!ニュース 国内
+3. **[AIエージェント《2カ月がっつり使ってみた》買い物は2分で完了、でも暖房が一晩停止…使い勝手への“率直な感想”(東洋経済オンライン)](https://news.yahoo.co.jp/articles/cc88a81c1d23deee871c5ccf9d064b4b30a1f925?source=rss)** — Yahoo!ニュース 経済
+4. **[北陸新幹線延伸、「千年の愚行」を巡る仁義なき攻防！ 事業費5兆円超、地下水の枯渇懸念、不可解な黒字算定に揺れる古都...(週プレNEWS)](https://news.yahoo.co.jp/articles/3d01df10315555dff3c56ea79c12891bd52a7c73?source=rss)** — Yahoo!ニュース 国内
+5. **[「八田與一容疑者の事件の早期解決を」194キロで暴走する少年の車に命奪われた弟…「失った命は決して戻らない、後悔も謝罪も遺族は到底受け入れられるものではない」【大分194キロ暴走死亡事故/最終話】(RSK山陽放送)](https://news.yahoo.co.jp/articles/93d5c1122cf87321c7c5c5b094a39579dff5551b?source=rss)** — Yahoo!ニュース 国内
 
 ---
 
-## 1. 大雪による車の立ち往生に警戒 27日も北陸～九州北部を中心に積雪増加(日本気象協会tenki.jp)
-
-**🔥 Hot Topic** · *社会*
-
-Source: [Yahoo!ニュース 国内](https://news.yahoo.co.jp/articles/8f754128f215f5f32fe5bf27faf84e6c1f545f88?source=rss) · 🕒 2026-12-26T22:19:52+00:00 · ⏱️ 1 min read
-
-> **TL;DR:** 冬型の気圧配置と強い寒気の影響により、北陸から九州北部を中心に大雪や車の立ち往生への警戒が呼びかけられています。
-
-**Why it matters**
-
-日本海側を中心に雪が降り続き、道路への影響リスクが高い状況が続いています。交通網の乱れや積雪増加に十分な注意が必要です。
-
-**Key Context**
-
-- 27日も冬型の気圧配置とこの冬一番の寒気が継続。
-- 北陸から九州北部にかけて積雪が増加する見込み。
-- 道路への影響リスクが高いため警戒が必要。
-
-[Read Original Article ↗](https://news.yahoo.co.jp/articles/8f754128f215f5f32fe5bf27faf84e6c1f545f88?source=rss)
-
----
-
-## 2. 今も続く“ナフサショック” シンナーに住宅資材･配管用パイプなど 供給回復も価格高騰は続く(CBCテレビ)
+## 1. 2027年度予算案：消費税減税2年目の財源は示されず、新規国債40兆円以内でも財政の信認は得られない(NRI研究員の時事解説)
 
 **🔥 Hot Topic** · *経済*
 
-Source: [Yahoo!ニュース 国内](https://news.yahoo.co.jp/articles/5bec4a81c424ad9fdf9752b2b48585f74f1fc675?source=rss) · 🕒 2026-12-26T22:30:35+00:00 · ⏱️ 1 min read
+Source: [Yahoo!ニュース 経済](https://news.yahoo.co.jp/articles/5199e178a8b107dd1f3d6308e75778cd0c6e1664?source=rss) · 🕒 2026-12-27T22:56:55+00:00 · ⏱️ 2 min read
 
-> **TL;DR:** 今年2月から続いている「ナフサショック」により、シンナーや住宅資材、配管用パイプなどで供給が回復しつつも価格高騰が続いています。
-
-**Why it matters**
-
-基礎化学原料であるナフサの高騰は、建築や製造業など幅広い産業の現場に負担を強めています。価格高騰の長期化が懸念材料となっています。
-
-**Key Context**
-
-- 2月以降続くナフサショックが現在も現場に影響を与えている。
-- シンナーや住宅資材、配管用パイプなどが対象に含まれる。
-- 供給は回復傾向にあるものの価格高騰は継続中。
-
-**Key Terms**
-
-- **ナフサ:** 原油を蒸留して得られる石油製品の一つで、プラスチックや合成繊維などの基礎化学原料として広く使用される。
-
-[Read Original Article ↗](https://news.yahoo.co.jp/articles/5bec4a81c424ad9fdf9752b2b48585f74f1fc675?source=rss)
-
----
-
-## 3. 愛知県知事選で国民民主県連は「自主投票」に(CBCテレビ)
-
-*政治*
-
-Source: [Yahoo!ニュース 国内](https://news.yahoo.co.jp/articles/34ef5d205459fc25d1aa125fb9e96f97980fe63c?source=rss) · 🕒 2026-12-26T22:49:13+00:00 · ⏱️ 1 min read
-
-> **TL;DR:** 来年2月の愛知県知事選について、国民民主党愛知県連は自主投票とすることを決定しました。
+> **TL;DR:** 政府が閣議決定した2027年度予算案の一般会計総額は初めて150兆円を超えましたが、消費税減税2年目の財源は示されませんでした。
 
 **Why it matters**
 
-任期満了に伴う知事選の動向において、各政党の対応や地方組織の判断が注目されます。国民民主党県連は特定の候補を推薦せず自主投票の構えをとりました。
+予算規模が過去最大に膨らむ一方で、財源の不透明さや財政信認への懸念が残る状況です。今後の国会論戦や経済政策の行方に大きな影響を与えます。
 
 **Key Context**
 
-- 対象は来年2月に予定されている愛知県知事選挙。
-- 国民民主党愛知県連が自主投票の決定を下した。
-- 現職の大村秀章知事らが出馬を予定している。
+- 2027年度予算案の一般会計総額は151兆6,587億円に達した。
+- 消費税減税2年目の財源が示されておらず、新規国債40兆円以内でも財政の信認を得られないとの指摘がある。
 
-[Read Original Article ↗](https://news.yahoo.co.jp/articles/34ef5d205459fc25d1aa125fb9e96f97980fe63c?source=rss)
+[Read Original Article ↗](https://news.yahoo.co.jp/articles/5199e178a8b107dd1f3d6308e75778cd0c6e1664?source=rss)
 
 ---
 
-## 4. 「左車線にこないで」に成功!? 名神「一宮」の渋滞“最大97％減”対策効果でる カラー舗装が効いた？(乗りものニュース)
+## 2. 「正式会見」3か月以上ゼロの高市首相 Xには投稿しまくり...「一方通行の発信」と指摘されても止まらない(J-CASTニュース)
+
+**🔥 Hot Topic** · *政治*
+
+Source: [Yahoo!ニュース 国内](https://news.yahoo.co.jp/articles/b45124dab6405082f159ca39ec007e394f52efd6?source=rss) · 🕒 2026-12-27T22:30:00+00:00 · ⏱️ 2 min read
+
+> **TL;DR:** 高市首相が3か月以上正式な記者会見を行わず、SNSを通じた情報発信に終始している姿勢に対して「一方通行の発信」との指摘が出ています。
+
+**Why it matters**
+
+国民やメディアに対する説明責任のあり方として、首相の直接的な記者会見の頻度や情報発信の方法が問われています。民主主義における透明性の観点からも注目される話題です。
+
+**Key Context**
+
+- 臨時国会が閉じた後も正式な会見を行わない状況が続いている。
+- X（旧Twitter）などのSNSを活用する一方で、記者からの直接の問い読みに応じる正式会見の欠如が指摘されている。
+
+[Read Original Article ↗](https://news.yahoo.co.jp/articles/b45124dab6405082f159ca39ec007e394f52efd6?source=rss)
+
+---
+
+## 3. AIエージェント《2カ月がっつり使ってみた》買い物は2分で完了、でも暖房が一晩停止…使い勝手への“率直な感想”(東洋経済オンライン)
 
 *経済*
 
-Source: [Yahoo!ニュース 経済](https://news.yahoo.co.jp/articles/fa2e854d76539db83fd02338adae5030029127ee?source=rss) · 🕒 2026-12-26T22:42:00+00:00 · ⏱️ 1 min read
+Source: [Yahoo!ニュース 経済](https://news.yahoo.co.jp/articles/cc88a81c1d23deee871c5ccf9d064b4b30a1f925?source=rss) · 🕒 2026-12-27T22:46:15+00:00 · ⏱️ 2 min read
 
-> **TL;DR:** NEXCO中日本は、名神高速の一宮IC〜一宮JCT間で実施してきた渋滞対策により、交通状況が最大97％減少するなどの効果があったと発表しました。
+> **TL;DR:** AIエージェントを2カ月間日常のメール作成や買い物などに活用したところ、効率化の一方でトラブルも経験したという使用感が報じられています。
 
 **Why it matters**
 
-慢性的な渋滞区間での抜本的な対策が交通スムーズ化に大きく貢献したことが示されました。上下線の3車線化やカラー舗装などの施策が奏功しています。
+AIエージェントの実用性が高まる中、日々の生活への浸透度や利便性とリスクのバランスを考える上で示唆に富む体験談です。
 
 **Key Context**
 
-- 対象区間は名神高速道路の一宮IC〜一宮JCT間。
-- 3車線化や上り線出口の対策強化を実施。
-- 渋滞が最大97％減少するなどの大きな改善効果が確認された。
+- メールの自動下書きや買い物の代行などをAIに任せる実験が行われた。
+- 作業が大幅にスピードアップする一方で、意図しない誤作動への注意も必要であることが示された。
 
-[Read Original Article ↗](https://news.yahoo.co.jp/articles/fa2e854d76539db83fd02338adae5030029127ee?source=rss)
+[Read Original Article ↗](https://news.yahoo.co.jp/articles/cc88a81c1d23deee871c5ccf9d064b4b30a1f925?source=rss)
 
 ---
 
-## 5. あなたの街の下水道が危ない？「1年以内に対策必要」の下水道管【市町村ランキング・ワースト5】(ダイヤモンド・オンライン)
+## 4. 北陸新幹線延伸、「千年の愚行」を巡る仁義なき攻防！ 事業費5兆円超、地下水の枯渇懸念、不可解な黒字算定に揺れる古都...(週プレNEWS)
 
 *社会*
 
-Source: [Yahoo!ニュース 経済](https://news.yahoo.co.jp/articles/7abda540f81c3d0da597d1ca8d6e1b366607954d?source=rss) · 🕒 2026-12-26T22:30:36+00:00 · ⏱️ 1 min read
+Source: [Yahoo!ニュース 国内](https://news.yahoo.co.jp/articles/3d01df10315555dff3c56ea79c12891bd52a7c73?source=rss) · 🕒 2026-12-27T22:11:42+00:00 · ⏱️ 2 min read
 
-> **TL;DR:** 道路陥没事故を受け、国土交通省の要請に基づき全国の下水道管の老朽化対策や点検の重要性がクローズアップされています。
+> **TL;DR:** 北陸新幹線の延伸計画（敦賀から新大阪）を巡り、事業費や環境への懸念から政治的・地域的な対立が深まっています。
 
 **Why it matters**
 
-インフラの老朽化は重大な事故につながる恐れがあり、自治体における下水道管の迅速な対策が喫緊の課題となっています。
+巨額の事業費や地下水の枯渇懸念など、インフラ整備と環境・財政の両立を巡る議論の難しさを浮き彫りにしています。
 
 **Key Context**
 
-- 埼玉県の道路陥没事故を契機に調査と対策が全国で要請された。
-- 1年以内に対策が必要とされる下水道管の状況が注目されている。
-- インフラの老朽化と安全確保が重要な行政課題となっている。
+- 北陸新幹線の延伸ルートや事業費を巡る議論が紛糾している。
+- 地下水の枯渇懸念や黒字算定の妥当性について各方面から疑問が呈されている。
 
-[Read Original Article ↗](https://news.yahoo.co.jp/articles/7abda540f81c3d0da597d1ca8d6e1b366607954d?source=rss)
+[Read Original Article ↗](https://news.yahoo.co.jp/articles/3d01df10315555dff3c56ea79c12891bd52a7c73?source=rss)
 
 ---
 
-*Curated from Japanese news RSS feeds for 2026-12-27. Generated at `2026-12-26T22:57:05Z`.*
+## 5. 「八田與一容疑者の事件の早期解決を」194キロで暴走する少年の車に命奪われた弟…「失った命は決して戻らない、後悔も謝罪も遺族は到底受け入れられるものではない」【大分194キロ暴走死亡事故/最終話】(RSK山陽放送)
+
+*社会*
+
+Source: [Yahoo!ニュース 国内](https://news.yahoo.co.jp/articles/93d5c1122cf87321c7c5c5b094a39579dff5551b?source=rss) · 🕒 2026-12-27T22:00:34+00:00 · ⏱️ 2 min read
+
+> **TL;DR:** 大分で発生した194キロの暴走死亡事故を巡り、残された遺族が事件の早期解決や厳罰を訴える思いが伝えられています。
+
+**Why it matters**
+
+危険運転や重大事故における被害者遺族の苦しみ、そして法の裁きや事件解決の重要性を改めて社会に問いかける内容です。
+
+**Key Context**
+
+- 時速194キロの暴走事故で家族の平穏な暮らしが奪われた。
+- 遺族は失われた命の重さと、容疑者の早期解決を強く求めている。
+
+[Read Original Article ↗](https://news.yahoo.co.jp/articles/93d5c1122cf87321c7c5c5b094a39579dff5551b?source=rss)
+
+---
+
+*Curated from Japanese news RSS feeds for 2026-12-28. Generated at `2026-12-27T22:59:14Z`.*

@@ -1,103 +1,19 @@
 {
-  "date": "2026-12-27",
-  "display_date": "Sunday, December 27",
-  "generated_at": "2026-12-26T22:57:05Z",
+  "date": "2026-12-28",
+  "display_date": "Monday, December 28",
+  "generated_at": "2026-12-27T22:59:14Z",
   "lang": "en",
   "source_type": "rss",
   "status": "ok",
   "greeting": "Good Morning",
   "subtitle": "Top international news today",
-  "hot_theme_summary": "Global conflicts intensified as Israeli airstrikes hit near Beirut following a ceasefire breach, and Russian missile strikes resumed in Kyiv immediately after the holiday truce concluded.",
+  "hot_theme_summary": "Political shifts, protests, and extreme weather events dominate international headlines, ranging from a historic electoral victory in Serbia to escalating regional tensions in the Middle East.",
   "stories": [
     {
-      "id": 249715193290243,
+      "id": 197067551872635,
       "rank": 1,
-      "title": "Israel hits ‘military target’ near Beirut in worst breach of June ceasefire",
-      "url": "https://www.theguardian.com/world/2026/dec/26/israel-hits-military-target-near-beirut-in-worst-breach-of-june-ceasefire",
-      "domain": "theguardian.com",
-      "hn_url": "",
-      "points": 0,
-      "comments_count": 0,
-      "is_rising": false,
-      "reading_time_min": 2,
-      "category": "Conflict",
-      "is_hot": true,
-      "is_advanced": false,
-      "labels": [
-        "Hot Topic"
-      ],
-      "tldr": "Israel carried out an airstrike south of Beirut targeting Hezbollah's military wing in the worst breach of the June ceasefire.",
-      "why_it_matters": "The strike near Lebanon's capital marks a dramatic escalation and the most significant attack since Gadi Eisenkot became prime minister. It risks fully unraveling the fragile June ceasefire as supporters of the armed group paralyze parts of Beirut.",
-      "hn_takeaways": [
-        "The explosion occurred in Dohat al-Hoss, roughly 10km south of Beirut.",
-        "Israeli army radio indicated the head of Hezbollah's military wing was the target of the operation."
-      ],
-      "jargon_buster": [],
-      "lang": "en",
-      "source_type": "rss",
-      "source_name": "The Guardian",
-      "published_at_iso": "2026-12-26T21:51:28+00:00",
-      "translations": {
-        "ja": {
-          "title": "イスラエル、6月の停戦以降で最悪の違反としてベイルート近郊の「軍事拠点」を攻撃",
-          "category": "Conflict",
-          "tldr": "イスラエルは、6月の停戦合意における最悪の違反として、ベイルート南部のヒズボラの軍事部門を標的とした空爆を実施しました。",
-          "why_it_matters": "レバノンの首都近郊でのこの空爆は、劇的なエスカレーションであり、ガディ・アイゼンコットが首相に就任して以来最も重大な攻撃となります。武装組織の支持者がベイルートの一部機能を麻痺させる中、脆弱な6月の停戦を完全に崩壊させる危険性があります。",
-          "hn_takeaways": [
-            "爆発はベイルートの南約10kmに位置するドハット・アル・ホスで発生した。",
-            "イスラエル軍ラジオは、ヒズボラの軍事部門のトップが今回の作戦の標的であったと報じた。"
-          ],
-          "jargon_buster": []
-        }
-      }
-    },
-    {
-      "id": 274560668082088,
-      "rank": 2,
-      "title": "Kyiv hit with missiles shortly after Christmas ceasefire ends, mayor says",
-      "url": "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia",
-      "domain": "theguardian.com",
-      "hn_url": "",
-      "points": 0,
-      "comments_count": 0,
-      "is_rising": false,
-      "reading_time_min": 2,
-      "category": "Conflict",
-      "is_hot": true,
-      "is_advanced": false,
-      "labels": [
-        "Hot Topic"
-      ],
-      "tldr": "Russian missile strikes killed one person in Kyiv just after the first of three holiday ceasefires expired.",
-      "why_it_matters": "The immediate resumption of hostilities dashes hopes for a lasting holiday pause in fighting between Russia and Ukraine. President Zelensky has warned citizens of potential massive strikes ahead of the next scheduled ceasefire.",
-      "hn_takeaways": [
-        "The 48-hour Christmas ceasefire ended at 11:01pm local time on Friday.",
-        "At least 12 people were reported injured in Kyiv alongside the single reported fatality."
-      ],
-      "jargon_buster": [],
-      "lang": "en",
-      "source_type": "rss",
-      "source_name": "The Guardian",
-      "published_at_iso": "2026-12-26T14:39:23+00:00",
-      "translations": {
-        "ja": {
-          "title": "クリスマス停戦の終了直後、キーウがミサイル攻撃を受けると市長が発表",
-          "category": "Conflict",
-          "tldr": "予定されていた3度の祝日停戦のうち最初の期限が切れた直後、ロシアのミサイル攻撃によりキーウで1人が死亡しました。",
-          "why_it_matters": "敵対行為の即時再開により、ロシアとウクライナ間の戦闘における恒久的な祝日休戦への期待は打ち砕かれました。ゼレンスキー大統領は、次回予定されている停戦を前に、大規模な攻撃の可能性について市民に警告を発しています。",
-          "hn_takeaways": [
-            "48時間のクリスマス停戦は、金曜日の現地時間午後11時1分に終了した。",
-            "キーウでは死亡者1名のほか、少なくとも12人が負傷したと報じられている。"
-          ],
-          "jargon_buster": []
-        }
-      }
-    },
-    {
-      "id": 61571535530096,
-      "rank": 3,
-      "title": "Three people die in ICE custody in December, marking grim record",
-      "url": "https://www.theguardian.com/us-news/2026/dec/26/ice-custody-three-people-die-four-days",
+      "title": "Political newcomer Saičić declares victory in Serbia’s presidential election",
+      "url": "https://www.theguardian.com/world/2026/dec/27/serbias-saicic-set-to-win-presidential-election-exit-polls-suggest",
       "domain": "theguardian.com",
       "hn_url": "",
       "points": 0,
@@ -105,109 +21,203 @@
       "is_rising": false,
       "reading_time_min": 2,
       "category": "Politics",
-      "is_hot": false,
+      "is_hot": true,
       "is_advanced": false,
-      "labels": [],
-      "tldr": "Three deaths in US immigration custody over four days in December pushed 2026 to become the deadliest year on record for ICE detention.",
-      "why_it_matters": "With 33 total deaths recorded from January 1 to December 26, the data underscores ongoing scrutiny and systemic concerns regarding conditions, safety, and medical care within US immigration facilities.",
+      "labels": [
+        "Hot Topic"
+      ],
+      "tldr": "Chemistry professor Radomir Saičić has claimed victory in Serbia's presidential election, cementing a student-led political movement's rise.",
+      "why_it_matters": "The victory marks a historic turning point in Serbian politics after months of student-led momentum against long-ruling nationalists. Saičić secured an overwhelming majority according to preliminary exit polls, avoiding a run-off.",
       "hn_takeaways": [
-        "ICE reported the deaths of Wilmer Omar Rivera Yáñez, Ricardo Rojas Morales, and Silvestre León Mateo.",
-        "The cumulative total of 33 fatalities marks a grim historical record for the agency."
+        "Student-backed political newcomer Radomir Saičić declared victory with 86.6% of the vote.",
+        "The election follows a historic October triumph by the student-led movement against nationalists.",
+        "The main opposition boycotted the race, while preliminary data from CRTA showed strong support for the Student List candidate."
       ],
       "jargon_buster": [],
       "lang": "en",
       "source_type": "rss",
       "source_name": "The Guardian",
-      "published_at_iso": "2026-12-26T22:44:23+00:00",
+      "published_at_iso": "2026-12-27T22:33:48+00:00",
       "translations": {
         "ja": {
-          "title": "12月にICEの拘留施設で3人が死亡、過去最多の深刻な記録に",
+          "title": "政治的新人のサイチッチ氏、セルビア大統領選での勝利を宣言",
           "category": "Politics",
-          "tldr": "12月の4日間に米国の入国管理拘留施設で3人が死亡したことにより、2026年はICE（移民・関税局）の拘留において過去最多の死者数を記録する年となりました。",
-          "why_it_matters": "1月1日から12月26日までに合計33人の死亡が記録されたことは、米国の移民施設における処遇、安全性、医療ケアに関する継続的な監視と制度上の懸念を浮き彫りにしています。",
+          "tldr": "化学教授のラドミル・サイチッチ氏がセルビアの大統領選で勝利を主張し、学生主導の政治運動の台頭を決定づけました。",
+          "why_it_matters": "この勝利は、長年政権を握ってきた民族主義者に対する数か月にわたる学生主導の運動を経て、セルビア政治における歴史的な転換点となるものです。事前の出口調査によると、サイチッチ氏は圧倒的多数を獲得し、決選投票を回避しました。",
           "hn_takeaways": [
-            "ICEは、ウィルメル・オマール・リベラ・ジャニェス、リカルド・ロハス・モラレス、シルベスト雷・レオン・マテオの死亡を報告した。",
-            "累計33人の死者は、同機関にとって悲惨な歴史的記録となる。"
+            "学生支援を受ける政治的新人のラドミル・サイチッチ氏が得票率86.6%で勝利を宣言しました。",
+            "この選挙は、民族主義者に対する学生主導運動による10月の歴史的な勝利に続くものです。",
+            "主要野党は選挙をボイコットしましたが、CRTAの予備データは「学生リスト」候補への強い支持を示しました。"
           ],
           "jargon_buster": []
         }
       }
     },
     {
-      "id": 100658434721887,
+      "id": 186716736441136,
+      "rank": 2,
+      "title": "Israel escalates military action in Lebanon with airstrikes aimed at Hezbollah",
+      "url": "https://www.theguardian.com/world/2026/dec/27/israel-escalates-military-action-in-lebanon-with-airstrikes-aimed-at-hezbollah",
+      "domain": "theguardian.com",
+      "hn_url": "",
+      "points": 0,
+      "comments_count": 0,
+      "is_rising": false,
+      "reading_time_min": 2,
+      "category": "Conflict",
+      "is_hot": true,
+      "is_advanced": false,
+      "labels": [
+        "Hot Topic"
+      ],
+      "tldr": "Israel has launched a wave of airstrikes in Lebanon's Bekaa region targeting Hezbollah following the assassination of a top military commander.",
+      "why_it_matters": "The strikes mark a major escalation under new Israeli Prime Minister Gadi Eisenkot, raising fears of a broader regional conflict. The military issued rare evacuation warnings in Lebanon ahead of the targeted attacks.",
+      "hn_takeaways": [
+        "Airstrikes targeted the Bekaa region, including an alleged arms store in the village of Nabi Chit.",
+        "The military action follows the killing of Hezbollah's top military commander near Beirut.",
+        "This represents a significant escalation since Gadi Eisenkot took office as prime minister earlier this month."
+      ],
+      "jargon_buster": [],
+      "lang": "en",
+      "source_type": "rss",
+      "source_name": "The Guardian",
+      "published_at_iso": "2026-12-27T18:18:58+00:00",
+      "translations": {
+        "ja": {
+          "title": "イスラエル、ヒズボラを狙った空爆でレバノンでの軍事行動を激化",
+          "category": "Conflict",
+          "tldr": "イスラエルは、最高軍事司令官の暗殺を受け、レバノンのベカー渓谷でヒズボラを標的とした一連の空爆を開始しました。",
+          "why_it_matters": "今回の空爆は、就任したばかりのガディ・アイゼンコト新首相の下での大きなエスカレーションであり、より広範な地域紛争への懸念を高めています。軍は標的攻撃に先立ち、レバノン国内で異例の避難警告を発令しました。",
+          "hn_takeaways": [
+            "空爆はベカー渓谷を標的とし、ナビ・チット村にあるとされる武器庫などが含まれました。",
+            "この軍事行動は、ベイルート近郊でのヒズボラ最高軍事司令官の殺害に続くものです。",
+            "これは、今月初めにガディ・アイゼンコト氏が首相に就任して以来、重大なエスカレーションとなります。"
+          ],
+          "jargon_buster": []
+        }
+      }
+    },
+    {
+      "id": 173165614182550,
+      "rank": 3,
+      "title": "At least 21 die in Cameroon stadium crush before show by French rapper Tiakola",
+      "url": "https://www.theguardian.com/world/2026/dec/27/stadium-crush-tiakola-french-rapper-cameroon",
+      "domain": "theguardian.com",
+      "hn_url": "",
+      "points": 0,
+      "comments_count": 0,
+      "is_rising": false,
+      "reading_time_min": 2,
+      "category": "News",
+      "is_hot": false,
+      "is_advanced": false,
+      "labels": [],
+      "tldr": "At least 21 people were killed in a stampede outside a military stadium in Yaoundé, Cameroon, prior to a concert by rapper Tiakola.",
+      "why_it_matters": "The tragedy highlights critical crowd-control and infrastructure issues at large entertainment venues in the region. Thousands of fans attempting to squeeze through narrow entrances led to the deadly crush.",
+      "hn_takeaways": [
+        "The crush took place at a military stadium in Cameroon's capital, Yaoundé.",
+        "At least 21 people died and 31 others were injured during the incident.",
+        "Witnesses reported that the disaster unfolded as thousands tried to push through small venue entrances."
+      ],
+      "jargon_buster": [],
+      "lang": "en",
+      "source_type": "rss",
+      "source_name": "The Guardian",
+      "published_at_iso": "2026-12-27T16:48:23+00:00",
+      "translations": {
+        "ja": {
+          "title": "カメルーンで仏ラッパーの公演前、スタジアムの将棋倒しで少なくとも21人が死亡",
+          "category": "News",
+          "tldr": "カメルーンの首都ヤウンデにある軍用スタジアムの外で、ラッパーのティアコラによるコンサートの前に発生した群衆雪崩により、少なくとも21人が死亡しました。",
+          "why_it_matters": "この悲劇は、この地域の大型エンターテインメント施設における深刻な群衆管理とインフラの問題浮き彫りにしています。何千人ものファンが狭い入場口を無理に通り抜けようとしたことが、致命的な将棋倒しにつながりました。",
+          "hn_takeaways": [
+            "将棋倒しはカメルーンの首都ヤウンデにある軍用スタジアムで発生しました。",
+            "この事件で少なくとも21人が死亡、31人が負傷しました。",
+            "目撃者によると、何千人もの人々が小さな会場の入り口を押し入ろうとした際に惨事が発生したとのことです。"
+          ],
+          "jargon_buster": []
+        }
+      }
+    },
+    {
+      "id": 149219237063951,
       "rank": 4,
-      "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
-      "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo",
+      "title": "Powerful storm poised to hit US east coast amid busy holiday travel season",
+      "url": "https://www.theguardian.com/us-news/2026/dec/27/noreaster-storm-busy-holiday-travel-season",
+      "domain": "theguardian.com",
+      "hn_url": "",
+      "points": 0,
+      "comments_count": 0,
+      "is_rising": false,
+      "reading_time_min": 1,
+      "category": "Science",
+      "is_hot": false,
+      "is_advanced": false,
+      "labels": [],
+      "tldr": "A powerful nor'easter is projected to hit the US east coast, threatening holiday travel and final-week commutes across a 14-state region.",
+      "why_it_matters": "Severe weather continues to plague coastal communities during peak holiday travel periods, compounding earlier heavy rains across the country's perimeters. Strong winds and heavy precipitation are expected to disrupt millions.",
+      "hn_takeaways": [
+        "The storm is forecast to impact a 14-state region with heavy rain and strong winds.",
+        "The timing coincides with travelers returning from the holiday weekend.",
+        "It follows a month marked by persistent heavy rains along both the eastern and western US perimeters."
+      ],
+      "jargon_buster": [],
+      "lang": "en",
+      "source_type": "rss",
+      "source_name": "The Guardian",
+      "published_at_iso": "2026-12-27T20:55:45+00:00",
+      "translations": {
+        "ja": {
+          "title": "繁忙なホリデーシーズンの中、米東海岸に強力な暴風雨が接近",
+          "category": "Science",
+          "tldr": "強力なノーイースター（東風の暴風雨）が米東海岸に接近する見込みであり、14州にわたる地域でホリデーの旅行や週末の通勤に脅威をもたらしています。",
+          "why_it_matters": "厳しい気象条件がホリデーのピーク期間中も沿岸コミュニティを悩ませ続けており、全米各地の周辺部におけるこれまでの大雨に拍車をかけています。強風と激しい降水により、何百万人もの人々に影響が出ることが予想されます。",
+          "hn_takeaways": [
+            "この嵐は、14州の地域に大雨と強風をもたらすと予測されています。",
+            "タイミングは、ホリデーの週末から帰宅する旅行者と重なっています。",
+            "米国の東海岸および西海岸の両方で持続的な大雨が続いた1月に続くものです。"
+          ],
+          "jargon_buster": []
+        }
+      }
+    },
+    {
+      "id": 128419570571960,
+      "rank": 5,
+      "title": "Astronauts complete six-hour spacewalk to fix faulty pump on ISS",
+      "url": "https://www.bbc.co.uk/news/videos/cm700qxlwqylo",
       "domain": "bbc.co.uk",
       "hn_url": "",
       "points": 0,
       "comments_count": 0,
       "is_rising": false,
       "reading_time_min": 1,
-      "category": "Politics",
+      "category": "Science",
       "is_hot": false,
       "is_advanced": false,
       "labels": [],
-      "tldr": "Finland's defense minister stated the country is investigating a new suspected airspace violation by Russia.",
-      "why_it_matters": "This incident follows closely on the heels of Finland shooting down a suspected missile, heightening security concerns and diplomatic tensions along the European border with Russia.",
+      "tldr": "Astronauts Anil Menon and Joshua Kutryk completed a six-hour spacewalk to repair a faulty pump on the International Space Station.",
+      "why_it_matters": "Routine maintenance spacewalks are critical for keeping life-support and station systems operating safely in orbit. The successful repair resolves a malfunctioning hardware component aboard the ISS.",
       "hn_takeaways": [
-        "Finland's defense minister emphasized that the country takes the territorial violation very seriously.",
-        "An official investigation has been launched to determine the specifics of the breach."
+        "Astronauts Anil Menon and Joshua Kutryk performed the extravehicular activity.",
+        "The spacewalk lasted roughly six hours.",
+        "The primary objective was fixing a faulty pump on the orbital laboratory."
       ],
       "jargon_buster": [],
       "lang": "en",
       "source_type": "rss",
       "source_name": "BBC World",
-      "published_at_iso": "2026-12-26T16:48:08+00:00",
+      "published_at_iso": "2026-12-27T19:07:14+00:00",
       "translations": {
         "ja": {
-          "title": "フィンランド、ミサイルと疑われる飛翔体の撃墜から数日後にロシアの新たな領空侵犯を非難",
-          "category": "Politics",
-          "tldr": "フィンランドの国防相は、同国がロシアによる新たな領空侵犯の疑いを調査していると述べました。",
-          "why_it_matters": "このインシデントは、フィンランドがミサイルと疑われる飛翔体を撃墜した直後に発生したものであり、欧州のロシア国境沿いにおける安全保障上の懸念と外交的緊張を高めています。",
+          "title": "宇宙飛行士、ISSの故障したポンプを修理するため6時間の船外活動を完了",
+          "category": "Science",
+          "tldr": "宇宙飛行士のアニール・メノン氏とジョシュア・クトリック氏が、国際宇宙ステーション（ISS）の故障したポンプを修理するため、6時間の船外活動を完了しました。",
+          "why_it_matters": "日常的なメンテナンスのための船外活動は、軌道上で生命維持システムとステーションシステムを安全に稼働させ続けるために不可欠です。今回の修理成功により、ISS上のハードウェアの不具合が解消されました。",
           "hn_takeaways": [
-            "フィンランドの国防相は、同国が領土侵犯を非常に深刻に受け止めていると強調した。",
-            "侵犯の詳細を特定するための公式調査が開始された。"
-          ],
-          "jargon_buster": []
-        }
-      }
-    },
-    {
-      "id": 165856754680127,
-      "rank": 5,
-      "title": "Pakistan bans Al Jazeera from operating in country in move that ‘undermines press freedom’",
-      "url": "https://www.theguardian.com/world/2026/dec/26/pakistan-shuts-al-jazeeras-islamabad-bureau-after-taking-issue-with-separatist-attack-coverage",
-      "domain": "theguardian.com",
-      "hn_url": "",
-      "points": 0,
-      "comments_count": 0,
-      "is_rising": false,
-      "reading_time_min": 2,
-      "category": "Politics",
-      "is_hot": false,
-      "is_advanced": false,
-      "labels": [],
-      "tldr": "Pakistan banned Al Jazeera from operating in the country and closed its Islamabad bureau following coverage of a separatist attack.",
-      "why_it_matters": "The crackdown has drawn sharp criticism from the network and press freedom advocates, coming in the wake of government anger over reporting on a deadly militant attack on a mining project.",
-      "hn_takeaways": [
-        "Al Jazeera published CCTV footage showing Pakistani security officers entering its office to implement the shutdown.",
-        "The banned coverage involved a separatist attack that killed eight people."
-      ],
-      "jargon_buster": [],
-      "lang": "en",
-      "source_type": "rss",
-      "source_name": "The Guardian",
-      "published_at_iso": "2026-12-26T13:45:26+00:00",
-      "translations": {
-        "ja": {
-          "title": "パキスタン、アルジャジーラの国内活動を禁止。「報道の自由を損なう」措置",
-          "category": "Politics",
-          "tldr": "パキスタンは、分離主義者の攻撃に関する報道を理由に、アルジャジーラの国内活動を禁止し、イスラマバード支局を閉鎖しました。",
-          "why_it_matters": "この弾圧は、鉱山プロジェクトに対する致命的な武装勢力の攻撃についての報道に対する政府の怒りを受けて行われたものであり、同ネットワークや報道の自由の擁護者から鋭い批判を浴びています。",
-          "hn_takeaways": [
-            "アルジャジーラは、閉鎖を実行するためにパキスタンの治安当局者がオフィスに入る様子を捉えた防犯カメラの映像を公開した。",
-            "問題となった報道は、8人が死亡した分離主義者による攻撃に関するものであった。"
+            "宇宙飛行士のアニール・メノン氏とジョシュア・クトリック氏が船外活動を行いました。",
+            "船外活動は約6時間に及びました。",
+            "主な目的は、軌道上の実験室にある故障したポンプの修理でした。"
           ],
           "jargon_buster": []
         }
@@ -216,7 +226,7 @@
   ],
   "translations": {
     "ja": {
-      "hot_theme_summary": "停戦合意の違反を受けてベイルート近郊でイスラエルの空爆が行われ、また休戦期間の終了直後にはキーウでロシアのミサイル攻撃が再開されるなど、国際紛争が激化しています。"
+      "hot_theme_summary": "セルビアでの歴史的な選挙勝利から中東における地域緊張の激化に至るまで、政治的変動、抗議活動、そして異常気象が国際的なニュースの見出しを大きく占めています。"
     }
   }
 }
