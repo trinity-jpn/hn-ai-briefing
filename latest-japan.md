@@ -1,126 +1,130 @@
-# おはようございます — Japan Briefing (Monday, December 28)
+# おはようございます — Japan Briefing (Tuesday, December 29)
 
 *今日の日本の主要ニュース*
 
-**Date:** `2026-12-28` · **5 stories** · ~10 min read · 🔥 2 Hot
+**Date:** `2026-12-29` · **5 stories** · ~6 min read · 🔥 2 Hot
 
 ## Today's Pulse
 
-> 政府が閣議決定した2027年度予算案や、政治・社会における重要な動き、そしてAIの活用実態など注目のニュースを取り上げます。
+> 千葉市での無理心中とみられる死亡事件や、暴力団の動向、PTAや相続・お年玉といった身近な社会課題に関するニュースが注目を集めました。
 
 ## At a Glance
 
-1. `Hot Topic` **[2027年度予算案：消費税減税2年目の財源は示されず、新規国債40兆円以内でも財政の信認は得られない(NRI研究員の時事解説)](https://news.yahoo.co.jp/articles/5199e178a8b107dd1f3d6308e75778cd0c6e1664?source=rss)** — Yahoo!ニュース 経済
-2. `Hot Topic` **[「正式会見」3か月以上ゼロの高市首相 Xには投稿しまくり...「一方通行の発信」と指摘されても止まらない(J-CASTニュース)](https://news.yahoo.co.jp/articles/b45124dab6405082f159ca39ec007e394f52efd6?source=rss)** — Yahoo!ニュース 国内
-3. **[AIエージェント《2カ月がっつり使ってみた》買い物は2分で完了、でも暖房が一晩停止…使い勝手への“率直な感想”(東洋経済オンライン)](https://news.yahoo.co.jp/articles/cc88a81c1d23deee871c5ccf9d064b4b30a1f925?source=rss)** — Yahoo!ニュース 経済
-4. **[北陸新幹線延伸、「千年の愚行」を巡る仁義なき攻防！ 事業費5兆円超、地下水の枯渇懸念、不可解な黒字算定に揺れる古都...(週プレNEWS)](https://news.yahoo.co.jp/articles/3d01df10315555dff3c56ea79c12891bd52a7c73?source=rss)** — Yahoo!ニュース 国内
-5. **[「八田與一容疑者の事件の早期解決を」194キロで暴走する少年の車に命奪われた弟…「失った命は決して戻らない、後悔も謝罪も遺族は到底受け入れられるものではない」【大分194キロ暴走死亡事故/最終話】(RSK山陽放送)](https://news.yahoo.co.jp/articles/93d5c1122cf87321c7c5c5b094a39579dff5551b?source=rss)** — Yahoo!ニュース 国内
+1. `Hot Topic` **[住宅で4人死亡、心中か 千葉市、浴室に練炭(共同通信)](https://news.yahoo.co.jp/articles/2df887e6b4e73e04f401bd923b10fa9731a557e7?source=rss)** — Yahoo!ニュース 国内
+2. **[PTA会費で茶菓子代13万円 卒業証書や花の経費も「慣例」で…“使いたい放題”の領収書に保護者憤り(CBCテレビ)](https://news.yahoo.co.jp/articles/ad3e05dfa93eb4bd27f12a88643b3ddece97eb6e?source=rss)** — Yahoo!ニュース 国内
+3. **[お年玉の相場はいくら？ 最新の調査結果からみる「現代のお年玉事情」 拡大する「キャッシュレスお年玉」の傾向は(中京テレビＮＥＷＳ)](https://news.yahoo.co.jp/articles/5c57bf0e268637022f3adf01f3eb77844da1e284?source=rss)** — Yahoo!ニュース 国内
+4. `Hot Topic` **[「形見のロレックスを売っただけなのに…」〈年金月9万円・71歳父〉の死後、実家の大掃除で発覚した「2,000万円の借金」…相続放棄を阻む「単純承認」の落とし穴(THE GOLD ONLINE（ゴールドオンライン）)](https://news.yahoo.co.jp/articles/1c36abdd8d1e64a47ff09cd70910b823e1e3c001?source=rss)** — Yahoo!ニュース 経済
+5. **[名古屋市立大学に中高一貫の「中等教育学校」設置へ 2029年4月の開校目指す 公立大学に中等教育学校設置は全国初(CBCテレビ)](https://news.yahoo.co.jp/articles/ea33ec51fa8ad36acfa10f908290d71a2c261418?source=rss)** — Yahoo!ニュース 国内
 
 ---
 
-## 1. 2027年度予算案：消費税減税2年目の財源は示されず、新規国債40兆円以内でも財政の信認は得られない(NRI研究員の時事解説)
+## 1. 住宅で4人死亡、心中か 千葉市、浴室に練炭(共同通信)
+
+**🔥 Hot Topic** · *社会*
+
+Source: [Yahoo!ニュース 国内](https://news.yahoo.co.jp/articles/2df887e6b4e73e04f401bd923b10fa9731a557e7?source=rss) · 🕒 2026-12-28T22:43:14+00:00 · ⏱️ 1 min read
+
+> **TL;DR:** 千葉市中央区の住宅の浴室で、30代の男女と幼児2人の計4人が死亡しているのが見つかり、県警が無理心中の可能性があるとみて調べています。
+
+**Why it matters**
+
+住宅の浴室から練炭が見つかっており、幼い子供を含む家族4人が亡くなるという痛ましい事件となりました。警察が当時の状況や経緯を詳しく調べています。
+
+**Key Context**
+
+- 千葉市中央区の住宅の浴室で4人の遺体が発見された。
+- 現場の状況から、無理心中を図った可能性が高いとみられている。
+
+[Read Original Article ↗](https://news.yahoo.co.jp/articles/2df887e6b4e73e04f401bd923b10fa9731a557e7?source=rss)
+
+---
+
+## 2. PTA会費で茶菓子代13万円 卒業証書や花の経費も「慣例」で…“使いたい放題”の領収書に保護者憤り(CBCテレビ)
+
+*社会*
+
+Source: [Yahoo!ニュース 国内](https://news.yahoo.co.jp/articles/ad3e05dfa93eb4bd27f12a88643b3ddece97eb6e?source=rss) · 🕒 2026-12-28T23:00:34+00:00 · ⏱️ 1 min read
+
+> **TL;DR:** PTA会費から茶菓子代や卒業関連の経費などが支出されていたことが発覚し、保護者から不満の声が上がっています。
+
+**Why it matters**
+
+学校行事における慣例的な支出やPTAの運営のあり方について、透明性の確保や加入の是非を含めた議論が改めて求められています。
+
+**Key Context**
+
+- 茶菓子代13万円などがPTA会費から支出されていた。
+- 「慣例」として使われてきた領収書の内容に保護者から疑問の声が出ている。
+
+[Read Original Article ↗](https://news.yahoo.co.jp/articles/ad3e05dfa93eb4bd27f12a88643b3ddece97eb6e?source=rss)
+
+---
+
+## 3. お年玉の相場はいくら？ 最新の調査結果からみる「現代のお年玉事情」 拡大する「キャッシュレスお年玉」の傾向は(中京テレビＮＥＷＳ)
+
+*社会*
+
+Source: [Yahoo!ニュース 国内](https://news.yahoo.co.jp/articles/5c57bf0e268637022f3adf01f3eb77844da1e284?source=rss) · 🕒 2026-12-28T23:00:00+00:00 · ⏱️ 1 min read
+
+> **TL;DR:** お年玉の相場や最新の金額設定に関する調査結果から、近年広がりを見せるキャッシュレスお年玉の傾向などが注目されています。
+
+**Why it matters**
+
+お正月の定番行事であるお年玉ですが、時代とともに金額の相場や渡し方のスタイルが変化していることが示されています。
+
+**Key Context**
+
+- いくら渡すべきか悩む家庭が多い中、お年玉事情の最新動向が報じられている。
+- デジタル化に伴い「キャッシュレスお年玉」の傾向も拡大しつつある。
+
+[Read Original Article ↗](https://news.yahoo.co.jp/articles/5c57bf0e268637022f3adf01f3eb77844da1e284?source=rss)
+
+---
+
+## 4. 「形見のロレックスを売っただけなのに…」〈年金月9万円・71歳父〉の死後、実家の大掃除で発覚した「2,000万円の借金」…相続放棄を阻む「単純承認」の落とし穴(THE GOLD ONLINE（ゴールドオンライン）)
 
 **🔥 Hot Topic** · *経済*
 
-Source: [Yahoo!ニュース 経済](https://news.yahoo.co.jp/articles/5199e178a8b107dd1f3d6308e75778cd0c6e1664?source=rss) · 🕒 2026-12-27T22:56:55+00:00 · ⏱️ 2 min read
+Source: [Yahoo!ニュース 経済](https://news.yahoo.co.jp/articles/1c36abdd8d1e64a47ff09cd70910b823e1e3c001?source=rss) · 🕒 2026-12-28T23:00:37+00:00 · ⏱️ 2 min read
 
-> **TL;DR:** 政府が閣議決定した2027年度予算案の一般会計総額は初めて150兆円を超えましたが、消費税減税2年目の財源は示されませんでした。
-
-**Why it matters**
-
-予算規模が過去最大に膨らむ一方で、財源の不透明さや財政信認への懸念が残る状況です。今後の国会論戦や経済政策の行方に大きな影響を与えます。
-
-**Key Context**
-
-- 2027年度予算案の一般会計総額は151兆6,587億円に達した。
-- 消費税減税2年目の財源が示されておらず、新規国債40兆円以内でも財政の信認を得られないとの指摘がある。
-
-[Read Original Article ↗](https://news.yahoo.co.jp/articles/5199e178a8b107dd1f3d6308e75778cd0c6e1664?source=rss)
-
----
-
-## 2. 「正式会見」3か月以上ゼロの高市首相 Xには投稿しまくり...「一方通行の発信」と指摘されても止まらない(J-CASTニュース)
-
-**🔥 Hot Topic** · *政治*
-
-Source: [Yahoo!ニュース 国内](https://news.yahoo.co.jp/articles/b45124dab6405082f159ca39ec007e394f52efd6?source=rss) · 🕒 2026-12-27T22:30:00+00:00 · ⏱️ 2 min read
-
-> **TL;DR:** 高市首相が3か月以上正式な記者会見を行わず、SNSを通じた情報発信に終始している姿勢に対して「一方通行の発信」との指摘が出ています。
+> **TL;DR:** 親の死後に財産調査を終える前に形見の時計を売却したことがきっかけとなり、「単純承認」とみなされ多額の借金を背負う事例が紹介されています。
 
 **Why it matters**
 
-国民やメディアに対する説明責任のあり方として、首相の直接的な記者会見の頻度や情報発信の方法が問われています。民主主義における透明性の観点からも注目される話題です。
+相続手続きでは、故人の遺品整理や財産の処分方法を誤ると、相続放棄ができなくなるリスクがあるため注意が必要です。
 
 **Key Context**
 
-- 臨時国会が閉じた後も正式な会見を行わない状況が続いている。
-- X（旧Twitter）などのSNSを活用する一方で、記者からの直接の問い読みに応じる正式会見の欠如が指摘されている。
+- 遺品を処分することで「単純承認」が成立し、借金の相続放棄が難しくなるケースがある。
+- 相続が発生した際は、安易な財産の処分を避けることが重要である。
 
-[Read Original Article ↗](https://news.yahoo.co.jp/articles/b45124dab6405082f159ca39ec007e394f52efd6?source=rss)
+**Key Terms**
 
----
+- **単純承認:** 相続人が被相続人の権利や義務を無条件で完全に受け継ぐこと。プラスの財産だけでなく借金などのマイナスの財産もすべて引き継ぐことになる。
 
-## 3. AIエージェント《2カ月がっつり使ってみた》買い物は2分で完了、でも暖房が一晩停止…使い勝手への“率直な感想”(東洋経済オンライン)
-
-*経済*
-
-Source: [Yahoo!ニュース 経済](https://news.yahoo.co.jp/articles/cc88a81c1d23deee871c5ccf9d064b4b30a1f925?source=rss) · 🕒 2026-12-27T22:46:15+00:00 · ⏱️ 2 min read
-
-> **TL;DR:** AIエージェントを2カ月間日常のメール作成や買い物などに活用したところ、効率化の一方でトラブルも経験したという使用感が報じられています。
-
-**Why it matters**
-
-AIエージェントの実用性が高まる中、日々の生活への浸透度や利便性とリスクのバランスを考える上で示唆に富む体験談です。
-
-**Key Context**
-
-- メールの自動下書きや買い物の代行などをAIに任せる実験が行われた。
-- 作業が大幅にスピードアップする一方で、意図しない誤作動への注意も必要であることが示された。
-
-[Read Original Article ↗](https://news.yahoo.co.jp/articles/cc88a81c1d23deee871c5ccf9d064b4b30a1f925?source=rss)
+[Read Original Article ↗](https://news.yahoo.co.jp/articles/1c36abdd8d1e64a47ff09cd70910b823e1e3c001?source=rss)
 
 ---
 
-## 4. 北陸新幹線延伸、「千年の愚行」を巡る仁義なき攻防！ 事業費5兆円超、地下水の枯渇懸念、不可解な黒字算定に揺れる古都...(週プレNEWS)
+## 5. 名古屋市立大学に中高一貫の「中等教育学校」設置へ 2029年4月の開校目指す 公立大学に中等教育学校設置は全国初(CBCテレビ)
 
 *社会*
 
-Source: [Yahoo!ニュース 国内](https://news.yahoo.co.jp/articles/3d01df10315555dff3c56ea79c12891bd52a7c73?source=rss) · 🕒 2026-12-27T22:11:42+00:00 · ⏱️ 2 min read
+Source: [Yahoo!ニュース 国内](https://news.yahoo.co.jp/articles/ea33ec51fa8ad36acfa10f908290d71a2c261418?source=rss) · 🕒 2026-12-28T22:24:18+00:00 · ⏱️ 1 min read
 
-> **TL;DR:** 北陸新幹線の延伸計画（敦賀から新大阪）を巡り、事業費や環境への懸念から政治的・地域的な対立が深まっています。
-
-**Why it matters**
-
-巨額の事業費や地下水の枯渇懸念など、インフラ整備と環境・財政の両立を巡る議論の難しさを浮き彫りにしています。
-
-**Key Context**
-
-- 北陸新幹線の延伸ルートや事業費を巡る議論が紛糾している。
-- 地下水の枯渇懸念や黒字算定の妥当性について各方面から疑問が呈されている。
-
-[Read Original Article ↗](https://news.yahoo.co.jp/articles/3d01df10315555dff3c56ea79c12891bd52a7c73?source=rss)
-
----
-
-## 5. 「八田與一容疑者の事件の早期解決を」194キロで暴走する少年の車に命奪われた弟…「失った命は決して戻らない、後悔も謝罪も遺族は到底受け入れられるものではない」【大分194キロ暴走死亡事故/最終話】(RSK山陽放送)
-
-*社会*
-
-Source: [Yahoo!ニュース 国内](https://news.yahoo.co.jp/articles/93d5c1122cf87321c7c5c5b094a39579dff5551b?source=rss) · 🕒 2026-12-27T22:00:34+00:00 · ⏱️ 2 min read
-
-> **TL;DR:** 大分で発生した194キロの暴走死亡事故を巡り、残された遺族が事件の早期解決や厳罰を訴える思いが伝えられています。
+> **TL;DR:** 名古屋市は2029年4月に名古屋市立大学へ中高一貫の中等教育学校を設置する方針を固めました。
 
 **Why it matters**
 
-危険運転や重大事故における被害者遺族の苦しみ、そして法の裁きや事件解決の重要性を改めて社会に問いかける内容です。
+公立大学に中等教育学校が設置されるのは全国初であり、今後の新たな教育モデルとして注目されます。
 
 **Key Context**
 
-- 時速194キロの暴走事故で家族の平穏な暮らしが奪われた。
-- 遺族は失われた命の重さと、容疑者の早期解決を強く求めている。
+- 名古屋市立大学に中等教育学校の設置が目指されている。
+- 公立大学による中等教育学校の設置は全国で初めての試み。
 
-[Read Original Article ↗](https://news.yahoo.co.jp/articles/93d5c1122cf87321c7c5c5b094a39579dff5551b?source=rss)
+[Read Original Article ↗](https://news.yahoo.co.jp/articles/ea33ec51fa8ad36acfa10f908290d71a2c261418?source=rss)
 
 ---
 
-*Curated from Japanese news RSS feeds for 2026-12-28. Generated at `2026-12-27T22:59:14Z`.*
+*Curated from Japanese news RSS feeds for 2026-12-29. Generated at `2026-12-28T23:05:43Z`.*

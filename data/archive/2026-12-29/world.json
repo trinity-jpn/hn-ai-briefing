@@ -1,0 +1,260 @@
+{
+  "date": "2026-12-29",
+  "display_date": "Tuesday, December 29",
+  "generated_at": "2026-12-28T23:05:43Z",
+  "lang": "en",
+  "source_type": "rss",
+  "status": "ok",
+  "greeting": "Good Morning",
+  "subtitle": "Top international news today",
+  "hot_theme_summary": "Global tensions rise sharply after the United States launches unexpected airstrikes against military infrastructure in Cuba, drawing international condemnation and concern from world leaders.",
+  "stories": [
+    {
+      "id": 216688457562033,
+      "rank": 1,
+      "title": "US ‘may go all the way’ says Trump as world leaders condemn strikes on Cuba",
+      "url": "https://www.theguardian.com/world/2026/dec/28/cuba-president-miguel-diaz-canel-accuses-us-unjustified-attack-world-leaders-condemn-strike",
+      "domain": "theguardian.com",
+      "hn_url": "",
+      "points": 0,
+      "comments_count": 0,
+      "is_rising": false,
+      "reading_time_min": 2,
+      "category": "Conflict",
+      "is_hot": true,
+      "is_advanced": false,
+      "labels": [
+        "Hot Topic"
+      ],
+      "tldr": "US President Donald Trump has warned that the US \"may go all the way\" following airstrikes on a naval shipyard in Havana.",
+      "why_it_matters": "The military action represents a dramatic escalation in US-Cuba relations and signals a possible attempt to topple the island's communist government. The unilateral strikes have sparked widespread international criticism and protests, raising fears of broader geopolitical instability.",
+      "hn_takeaways": [
+        "President Trump claimed the strikes targeted drone and missile programs and declared that all options remain on the table.",
+        "Governments around the world, including Australia and European nations, have expressed concern or outright condemnation over the breach of international law.",
+        "Witnesses in Havana reported hearing explosions and seeing drones during the overnight assault."
+      ],
+      "jargon_buster": [],
+      "lang": "en",
+      "source_type": "rss",
+      "source_name": "The Guardian",
+      "published_at_iso": "2026-12-28T21:19:24+00:00",
+      "translations": {
+        "ja": {
+          "title": "世界各国がキューバへの空爆を非難する中、トランプ氏は「最後までやり遂げる可能性がある」と発言",
+          "category": "紛争",
+          "tldr": "ドナルド・トランプ米大統領は、ハバナの海軍造船所に対する空爆の後、米国が「最後までやり遂げる可能性がある」と警告しました。",
+          "why_it_matters": "この軍事行動は米・キューバ関係の劇的なエスカレーションを意味し、同島の共産党政権転覆に向けた試みの可能性を示唆しています。この一方的な空爆は広範な国際的批判と抗議を引き起こし、より広範な地政学的不安定性に対する懸念を高めています。",
+          "hn_takeaways": [
+            "トランプ大統領は、空爆がドローンおよびミサイル計画を標的としたものであると主張し、あらゆる選択肢がテーブルの上にあると宣言した。",
+            "オーストラリアや欧州諸国を含む世界各国の政府は、国際法違反に対する懸念または徹底的な非難を表明している。",
+            "ハバナの目撃者は、夜間の攻撃中に爆発音を聞き、ドローンを目撃したと報告している。"
+          ],
+          "jargon_buster": []
+        }
+      }
+    },
+    {
+      "id": 181699374174511,
+      "rank": 2,
+      "title": "Catastrophic fire danger in Victoria and South Australia as Melbourne forecast to hit 41C",
+      "url": "https://www.theguardian.com/environment/2026/dec/29/fire-victoria-south-australia-catastrophic-danger-hot-windy-conditions",
+      "domain": "theguardian.com",
+      "hn_url": "",
+      "points": 0,
+      "comments_count": 0,
+      "is_rising": false,
+      "reading_time_min": 2,
+      "category": "Environment",
+      "is_hot": true,
+      "is_advanced": false,
+      "labels": [
+        "Hot Topic"
+      ],
+      "tldr": "Victoria and South Australia are facing catastrophic fire danger as temperatures in Melbourne are forecast to soar to 41 degrees Celsius.",
+      "why_it_matters": "Extreme weather conditions, dry air, and high fuel loads have prompted total fire bans, the closure of national parks, and the deployment of specialized firefighting aircraft. These severe conditions pose an immediate threat to life and property across the region.",
+      "hn_takeaways": [
+        "A total fire ban is currently in place across the affected regions.",
+        "Transport services have been cancelled and national parks closed as authorities prepare for extreme hazards along the state borders."
+      ],
+      "jargon_buster": [],
+      "lang": "en",
+      "source_type": "rss",
+      "source_name": "The Guardian",
+      "published_at_iso": "2026-12-28T22:54:30+00:00",
+      "translations": {
+        "ja": {
+          "title": "メルボルンの気温が41度に達すると予想される中、ビクトリア州と南オーストラリア州で壊滅的な火災の危険",
+          "category": "環境",
+          "tldr": "メルボルンの気温が摂氏41度に達すると予想される中、ビクトリア州と南オーストラリア州は壊滅的な火災の危険に直面しています。",
+          "why_it_matters": "極端な気象条件、乾燥した空気、および高い可燃物量により、全土での火災禁止令、国立公園の閉鎖、特殊消防航空機の配備が促されています。これらの厳しい条件は、地域全体の人命と財産に差し迫った脅威をもたらしています。",
+          "hn_takeaways": [
+            "影響を受けた地域全域で現在、全面的な火災禁止令が出されている。",
+            "当局が州境沿いの極端な危険に備える中、交通サービスが運休し、国立公園が閉鎖されている。"
+          ],
+          "jargon_buster": []
+        }
+      }
+    },
+    {
+      "id": 94479119964159,
+      "rank": 3,
+      "title": "Serbia's student-led movement declares victory in presidential election",
+      "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro",
+      "domain": "bbc.co.uk",
+      "hn_url": "",
+      "points": 0,
+      "comments_count": 0,
+      "is_rising": false,
+      "reading_time_min": 2,
+      "category": "Politics",
+      "is_hot": false,
+      "is_advanced": false,
+      "labels": [],
+      "tldr": "Serbia's student-led movement has declared victory in the presidential election after securing a vast majority of the vote.",
+      "why_it_matters": "The surprising electoral breakthrough by a student-led platform marks a massive shift in local politics. Preliminary data indicates a landslide win that could fundamentally alter Serbia's political landscape.",
+      "hn_takeaways": [
+        "Candidate Radomir Saičić secured 83.7% of the vote according to preliminary data from pollster CRTA.",
+        "The movement organized entirely around student-led initiatives leading up to the election."
+      ],
+      "jargon_buster": [],
+      "lang": "en",
+      "source_type": "rss",
+      "source_name": "BBC World",
+      "published_at_iso": "2026-12-28T03:10:33+00:00",
+      "translations": {
+        "ja": {
+          "title": "セルビアの学生主導運動が、大統領選での勝利を宣言",
+          "category": "政治",
+          "tldr": "セルビアの学生主導運動が、大統領選挙で圧倒的多数の票を獲得し、勝利を宣言しました。",
+          "why_it_matters": "学生主導のプラットフォームによる驚くべき選挙での躍進は、地方政治における大規模な転換を示しています。予備データは、セルビアの政治情勢を根本的に変える可能性のある地滑り的勝利を示唆しています。",
+          "hn_takeaways": [
+            "世論調査機関CRTAの予備データによると、候補者のラドミル・サイチッチ氏が得票率83.7%を獲得した。",
+            "この運動は、選挙に向けて完全に学生主導のイニシアチブを中心に組織された。"
+          ],
+          "jargon_buster": []
+        }
+      }
+    },
+    {
+      "id": 195608770150229,
+      "rank": 4,
+      "title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
+      "url": "https://www.bbc.co.uk/news/articles/cx2447z85m8do",
+      "domain": "bbc.co.uk",
+      "hn_url": "",
+      "points": 0,
+      "comments_count": 0,
+      "is_rising": false,
+      "reading_time_min": 1,
+      "category": "Conflict",
+      "is_hot": false,
+      "is_advanced": false,
+      "labels": [],
+      "tldr": "Ukrainian leadership has celebrated a successful strike inside Russia utilizing exclusively home-made ballistic and cruise missiles.",
+      "why_it_matters": "Achieving operational capability for domestic long-range missiles represents a significant milestone for Ukraine's defense industry. It reduces reliance on foreign military supplies for strategic counter-offensives.",
+      "hn_takeaways": [
+        "President Zelensky hailed the milestone as fulfillment of the goal to deploy home-made missiles before the end of the year."
+      ],
+      "jargon_buster": [],
+      "lang": "en",
+      "source_type": "rss",
+      "source_name": "BBC World",
+      "published_at_iso": "2026-12-27T23:05:52+00:00",
+      "translations": {
+        "ja": {
+          "title": "ゼレンスキー氏、ウクライナ製のみの弾道・巡航ミサイルによるロシアへの攻撃を称賛",
+          "category": "紛争",
+          "tldr": "ウクライナの指導部は、純国産の弾道・巡航ミサイルのみを使用したロシア国内への攻撃の成功を祝いました。",
+          "why_it_matters": "国内長距離ミサイルの作戦能力の達成は、ウクライナの防衛産業にとって重要なマイルストーンです。これにより、戦略的な反攻における外国の軍事供給への依存が軽減されます。",
+          "hn_takeaways": [
+            "ゼレンスキー大統領は、このマイルストーンを、年内の国産ミサイル配備という目標の達成として称賛した。"
+          ],
+          "jargon_buster": []
+        }
+      }
+    },
+    {
+      "id": 33343624387500,
+      "rank": 5,
+      "title": "Japan executes man who stabbed 19 people in a care home",
+      "url": "https://www.bbc.co.uk/news/articles/cv5yyewknr3go",
+      "domain": "bbc.co.uk",
+      "hn_url": "",
+      "points": 0,
+      "comments_count": 0,
+      "is_rising": false,
+      "reading_time_min": 1,
+      "category": "Crime",
+      "is_hot": false,
+      "is_advanced": false,
+      "labels": [],
+      "tldr": "Japan has carried out the execution of two inmates, including a man convicted of a mass stabbing at a care home.",
+      "why_it_matters": "Capital punishment remains a point of intense public and international debate in Japan, particularly regarding cases involving historic mass casualties. The execution closes a chapter on one of the country's worst postwar mass killings.",
+      "hn_takeaways": [
+        "One of the executed men was jailed for stabbing 19 people in a care home during one of Japan's deadliest mass attacks."
+      ],
+      "jargon_buster": [],
+      "lang": "en",
+      "source_type": "rss",
+      "source_name": "BBC World",
+      "published_at_iso": "2026-12-28T07:15:27+00:00",
+      "translations": {
+        "ja": {
+          "title": "日本、介護施設で19人を刺殺した男を執行",
+          "category": "犯罪",
+          "tldr": "日本は、介護施設での連続刺殺事件で有罪判決を受けた男を含む2人の死刑囚の刑を執行しました。",
+          "why_it_matters": "死刑制度は、特に歴史的な多数の死傷者を伴う事件に関して、日本国内および国際社会において激しい議論の的であり続けています。今回の執行により、戦後日本最悪の大量殺人の一つの章が閉じられることになります。",
+          "hn_takeaways": [
+            "処刑された男性の1人は、日本の最も死者の多かった大量虐殺の1つである介護施設で19人を刺殺した罪で投獄されていた。"
+          ],
+          "jargon_buster": []
+        }
+      }
+    },
+    {
+      "id": 273413828222802,
+      "rank": 6,
+      "title": "Organisers detained after 21 die at Tiakola concert crush in Cameroon",
+      "url": "https://www.bbc.co.uk/news/articles/c3n0019vj08do",
+      "domain": "bbc.co.uk",
+      "hn_url": "",
+      "points": 0,
+      "comments_count": 0,
+      "is_rising": false,
+      "reading_time_min": 1,
+      "category": "News",
+      "is_hot": false,
+      "is_advanced": false,
+      "labels": [],
+      "tldr": "Organisers have been detained in Cameroon following a deadly concert crush that left 21 people dead.",
+      "why_it_matters": "The tragedy highlights severe crowd management and safety failures at large public events. Government officials noted that the venue was heavily overcrowded beyond its permitted capacity.",
+      "hn_takeaways": [
+        "The incident occurred at the Ngoa-Ekelle military stadium during a performance by artist Tiakola.",
+        "Far more concertgoers arrived than the venue had capacity to hold."
+      ],
+      "jargon_buster": [],
+      "lang": "en",
+      "source_type": "rss",
+      "source_name": "BBC World",
+      "published_at_iso": "2026-12-28T01:13:42+00:00",
+      "translations": {
+        "ja": {
+          "title": "カメルーンのティアコラのコンサートでの将棋倒しで21人が死亡、主催者が拘束される",
+          "category": "ニュース",
+          "tldr": "カメルーンで、死者を出したコンサートでの将棋倒し事故を受け、主催者が拘束されました。この事故では21人が死亡しました。",
+          "why_it_matters": "この悲劇は、大規模な公開イベントにおける深刻な群衆管理と安全性の欠如を浮き彫りにしています。政府関係者は、会場が許可された収容能力を大きく超えて過密状態であったと指摘しました。",
+          "hn_takeaways": [
+            "事件は、アーティストのティアコラのパフォーマンス中、ングオ＝エケレ軍事スタジアムで発生した。",
+            "会場の収容能力をはるかに超える数のコンサート参加者が来場していた。"
+          ],
+          "jargon_buster": []
+        }
+      }
+    }
+  ],
+  "translations": {
+    "ja": {
+      "hot_theme_summary": "米国がキューバの軍事インフラに対して予想外の空爆を実施したことを受け、世界各国の首脳から非難と懸念の声が上がり、世界的な緊張が急激に高まっています。"
+    }
+  }
+}

@@ -1,0 +1,232 @@
+{
+  "date": "2026-12-29",
+  "display_date": "Tuesday, December 29",
+  "generated_at": "2026-12-28T23:05:43Z",
+  "lang": "ja",
+  "source_type": "rss",
+  "status": "ok",
+  "greeting": "おはようございます",
+  "subtitle": "今日の日本の主要ニュース",
+  "hot_theme_summary": "千葉市での無理心中とみられる死亡事件や、暴力団の動向、PTAや相続・お年玉といった身近な社会課題に関するニュースが注目を集めました。",
+  "stories": [
+    {
+      "id": 130516754591509,
+      "rank": 1,
+      "title": "住宅で4人死亡、心中か 千葉市、浴室に練炭(共同通信)",
+      "url": "https://news.yahoo.co.jp/articles/2df887e6b4e73e04f401bd923b10fa9731a557e7?source=rss",
+      "domain": "news.yahoo.co.jp",
+      "hn_url": "",
+      "points": 0,
+      "comments_count": 0,
+      "is_rising": false,
+      "reading_time_min": 1,
+      "category": "社会",
+      "is_hot": true,
+      "is_advanced": false,
+      "labels": [
+        "Hot Topic"
+      ],
+      "tldr": "千葉市中央区の住宅の浴室で、30代の男女と幼児2人の計4人が死亡しているのが見つかり、県警が無理心中の可能性があるとみて調べています。",
+      "why_it_matters": "住宅の浴室から練炭が見つかっており、幼い子供を含む家族4人が亡くなるという痛ましい事件となりました。警察が当時の状況や経緯を詳しく調べています。",
+      "hn_takeaways": [
+        "千葉市中央区の住宅の浴室で4人の遺体が発見された。",
+        "現場の状況から、無理心中を図った可能性が高いとみられている。"
+      ],
+      "jargon_buster": [],
+      "lang": "ja",
+      "source_type": "rss",
+      "source_name": "Yahoo!ニュース 国内",
+      "published_at_iso": "2026-12-28T22:43:14+00:00",
+      "translations": {
+        "en": {
+          "title": "Four Found Dead in House, Suspected Murder-Suicide in Chiba City, Charcoal Found in Bathroom (Kyodo News)",
+          "category": "Society",
+          "tldr": "A man and woman in their 30s and two young children were found dead in the bathroom of a house in Chuo Ward, Chiba City, prompting the prefectural police to investigate the possibility of a murder-suicide.",
+          "why_it_matters": "With charcoal briquettes found in the home's bathroom, it marks a tragic incident resulting in the deaths of a family of four, including young children. Police are closely investigating the circumstances and background leading up to the event.",
+          "hn_takeaways": [
+            "Four bodies were discovered in the bathroom of a residence in Chuo Ward, Chiba City.",
+            "Based on conditions at the scene, it is widely suspected to have been a murder-suicide."
+          ],
+          "jargon_buster": []
+        }
+      }
+    },
+    {
+      "id": 262346543441554,
+      "rank": 2,
+      "title": "PTA会費で茶菓子代13万円 卒業証書や花の経費も「慣例」で…“使いたい放題”の領収書に保護者憤り(CBCテレビ)",
+      "url": "https://news.yahoo.co.jp/articles/ad3e05dfa93eb4bd27f12a88643b3ddece97eb6e?source=rss",
+      "domain": "news.yahoo.co.jp",
+      "hn_url": "",
+      "points": 0,
+      "comments_count": 0,
+      "is_rising": false,
+      "reading_time_min": 1,
+      "category": "社会",
+      "is_hot": false,
+      "is_advanced": false,
+      "labels": [],
+      "tldr": "PTA会費から茶菓子代や卒業関連の経費などが支出されていたことが発覚し、保護者から不満の声が上がっています。",
+      "why_it_matters": "学校行事における慣例的な支出やPTAの運営のあり方について、透明性の確保や加入の是非を含めた議論が改めて求められています。",
+      "hn_takeaways": [
+        "茶菓子代13万円などがPTA会費から支出されていた。",
+        "「慣例」として使われてきた領収書の内容に保護者から疑問の声が出ている。"
+      ],
+      "jargon_buster": [],
+      "lang": "ja",
+      "source_type": "rss",
+      "source_name": "Yahoo!ニュース 国内",
+      "published_at_iso": "2026-12-28T23:00:34+00:00",
+      "translations": {
+        "en": {
+          "title": "130,000 Yen in PTA Dues Spent on Tea and Sweets, Along with Graduation Certificates and Flower Costs Under \"Custom\"... Parents Outraged by \"Blank Check\" Receipts (CBC Television)",
+          "category": "Society",
+          "tldr": "It was discovered that PTA membership fees were being used to pay for items such as tea and sweets and graduation-related expenses, sparking complaints from parents.",
+          "why_it_matters": "This has reignited discussions on the necessity of ensuring transparency and rethinking participation and traditional spending practices for school events and PTA operations.",
+          "hn_takeaways": [
+            "Approximately 130,000 yen for tea and snacks was paid out of PTA membership dues.",
+            "Parents have raised questions over the contents of receipts that have been justified under the name of \"custom.\""
+          ],
+          "jargon_buster": []
+        }
+      }
+    },
+    {
+      "id": 71191860501993,
+      "rank": 3,
+      "title": "お年玉の相場はいくら？ 最新の調査結果からみる「現代のお年玉事情」 拡大する「キャッシュレスお年玉」の傾向は(中京テレビＮＥＷＳ)",
+      "url": "https://news.yahoo.co.jp/articles/5c57bf0e268637022f3adf01f3eb77844da1e284?source=rss",
+      "domain": "news.yahoo.co.jp",
+      "hn_url": "",
+      "points": 0,
+      "comments_count": 0,
+      "is_rising": false,
+      "reading_time_min": 1,
+      "category": "社会",
+      "is_hot": false,
+      "is_advanced": false,
+      "labels": [],
+      "tldr": "お年玉の相場や最新の金額設定に関する調査結果から、近年広がりを見せるキャッシュレスお年玉の傾向などが注目されています。",
+      "why_it_matters": "お正月の定番行事であるお年玉ですが、時代とともに金額の相場や渡し方のスタイルが変化していることが示されています。",
+      "hn_takeaways": [
+        "いくら渡すべきか悩む家庭が多い中、お年玉事情の最新動向が報じられている。",
+        "デジタル化に伴い「キャッシュレスお年玉」の傾向も拡大しつつある。"
+      ],
+      "jargon_buster": [],
+      "lang": "ja",
+      "source_type": "rss",
+      "source_name": "Yahoo!ニュース 国内",
+      "published_at_iso": "2026-12-28T23:00:00+00:00",
+      "translations": {
+        "en": {
+          "title": "What is the Going Rate for New Year's Money? Modern Trends Seen in Latest Survey Results, Including the Expansion of \"Cashless Otoshidama\" (Chukyo TV NEWS)",
+          "category": "Society",
+          "tldr": "Survey results regarding typical amounts and recent trends for New Year's monetary gifts (otoshidama) have highlighted a growing shift toward cashless methods in recent years.",
+          "why_it_matters": "While giving otoshidama is a staple New Year tradition, the data demonstrates that typical amounts and gifting styles are evolving along with the times.",
+          "hn_takeaways": [
+            "Amid concerns among families over how much to give, the latest trends in otoshidama practices are being reported.",
+            "Alongside digitalization, the trend of \"cashless otoshidama\" is expanding."
+          ],
+          "jargon_buster": []
+        }
+      }
+    },
+    {
+      "id": 74265401490872,
+      "rank": 4,
+      "title": "「形見のロレックスを売っただけなのに…」〈年金月9万円・71歳父〉の死後、実家の大掃除で発覚した「2,000万円の借金」…相続放棄を阻む「単純承認」の落とし穴(THE GOLD ONLINE（ゴールドオンライン）)",
+      "url": "https://news.yahoo.co.jp/articles/1c36abdd8d1e64a47ff09cd70910b823e1e3c001?source=rss",
+      "domain": "news.yahoo.co.jp",
+      "hn_url": "",
+      "points": 0,
+      "comments_count": 0,
+      "is_rising": false,
+      "reading_time_min": 2,
+      "category": "経済",
+      "is_hot": true,
+      "is_advanced": false,
+      "labels": [
+        "Hot Topic"
+      ],
+      "tldr": "親の死後に財産調査を終える前に形見の時計を売却したことがきっかけとなり、「単純承認」とみなされ多額の借金を背負う事例が紹介されています。",
+      "why_it_matters": "相続手続きでは、故人の遺品整理や財産の処分方法を誤ると、相続放棄ができなくなるリスクがあるため注意が必要です。",
+      "hn_takeaways": [
+        "遺品を処分することで「単純承認」が成立し、借金の相続放棄が難しくなるケースがある。",
+        "相続が発生した際は、安易な財産の処分を避けることが重要である。"
+      ],
+      "jargon_buster": [
+        {
+          "term": "単純承認",
+          "meaning": "相続人が被相続人の権利や義務を無条件で完全に受け継ぐこと。プラスの財産だけでなく借金などのマイナスの財産もすべて引き継ぐことになる。"
+        }
+      ],
+      "lang": "ja",
+      "source_type": "rss",
+      "source_name": "Yahoo!ニュース 経済",
+      "published_at_iso": "2026-12-28T23:00:37+00:00",
+      "translations": {
+        "en": {
+          "title": "\"I Just Sold My Keepsake Rolex...\" 20 Million Yen in Debt Discovered During Housecleaning After the Death of a 71-Year-Old Father Living on a 90,000 Yen Monthly Pension... The Pitfall of \"Simple Acceptance\" That Blocks Renunciation of Inheritance (THE GOLD ONLINE)",
+          "category": "Economy",
+          "tldr": "An instance was introduced where selling a keepsake watch before completing property investigations following a parent's death was treated as \"simple acceptance,\" saddling the individual with massive debts.",
+          "why_it_matters": "In inheritance procedures, mistakenly disposing of a deceased person's belongings or assets runs the risk of forfeiting the right to renounce an inheritance, requiring caution.",
+          "hn_takeaways": [
+            "Disposing of mementos can establish \"simple acceptance,\" making it difficult to renounce debt inheritance.",
+            "It is crucial to avoid casual disposal of assets when an inheritance opens."
+          ],
+          "jargon_buster": [
+            {
+              "term": "Simple Acceptance",
+              "meaning": "An heir unconditionally and fully assumes the rights and obligations of the decedent, taking over all assets as well as liabilities such as debts."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 7405704498549,
+      "rank": 5,
+      "title": "名古屋市立大学に中高一貫の「中等教育学校」設置へ 2029年4月の開校目指す 公立大学に中等教育学校設置は全国初(CBCテレビ)",
+      "url": "https://news.yahoo.co.jp/articles/ea33ec51fa8ad36acfa10f908290d71a2c261418?source=rss",
+      "domain": "news.yahoo.co.jp",
+      "hn_url": "",
+      "points": 0,
+      "comments_count": 0,
+      "is_rising": false,
+      "reading_time_min": 1,
+      "category": "社会",
+      "is_hot": false,
+      "is_advanced": false,
+      "labels": [],
+      "tldr": "名古屋市は2029年4月に名古屋市立大学へ中高一貫の中等教育学校を設置する方針を固めました。",
+      "why_it_matters": "公立大学に中等教育学校が設置されるのは全国初であり、今後の新たな教育モデルとして注目されます。",
+      "hn_takeaways": [
+        "名古屋市立大学に中等教育学校の設置が目指されている。",
+        "公立大学による中等教育学校の設置は全国で初めての試み。"
+      ],
+      "jargon_buster": [],
+      "lang": "ja",
+      "source_type": "rss",
+      "source_name": "Yahoo!ニュース 国内",
+      "published_at_iso": "2026-12-28T22:24:18+00:00",
+      "translations": {
+        "en": {
+          "title": "Nagoya City University Plans to Establish Integrated Junior and Senior High Secondary School, Targeting April 2029 Opening—First Public University in Japan to Establish a Secondary School (CBC Television)",
+          "category": "Society",
+          "tldr": "The city of Nagoya has finalized a policy to establish an integrated junior and senior high secondary school at Nagoya City University by April 2029.",
+          "why_it_matters": "This marks the first time nationwide for a public university to establish a secondary school, drawing attention as a novel educational model for the future.",
+          "hn_takeaways": [
+            "Plans are underway to establish a secondary school at Nagoya City University.",
+            "This is the first nationwide initiative of its kind by a public university."
+          ],
+          "jargon_buster": []
+        }
+      }
+    }
+  ],
+  "translations": {
+    "en": {
+      "hot_theme_summary": "News focused on domestic social issues gained attention, including an apparent parent-child murder-suicide in Chiba City, yakuza trends, and everyday matters such as PTA finances, inheritances, and New Year monetary gifts."
+    }
+  }
+}

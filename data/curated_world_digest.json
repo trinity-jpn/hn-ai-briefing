@@ -1,63 +1,19 @@
 {
-  "date": "2026-12-28",
-  "display_date": "Monday, December 28",
-  "generated_at": "2026-12-27T22:59:14Z",
+  "date": "2026-12-29",
+  "display_date": "Tuesday, December 29",
+  "generated_at": "2026-12-28T23:05:43Z",
   "lang": "en",
   "source_type": "rss",
   "status": "ok",
   "greeting": "Good Morning",
   "subtitle": "Top international news today",
-  "hot_theme_summary": "Political shifts, protests, and extreme weather events dominate international headlines, ranging from a historic electoral victory in Serbia to escalating regional tensions in the Middle East.",
+  "hot_theme_summary": "Global tensions rise sharply after the United States launches unexpected airstrikes against military infrastructure in Cuba, drawing international condemnation and concern from world leaders.",
   "stories": [
     {
-      "id": 197067551872635,
+      "id": 216688457562033,
       "rank": 1,
-      "title": "Political newcomer Saičić declares victory in Serbia’s presidential election",
-      "url": "https://www.theguardian.com/world/2026/dec/27/serbias-saicic-set-to-win-presidential-election-exit-polls-suggest",
-      "domain": "theguardian.com",
-      "hn_url": "",
-      "points": 0,
-      "comments_count": 0,
-      "is_rising": false,
-      "reading_time_min": 2,
-      "category": "Politics",
-      "is_hot": true,
-      "is_advanced": false,
-      "labels": [
-        "Hot Topic"
-      ],
-      "tldr": "Chemistry professor Radomir Saičić has claimed victory in Serbia's presidential election, cementing a student-led political movement's rise.",
-      "why_it_matters": "The victory marks a historic turning point in Serbian politics after months of student-led momentum against long-ruling nationalists. Saičić secured an overwhelming majority according to preliminary exit polls, avoiding a run-off.",
-      "hn_takeaways": [
-        "Student-backed political newcomer Radomir Saičić declared victory with 86.6% of the vote.",
-        "The election follows a historic October triumph by the student-led movement against nationalists.",
-        "The main opposition boycotted the race, while preliminary data from CRTA showed strong support for the Student List candidate."
-      ],
-      "jargon_buster": [],
-      "lang": "en",
-      "source_type": "rss",
-      "source_name": "The Guardian",
-      "published_at_iso": "2026-12-27T22:33:48+00:00",
-      "translations": {
-        "ja": {
-          "title": "政治的新人のサイチッチ氏、セルビア大統領選での勝利を宣言",
-          "category": "Politics",
-          "tldr": "化学教授のラドミル・サイチッチ氏がセルビアの大統領選で勝利を主張し、学生主導の政治運動の台頭を決定づけました。",
-          "why_it_matters": "この勝利は、長年政権を握ってきた民族主義者に対する数か月にわたる学生主導の運動を経て、セルビア政治における歴史的な転換点となるものです。事前の出口調査によると、サイチッチ氏は圧倒的多数を獲得し、決選投票を回避しました。",
-          "hn_takeaways": [
-            "学生支援を受ける政治的新人のラドミル・サイチッチ氏が得票率86.6%で勝利を宣言しました。",
-            "この選挙は、民族主義者に対する学生主導運動による10月の歴史的な勝利に続くものです。",
-            "主要野党は選挙をボイコットしましたが、CRTAの予備データは「学生リスト」候補への強い支持を示しました。"
-          ],
-          "jargon_buster": []
-        }
-      }
-    },
-    {
-      "id": 186716736441136,
-      "rank": 2,
-      "title": "Israel escalates military action in Lebanon with airstrikes aimed at Hezbollah",
-      "url": "https://www.theguardian.com/world/2026/dec/27/israel-escalates-military-action-in-lebanon-with-airstrikes-aimed-at-hezbollah",
+      "title": "US ‘may go all the way’ says Trump as world leaders condemn strikes on Cuba",
+      "url": "https://www.theguardian.com/world/2026/dec/28/cuba-president-miguel-diaz-canel-accuses-us-unjustified-attack-world-leaders-condemn-strike",
       "domain": "theguardian.com",
       "hn_url": "",
       "points": 0,
@@ -70,154 +26,226 @@
       "labels": [
         "Hot Topic"
       ],
-      "tldr": "Israel has launched a wave of airstrikes in Lebanon's Bekaa region targeting Hezbollah following the assassination of a top military commander.",
-      "why_it_matters": "The strikes mark a major escalation under new Israeli Prime Minister Gadi Eisenkot, raising fears of a broader regional conflict. The military issued rare evacuation warnings in Lebanon ahead of the targeted attacks.",
+      "tldr": "US President Donald Trump has warned that the US \"may go all the way\" following airstrikes on a naval shipyard in Havana.",
+      "why_it_matters": "The military action represents a dramatic escalation in US-Cuba relations and signals a possible attempt to topple the island's communist government. The unilateral strikes have sparked widespread international criticism and protests, raising fears of broader geopolitical instability.",
       "hn_takeaways": [
-        "Airstrikes targeted the Bekaa region, including an alleged arms store in the village of Nabi Chit.",
-        "The military action follows the killing of Hezbollah's top military commander near Beirut.",
-        "This represents a significant escalation since Gadi Eisenkot took office as prime minister earlier this month."
+        "President Trump claimed the strikes targeted drone and missile programs and declared that all options remain on the table.",
+        "Governments around the world, including Australia and European nations, have expressed concern or outright condemnation over the breach of international law.",
+        "Witnesses in Havana reported hearing explosions and seeing drones during the overnight assault."
       ],
       "jargon_buster": [],
       "lang": "en",
       "source_type": "rss",
       "source_name": "The Guardian",
-      "published_at_iso": "2026-12-27T18:18:58+00:00",
+      "published_at_iso": "2026-12-28T21:19:24+00:00",
       "translations": {
         "ja": {
-          "title": "イスラエル、ヒズボラを狙った空爆でレバノンでの軍事行動を激化",
-          "category": "Conflict",
-          "tldr": "イスラエルは、最高軍事司令官の暗殺を受け、レバノンのベカー渓谷でヒズボラを標的とした一連の空爆を開始しました。",
-          "why_it_matters": "今回の空爆は、就任したばかりのガディ・アイゼンコト新首相の下での大きなエスカレーションであり、より広範な地域紛争への懸念を高めています。軍は標的攻撃に先立ち、レバノン国内で異例の避難警告を発令しました。",
+          "title": "世界各国がキューバへの空爆を非難する中、トランプ氏は「最後までやり遂げる可能性がある」と発言",
+          "category": "紛争",
+          "tldr": "ドナルド・トランプ米大統領は、ハバナの海軍造船所に対する空爆の後、米国が「最後までやり遂げる可能性がある」と警告しました。",
+          "why_it_matters": "この軍事行動は米・キューバ関係の劇的なエスカレーションを意味し、同島の共産党政権転覆に向けた試みの可能性を示唆しています。この一方的な空爆は広範な国際的批判と抗議を引き起こし、より広範な地政学的不安定性に対する懸念を高めています。",
           "hn_takeaways": [
-            "空爆はベカー渓谷を標的とし、ナビ・チット村にあるとされる武器庫などが含まれました。",
-            "この軍事行動は、ベイルート近郊でのヒズボラ最高軍事司令官の殺害に続くものです。",
-            "これは、今月初めにガディ・アイゼンコト氏が首相に就任して以来、重大なエスカレーションとなります。"
+            "トランプ大統領は、空爆がドローンおよびミサイル計画を標的としたものであると主張し、あらゆる選択肢がテーブルの上にあると宣言した。",
+            "オーストラリアや欧州諸国を含む世界各国の政府は、国際法違反に対する懸念または徹底的な非難を表明している。",
+            "ハバナの目撃者は、夜間の攻撃中に爆発音を聞き、ドローンを目撃したと報告している。"
           ],
           "jargon_buster": []
         }
       }
     },
     {
-      "id": 173165614182550,
-      "rank": 3,
-      "title": "At least 21 die in Cameroon stadium crush before show by French rapper Tiakola",
-      "url": "https://www.theguardian.com/world/2026/dec/27/stadium-crush-tiakola-french-rapper-cameroon",
+      "id": 181699374174511,
+      "rank": 2,
+      "title": "Catastrophic fire danger in Victoria and South Australia as Melbourne forecast to hit 41C",
+      "url": "https://www.theguardian.com/environment/2026/dec/29/fire-victoria-south-australia-catastrophic-danger-hot-windy-conditions",
       "domain": "theguardian.com",
       "hn_url": "",
       "points": 0,
       "comments_count": 0,
       "is_rising": false,
       "reading_time_min": 2,
-      "category": "News",
-      "is_hot": false,
+      "category": "Environment",
+      "is_hot": true,
       "is_advanced": false,
-      "labels": [],
-      "tldr": "At least 21 people were killed in a stampede outside a military stadium in Yaoundé, Cameroon, prior to a concert by rapper Tiakola.",
-      "why_it_matters": "The tragedy highlights critical crowd-control and infrastructure issues at large entertainment venues in the region. Thousands of fans attempting to squeeze through narrow entrances led to the deadly crush.",
+      "labels": [
+        "Hot Topic"
+      ],
+      "tldr": "Victoria and South Australia are facing catastrophic fire danger as temperatures in Melbourne are forecast to soar to 41 degrees Celsius.",
+      "why_it_matters": "Extreme weather conditions, dry air, and high fuel loads have prompted total fire bans, the closure of national parks, and the deployment of specialized firefighting aircraft. These severe conditions pose an immediate threat to life and property across the region.",
       "hn_takeaways": [
-        "The crush took place at a military stadium in Cameroon's capital, Yaoundé.",
-        "At least 21 people died and 31 others were injured during the incident.",
-        "Witnesses reported that the disaster unfolded as thousands tried to push through small venue entrances."
+        "A total fire ban is currently in place across the affected regions.",
+        "Transport services have been cancelled and national parks closed as authorities prepare for extreme hazards along the state borders."
       ],
       "jargon_buster": [],
       "lang": "en",
       "source_type": "rss",
       "source_name": "The Guardian",
-      "published_at_iso": "2026-12-27T16:48:23+00:00",
+      "published_at_iso": "2026-12-28T22:54:30+00:00",
       "translations": {
         "ja": {
-          "title": "カメルーンで仏ラッパーの公演前、スタジアムの将棋倒しで少なくとも21人が死亡",
-          "category": "News",
-          "tldr": "カメルーンの首都ヤウンデにある軍用スタジアムの外で、ラッパーのティアコラによるコンサートの前に発生した群衆雪崩により、少なくとも21人が死亡しました。",
-          "why_it_matters": "この悲劇は、この地域の大型エンターテインメント施設における深刻な群衆管理とインフラの問題浮き彫りにしています。何千人ものファンが狭い入場口を無理に通り抜けようとしたことが、致命的な将棋倒しにつながりました。",
+          "title": "メルボルンの気温が41度に達すると予想される中、ビクトリア州と南オーストラリア州で壊滅的な火災の危険",
+          "category": "環境",
+          "tldr": "メルボルンの気温が摂氏41度に達すると予想される中、ビクトリア州と南オーストラリア州は壊滅的な火災の危険に直面しています。",
+          "why_it_matters": "極端な気象条件、乾燥した空気、および高い可燃物量により、全土での火災禁止令、国立公園の閉鎖、特殊消防航空機の配備が促されています。これらの厳しい条件は、地域全体の人命と財産に差し迫った脅威をもたらしています。",
           "hn_takeaways": [
-            "将棋倒しはカメルーンの首都ヤウンデにある軍用スタジアムで発生しました。",
-            "この事件で少なくとも21人が死亡、31人が負傷しました。",
-            "目撃者によると、何千人もの人々が小さな会場の入り口を押し入ろうとした際に惨事が発生したとのことです。"
+            "影響を受けた地域全域で現在、全面的な火災禁止令が出されている。",
+            "当局が州境沿いの極端な危険に備える中、交通サービスが運休し、国立公園が閉鎖されている。"
           ],
           "jargon_buster": []
         }
       }
     },
     {
-      "id": 149219237063951,
-      "rank": 4,
-      "title": "Powerful storm poised to hit US east coast amid busy holiday travel season",
-      "url": "https://www.theguardian.com/us-news/2026/dec/27/noreaster-storm-busy-holiday-travel-season",
-      "domain": "theguardian.com",
+      "id": 94479119964159,
+      "rank": 3,
+      "title": "Serbia's student-led movement declares victory in presidential election",
+      "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro",
+      "domain": "bbc.co.uk",
       "hn_url": "",
       "points": 0,
       "comments_count": 0,
       "is_rising": false,
-      "reading_time_min": 1,
-      "category": "Science",
+      "reading_time_min": 2,
+      "category": "Politics",
       "is_hot": false,
       "is_advanced": false,
       "labels": [],
-      "tldr": "A powerful nor'easter is projected to hit the US east coast, threatening holiday travel and final-week commutes across a 14-state region.",
-      "why_it_matters": "Severe weather continues to plague coastal communities during peak holiday travel periods, compounding earlier heavy rains across the country's perimeters. Strong winds and heavy precipitation are expected to disrupt millions.",
+      "tldr": "Serbia's student-led movement has declared victory in the presidential election after securing a vast majority of the vote.",
+      "why_it_matters": "The surprising electoral breakthrough by a student-led platform marks a massive shift in local politics. Preliminary data indicates a landslide win that could fundamentally alter Serbia's political landscape.",
       "hn_takeaways": [
-        "The storm is forecast to impact a 14-state region with heavy rain and strong winds.",
-        "The timing coincides with travelers returning from the holiday weekend.",
-        "It follows a month marked by persistent heavy rains along both the eastern and western US perimeters."
+        "Candidate Radomir Saičić secured 83.7% of the vote according to preliminary data from pollster CRTA.",
+        "The movement organized entirely around student-led initiatives leading up to the election."
       ],
       "jargon_buster": [],
       "lang": "en",
       "source_type": "rss",
-      "source_name": "The Guardian",
-      "published_at_iso": "2026-12-27T20:55:45+00:00",
+      "source_name": "BBC World",
+      "published_at_iso": "2026-12-28T03:10:33+00:00",
       "translations": {
         "ja": {
-          "title": "繁忙なホリデーシーズンの中、米東海岸に強力な暴風雨が接近",
-          "category": "Science",
-          "tldr": "強力なノーイースター（東風の暴風雨）が米東海岸に接近する見込みであり、14州にわたる地域でホリデーの旅行や週末の通勤に脅威をもたらしています。",
-          "why_it_matters": "厳しい気象条件がホリデーのピーク期間中も沿岸コミュニティを悩ませ続けており、全米各地の周辺部におけるこれまでの大雨に拍車をかけています。強風と激しい降水により、何百万人もの人々に影響が出ることが予想されます。",
+          "title": "セルビアの学生主導運動が、大統領選での勝利を宣言",
+          "category": "政治",
+          "tldr": "セルビアの学生主導運動が、大統領選挙で圧倒的多数の票を獲得し、勝利を宣言しました。",
+          "why_it_matters": "学生主導のプラットフォームによる驚くべき選挙での躍進は、地方政治における大規模な転換を示しています。予備データは、セルビアの政治情勢を根本的に変える可能性のある地滑り的勝利を示唆しています。",
           "hn_takeaways": [
-            "この嵐は、14州の地域に大雨と強風をもたらすと予測されています。",
-            "タイミングは、ホリデーの週末から帰宅する旅行者と重なっています。",
-            "米国の東海岸および西海岸の両方で持続的な大雨が続いた1月に続くものです。"
+            "世論調査機関CRTAの予備データによると、候補者のラドミル・サイチッチ氏が得票率83.7%を獲得した。",
+            "この運動は、選挙に向けて完全に学生主導のイニシアチブを中心に組織された。"
           ],
           "jargon_buster": []
         }
       }
     },
     {
-      "id": 128419570571960,
-      "rank": 5,
-      "title": "Astronauts complete six-hour spacewalk to fix faulty pump on ISS",
-      "url": "https://www.bbc.co.uk/news/videos/cm700qxlwqylo",
+      "id": 195608770150229,
+      "rank": 4,
+      "title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
+      "url": "https://www.bbc.co.uk/news/articles/cx2447z85m8do",
       "domain": "bbc.co.uk",
       "hn_url": "",
       "points": 0,
       "comments_count": 0,
       "is_rising": false,
       "reading_time_min": 1,
-      "category": "Science",
+      "category": "Conflict",
       "is_hot": false,
       "is_advanced": false,
       "labels": [],
-      "tldr": "Astronauts Anil Menon and Joshua Kutryk completed a six-hour spacewalk to repair a faulty pump on the International Space Station.",
-      "why_it_matters": "Routine maintenance spacewalks are critical for keeping life-support and station systems operating safely in orbit. The successful repair resolves a malfunctioning hardware component aboard the ISS.",
+      "tldr": "Ukrainian leadership has celebrated a successful strike inside Russia utilizing exclusively home-made ballistic and cruise missiles.",
+      "why_it_matters": "Achieving operational capability for domestic long-range missiles represents a significant milestone for Ukraine's defense industry. It reduces reliance on foreign military supplies for strategic counter-offensives.",
       "hn_takeaways": [
-        "Astronauts Anil Menon and Joshua Kutryk performed the extravehicular activity.",
-        "The spacewalk lasted roughly six hours.",
-        "The primary objective was fixing a faulty pump on the orbital laboratory."
+        "President Zelensky hailed the milestone as fulfillment of the goal to deploy home-made missiles before the end of the year."
       ],
       "jargon_buster": [],
       "lang": "en",
       "source_type": "rss",
       "source_name": "BBC World",
-      "published_at_iso": "2026-12-27T19:07:14+00:00",
+      "published_at_iso": "2026-12-27T23:05:52+00:00",
       "translations": {
         "ja": {
-          "title": "宇宙飛行士、ISSの故障したポンプを修理するため6時間の船外活動を完了",
-          "category": "Science",
-          "tldr": "宇宙飛行士のアニール・メノン氏とジョシュア・クトリック氏が、国際宇宙ステーション（ISS）の故障したポンプを修理するため、6時間の船外活動を完了しました。",
-          "why_it_matters": "日常的なメンテナンスのための船外活動は、軌道上で生命維持システムとステーションシステムを安全に稼働させ続けるために不可欠です。今回の修理成功により、ISS上のハードウェアの不具合が解消されました。",
+          "title": "ゼレンスキー氏、ウクライナ製のみの弾道・巡航ミサイルによるロシアへの攻撃を称賛",
+          "category": "紛争",
+          "tldr": "ウクライナの指導部は、純国産の弾道・巡航ミサイルのみを使用したロシア国内への攻撃の成功を祝いました。",
+          "why_it_matters": "国内長距離ミサイルの作戦能力の達成は、ウクライナの防衛産業にとって重要なマイルストーンです。これにより、戦略的な反攻における外国の軍事供給への依存が軽減されます。",
           "hn_takeaways": [
-            "宇宙飛行士のアニール・メノン氏とジョシュア・クトリック氏が船外活動を行いました。",
-            "船外活動は約6時間に及びました。",
-            "主な目的は、軌道上の実験室にある故障したポンプの修理でした。"
+            "ゼレンスキー大統領は、このマイルストーンを、年内の国産ミサイル配備という目標の達成として称賛した。"
+          ],
+          "jargon_buster": []
+        }
+      }
+    },
+    {
+      "id": 33343624387500,
+      "rank": 5,
+      "title": "Japan executes man who stabbed 19 people in a care home",
+      "url": "https://www.bbc.co.uk/news/articles/cv5yyewknr3go",
+      "domain": "bbc.co.uk",
+      "hn_url": "",
+      "points": 0,
+      "comments_count": 0,
+      "is_rising": false,
+      "reading_time_min": 1,
+      "category": "Crime",
+      "is_hot": false,
+      "is_advanced": false,
+      "labels": [],
+      "tldr": "Japan has carried out the execution of two inmates, including a man convicted of a mass stabbing at a care home.",
+      "why_it_matters": "Capital punishment remains a point of intense public and international debate in Japan, particularly regarding cases involving historic mass casualties. The execution closes a chapter on one of the country's worst postwar mass killings.",
+      "hn_takeaways": [
+        "One of the executed men was jailed for stabbing 19 people in a care home during one of Japan's deadliest mass attacks."
+      ],
+      "jargon_buster": [],
+      "lang": "en",
+      "source_type": "rss",
+      "source_name": "BBC World",
+      "published_at_iso": "2026-12-28T07:15:27+00:00",
+      "translations": {
+        "ja": {
+          "title": "日本、介護施設で19人を刺殺した男を執行",
+          "category": "犯罪",
+          "tldr": "日本は、介護施設での連続刺殺事件で有罪判決を受けた男を含む2人の死刑囚の刑を執行しました。",
+          "why_it_matters": "死刑制度は、特に歴史的な多数の死傷者を伴う事件に関して、日本国内および国際社会において激しい議論の的であり続けています。今回の執行により、戦後日本最悪の大量殺人の一つの章が閉じられることになります。",
+          "hn_takeaways": [
+            "処刑された男性の1人は、日本の最も死者の多かった大量虐殺の1つである介護施設で19人を刺殺した罪で投獄されていた。"
+          ],
+          "jargon_buster": []
+        }
+      }
+    },
+    {
+      "id": 273413828222802,
+      "rank": 6,
+      "title": "Organisers detained after 21 die at Tiakola concert crush in Cameroon",
+      "url": "https://www.bbc.co.uk/news/articles/c3n0019vj08do",
+      "domain": "bbc.co.uk",
+      "hn_url": "",
+      "points": 0,
+      "comments_count": 0,
+      "is_rising": false,
+      "reading_time_min": 1,
+      "category": "News",
+      "is_hot": false,
+      "is_advanced": false,
+      "labels": [],
+      "tldr": "Organisers have been detained in Cameroon following a deadly concert crush that left 21 people dead.",
+      "why_it_matters": "The tragedy highlights severe crowd management and safety failures at large public events. Government officials noted that the venue was heavily overcrowded beyond its permitted capacity.",
+      "hn_takeaways": [
+        "The incident occurred at the Ngoa-Ekelle military stadium during a performance by artist Tiakola.",
+        "Far more concertgoers arrived than the venue had capacity to hold."
+      ],
+      "jargon_buster": [],
+      "lang": "en",
+      "source_type": "rss",
+      "source_name": "BBC World",
+      "published_at_iso": "2026-12-28T01:13:42+00:00",
+      "translations": {
+        "ja": {
+          "title": "カメルーンのティアコラのコンサートでの将棋倒しで21人が死亡、主催者が拘束される",
+          "category": "ニュース",
+          "tldr": "カメルーンで、死者を出したコンサートでの将棋倒し事故を受け、主催者が拘束されました。この事故では21人が死亡しました。",
+          "why_it_matters": "この悲劇は、大規模な公開イベントにおける深刻な群衆管理と安全性の欠如を浮き彫りにしています。政府関係者は、会場が許可された収容能力を大きく超えて過密状態であったと指摘しました。",
+          "hn_takeaways": [
+            "事件は、アーティストのティアコラのパフォーマンス中、ングオ＝エケレ軍事スタジアムで発生した。",
+            "会場の収容能力をはるかに超える数のコンサート参加者が来場していた。"
           ],
           "jargon_buster": []
         }
@@ -226,7 +254,7 @@
   ],
   "translations": {
     "ja": {
-      "hot_theme_summary": "セルビアでの歴史的な選挙勝利から中東における地域緊張の激化に至るまで、政治的変動、抗議活動、そして異常気象が国際的なニュースの見出しを大きく占めています。"
+      "hot_theme_summary": "米国がキューバの軍事インフラに対して予想外の空爆を実施したことを受け、世界各国の首脳から非難と懸念の声が上がり、世界的な緊張が急激に高まっています。"
     }
   }
 }
