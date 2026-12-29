@@ -1,0 +1,222 @@
+{
+  "date": "2026-12-30",
+  "display_date": "Wednesday, December 30",
+  "generated_at": "2026-12-29T22:59:00Z",
+  "lang": "en",
+  "source_type": "rss",
+  "status": "ok",
+  "greeting": "Good Morning",
+  "subtitle": "Top international news today",
+  "hot_theme_summary": "Global leaders and UN Security Council members strongly condemn the recent US military strikes on Cuba, while domestic backlash and political tensions mount.",
+  "stories": [
+    {
+      "id": 184418387720875,
+      "rank": 1,
+      "title": "US isolated as UN security council members condemn attack on Cuba",
+      "url": "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump",
+      "domain": "theguardian.com",
+      "hn_url": "",
+      "points": 0,
+      "comments_count": 0,
+      "is_rising": false,
+      "reading_time_min": 2,
+      "category": "Conflict",
+      "is_hot": true,
+      "is_advanced": false,
+      "labels": [
+        "Hot Topic"
+      ],
+      "tldr": "The United States faced diplomatic isolation at an emergency UN Security Council meeting where members condemned the strikes on Cuba as a breach of international law.",
+      "why_it_matters": "The military action against Havana marks a sharp escalation in a decades-long rivalry, drawing severe international condemnation from allies and adversaries alike. The lack of a clear justification has left the US diplomatically isolated and triggered intense political friction at home.",
+      "hn_takeaways": [
+        "An emergency meeting of the UN Security Council featured widespread denunciations of the US bombing of a Havana naval shipyard.",
+        "UN Secretary-General António Guterres accused the US of violating international law.",
+        "Incoming Democratic congressional leaders and several conservative personalities have questioned the rationale and clarity behind the military action."
+      ],
+      "jargon_buster": [],
+      "lang": "en",
+      "source_type": "rss",
+      "source_name": "The Guardian",
+      "published_at_iso": "2026-12-29T21:44:29+00:00",
+      "translations": {
+        "ja": {
+          "title": "米国が孤立、国連安保理メンバーがキューバへの攻撃を非難",
+          "category": "紛争",
+          "tldr": "緊急開催された国連安全保障理事会の会合で、メンバー国がキューバへの攻撃を国際法違反として非難し、米国は外交的孤立に直面しました。",
+          "why_it_matters": "ハバナに対する軍事行動は数十年間に及ぶ対立の急激な激化を意味し、同盟国・敵対国双方から国際的な厳しい非難を浴びています。明確な正当性の欠如により、米国は外交的に孤立し、国内でも激しい政治的摩擦を引き起こしています。",
+          "hn_takeaways": [
+            "国連安保理の緊急会合では、米国のハバナ海軍造船所爆撃に対する広範な非難が行われた。",
+            "国連のグテーレス事務総長は、米国が国際法に違反していると非難した。",
+            "次期民主党議会指導部や複数の保守派の著名人が、この軍事行動の背後にある論理と明確さに疑問を呈している。"
+          ],
+          "jargon_buster": []
+        }
+      }
+    },
+    {
+      "id": 226930093397304,
+      "rank": 2,
+      "title": "Astronauts restore ISS functionality on third spacewalk to repair station’s cooling system",
+      "url": "https://www.theguardian.com/science/2026/dec/29/international-space-station-repairs-spacewalk",
+      "domain": "theguardian.com",
+      "hn_url": "",
+      "points": 0,
+      "comments_count": 0,
+      "is_rising": false,
+      "reading_time_min": 1,
+      "category": "Science",
+      "is_hot": false,
+      "is_advanced": false,
+      "labels": [],
+      "tldr": "Astronauts successfully finished repairs on the International Space Station's cooling system during a final six-hour spacewalk.",
+      "why_it_matters": "Maintaining the space station's external cooling loops is critical to ensuring the continuous habitation and operational safety of the orbiting laboratory. This successful mission fully restores functionality to the station's systems.",
+      "hn_takeaways": [
+        "NASA astronaut Anil Menon and Canadian Space Agency astronaut Joshua Kutryk completed a six-hour and 27-minute spacewalk.",
+        "The operation was the third and final spacewalk dedicated to fixing one of the ISS's two external cooling loops."
+      ],
+      "jargon_buster": [],
+      "lang": "en",
+      "source_type": "rss",
+      "source_name": "The Guardian",
+      "published_at_iso": "2026-12-29T21:03:34+00:00",
+      "translations": {
+        "ja": {
+          "title": "宇宙飛行士が冷却システムの修理を行う3回目の船外活動でISSの機能を完全回復",
+          "category": "科学",
+          "tldr": "宇宙飛行士が、国際宇宙ステーション（ISS）の冷却システムを修理するための最後の6時間の船外活動を無事に完了しました。",
+          "why_it_matters": "宇宙ステーションの外部冷却ループの維持は、周回実験室の継続的な居住と運用の安全を確保するために不可欠です。今回のミッションの成功により、ステーションのシステム機能が完全に回復しました。",
+          "hn_takeaways": [
+            "NASAの宇宙飛行士アニール・メノンとカナダ宇宙庁の宇宙飛行士ジョシュア・カトリックが6時間27分の船外活動を完了した。",
+            "この作業は、ISSの2つの外部冷却ループの片方を修理するための、3回目にして最後となる船外活動であった。"
+          ],
+          "jargon_buster": []
+        }
+      }
+    },
+    {
+      "id": 187735447493635,
+      "rank": 3,
+      "title": "Trump likely violating constitution with Truth Social posts fed to Wall Street, judge finds",
+      "url": "https://www.theguardian.com/us-news/2026/dec/29/trump-judge-truth-social-wall-street",
+      "domain": "theguardian.com",
+      "hn_url": "",
+      "points": 0,
+      "comments_count": 0,
+      "is_rising": false,
+      "reading_time_min": 2,
+      "category": "Politics",
+      "is_hot": false,
+      "is_advanced": false,
+      "labels": [],
+      "tldr": "A federal judge found that Donald Trump is likely violating the constitution by letting Wall Street firms pay for early access to his Truth Social posts.",
+      "why_it_matters": "Allowing select financial firms to receive market-moving statements prior to the general public raises serious legal and ethical questions regarding fair market access and executive power. The ruling highlights ongoing scrutiny over the intersection of modern social media communication and presidential transparency.",
+      "hn_takeaways": [
+        "Judge J. Paul Oetken issued a written ruling stating the service gives firms an unfair advantage with market-moving information.",
+        "The arrangement lets Wall Street firms pay $100,000 a month for quicker updates."
+      ],
+      "jargon_buster": [],
+      "lang": "en",
+      "source_type": "rss",
+      "source_name": "The Guardian",
+      "published_at_iso": "2026-12-29T21:59:52+00:00",
+      "translations": {
+        "ja": {
+          "title": "トランプ氏のTruth Socialへの投稿がウォール街に提供されており、憲法違反の可能性が高いと裁判官が判断",
+          "category": "政治",
+          "tldr": "連邦判事は、ドナルド・トランプ氏がウォール街の企業に自身のTruth Socialへの投稿への早期アクセス料を支払わせている行為は、憲法違反の可能性が高いと判断しました。",
+          "why_it_matters": "一部の金融企業に市場を動かす発言を一般公開前に受け取らせることは、公平な市場アクセスと大統領の権力に関して深刻な法的・倫理的疑問を投げかけています。この裁定は、現代のソーシャルメディアによるコミュニケーションと大統領の透明性の交差点における継続的な監視を浮き彫りにしています。",
+          "hn_takeaways": [
+            "J・ポール・オエトケン判事は、このサービスが市場を動かす情報に関して企業に不当な優位性をもたらしているとする書面による裁定を下した。",
+            "この取り決めにより、ウォール街の企業は月額10万ドルを支払うことで、より迅速なアップデートを受け取ることができる。"
+          ],
+          "jargon_buster": []
+        }
+      }
+    },
+    {
+      "id": 209766724426418,
+      "rank": 4,
+      "title": "Australian writer who won multiple literary prizes in his debut year accused of wholesale use of generative AI",
+      "url": "https://www.theguardian.com/technology/2026/dec/30/australian-writer-who-won-multiple-literary-prizes-in-his-debut-year-accused-of-wholesale-use-of-generative-ai",
+      "domain": "theguardian.com",
+      "hn_url": "",
+      "points": 0,
+      "comments_count": 0,
+      "is_rising": false,
+      "reading_time_min": 2,
+      "category": "Culture",
+      "is_hot": false,
+      "is_advanced": false,
+      "labels": [],
+      "tldr": "An Australian writer who won multiple literary awards in his debut year has been accused of using generative AI to produce his work.",
+      "why_it_matters": "This controversy highlights the growing friction and ethical debates surrounding artificial intelligence in creative arts and traditional literature prizes. As AI tools advance, literary institutions face new challenges in authenticating authorship.",
+      "hn_takeaways": [
+        "Kailum Graves won at least eight awards in 2026 for poetry and prose despite having published no literary works prior to this year.",
+        "Some prize-givers have expressed serious concerns, though Graves has denied utilizing generative AI."
+      ],
+      "jargon_buster": [],
+      "lang": "en",
+      "source_type": "rss",
+      "source_name": "The Guardian",
+      "published_at_iso": "2026-12-29T22:09:49+00:00",
+      "translations": {
+        "ja": {
+          "title": "デビュー年で複数の文学賞を受賞したオーストラリアの作家、生成AIの全面的な使用で告発される",
+          "category": "文化",
+          "tldr": "デビュー年で複数の文学賞を受賞したオーストラリアの作家が、作品の制作に生成AIを使用していたとして告発されました。",
+          "why_it_matters": "この論争は、創作芸術や伝統的な文学賞における人工知能をめぐる高まる摩擦と倫理的議論を浮き彫りにしています。AIツールの進化に伴い、文学機関は著者の認証において新たな課題に直面しています。",
+          "hn_takeaways": [
+            "カイラム・グレイヴスは、今年以前には文学作品を出版していなかったにもかかわらず、詩や散文で2026年に少なくとも8つの賞を受賞した。",
+            "グレイヴスは生成AIの利用を否定しているものの、一部の賞の授与者からは深刻な懸念が表明されている。"
+          ],
+          "jargon_buster": []
+        }
+      }
+    },
+    {
+      "id": 99817708654358,
+      "rank": 5,
+      "title": "Hawaii volcano breaks record with 59th eruption since 2024",
+      "url": "https://www.bbc.co.uk/news/videos/cjy55nglq72vo",
+      "domain": "bbc.co.uk",
+      "hn_url": "",
+      "points": 0,
+      "comments_count": 0,
+      "is_rising": false,
+      "reading_time_min": 1,
+      "category": "Science",
+      "is_hot": false,
+      "is_advanced": false,
+      "labels": [],
+      "tldr": "Hawaii's Kilauea volcano erupted for the 59th time since 2024, breaking a modern record.",
+      "why_it_matters": "Frequent volcanic activity on Hawaii's Big Island continues to draw scientific interest and shapes local monitoring efforts for natural hazards. The short-lived lava fountains demonstrate the ongoing active phase of the region.",
+      "hn_takeaways": [
+        "The Kilauea volcano erupted on December 28, with lava fountains lasting roughly two hours.",
+        "This marks the 59th recorded eruption for the volcano since 2024."
+      ],
+      "jargon_buster": [],
+      "lang": "en",
+      "source_type": "rss",
+      "source_name": "BBC World",
+      "published_at_iso": "2026-12-29T17:48:33+00:00",
+      "translations": {
+        "ja": {
+          "title": "ハワイの火山、2024年以降で59回目の噴火となり記録を更新",
+          "category": "科学",
+          "tldr": "ハワイのキラウエア火山が2024年以降で59回目となる噴火を起こし、近年の記録を更新しました。",
+          "why_it_matters": "ハワイ島における頻繁な火山活動は科学的関心を集め続け、自然災害に対する地元のモニタリング体制を形作っています。短命に終わった溶岩噴泉は、この地域が現在も活発な活動期にあることを示しています。",
+          "hn_takeaways": [
+            "キラウエア火山は12月28日に噴火し、溶岩噴泉はおよそ2時間続いた。",
+            "これは2024年以降で同火山が記録した59回目の噴火となる。"
+          ],
+          "jargon_buster": []
+        }
+      }
+    }
+  ],
+  "translations": {
+    "ja": {
+      "hot_theme_summary": "各国首脳や国連安全保障理事会メンバーが、最近の米国によるキューバへの軍事攻撃を強く非難する一方、国内での反発や政治的緊張が高まっています。"
+    }
+  }
+}

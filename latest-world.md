@@ -1,147 +1,127 @@
-# Good Morning — World Briefing (Tuesday, December 29)
+# Good Morning — World Briefing (Wednesday, December 30)
 
 *Top international news today*
 
-**Date:** `2026-12-29` · **6 stories** · ~9 min read · 🔥 2 Hot
+**Date:** `2026-12-30` · **5 stories** · ~8 min read · 🔥 1 Hot
 
 ## Today's Pulse
 
-> Global tensions rise sharply after the United States launches unexpected airstrikes against military infrastructure in Cuba, drawing international condemnation and concern from world leaders.
+> Global leaders and UN Security Council members strongly condemn the recent US military strikes on Cuba, while domestic backlash and political tensions mount.
 
 ## At a Glance
 
-1. `Hot Topic` **[US ‘may go all the way’ says Trump as world leaders condemn strikes on Cuba](https://www.theguardian.com/world/2026/dec/28/cuba-president-miguel-diaz-canel-accuses-us-unjustified-attack-world-leaders-condemn-strike)** — The Guardian
-2. `Hot Topic` **[Catastrophic fire danger in Victoria and South Australia as Melbourne forecast to hit 41C](https://www.theguardian.com/environment/2026/dec/29/fire-victoria-south-australia-catastrophic-danger-hot-windy-conditions)** — The Guardian
-3. **[Serbia's student-led movement declares victory in presidential election](https://www.bbc.co.uk/news/articles/cw2447qzr0vro)** — BBC World
-4. **[Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles](https://www.bbc.co.uk/news/articles/cx2447z85m8do)** — BBC World
-5. **[Japan executes man who stabbed 19 people in a care home](https://www.bbc.co.uk/news/articles/cv5yyewknr3go)** — BBC World
-6. **[Organisers detained after 21 die at Tiakola concert crush in Cameroon](https://www.bbc.co.uk/news/articles/c3n0019vj08do)** — BBC World
+1. `Hot Topic` **[US isolated as UN security council members condemn attack on Cuba](https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump)** — The Guardian
+2. **[Astronauts restore ISS functionality on third spacewalk to repair station’s cooling system](https://www.theguardian.com/science/2026/dec/29/international-space-station-repairs-spacewalk)** — The Guardian
+3. **[Trump likely violating constitution with Truth Social posts fed to Wall Street, judge finds](https://www.theguardian.com/us-news/2026/dec/29/trump-judge-truth-social-wall-street)** — The Guardian
+4. **[Australian writer who won multiple literary prizes in his debut year accused of wholesale use of generative AI](https://www.theguardian.com/technology/2026/dec/30/australian-writer-who-won-multiple-literary-prizes-in-his-debut-year-accused-of-wholesale-use-of-generative-ai)** — The Guardian
+5. **[Hawaii volcano breaks record with 59th eruption since 2024](https://www.bbc.co.uk/news/videos/cjy55nglq72vo)** — BBC World
 
 ---
 
-## 1. US ‘may go all the way’ says Trump as world leaders condemn strikes on Cuba
+## 1. US isolated as UN security council members condemn attack on Cuba
 
 **🔥 Hot Topic** · *Conflict*
 
-Source: [The Guardian](https://www.theguardian.com/world/2026/dec/28/cuba-president-miguel-diaz-canel-accuses-us-unjustified-attack-world-leaders-condemn-strike) · 🕒 2026-12-28T21:19:24+00:00 · ⏱️ 2 min read
+Source: [The Guardian](https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump) · 🕒 2026-12-29T21:44:29+00:00 · ⏱️ 2 min read
 
-> **TL;DR:** US President Donald Trump has warned that the US "may go all the way" following airstrikes on a naval shipyard in Havana.
-
-**Why it matters**
-
-The military action represents a dramatic escalation in US-Cuba relations and signals a possible attempt to topple the island's communist government. The unilateral strikes have sparked widespread international criticism and protests, raising fears of broader geopolitical instability.
-
-**Key Context**
-
-- President Trump claimed the strikes targeted drone and missile programs and declared that all options remain on the table.
-- Governments around the world, including Australia and European nations, have expressed concern or outright condemnation over the breach of international law.
-- Witnesses in Havana reported hearing explosions and seeing drones during the overnight assault.
-
-[Read Original Article ↗](https://www.theguardian.com/world/2026/dec/28/cuba-president-miguel-diaz-canel-accuses-us-unjustified-attack-world-leaders-condemn-strike)
-
----
-
-## 2. Catastrophic fire danger in Victoria and South Australia as Melbourne forecast to hit 41C
-
-**🔥 Hot Topic** · *Environment*
-
-Source: [The Guardian](https://www.theguardian.com/environment/2026/dec/29/fire-victoria-south-australia-catastrophic-danger-hot-windy-conditions) · 🕒 2026-12-28T22:54:30+00:00 · ⏱️ 2 min read
-
-> **TL;DR:** Victoria and South Australia are facing catastrophic fire danger as temperatures in Melbourne are forecast to soar to 41 degrees Celsius.
+> **TL;DR:** The United States faced diplomatic isolation at an emergency UN Security Council meeting where members condemned the strikes on Cuba as a breach of international law.
 
 **Why it matters**
 
-Extreme weather conditions, dry air, and high fuel loads have prompted total fire bans, the closure of national parks, and the deployment of specialized firefighting aircraft. These severe conditions pose an immediate threat to life and property across the region.
+The military action against Havana marks a sharp escalation in a decades-long rivalry, drawing severe international condemnation from allies and adversaries alike. The lack of a clear justification has left the US diplomatically isolated and triggered intense political friction at home.
 
 **Key Context**
 
-- A total fire ban is currently in place across the affected regions.
-- Transport services have been cancelled and national parks closed as authorities prepare for extreme hazards along the state borders.
+- An emergency meeting of the UN Security Council featured widespread denunciations of the US bombing of a Havana naval shipyard.
+- UN Secretary-General António Guterres accused the US of violating international law.
+- Incoming Democratic congressional leaders and several conservative personalities have questioned the rationale and clarity behind the military action.
 
-[Read Original Article ↗](https://www.theguardian.com/environment/2026/dec/29/fire-victoria-south-australia-catastrophic-danger-hot-windy-conditions)
+[Read Original Article ↗](https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump)
 
 ---
 
-## 3. Serbia's student-led movement declares victory in presidential election
+## 2. Astronauts restore ISS functionality on third spacewalk to repair station’s cooling system
+
+*Science*
+
+Source: [The Guardian](https://www.theguardian.com/science/2026/dec/29/international-space-station-repairs-spacewalk) · 🕒 2026-12-29T21:03:34+00:00 · ⏱️ 1 min read
+
+> **TL;DR:** Astronauts successfully finished repairs on the International Space Station's cooling system during a final six-hour spacewalk.
+
+**Why it matters**
+
+Maintaining the space station's external cooling loops is critical to ensuring the continuous habitation and operational safety of the orbiting laboratory. This successful mission fully restores functionality to the station's systems.
+
+**Key Context**
+
+- NASA astronaut Anil Menon and Canadian Space Agency astronaut Joshua Kutryk completed a six-hour and 27-minute spacewalk.
+- The operation was the third and final spacewalk dedicated to fixing one of the ISS's two external cooling loops.
+
+[Read Original Article ↗](https://www.theguardian.com/science/2026/dec/29/international-space-station-repairs-spacewalk)
+
+---
+
+## 3. Trump likely violating constitution with Truth Social posts fed to Wall Street, judge finds
 
 *Politics*
 
-Source: [BBC World](https://www.bbc.co.uk/news/articles/cw2447qzr0vro) · 🕒 2026-12-28T03:10:33+00:00 · ⏱️ 2 min read
+Source: [The Guardian](https://www.theguardian.com/us-news/2026/dec/29/trump-judge-truth-social-wall-street) · 🕒 2026-12-29T21:59:52+00:00 · ⏱️ 2 min read
 
-> **TL;DR:** Serbia's student-led movement has declared victory in the presidential election after securing a vast majority of the vote.
-
-**Why it matters**
-
-The surprising electoral breakthrough by a student-led platform marks a massive shift in local politics. Preliminary data indicates a landslide win that could fundamentally alter Serbia's political landscape.
-
-**Key Context**
-
-- Candidate Radomir Saičić secured 83.7% of the vote according to preliminary data from pollster CRTA.
-- The movement organized entirely around student-led initiatives leading up to the election.
-
-[Read Original Article ↗](https://www.bbc.co.uk/news/articles/cw2447qzr0vro)
-
----
-
-## 4. Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles
-
-*Conflict*
-
-Source: [BBC World](https://www.bbc.co.uk/news/articles/cx2447z85m8do) · 🕒 2026-12-27T23:05:52+00:00 · ⏱️ 1 min read
-
-> **TL;DR:** Ukrainian leadership has celebrated a successful strike inside Russia utilizing exclusively home-made ballistic and cruise missiles.
+> **TL;DR:** A federal judge found that Donald Trump is likely violating the constitution by letting Wall Street firms pay for early access to his Truth Social posts.
 
 **Why it matters**
 
-Achieving operational capability for domestic long-range missiles represents a significant milestone for Ukraine's defense industry. It reduces reliance on foreign military supplies for strategic counter-offensives.
+Allowing select financial firms to receive market-moving statements prior to the general public raises serious legal and ethical questions regarding fair market access and executive power. The ruling highlights ongoing scrutiny over the intersection of modern social media communication and presidential transparency.
 
 **Key Context**
 
-- President Zelensky hailed the milestone as fulfillment of the goal to deploy home-made missiles before the end of the year.
+- Judge J. Paul Oetken issued a written ruling stating the service gives firms an unfair advantage with market-moving information.
+- The arrangement lets Wall Street firms pay $100,000 a month for quicker updates.
 
-[Read Original Article ↗](https://www.bbc.co.uk/news/articles/cx2447z85m8do)
+[Read Original Article ↗](https://www.theguardian.com/us-news/2026/dec/29/trump-judge-truth-social-wall-street)
 
 ---
 
-## 5. Japan executes man who stabbed 19 people in a care home
+## 4. Australian writer who won multiple literary prizes in his debut year accused of wholesale use of generative AI
 
-*Crime*
+*Culture*
 
-Source: [BBC World](https://www.bbc.co.uk/news/articles/cv5yyewknr3go) · 🕒 2026-12-28T07:15:27+00:00 · ⏱️ 1 min read
+Source: [The Guardian](https://www.theguardian.com/technology/2026/dec/30/australian-writer-who-won-multiple-literary-prizes-in-his-debut-year-accused-of-wholesale-use-of-generative-ai) · 🕒 2026-12-29T22:09:49+00:00 · ⏱️ 2 min read
 
-> **TL;DR:** Japan has carried out the execution of two inmates, including a man convicted of a mass stabbing at a care home.
+> **TL;DR:** An Australian writer who won multiple literary awards in his debut year has been accused of using generative AI to produce his work.
 
 **Why it matters**
 
-Capital punishment remains a point of intense public and international debate in Japan, particularly regarding cases involving historic mass casualties. The execution closes a chapter on one of the country's worst postwar mass killings.
+This controversy highlights the growing friction and ethical debates surrounding artificial intelligence in creative arts and traditional literature prizes. As AI tools advance, literary institutions face new challenges in authenticating authorship.
 
 **Key Context**
 
-- One of the executed men was jailed for stabbing 19 people in a care home during one of Japan's deadliest mass attacks.
+- Kailum Graves won at least eight awards in 2026 for poetry and prose despite having published no literary works prior to this year.
+- Some prize-givers have expressed serious concerns, though Graves has denied utilizing generative AI.
 
-[Read Original Article ↗](https://www.bbc.co.uk/news/articles/cv5yyewknr3go)
+[Read Original Article ↗](https://www.theguardian.com/technology/2026/dec/30/australian-writer-who-won-multiple-literary-prizes-in-his-debut-year-accused-of-wholesale-use-of-generative-ai)
 
 ---
 
-## 6. Organisers detained after 21 die at Tiakola concert crush in Cameroon
+## 5. Hawaii volcano breaks record with 59th eruption since 2024
 
-*News*
+*Science*
 
-Source: [BBC World](https://www.bbc.co.uk/news/articles/c3n0019vj08do) · 🕒 2026-12-28T01:13:42+00:00 · ⏱️ 1 min read
+Source: [BBC World](https://www.bbc.co.uk/news/videos/cjy55nglq72vo) · 🕒 2026-12-29T17:48:33+00:00 · ⏱️ 1 min read
 
-> **TL;DR:** Organisers have been detained in Cameroon following a deadly concert crush that left 21 people dead.
+> **TL;DR:** Hawaii's Kilauea volcano erupted for the 59th time since 2024, breaking a modern record.
 
 **Why it matters**
 
-The tragedy highlights severe crowd management and safety failures at large public events. Government officials noted that the venue was heavily overcrowded beyond its permitted capacity.
+Frequent volcanic activity on Hawaii's Big Island continues to draw scientific interest and shapes local monitoring efforts for natural hazards. The short-lived lava fountains demonstrate the ongoing active phase of the region.
 
 **Key Context**
 
-- The incident occurred at the Ngoa-Ekelle military stadium during a performance by artist Tiakola.
-- Far more concertgoers arrived than the venue had capacity to hold.
+- The Kilauea volcano erupted on December 28, with lava fountains lasting roughly two hours.
+- This marks the 59th recorded eruption for the volcano since 2024.
 
-[Read Original Article ↗](https://www.bbc.co.uk/news/articles/c3n0019vj08do)
+[Read Original Article ↗](https://www.bbc.co.uk/news/videos/cjy55nglq72vo)
 
 ---
 
-*Curated from international news RSS feeds for 2026-12-29. Generated at `2026-12-28T23:05:43Z`.*
+*Curated from international news RSS feeds for 2026-12-30. Generated at `2026-12-29T22:59:00Z`.*

@@ -1,141 +1,61 @@
 {
-  "date": "2026-12-29",
-  "display_date": "Tuesday, December 29",
-  "generated_at": "2026-12-28T23:05:43Z",
+  "date": "2026-12-30",
+  "display_date": "Wednesday, December 30",
+  "generated_at": "2026-12-29T22:59:00Z",
   "lang": "ja",
   "source_type": "rss",
   "status": "ok",
   "greeting": "おはようございます",
   "subtitle": "今日の日本の主要ニュース",
-  "hot_theme_summary": "千葉市での無理心中とみられる死亡事件や、暴力団の動向、PTAや相続・お年玉といった身近な社会課題に関するニュースが注目を集めました。",
+  "hot_theme_summary": "本日は、日銀の追加利上げに伴う経済動向、少子化政策の現状、そして各地で深刻化するAIデータセンター建設を巡る住民運動など、社会と経済の重要課題に関するニュースが注目を集めています。",
   "stories": [
     {
-      "id": 130516754591509,
+      "id": 73401128983459,
       "rank": 1,
-      "title": "住宅で4人死亡、心中か 千葉市、浴室に練炭(共同通信)",
-      "url": "https://news.yahoo.co.jp/articles/2df887e6b4e73e04f401bd923b10fa9731a557e7?source=rss",
+      "title": "「第3子に1000万円政策」に疑問の声も...。60年後に人口半減予想の日本の少子化に有効策はある？(週プレNEWS)",
+      "url": "https://news.yahoo.co.jp/articles/e67306c97adda882d993752bf6504fcd9b5c74b7?source=rss",
       "domain": "news.yahoo.co.jp",
       "hn_url": "",
       "points": 0,
       "comments_count": 0,
       "is_rising": false,
-      "reading_time_min": 1,
+      "reading_time_min": 2,
       "category": "社会",
       "is_hot": true,
       "is_advanced": false,
       "labels": [
         "Hot Topic"
       ],
-      "tldr": "千葉市中央区の住宅の浴室で、30代の男女と幼児2人の計4人が死亡しているのが見つかり、県警が無理心中の可能性があるとみて調べています。",
-      "why_it_matters": "住宅の浴室から練炭が見つかっており、幼い子供を含む家族4人が亡くなるという痛ましい事件となりました。警察が当時の状況や経緯を詳しく調べています。",
+      "tldr": "2025年の日本の出生数は67万1270人となり、統計開始以来10年連続で最少を更新しました。",
+      "why_it_matters": "少子化が急速に進行する中、「第3子に1000万円政策」などの対策案への疑問や議論が活発になっています。約60年後に人口半減が予想される日本において、実効性のある少子化対策の構築が急務となっています。",
       "hn_takeaways": [
-        "千葉市中央区の住宅の浴室で4人の遺体が発見された。",
-        "現場の状況から、無理心中を図った可能性が高いとみられている。"
+        "2025年の出生数は前年から減少して67万人台となりました。",
+        "長期的な人口減少を食い止めるための有効な政策をめぐり、多様な視点から議論が続いています。"
       ],
       "jargon_buster": [],
       "lang": "ja",
       "source_type": "rss",
       "source_name": "Yahoo!ニュース 国内",
-      "published_at_iso": "2026-12-28T22:43:14+00:00",
+      "published_at_iso": "2026-12-29T22:42:31+00:00",
       "translations": {
         "en": {
-          "title": "Four Found Dead in House, Suspected Murder-Suicide in Chiba City, Charcoal Found in Bathroom (Kyodo News)",
+          "title": "Doubts Raised Over '10 Million Yen for the Third Child' Policy... Are There Effective Solutions for Japan's Declining Birthrate, with Population Projected to Halve in 60 Years? (Shuurebi NEWS)",
           "category": "Society",
-          "tldr": "A man and woman in their 30s and two young children were found dead in the bathroom of a house in Chuo Ward, Chiba City, prompting the prefectural police to investigate the possibility of a murder-suicide.",
-          "why_it_matters": "With charcoal briquettes found in the home's bathroom, it marks a tragic incident resulting in the deaths of a family of four, including young children. Police are closely investigating the circumstances and background leading up to the event.",
+          "tldr": "Japan's number of births in 2025 dropped to 671,270, marking the lowest on record for the tenth consecutive year.",
+          "why_it_matters": "Amid the rapid decline in the birthrate, skepticism and discussions regarding policy proposals such as the '10 million yen for the third child' subsidy are intensifying. In Japan, where the population is projected to halve in about 60 years, establishing effective measures against the declining birthrate has become an urgent priority.",
           "hn_takeaways": [
-            "Four bodies were discovered in the bathroom of a residence in Chuo Ward, Chiba City.",
-            "Based on conditions at the scene, it is widely suspected to have been a murder-suicide."
+            "The number of births in 2025 decreased from the previous year, falling into the 670,000 range.",
+            "Discussions from diverse perspectives continue regarding effective policies to curb long-term population decline."
           ],
           "jargon_buster": []
         }
       }
     },
     {
-      "id": 262346543441554,
+      "id": 188742620766174,
       "rank": 2,
-      "title": "PTA会費で茶菓子代13万円 卒業証書や花の経費も「慣例」で…“使いたい放題”の領収書に保護者憤り(CBCテレビ)",
-      "url": "https://news.yahoo.co.jp/articles/ad3e05dfa93eb4bd27f12a88643b3ddece97eb6e?source=rss",
-      "domain": "news.yahoo.co.jp",
-      "hn_url": "",
-      "points": 0,
-      "comments_count": 0,
-      "is_rising": false,
-      "reading_time_min": 1,
-      "category": "社会",
-      "is_hot": false,
-      "is_advanced": false,
-      "labels": [],
-      "tldr": "PTA会費から茶菓子代や卒業関連の経費などが支出されていたことが発覚し、保護者から不満の声が上がっています。",
-      "why_it_matters": "学校行事における慣例的な支出やPTAの運営のあり方について、透明性の確保や加入の是非を含めた議論が改めて求められています。",
-      "hn_takeaways": [
-        "茶菓子代13万円などがPTA会費から支出されていた。",
-        "「慣例」として使われてきた領収書の内容に保護者から疑問の声が出ている。"
-      ],
-      "jargon_buster": [],
-      "lang": "ja",
-      "source_type": "rss",
-      "source_name": "Yahoo!ニュース 国内",
-      "published_at_iso": "2026-12-28T23:00:34+00:00",
-      "translations": {
-        "en": {
-          "title": "130,000 Yen in PTA Dues Spent on Tea and Sweets, Along with Graduation Certificates and Flower Costs Under \"Custom\"... Parents Outraged by \"Blank Check\" Receipts (CBC Television)",
-          "category": "Society",
-          "tldr": "It was discovered that PTA membership fees were being used to pay for items such as tea and sweets and graduation-related expenses, sparking complaints from parents.",
-          "why_it_matters": "This has reignited discussions on the necessity of ensuring transparency and rethinking participation and traditional spending practices for school events and PTA operations.",
-          "hn_takeaways": [
-            "Approximately 130,000 yen for tea and snacks was paid out of PTA membership dues.",
-            "Parents have raised questions over the contents of receipts that have been justified under the name of \"custom.\""
-          ],
-          "jargon_buster": []
-        }
-      }
-    },
-    {
-      "id": 71191860501993,
-      "rank": 3,
-      "title": "お年玉の相場はいくら？ 最新の調査結果からみる「現代のお年玉事情」 拡大する「キャッシュレスお年玉」の傾向は(中京テレビＮＥＷＳ)",
-      "url": "https://news.yahoo.co.jp/articles/5c57bf0e268637022f3adf01f3eb77844da1e284?source=rss",
-      "domain": "news.yahoo.co.jp",
-      "hn_url": "",
-      "points": 0,
-      "comments_count": 0,
-      "is_rising": false,
-      "reading_time_min": 1,
-      "category": "社会",
-      "is_hot": false,
-      "is_advanced": false,
-      "labels": [],
-      "tldr": "お年玉の相場や最新の金額設定に関する調査結果から、近年広がりを見せるキャッシュレスお年玉の傾向などが注目されています。",
-      "why_it_matters": "お正月の定番行事であるお年玉ですが、時代とともに金額の相場や渡し方のスタイルが変化していることが示されています。",
-      "hn_takeaways": [
-        "いくら渡すべきか悩む家庭が多い中、お年玉事情の最新動向が報じられている。",
-        "デジタル化に伴い「キャッシュレスお年玉」の傾向も拡大しつつある。"
-      ],
-      "jargon_buster": [],
-      "lang": "ja",
-      "source_type": "rss",
-      "source_name": "Yahoo!ニュース 国内",
-      "published_at_iso": "2026-12-28T23:00:00+00:00",
-      "translations": {
-        "en": {
-          "title": "What is the Going Rate for New Year's Money? Modern Trends Seen in Latest Survey Results, Including the Expansion of \"Cashless Otoshidama\" (Chukyo TV NEWS)",
-          "category": "Society",
-          "tldr": "Survey results regarding typical amounts and recent trends for New Year's monetary gifts (otoshidama) have highlighted a growing shift toward cashless methods in recent years.",
-          "why_it_matters": "While giving otoshidama is a staple New Year tradition, the data demonstrates that typical amounts and gifting styles are evolving along with the times.",
-          "hn_takeaways": [
-            "Amid concerns among families over how much to give, the latest trends in otoshidama practices are being reported.",
-            "Alongside digitalization, the trend of \"cashless otoshidama\" is expanding."
-          ],
-          "jargon_buster": []
-        }
-      }
-    },
-    {
-      "id": 74265401490872,
-      "rank": 4,
-      "title": "「形見のロレックスを売っただけなのに…」〈年金月9万円・71歳父〉の死後、実家の大掃除で発覚した「2,000万円の借金」…相続放棄を阻む「単純承認」の落とし穴(THE GOLD ONLINE（ゴールドオンライン）)",
-      "url": "https://news.yahoo.co.jp/articles/1c36abdd8d1e64a47ff09cd70910b823e1e3c001?source=rss",
+      "title": "実質GDP成長率がマイナスなのに「利上げ」を加速する日銀の“謎理論”(ダイヤモンド・オンライン)",
+      "url": "https://news.yahoo.co.jp/articles/9cddfa1639c2d6ecfe8c97b3f5aa02a810df1949?source=rss",
       "domain": "news.yahoo.co.jp",
       "hn_url": "",
       "points": 0,
@@ -148,85 +68,175 @@
       "labels": [
         "Hot Topic"
       ],
-      "tldr": "親の死後に財産調査を終える前に形見の時計を売却したことがきっかけとなり、「単純承認」とみなされ多額の借金を背負う事例が紹介されています。",
-      "why_it_matters": "相続手続きでは、故人の遺品整理や財産の処分方法を誤ると、相続放棄ができなくなるリスクがあるため注意が必要です。",
+      "tldr": "日本銀行は12月の金融政策決定会合で追加利上げを決定し、政策金利は約30年ぶりの水準となる1.50％に達しました。",
+      "why_it_matters": "実質GDP成長率がマイナス圏にある中でも利上げを加速させる日銀の方針に対し、市場や経済の専門家の間から議論や疑問の声が上がっています。今後の金利上昇が国内の家計や企業活動にどのような影響を及ぼすか注目されます。",
       "hn_takeaways": [
-        "遺品を処分することで「単純承認」が成立し、借金の相続放棄が難しくなるケースがある。",
-        "相続が発生した際は、安易な財産の処分を避けることが重要である。"
+        "今年6月以降、日銀は3カ月に1回のペースで利上げを加速させています。",
+        "政策金利は1.50％に達し、約30年ぶりの高水準となっています。"
       ],
       "jargon_buster": [
         {
-          "term": "単純承認",
-          "meaning": "相続人が被相続人の権利や義務を無条件で完全に受け継ぐこと。プラスの財産だけでなく借金などのマイナスの財産もすべて引き継ぐことになる。"
+          "term": "金融政策決定会合",
+          "meaning": "日本銀行が金融政策の方向性を決定するために開催する最高意思決定機関の会議。"
         }
       ],
       "lang": "ja",
       "source_type": "rss",
       "source_name": "Yahoo!ニュース 経済",
-      "published_at_iso": "2026-12-28T23:00:37+00:00",
+      "published_at_iso": "2026-12-29T22:42:17+00:00",
       "translations": {
         "en": {
-          "title": "\"I Just Sold My Keepsake Rolex...\" 20 Million Yen in Debt Discovered During Housecleaning After the Death of a 71-Year-Old Father Living on a 90,000 Yen Monthly Pension... The Pitfall of \"Simple Acceptance\" That Blocks Renunciation of Inheritance (THE GOLD ONLINE)",
+          "title": "The Bank of Japan's 'Mysterious Logic' Accelerating 'Rate Hikes' Despite Negative Real GDP Growth (Diamond Online)",
           "category": "Economy",
-          "tldr": "An instance was introduced where selling a keepsake watch before completing property investigations following a parent's death was treated as \"simple acceptance,\" saddling the individual with massive debts.",
-          "why_it_matters": "In inheritance procedures, mistakenly disposing of a deceased person's belongings or assets runs the risk of forfeiting the right to renounce an inheritance, requiring caution.",
+          "tldr": "At its December monetary policy meeting, the Bank of Japan decided on an additional interest rate hike, bringing the policy interest rate to 1.50%, a level not seen in about 30 years.",
+          "why_it_matters": "The Bank of Japan's policy to accelerate interest rate hikes even while real GDP growth remains in negative territory has sparked debate and skepticism among markets and economic experts. Attention is focused on how future interest rate increases will impact domestic household finances and corporate activities.",
           "hn_takeaways": [
-            "Disposing of mementos can establish \"simple acceptance,\" making it difficult to renounce debt inheritance.",
-            "It is crucial to avoid casual disposal of assets when an inheritance opens."
+            "Since June of this year, the Bank of Japan has accelerated rate hikes at a pace of once every three months.",
+            "The policy interest rate has reached 1.50%, marking its highest level in approximately 30 years."
           ],
           "jargon_buster": [
             {
-              "term": "Simple Acceptance",
-              "meaning": "An heir unconditionally and fully assumes the rights and obligations of the decedent, taking over all assets as well as liabilities such as debts."
+              "term": "Monetary Policy Meeting",
+              "meaning": "The highest decision-making body meeting held by the Bank of Japan to determine the direction of monetary policy."
             }
           ]
         }
       }
     },
     {
-      "id": 7405704498549,
-      "rank": 5,
-      "title": "名古屋市立大学に中高一貫の「中等教育学校」設置へ 2029年4月の開校目指す 公立大学に中等教育学校設置は全国初(CBCテレビ)",
-      "url": "https://news.yahoo.co.jp/articles/ea33ec51fa8ad36acfa10f908290d71a2c261418?source=rss",
+      "id": 203882915706436,
+      "rank": 3,
+      "title": "全国で火を噴くAIデータセンター「ドミノ訴訟」最前線！ 反対署名も調停も無視され、国は縦割りで機能不全。各地の住民運動がついに臨界点へ!! 外資事業者と直接対決!!(週プレNEWS)",
+      "url": "https://news.yahoo.co.jp/articles/94bbf27df8da7ca6a90907b995abf93cdb5b3b95?source=rss",
+      "domain": "news.yahoo.co.jp",
+      "hn_url": "",
+      "points": 0,
+      "comments_count": 0,
+      "is_rising": false,
+      "reading_time_min": 2,
+      "category": "社会",
+      "is_hot": false,
+      "is_advanced": false,
+      "labels": [],
+      "tldr": "規制の緩さや需要の高まりを背景に、外資系の巨大AIデータセンターが日本全国で相次ぎ計画され、住民との摩擦や訴訟に発展しています。",
+      "why_it_matters": "反対署名や行政の縦割り行政による対応の遅れから、住民運動がついに臨界点に達しています。地域住民の生活環境の保全と、急拡大するデジタルインフラ整備のバランスをどう取るかが大きな社会問題となっています。",
+      "hn_takeaways": [
+        "欧米での規制強化を受け、日本へ外資系データセンターの進出が相次いでいます。",
+        "行政の縦割りによる機能不全や、反対運動による住民と事業者の司法闘争が各地で起きています。"
+      ],
+      "jargon_buster": [],
+      "lang": "ja",
+      "source_type": "rss",
+      "source_name": "Yahoo!ニュース 国内",
+      "published_at_iso": "2026-12-29T22:11:57+00:00",
+      "translations": {
+        "en": {
+          "title": "The Frontline of AI Data Center 'Domino Lawsuits' Igniting Across the Country! Opposition Signatures and Mediation Ignored While Government Silos Cause Functional Failure. Resident Movements in Various Regions Finally Reach a Critical Point!! Direct Showdown with Foreign Operators!! (Shuurebi NEWS)",
+          "category": "Society",
+          "tldr": "Against the backdrop of relaxed regulations and surging demand, massive foreign-backed AI data centers are being planned one after another across Japan, developing into disputes and lawsuits with local residents.",
+          "why_it_matters": "Due to ignored opposition petitions and delayed responses caused by bureaucratic administrative silos, resident movements have finally reached a critical point. Balancing the preservation of local residents' living environments with the rapid expansion of digital infrastructure development has become a major social issue.",
+          "hn_takeaways": [
+            "Following tighter regulations in Europe and North America, foreign-backed data centers are entering the Japanese market one after another.",
+            "Administrative dysfunction caused by bureaucratic silos and judicial battles between residents and operators resulting from opposition movements are occurring in various regions."
+          ],
+          "jargon_buster": []
+        }
+      }
+    },
+    {
+      "id": 157750013565094,
+      "rank": 4,
+      "title": "家計の金融資産は2522兆円で6期連続増加 現預金比率は44％台まで低下(MONEY PLUS)",
+      "url": "https://news.yahoo.co.jp/articles/d48ea62a3e26fee67042c3f2b0cee980d02d31c1?source=rss",
       "domain": "news.yahoo.co.jp",
       "hn_url": "",
       "points": 0,
       "comments_count": 0,
       "is_rising": false,
       "reading_time_min": 1,
-      "category": "社会",
+      "category": "経済",
       "is_hot": false,
       "is_advanced": false,
       "labels": [],
-      "tldr": "名古屋市は2029年4月に名古屋市立大学へ中高一貫の中等教育学校を設置する方針を固めました。",
-      "why_it_matters": "公立大学に中等教育学校が設置されるのは全国初であり、今後の新たな教育モデルとして注目されます。",
+      "tldr": "2026年9月期の資金循環統計によると、家計が保有する金融資産総額は2522兆円となり、6期連続で増加しました。",
+      "why_it_matters": "家計の金融資産が過去最高水準を更新する一方で、現預金比率は44％台まで低下するなど、資産の持ち方に変化の兆しが見られます。今後のマクロ経済や個人の資産形成のトレンドを読み解く重要な指標となります。",
       "hn_takeaways": [
-        "名古屋市立大学に中等教育学校の設置が目指されている。",
-        "公立大学による中等教育学校の設置は全国で初めての試み。"
+        "家計金融資産の総額は2522兆1927億円を記録しました。",
+        "現預金比率が低下傾向にあるなど、資産の配分に動きが出ています。"
       ],
       "jargon_buster": [],
       "lang": "ja",
       "source_type": "rss",
-      "source_name": "Yahoo!ニュース 国内",
-      "published_at_iso": "2026-12-28T22:24:18+00:00",
+      "source_name": "Yahoo!ニュース 経済",
+      "published_at_iso": "2026-12-29T22:30:12+00:00",
       "translations": {
         "en": {
-          "title": "Nagoya City University Plans to Establish Integrated Junior and Senior High Secondary School, Targeting April 2029 Opening—First Public University in Japan to Establish a Secondary School (CBC Television)",
-          "category": "Society",
-          "tldr": "The city of Nagoya has finalized a policy to establish an integrated junior and senior high secondary school at Nagoya City University by April 2029.",
-          "why_it_matters": "This marks the first time nationwide for a public university to establish a secondary school, drawing attention as a novel educational model for the future.",
+          "title": "Household Financial Assets Reach 2,522 Trillion Yen, Increasing for the Sixth Consecutive Quarter While Cash and Deposit Ratio Falls to the 44% Range (MONEY PLUS)",
+          "category": "Economy",
+          "tldr": "According to the Flow of Funds Accounts statistics for the period ending September 2026, the total financial assets held by households reached 2,522 trillion yen, marking an increase for the sixth consecutive quarter.",
+          "why_it_matters": "While household financial assets have updated record highs, the cash and deposit ratio has declined to the 44% range, signaling shifts in how assets are held. This serves as an important indicator for interpreting future macroeconomic and personal asset-building trends.",
           "hn_takeaways": [
-            "Plans are underway to establish a secondary school at Nagoya City University.",
-            "This is the first nationwide initiative of its kind by a public university."
+            "The total amount of household financial assets recorded 2,522,192.7 billion yen.",
+            "Changes are emerging in asset allocation, such as a downward trend in the cash and deposit ratio."
           ],
           "jargon_buster": []
+        }
+      }
+    },
+    {
+      "id": 183318471224683,
+      "rank": 5,
+      "title": "【スクープ】実名告発「藏内勇夫前議長と地元産廃業者の不適切な関係すべて話します」(FRIDAY)",
+      "url": "https://news.yahoo.co.jp/articles/e6d23258ef77622688d0a9e461154de9a35b3fe1?source=rss",
+      "domain": "news.yahoo.co.jp",
+      "hn_url": "",
+      "points": 0,
+      "comments_count": 0,
+      "is_rising": false,
+      "reading_time_min": 2,
+      "category": "社会",
+      "is_hot": false,
+      "is_advanced": false,
+      "labels": [],
+      "tldr": "2026年8月に議員辞職した藏内勇夫・前福岡県議会議長を巡り、地元産廃業者との不適切な関係についての実名告発や百条委員会の証人尋問が報じられています。",
+      "why_it_matters": "地方議会の重鎮と特定の業者との関係性や金銭授受の有無は、地方自治の透明性や政治倫理に関わる重大な問題です。公職者の責任と説明責任のあり方について、改めて厳しい目が向けられています。",
+      "hn_takeaways": [
+        "藏内前議長は同年12月に百条委員会の証人尋問に立ちました。",
+        "地元産廃業者との関係性を巡り、さまざまな疑惑や証言が取り沙汰されています。"
+      ],
+      "jargon_buster": [
+        {
+          "term": "百条委員会",
+          "meaning": "地方自治法に基づいて地方議会が特定の事項を調査するために設置する特別委員会。"
+        }
+      ],
+      "lang": "ja",
+      "source_type": "rss",
+      "source_name": "Yahoo!ニュース 国内",
+      "published_at_iso": "2026-12-29T22:00:43+00:00",
+      "translations": {
+        "en": {
+          "title": "[Scoop] Named Whistleblowing: 'I Will Tell You Everything About the Inappropriate Relationship Between Former Assembly Speaker Isao藏内 and Local Industrial Waste Operators' (FRIDAY)",
+          "category": "Society",
+          "tldr": "Regarding former Fukuoka Prefectural Assembly Speaker Isao Kurauchi, who resigned as a lawmaker in August 2026, named whistleblowing and witness interrogation by a special investigation committee regarding inappropriate relationships with local industrial waste operators have been reported.",
+          "why_it_matters": "The relationship between key figures in local assemblies and specific operators, as well as the presence or absence of financial exchanges, are critical issues concerning the transparency of local government and political ethics. Severe scrutiny is once again directed toward the accountability and responsibilities of public officials.",
+          "hn_takeaways": [
+            "Former Speaker Kurauchi stood for witness interrogation by the special investigation committee in December of that year.",
+            "Various suspicions and testimonies regarding his relationship with local industrial waste operators have been raised."
+          ],
+          "jargon_buster": [
+            {
+              "term": "Special Investigation Committee",
+              "meaning": "A special committee established by a local assembly under the Local Autonomy Act to investigate specific matters."
+            }
+          ]
         }
       }
     }
   ],
   "translations": {
     "en": {
-      "hot_theme_summary": "News focused on domestic social issues gained attention, including an apparent parent-child murder-suicide in Chiba City, yakuza trends, and everyday matters such as PTA finances, inheritances, and New Year monetary gifts."
+      "hot_theme_summary": "Today, news regarding important social and economic issues is attracting attention, including economic trends accompanying the Bank of Japan's additional rate hikes, the current state of policies to address the declining birthrate, and resident movements surrounding the construction of AI data centers that are intensifying across various regions."
     }
   }
 }
