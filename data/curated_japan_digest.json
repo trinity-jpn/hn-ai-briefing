@@ -1,61 +1,61 @@
 {
-  "date": "2026-12-30",
-  "display_date": "Wednesday, December 30",
-  "generated_at": "2026-12-29T22:59:00Z",
+  "date": "2026-12-31",
+  "display_date": "Thursday, December 31",
+  "generated_at": "2026-12-30T23:42:54Z",
   "lang": "ja",
   "source_type": "rss",
   "status": "ok",
   "greeting": "おはようございます",
   "subtitle": "今日の日本の主要ニュース",
-  "hot_theme_summary": "本日は、日銀の追加利上げに伴う経済動向、少子化政策の現状、そして各地で深刻化するAIデータセンター建設を巡る住民運動など、社会と経済の重要課題に関するニュースが注目を集めています。",
+  "hot_theme_summary": "大晦日・年末年始の生活情報や気象警戒、企業の大型特損、年金・社会保障の未来など、幅広い社会・経済ニュースが注目されています。",
   "stories": [
     {
-      "id": 73401128983459,
+      "id": 134135214602444,
       "rank": 1,
-      "title": "「第3子に1000万円政策」に疑問の声も...。60年後に人口半減予想の日本の少子化に有効策はある？(週プレNEWS)",
-      "url": "https://news.yahoo.co.jp/articles/e67306c97adda882d993752bf6504fcd9b5c74b7?source=rss",
+      "title": "【動画】31日の天気 - 年越しは本降りの雨も 年始は日本海側中心に猛吹雪のおそれ（31日7時更新）(ウェザーマップ)",
+      "url": "https://news.yahoo.co.jp/articles/cec79bf14d4eceac1e6603ab9faf2df95ff92618?source=rss",
       "domain": "news.yahoo.co.jp",
       "hn_url": "",
       "points": 0,
       "comments_count": 0,
       "is_rising": false,
-      "reading_time_min": 2,
+      "reading_time_min": 1,
       "category": "社会",
       "is_hot": true,
       "is_advanced": false,
       "labels": [
         "Hot Topic"
       ],
-      "tldr": "2025年の日本の出生数は67万1270人となり、統計開始以来10年連続で最少を更新しました。",
-      "why_it_matters": "少子化が急速に進行する中、「第3子に1000万円政策」などの対策案への疑問や議論が活発になっています。約60年後に人口半減が予想される日本において、実効性のある少子化対策の構築が急務となっています。",
+      "tldr": "大晦日の本降りの雨や、年明けの日本海側を中心とした暴風・猛吹雪への警戒が呼びかけられています。",
+      "why_it_matters": "帰省や初詣などの移動が多い年末年始の時期において、交通機関への影響や路面状況の悪化に十分な注意が必要です。最新の気象情報を確認し、安全な行動を心がけましょう。",
       "hn_takeaways": [
-        "2025年の出生数は前年から減少して67万人台となりました。",
-        "長期的な人口減少を食い止めるための有効な政策をめぐり、多様な視点から議論が続いています。"
+        "大晦日は次第に雨が降り出し、本降りに変わる地域があります。",
+        "年始にかけては日本海側を中心に猛吹雪や暴風となるおそれがあります。"
       ],
       "jargon_buster": [],
       "lang": "ja",
       "source_type": "rss",
       "source_name": "Yahoo!ニュース 国内",
-      "published_at_iso": "2026-12-29T22:42:31+00:00",
+      "published_at_iso": "2026-12-30T23:00:00+00:00",
       "translations": {
         "en": {
-          "title": "Doubts Raised Over '10 Million Yen for the Third Child' Policy... Are There Effective Solutions for Japan's Declining Birthrate, with Population Projected to Halve in 60 Years? (Shuurebi NEWS)",
+          "title": "[Video] Dec 31 Weather - Steady rain expected for the New Year's countdown, potential for fierce blizzards mainly in the Sea of Japan side during early January (Updated at 7:00 AM on Dec 31)",
           "category": "Society",
-          "tldr": "Japan's number of births in 2025 dropped to 671,270, marking the lowest on record for the tenth consecutive year.",
-          "why_it_matters": "Amid the rapid decline in the birthrate, skepticism and discussions regarding policy proposals such as the '10 million yen for the third child' subsidy are intensifying. In Japan, where the population is projected to halve in about 60 years, establishing effective measures against the declining birthrate has become an urgent priority.",
+          "tldr": "Warnings have been issued for steady rain on New Year's Eve and the risk of gales and fierce blizzards centered around the Sea of Japan side as the New Year begins.",
+          "why_it_matters": "During the New Year holiday season when many people travel for homecomings or first shrine visits, careful attention is required regarding impacts on transportation and worsening road conditions. Check the latest weather information and act safely.",
           "hn_takeaways": [
-            "The number of births in 2025 decreased from the previous year, falling into the 670,000 range.",
-            "Discussions from diverse perspectives continue regarding effective policies to curb long-term population decline."
+            "Rain will gradually start falling on New Year's Eve, turning into steady rain in some regions.",
+            "There is a risk of fierce blizzards and gales mainly on the Sea of Japan side heading into the New Year."
           ],
           "jargon_buster": []
         }
       }
     },
     {
-      "id": 188742620766174,
+      "id": 252184202489265,
       "rank": 2,
-      "title": "実質GDP成長率がマイナスなのに「利上げ」を加速する日銀の“謎理論”(ダイヤモンド・オンライン)",
-      "url": "https://news.yahoo.co.jp/articles/9cddfa1639c2d6ecfe8c97b3f5aa02a810df1949?source=rss",
+      "title": "紀藤正樹弁護士「ちょっとびっくりなニュース」日本郵政が楽天株で718億円の特別損失(スポニチアネックス)",
+      "url": "https://news.yahoo.co.jp/articles/edc8c3263e02fdf1ee06dc6aaeba0c406f3a2515?source=rss",
       "domain": "news.yahoo.co.jp",
       "hn_url": "",
       "points": 0,
@@ -68,46 +68,96 @@
       "labels": [
         "Hot Topic"
       ],
-      "tldr": "日本銀行は12月の金融政策決定会合で追加利上げを決定し、政策金利は約30年ぶりの水準となる1.50％に達しました。",
-      "why_it_matters": "実質GDP成長率がマイナス圏にある中でも利上げを加速させる日銀の方針に対し、市場や経済の専門家の間から議論や疑問の声が上がっています。今後の金利上昇が国内の家計や企業活動にどのような影響を及ぼすか注目されます。",
+      "tldr": "日本郵政は、保有する楽天グループ株の下落に伴い、2026年4〜12月期連結決算で718億円の特別損失を計上すると発表しました。",
+      "why_it_matters": "大企業の巨額な株価下落による特損計上は、親会社の財務や今後の投資戦略に大きな影響を及ぼす可能性があります。市場関係者や投資家の間でも関心が集まっています。",
       "hn_takeaways": [
-        "今年6月以降、日銀は3カ月に1回のペースで利上げを加速させています。",
-        "政策金利は1.50％に達し、約30年ぶりの高水準となっています。"
+        "日本郵政が保有していた楽天グループ株の価値下落が背景にあります。",
+        "2026年4〜12月期の連結決算において特別損失として処理されます。"
       ],
       "jargon_buster": [
         {
-          "term": "金融政策決定会合",
-          "meaning": "日本銀行が金融政策の方向性を決定するために開催する最高意思決定機関の会議。"
+          "term": "特別損失",
+          "meaning": "企業の通常の営業活動以外の原因によって発生した、臨時の損失のこと。"
         }
       ],
       "lang": "ja",
       "source_type": "rss",
-      "source_name": "Yahoo!ニュース 経済",
-      "published_at_iso": "2026-12-29T22:42:17+00:00",
+      "source_name": "Yahoo!ニュース 国内",
+      "published_at_iso": "2026-12-30T23:34:33+00:00",
       "translations": {
         "en": {
-          "title": "The Bank of Japan's 'Mysterious Logic' Accelerating 'Rate Hikes' Despite Negative Real GDP Growth (Diamond Online)",
+          "title": "Lawyer Masaki Kito Calls It 'Quite Surprising News': Japan Post Posts 71.8 Billion Yen Extraordinary Loss on Rakuten Shares",
           "category": "Economy",
-          "tldr": "At its December monetary policy meeting, the Bank of Japan decided on an additional interest rate hike, bringing the policy interest rate to 1.50%, a level not seen in about 30 years.",
-          "why_it_matters": "The Bank of Japan's policy to accelerate interest rate hikes even while real GDP growth remains in negative territory has sparked debate and skepticism among markets and economic experts. Attention is focused on how future interest rate increases will impact domestic household finances and corporate activities.",
+          "tldr": "Japan Post announced it will record a 71.8 billion yen extraordinary loss in its consolidated financial results for the April-December 2026 period due to a drop in the value of Rakuten Group shares it holds.",
+          "why_it_matters": "Extraordinary losses resulting from major stock price declines at large corporations can significantly impact the parent company's finances and future investment strategies, drawing keen interest from market participants and investors.",
           "hn_takeaways": [
-            "Since June of this year, the Bank of Japan has accelerated rate hikes at a pace of once every three months.",
-            "The policy interest rate has reached 1.50%, marking its highest level in approximately 30 years."
+            "The background involves a decline in value of the Rakuten Group shares held by Japan Post.",
+            "It will be processed as an extraordinary loss in the consolidated financial results for the April-December 2026 period."
           ],
           "jargon_buster": [
             {
-              "term": "Monetary Policy Meeting",
-              "meaning": "The highest decision-making body meeting held by the Bank of Japan to determine the direction of monetary policy."
+              "term": "Extraordinary Loss",
+              "meaning": "Temporary losses generated by causes outside a company's normal business operations."
             }
           ]
         }
       }
     },
     {
-      "id": 203882915706436,
+      "id": 232713084188801,
       "rank": 3,
-      "title": "全国で火を噴くAIデータセンター「ドミノ訴訟」最前線！ 反対署名も調停も無視され、国は縦割りで機能不全。各地の住民運動がついに臨界点へ!! 外資事業者と直接対決!!(週プレNEWS)",
-      "url": "https://news.yahoo.co.jp/articles/94bbf27df8da7ca6a90907b995abf93cdb5b3b95?source=rss",
+      "title": "いま働く現役世代、年金は将来もらえなくなる？財政検証で過去30年並みの経済なら現役手取りの「61.2％」が「50.4％」に。年金は現役の手取りの何％になる？(LIMO)",
+      "url": "https://news.yahoo.co.jp/articles/5340866bdd0a93c24cb89c8f447eae89074db3b5?source=rss",
+      "domain": "news.yahoo.co.jp",
+      "hn_url": "",
+      "points": 0,
+      "comments_count": 0,
+      "is_rising": false,
+      "reading_time_min": 2,
+      "category": "経済",
+      "is_hot": false,
+      "is_advanced": false,
+      "labels": [],
+      "tldr": "厚生労働省の財政検証によると、今後の経済シナリオ次第で将来の年金水準（所得代替率）が大きく変動する可能性が示されています。",
+      "why_it_matters": "現役世代が将来受け取る年金額の見通しは、ライフプランや老後の資産形成を考える上で極めて重要な要素です。経済動向や制度改正への関心が高まっています。",
+      "hn_takeaways": [
+        "過去30年並みの経済成長を想定した場合、給付水準の低下が懸念されています。",
+        "現役世代の負担と将来の受給額のバランスについて議論が続いています。"
+      ],
+      "jargon_buster": [
+        {
+          "term": "所得代替率",
+          "meaning": "年金受給開始時の世代が、現役世代の平均的な収入に対してどの程度の年金を受け取れるかを示す割合。"
+        }
+      ],
+      "lang": "ja",
+      "source_type": "rss",
+      "source_name": "Yahoo!ニュース 経済",
+      "published_at_iso": "2026-12-30T23:33:00+00:00",
+      "translations": {
+        "en": {
+          "title": "Will the Working Generation Today Not Receive Pensions in the Future? Fiscal Verification Shows Replacement Rate Dropping from '61.2%' to '50.4%' under Economic Conditions Similar to the Past 30 Years. What Percentage of Working Take-Home Pay Will Pensions Be?",
+          "category": "Economy",
+          "tldr": "According to fiscal verifications by the Ministry of Health, Labour and Welfare, future pension benefit levels (income replacement rates) could fluctuate significantly depending on upcoming economic scenarios.",
+          "why_it_matters": "The outlook for pension amounts that the working generation will receive in the future is an extremely crucial factor when considering life plans and asset building for old age, heightening interest in economic trends and institutional reforms.",
+          "hn_takeaways": [
+            "Assuming economic growth similar to the past 30 years, concerns persist over a decline in benefit levels.",
+            "Discussions continue regarding the balance between the burden on the working generation and future payout amounts."
+          ],
+          "jargon_buster": [
+            {
+              "term": "Income Replacement Rate",
+              "meaning": "A percentage showing how much pension a generation can receive relative to the average income of the working generation at the time pension benefits start."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 127290525890817,
+      "rank": 4,
+      "title": "新宿・歌舞伎町で訪日客狙ったぼったくり横行 酒に薬物混入疑いも 警視庁が啓発を強化(産経新聞)",
+      "url": "https://news.yahoo.co.jp/articles/1bab31de8719d4df6592bc57ac28e6d98c0a5671?source=rss",
       "domain": "news.yahoo.co.jp",
       "hn_url": "",
       "points": 0,
@@ -118,36 +168,36 @@
       "is_hot": false,
       "is_advanced": false,
       "labels": [],
-      "tldr": "規制の緩さや需要の高まりを背景に、外資系の巨大AIデータセンターが日本全国で相次ぎ計画され、住民との摩擦や訴訟に発展しています。",
-      "why_it_matters": "反対署名や行政の縦割り行政による対応の遅れから、住民運動がついに臨界点に達しています。地域住民の生活環境の保全と、急拡大するデジタルインフラ整備のバランスをどう取るかが大きな社会問題となっています。",
+      "tldr": "東京・歌舞伎町で訪日外国人観光客を狙ったぼったくりや薬物混入の疑いがある事例が横行し、警視庁が英語の啓発カードを作成して対策を強化しています。",
+      "why_it_matters": "インバウンド観光客の増加に伴う治安面の課題が浮き彫りになっており、安全な街づくりのための行政や警察による素早い対応が求められています。",
       "hn_takeaways": [
-        "欧米での規制強化を受け、日本へ外資系データセンターの進出が相次いでいます。",
-        "行政の縦割りによる機能不全や、反対運動による住民と事業者の司法闘争が各地で起きています。"
+        "外国人観光客を標的にした悪質なぼったくりや被害が発生しています。",
+        "警視庁が英語の啓発カードを初めて作成し、注意喚起を行っています。"
       ],
       "jargon_buster": [],
       "lang": "ja",
       "source_type": "rss",
       "source_name": "Yahoo!ニュース 国内",
-      "published_at_iso": "2026-12-29T22:11:57+00:00",
+      "published_at_iso": "2026-12-30T23:09:22+00:00",
       "translations": {
         "en": {
-          "title": "The Frontline of AI Data Center 'Domino Lawsuits' Igniting Across the Country! Opposition Signatures and Mediation Ignored While Government Silos Cause Functional Failure. Resident Movements in Various Regions Finally Reach a Critical Point!! Direct Showdown with Foreign Operators!! (Shuurebi NEWS)",
+          "title": "Rampant Overcharging Targeting Inbound Tourists in Shinjuku's Kabukicho, Suspected Drugging of Drinks; Metropolitan Police Department Strengthens Awareness Campaigns",
           "category": "Society",
-          "tldr": "Against the backdrop of relaxed regulations and surging demand, massive foreign-backed AI data centers are being planned one after another across Japan, developing into disputes and lawsuits with local residents.",
-          "why_it_matters": "Due to ignored opposition petitions and delayed responses caused by bureaucratic administrative silos, resident movements have finally reached a critical point. Balancing the preservation of local residents' living environments with the rapid expansion of digital infrastructure development has become a major social issue.",
+          "tldr": "Cases suspected of overcharging and drugging targeting inbound foreign tourists are rampant in Tokyo's Kabukicho, prompting the Metropolitan Police Department to create English awareness cards and step up countermeasures.",
+          "why_it_matters": "Public safety challenges associated with the increase in inbound tourists are coming to light, demanding swift responses from administration and police to build a safe city.",
           "hn_takeaways": [
-            "Following tighter regulations in Europe and North America, foreign-backed data centers are entering the Japanese market one after another.",
-            "Administrative dysfunction caused by bureaucratic silos and judicial battles between residents and operators resulting from opposition movements are occurring in various regions."
+            "Malicious overcharging and incidents targeting foreign tourists are occurring.",
+            "The Metropolitan Police Department has created English awareness cards for the first time to issue warnings."
           ],
           "jargon_buster": []
         }
       }
     },
     {
-      "id": 157750013565094,
-      "rank": 4,
-      "title": "家計の金融資産は2522兆円で6期連続増加 現預金比率は44％台まで低下(MONEY PLUS)",
-      "url": "https://news.yahoo.co.jp/articles/d48ea62a3e26fee67042c3f2b0cee980d02d31c1?source=rss",
+      "id": 76364691566758,
+      "rank": 5,
+      "title": "お年玉用にコンビニATMで「3万円」を引き出したら、まさかの手数料が発生！ 普段は無料なのに、年末年始は《休日扱い》になるのでしょうか？ メガバンク・ネット銀行の「年末年始ATM手数料」を一覧で比較！(ファイナンシャルフィールド)",
+      "url": "https://news.yahoo.co.jp/articles/9e3d34c405e4949f2f92d877b5b91f524a604959?source=rss",
       "domain": "news.yahoo.co.jp",
       "hn_url": "",
       "points": 0,
@@ -158,85 +208,35 @@
       "is_hot": false,
       "is_advanced": false,
       "labels": [],
-      "tldr": "2026年9月期の資金循環統計によると、家計が保有する金融資産総額は2522兆円となり、6期連続で増加しました。",
-      "why_it_matters": "家計の金融資産が過去最高水準を更新する一方で、現預金比率は44％台まで低下するなど、資産の持ち方に変化の兆しが見られます。今後のマクロ経済や個人の資産形成のトレンドを読み解く重要な指標となります。",
+      "tldr": "年末年始にお年玉などのためにコンビニATMで現金を引き出す際、休日扱いの手数料が発生する場合があるとして注意が呼びかけられています。",
+      "why_it_matters": "普段は無料で利用できる銀行口座やATMであっても、期間中の曜日や祝日扱いによって思わぬ出費が発生するため、事前の確認が大切です。",
       "hn_takeaways": [
-        "家計金融資産の総額は2522兆1927億円を記録しました。",
-        "現預金比率が低下傾向にあるなど、資産の配分に動きが出ています。"
+        "年末年始はATM利用が休日扱いとなり、通常とは手数料体系が異なることがあります。",
+        "メガバンクやネット銀行の規定を事前に確認しておくことが推奨されます。"
       ],
       "jargon_buster": [],
       "lang": "ja",
       "source_type": "rss",
       "source_name": "Yahoo!ニュース 経済",
-      "published_at_iso": "2026-12-29T22:30:12+00:00",
+      "published_at_iso": "2026-12-30T23:40:02+00:00",
       "translations": {
         "en": {
-          "title": "Household Financial Assets Reach 2,522 Trillion Yen, Increasing for the Sixth Consecutive Quarter While Cash and Deposit Ratio Falls to the 44% Range (MONEY PLUS)",
+          "title": "Withdrew '30,000 Yen' at a Convenience Store ATM for New Year's Money, and Unexpectedly Incurred a Fee! Normally Free, Does the Year-End and New Year Period Count as 'Holiday Handling'? Comparing 'Year-End and New Year ATM Fees' Across Mega-Banks and Net Banks!",
           "category": "Economy",
-          "tldr": "According to the Flow of Funds Accounts statistics for the period ending September 2026, the total financial assets held by households reached 2,522 trillion yen, marking an increase for the sixth consecutive quarter.",
-          "why_it_matters": "While household financial assets have updated record highs, the cash and deposit ratio has declined to the 44% range, signaling shifts in how assets are held. This serves as an important indicator for interpreting future macroeconomic and personal asset-building trends.",
+          "tldr": "Warnings have been issued that withdrawing cash at convenience store ATMs for New Year's money during the year-end and New Year holidays may incur holiday-handling fees.",
+          "why_it_matters": "Even bank accounts and ATMs that are normally free to use can incur unexpected expenses depending on weekdays, holidays, or treatment during the period, making prior confirmation important.",
           "hn_takeaways": [
-            "The total amount of household financial assets recorded 2,522,192.7 billion yen.",
-            "Changes are emerging in asset allocation, such as a downward trend in the cash and deposit ratio."
+            "ATM usage is treated as holiday handling during the year-end and New Year period, meaning fee structures may differ from normal times.",
+            "Checking the regulations of mega-banks and net banks in advance is recommended."
           ],
           "jargon_buster": []
-        }
-      }
-    },
-    {
-      "id": 183318471224683,
-      "rank": 5,
-      "title": "【スクープ】実名告発「藏内勇夫前議長と地元産廃業者の不適切な関係すべて話します」(FRIDAY)",
-      "url": "https://news.yahoo.co.jp/articles/e6d23258ef77622688d0a9e461154de9a35b3fe1?source=rss",
-      "domain": "news.yahoo.co.jp",
-      "hn_url": "",
-      "points": 0,
-      "comments_count": 0,
-      "is_rising": false,
-      "reading_time_min": 2,
-      "category": "社会",
-      "is_hot": false,
-      "is_advanced": false,
-      "labels": [],
-      "tldr": "2026年8月に議員辞職した藏内勇夫・前福岡県議会議長を巡り、地元産廃業者との不適切な関係についての実名告発や百条委員会の証人尋問が報じられています。",
-      "why_it_matters": "地方議会の重鎮と特定の業者との関係性や金銭授受の有無は、地方自治の透明性や政治倫理に関わる重大な問題です。公職者の責任と説明責任のあり方について、改めて厳しい目が向けられています。",
-      "hn_takeaways": [
-        "藏内前議長は同年12月に百条委員会の証人尋問に立ちました。",
-        "地元産廃業者との関係性を巡り、さまざまな疑惑や証言が取り沙汰されています。"
-      ],
-      "jargon_buster": [
-        {
-          "term": "百条委員会",
-          "meaning": "地方自治法に基づいて地方議会が特定の事項を調査するために設置する特別委員会。"
-        }
-      ],
-      "lang": "ja",
-      "source_type": "rss",
-      "source_name": "Yahoo!ニュース 国内",
-      "published_at_iso": "2026-12-29T22:00:43+00:00",
-      "translations": {
-        "en": {
-          "title": "[Scoop] Named Whistleblowing: 'I Will Tell You Everything About the Inappropriate Relationship Between Former Assembly Speaker Isao藏内 and Local Industrial Waste Operators' (FRIDAY)",
-          "category": "Society",
-          "tldr": "Regarding former Fukuoka Prefectural Assembly Speaker Isao Kurauchi, who resigned as a lawmaker in August 2026, named whistleblowing and witness interrogation by a special investigation committee regarding inappropriate relationships with local industrial waste operators have been reported.",
-          "why_it_matters": "The relationship between key figures in local assemblies and specific operators, as well as the presence or absence of financial exchanges, are critical issues concerning the transparency of local government and political ethics. Severe scrutiny is once again directed toward the accountability and responsibilities of public officials.",
-          "hn_takeaways": [
-            "Former Speaker Kurauchi stood for witness interrogation by the special investigation committee in December of that year.",
-            "Various suspicions and testimonies regarding his relationship with local industrial waste operators have been raised."
-          ],
-          "jargon_buster": [
-            {
-              "term": "Special Investigation Committee",
-              "meaning": "A special committee established by a local assembly under the Local Autonomy Act to investigate specific matters."
-            }
-          ]
         }
       }
     }
   ],
   "translations": {
     "en": {
-      "hot_theme_summary": "Today, news regarding important social and economic issues is attracting attention, including economic trends accompanying the Bank of Japan's additional rate hikes, the current state of policies to address the declining birthrate, and resident movements surrounding the construction of AI data centers that are intensifying across various regions."
+      "hot_theme_summary": "A wide range of social and economic news is attracting attention, including daily life information and weather warnings for New Year's Eve and New Year, large-scale extraordinary losses by corporations, and the future of pensions and social security."
     }
   }
 }

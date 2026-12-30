@@ -1,19 +1,63 @@
 {
-  "date": "2026-12-30",
-  "display_date": "Wednesday, December 30",
-  "generated_at": "2026-12-29T22:59:00Z",
+  "date": "2026-12-31",
+  "display_date": "Thursday, December 31",
+  "generated_at": "2026-12-30T23:42:54Z",
   "lang": "en",
   "source_type": "rss",
   "status": "ok",
   "greeting": "Good Morning",
   "subtitle": "Top international news today",
-  "hot_theme_summary": "Global leaders and UN Security Council members strongly condemn the recent US military strikes on Cuba, while domestic backlash and political tensions mount.",
+  "hot_theme_summary": "Recent international developments feature soaring geopolitical tensions following US airstrikes on Cuba, alongside an escalation of conflict in Ukraine despite temporary holiday ceasefires.",
   "stories": [
     {
-      "id": 184418387720875,
+      "id": 159144448494676,
       "rank": 1,
-      "title": "US isolated as UN security council members condemn attack on Cuba",
-      "url": "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump",
+      "title": "Cuban president vows never to surrender as world leaders condemn Trump’s airstrikes",
+      "url": "https://www.theguardian.com/world/2026/dec/30/cuban-president-vows-never-to-surrender-as-world-leaders-condemn-trumps-airstrike",
+      "domain": "theguardian.com",
+      "hn_url": "",
+      "points": 0,
+      "comments_count": 0,
+      "is_rising": false,
+      "reading_time_min": 2,
+      "category": "Politics",
+      "is_hot": true,
+      "is_advanced": false,
+      "labels": [
+        "Hot Topic"
+      ],
+      "tldr": "Cuban President Miguel Díaz-Canel has vowed never to surrender following US airstrikes in Havana, as global leaders condemn the military action.",
+      "why_it_matters": "The sudden escalation between Washington and Havana marks a dramatic shift in US-Cuba relations, drawing sharp international criticism and raising regional security concerns. The unfolding crisis forces political figures to navigate delicate diplomatic strategies while dealing with a defiant Cuban leadership.",
+      "hn_takeaways": [
+        "President Miguel Díaz-Canel called the US attack on a Havana shipyard 'totally ridiculous' and insisted Cuba poses no threat.",
+        "The Trump administration's recent military action has drawn broad condemnation from world leaders.",
+        "Diplomatic maneuvers are underway involving key family networks and political intermediaries in Miami and Havana."
+      ],
+      "jargon_buster": [],
+      "lang": "en",
+      "source_type": "rss",
+      "source_name": "The Guardian",
+      "published_at_iso": "2026-12-30T19:22:49+00:00",
+      "translations": {
+        "ja": {
+          "title": "キューバ大統領がトランプ氏の空爆を各国首脳が非難する中、「絶対に屈しない」と表明",
+          "category": "政治",
+          "tldr": "キューバのミゲル・ディアス＝カネル大統領は、ハバナでの米国による空爆を受けて絶対に屈しないと誓い、一方世界の指導者たちはこの軍事行動を非難している。",
+          "why_it_matters": "ワシントンとハバナの間の突然の緊張急上昇は米加関係の劇的な変化を示すものであり、国際社会から厳しい批判を集め、地域の安全保障に対する懸念を高めている。この展開中の危機により、政治指導者たちは強硬なキューバ指導部と向き合いながら、繊細な外交戦略のかじ取りを余儀なくされている。",
+          "hn_takeaways": [
+            "ミゲル・ディアス＝カネル大統領は、ハバナの造船所に対する米国の攻撃を「全くばかげている」と呼び、キューバに脅威はないと主張した。",
+            "トランプ政権による最近の軍事行動は、世界の指導者たちから幅広い非難を浴びている。",
+            "マイアミとハバナの主要な家族ネットワークや政治的仲介者を巻き込んだ外交的駆け引きが進行中である。"
+          ],
+          "jargon_buster": []
+        }
+      }
+    },
+    {
+      "id": 41256807871372,
+      "rank": 2,
+      "title": "Ukraine hit by huge missile and drone attack shortly before start of ceasefire",
+      "url": "https://www.theguardian.com/world/2026/dec/30/ukraine-hit-by-huge-missile-and-drone-attack-on-eve-of-new-year-ceasefire",
       "domain": "theguardian.com",
       "hn_url": "",
       "points": 0,
@@ -26,188 +70,186 @@
       "labels": [
         "Hot Topic"
       ],
-      "tldr": "The United States faced diplomatic isolation at an emergency UN Security Council meeting where members condemned the strikes on Cuba as a breach of international law.",
-      "why_it_matters": "The military action against Havana marks a sharp escalation in a decades-long rivalry, drawing severe international condemnation from allies and adversaries alike. The lack of a clear justification has left the US diplomatically isolated and triggered intense political friction at home.",
+      "tldr": "Russia unleashed massive missile and drone strikes on Ukraine just as a short New Year's ceasefire was set to begin.",
+      "why_it_matters": "Despite diplomatic efforts and brief holiday truces intended to halt hostilities, the conflict remains intensely destructive. These sudden pre-ceasefire bombardments demonstrate the severe fragility of any negotiated pauses in the ongoing war.",
       "hn_takeaways": [
-        "An emergency meeting of the UN Security Council featured widespread denunciations of the US bombing of a Havana naval shipyard.",
-        "UN Secretary-General António Guterres accused the US of violating international law.",
-        "Incoming Democratic congressional leaders and several conservative personalities have questioned the rationale and clarity behind the military action."
+        "The strikes occurred right before the second of three short holiday ceasefires took effect.",
+        "US President Donald Trump stated a recent call with Vladimir Putin left him feeling Moscow wanted to end the war, despite ongoing attacks."
       ],
       "jargon_buster": [],
       "lang": "en",
       "source_type": "rss",
       "source_name": "The Guardian",
-      "published_at_iso": "2026-12-29T21:44:29+00:00",
+      "published_at_iso": "2026-12-30T23:18:16+00:00",
       "translations": {
         "ja": {
-          "title": "米国が孤立、国連安保理メンバーがキューバへの攻撃を非難",
+          "title": "停戦開始の直前、ウクライナが大規模なミサイルとドローンの攻撃を受ける",
           "category": "紛争",
-          "tldr": "緊急開催された国連安全保障理事会の会合で、メンバー国がキューバへの攻撃を国際法違反として非難し、米国は外交的孤立に直面しました。",
-          "why_it_matters": "ハバナに対する軍事行動は数十年間に及ぶ対立の急激な激化を意味し、同盟国・敵対国双方から国際的な厳しい非難を浴びています。明確な正当性の欠如により、米国は外交的に孤立し、国内でも激しい政治的摩擦を引き起こしています。",
+          "tldr": "ロシアは、新年の短い停戦が始まろうとするまさにその時に、ウクライナに対して大規模なミサイルおよびドローン攻撃を仕掛けた。",
+          "why_it_matters": "敵対行為の停止を目的とした外交努力や短い休戦にもかかわらず、紛争は依然として非常に破壊的である。こうした停戦前の突然の砲撃は、継続中の戦争においていかなる交渉による一時停止も、極めてもろいものであることを示している。",
           "hn_takeaways": [
-            "国連安保理の緊急会合では、米国のハバナ海軍造船所爆撃に対する広範な非難が行われた。",
-            "国連のグテーレス事務総長は、米国が国際法に違反していると非難した。",
-            "次期民主党議会指導部や複数の保守派の著名人が、この軍事行動の背後にある論理と明確さに疑問を呈している。"
+            "攻撃は、3回の短い休戦のうち2回目のものが発効する直前に発生した。",
+            "ドナルド・トランプ米国大統領は、ウラジーミル・プーチン氏との最近の電話会談により、継続中の攻撃にもかかわらずモスクワが戦争の終結を望んでいると感じたと述べた。"
           ],
           "jargon_buster": []
         }
       }
     },
     {
-      "id": 226930093397304,
-      "rank": 2,
-      "title": "Astronauts restore ISS functionality on third spacewalk to repair station’s cooling system",
-      "url": "https://www.theguardian.com/science/2026/dec/29/international-space-station-repairs-spacewalk",
-      "domain": "theguardian.com",
-      "hn_url": "",
-      "points": 0,
-      "comments_count": 0,
-      "is_rising": false,
-      "reading_time_min": 1,
-      "category": "Science",
-      "is_hot": false,
-      "is_advanced": false,
-      "labels": [],
-      "tldr": "Astronauts successfully finished repairs on the International Space Station's cooling system during a final six-hour spacewalk.",
-      "why_it_matters": "Maintaining the space station's external cooling loops is critical to ensuring the continuous habitation and operational safety of the orbiting laboratory. This successful mission fully restores functionality to the station's systems.",
-      "hn_takeaways": [
-        "NASA astronaut Anil Menon and Canadian Space Agency astronaut Joshua Kutryk completed a six-hour and 27-minute spacewalk.",
-        "The operation was the third and final spacewalk dedicated to fixing one of the ISS's two external cooling loops."
-      ],
-      "jargon_buster": [],
-      "lang": "en",
-      "source_type": "rss",
-      "source_name": "The Guardian",
-      "published_at_iso": "2026-12-29T21:03:34+00:00",
-      "translations": {
-        "ja": {
-          "title": "宇宙飛行士が冷却システムの修理を行う3回目の船外活動でISSの機能を完全回復",
-          "category": "科学",
-          "tldr": "宇宙飛行士が、国際宇宙ステーション（ISS）の冷却システムを修理するための最後の6時間の船外活動を無事に完了しました。",
-          "why_it_matters": "宇宙ステーションの外部冷却ループの維持は、周回実験室の継続的な居住と運用の安全を確保するために不可欠です。今回のミッションの成功により、ステーションのシステム機能が完全に回復しました。",
-          "hn_takeaways": [
-            "NASAの宇宙飛行士アニール・メノンとカナダ宇宙庁の宇宙飛行士ジョシュア・カトリックが6時間27分の船外活動を完了した。",
-            "この作業は、ISSの2つの外部冷却ループの片方を修理するための、3回目にして最後となる船外活動であった。"
-          ],
-          "jargon_buster": []
-        }
-      }
-    },
-    {
-      "id": 187735447493635,
+      "id": 66253227822244,
       "rank": 3,
-      "title": "Trump likely violating constitution with Truth Social posts fed to Wall Street, judge finds",
-      "url": "https://www.theguardian.com/us-news/2026/dec/29/trump-judge-truth-social-wall-street",
+      "title": "Yemen’s Houthis claim attacks on Saudi ports, airport and power station",
+      "url": "https://www.theguardian.com/world/2026/dec/30/yemens-houthis-attack-saudi-ports-airport-and-power-station",
       "domain": "theguardian.com",
       "hn_url": "",
       "points": 0,
       "comments_count": 0,
       "is_rising": false,
       "reading_time_min": 2,
-      "category": "Politics",
+      "category": "Conflict",
       "is_hot": false,
       "is_advanced": false,
       "labels": [],
-      "tldr": "A federal judge found that Donald Trump is likely violating the constitution by letting Wall Street firms pay for early access to his Truth Social posts.",
-      "why_it_matters": "Allowing select financial firms to receive market-moving statements prior to the general public raises serious legal and ethical questions regarding fair market access and executive power. The ruling highlights ongoing scrutiny over the intersection of modern social media communication and presidential transparency.",
+      "tldr": "Yemen’s Houthi movement claimed responsibility for coordinated drone and missile attacks targeting four sites across Saudi Arabia.",
+      "why_it_matters": "The strikes on critical Saudi energy and transport infrastructure underscore the persistent volatility in Middle Eastern shipping lanes and energy hubs. Such attacks threaten regional stability and international supply chains.",
       "hn_takeaways": [
-        "Judge J. Paul Oetken issued a written ruling stating the service gives firms an unfair advantage with market-moving information.",
-        "The arrangement lets Wall Street firms pay $100,000 a month for quicker updates."
+        "The Houthis targeted two ports, Abha airport, and a power station in Riyadh.",
+        "A British maritime agency earlier reported a commercial tanker being struck by an unidentified projectile near a Red Sea coast refinery."
       ],
       "jargon_buster": [],
       "lang": "en",
       "source_type": "rss",
       "source_name": "The Guardian",
-      "published_at_iso": "2026-12-29T21:59:52+00:00",
+      "published_at_iso": "2026-12-30T22:30:00+00:00",
       "translations": {
         "ja": {
-          "title": "トランプ氏のTruth Socialへの投稿がウォール街に提供されており、憲法違反の可能性が高いと裁判官が判断",
-          "category": "政治",
-          "tldr": "連邦判事は、ドナルド・トランプ氏がウォール街の企業に自身のTruth Socialへの投稿への早期アクセス料を支払わせている行為は、憲法違反の可能性が高いと判断しました。",
-          "why_it_matters": "一部の金融企業に市場を動かす発言を一般公開前に受け取らせることは、公平な市場アクセスと大統領の権力に関して深刻な法的・倫理的疑問を投げかけています。この裁定は、現代のソーシャルメディアによるコミュニケーションと大統領の透明性の交差点における継続的な監視を浮き彫りにしています。",
+          "title": "イエメンのフー派、サウジの港湾・空港・発電所への攻撃を主張",
+          "category": "紛争",
+          "tldr": "イエメンのフー派組織は、サウジアラビア国内の4カ所を標的とした協調ドローンおよびミサイル攻撃の犯行声明を出した。",
+          "why_it_matters": "サウジの重要なエネルギーおよび輸送インフラに対する攻撃は、中東の海上交通路やエネルギーハブにおける根強い不安定さを浮き彫りにしている。こうした攻撃は、地域の安定や国際的なサプライチェーンを脅かすものである。",
           "hn_takeaways": [
-            "J・ポール・オエトケン判事は、このサービスが市場を動かす情報に関して企業に不当な優位性をもたらしているとする書面による裁定を下した。",
-            "この取り決めにより、ウォール街の企業は月額10万ドルを支払うことで、より迅速なアップデートを受け取ることができる。"
+            "フー派は2つの港湾、アブハ空港、およびリヤドの発電所を標的にした。",
+            "英国の海事機関は以前、紅海沿岸の製油所付近で正体不明の飛翔物により商業タンカーが被弾したと報告していた。"
           ],
           "jargon_buster": []
         }
       }
     },
     {
-      "id": 209766724426418,
+      "id": 69510483015645,
       "rank": 4,
-      "title": "Australian writer who won multiple literary prizes in his debut year accused of wholesale use of generative AI",
-      "url": "https://www.theguardian.com/technology/2026/dec/30/australian-writer-who-won-multiple-literary-prizes-in-his-debut-year-accused-of-wholesale-use-of-generative-ai",
+      "title": "Black and Asian women significantly less likely to have successful IVF, study finds",
+      "url": "https://www.theguardian.com/society/2026/dec/30/black-and-asian-women-ivf-study",
       "domain": "theguardian.com",
       "hn_url": "",
       "points": 0,
       "comments_count": 0,
       "is_rising": false,
       "reading_time_min": 2,
-      "category": "Culture",
+      "category": "Health",
       "is_hot": false,
       "is_advanced": false,
       "labels": [],
-      "tldr": "An Australian writer who won multiple literary awards in his debut year has been accused of using generative AI to produce his work.",
-      "why_it_matters": "This controversy highlights the growing friction and ethical debates surrounding artificial intelligence in creative arts and traditional literature prizes. As AI tools advance, literary institutions face new challenges in authenticating authorship.",
+      "tldr": "A comprehensive UK study reveals that Black and Asian women experience significantly lower success rates with IVF treatments.",
+      "why_it_matters": "Highlighting persistent racial disparities in fertility treatments brings vital public attention to healthcare equity. The findings challenge assumptions about equal medical access and outcomes, pressing policymakers to address systemic gaps in reproductive care.",
       "hn_takeaways": [
-        "Kailum Graves won at least eight awards in 2026 for poetry and prose despite having published no literary works prior to this year.",
-        "Some prize-givers have expressed serious concerns, though Graves has denied utilizing generative AI."
+        "The study controlled for variables like age, BMI, and socioeconomic status.",
+        "Disparities in live birth rates persist even after adjusting for these demographic and health factors."
       ],
       "jargon_buster": [],
       "lang": "en",
       "source_type": "rss",
       "source_name": "The Guardian",
-      "published_at_iso": "2026-12-29T22:09:49+00:00",
+      "published_at_iso": "2026-12-30T23:30:34+00:00",
       "translations": {
         "ja": {
-          "title": "デビュー年で複数の文学賞を受賞したオーストラリアの作家、生成AIの全面的な使用で告発される",
-          "category": "文化",
-          "tldr": "デビュー年で複数の文学賞を受賞したオーストラリアの作家が、作品の制作に生成AIを使用していたとして告発されました。",
-          "why_it_matters": "この論争は、創作芸術や伝統的な文学賞における人工知能をめぐる高まる摩擦と倫理的議論を浮き彫りにしています。AIツールの進化に伴い、文学機関は著者の認証において新たな課題に直面しています。",
+          "title": "黒人およびアジア系の女性は体外受精（IVF）の成功率が大幅に低いことが調査で判明",
+          "category": "健康",
+          "tldr": "英国の包括的な調査により、黒人およびアジア系の女性は体外受精（IVF）治療の成功率が著しく低いことが明らかになった。",
+          "why_it_matters": "不妊治療における根強い人種格差に光を当てることは、医療の公平性に対する重要な社会的関心を高める。この調査結果は、医療への均等なアクセスや結果に関する従来の前提に異議を唱え、政策立案者に対してリプロダクティブ・ケアにおける構造的格差への対処を迫るものである。",
           "hn_takeaways": [
-            "カイラム・グレイヴスは、今年以前には文学作品を出版していなかったにもかかわらず、詩や散文で2026年に少なくとも8つの賞を受賞した。",
-            "グレイヴスは生成AIの利用を否定しているものの、一部の賞の授与者からは深刻な懸念が表明されている。"
+            "この調査では、年齢、BMI、社会経済的地位などの変数が調整された。",
+            "出生率の格差は、これらの人口統計学的および健康上の要因を調整した後も持続している。"
           ],
           "jargon_buster": []
         }
       }
     },
     {
-      "id": 99817708654358,
+      "id": 278505997191352,
       "rank": 5,
-      "title": "Hawaii volcano breaks record with 59th eruption since 2024",
-      "url": "https://www.bbc.co.uk/news/videos/cjy55nglq72vo",
+      "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
+      "url": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo",
       "domain": "bbc.co.uk",
       "hn_url": "",
       "points": 0,
       "comments_count": 0,
       "is_rising": false,
       "reading_time_min": 1,
-      "category": "Science",
+      "category": "Economy",
       "is_hot": false,
       "is_advanced": false,
       "labels": [],
-      "tldr": "Hawaii's Kilauea volcano erupted for the 59th time since 2024, breaking a modern record.",
-      "why_it_matters": "Frequent volcanic activity on Hawaii's Big Island continues to draw scientific interest and shapes local monitoring efforts for natural hazards. The short-lived lava fountains demonstrate the ongoing active phase of the region.",
+      "tldr": "The owner of Snapchat has agreed to a massive settlement of up to $500 million over US child safety claims.",
+      "why_it_matters": "Major tech platforms face growing financial and regulatory pressure to protect younger demographics online. This settlement sets a high-profile precedent for mandated safety features and youth protection rules in social media.",
       "hn_takeaways": [
-        "The Kilauea volcano erupted on December 28, with lava fountains lasting roughly two hours.",
-        "This marks the 59th recorded eruption for the volcano since 2024."
+        "Snapchat's parent company will introduce new features like daily screen-time limits for teens in select US states.",
+        "The agreement resolves legal scrutiny regarding platform design and child safety."
       ],
       "jargon_buster": [],
       "lang": "en",
       "source_type": "rss",
       "source_name": "BBC World",
-      "published_at_iso": "2026-12-29T17:48:33+00:00",
+      "published_at_iso": "2026-12-30T18:02:06+00:00",
       "translations": {
         "ja": {
-          "title": "ハワイの火山、2024年以降で59回目の噴火となり記録を更新",
-          "category": "科学",
-          "tldr": "ハワイのキラウエア火山が2024年以降で59回目となる噴火を起こし、近年の記録を更新しました。",
-          "why_it_matters": "ハワイ島における頻繁な火山活動は科学的関心を集め続け、自然災害に対する地元のモニタリング体制を形作っています。短命に終わった溶岩噴泉は、この地域が現在も活発な活動期にあることを示しています。",
+          "title": "スナップチャットの親会社、米国の児童安全を巡る和解で最大5億ドルの支払いに合意",
+          "category": "経済",
+          "tldr": "スナップチャットの親会社は、米国の児童の安全性に関する申し立てを巡り、最大5億ドルという巨額の和解に合意した。",
+          "why_it_matters": "主要なテックプラットフォームは、オンライン上の若い世代を保護するため、財務的および規制上のプレッシャーにますます直面している。この和解は、ソーシャルメディアにおける義務付けられた安全機能や青少年保護規則の強力な前例となるものである。",
           "hn_takeaways": [
-            "キラウエア火山は12月28日に噴火し、溶岩噴泉はおよそ2時間続いた。",
-            "これは2024年以降で同火山が記録した59回目の噴火となる。"
+            "スナップチャットの親会社は、米国の特定の州において、十代向けの1日のスクリーンタイム制限などの新機能を導入する予定である。",
+            "今回の合意により、プラットフォームのデザインや児童の安全を巡る法的な精査が解決されることとなる。"
+          ],
+          "jargon_buster": []
+        }
+      }
+    },
+    {
+      "id": 248629724955823,
+      "rank": 6,
+      "title": "Global temperatures rise again as record-breaking El Niño wreaks havoc",
+      "url": "https://www.theguardian.com/environment/2026/dec/30/temperatures-rise-again-el-nino-wreaks-havoc-pacific",
+      "domain": "theguardian.com",
+      "hn_url": "",
+      "points": 0,
+      "comments_count": 0,
+      "is_rising": false,
+      "reading_time_min": 2,
+      "category": "Science",
+      "is_hot": false,
+      "is_advanced": false,
+      "labels": [],
+      "tldr": "Global temperatures have climbed past 2 degrees Celsius above preindustrial levels driven by a record-breaking El Niño event.",
+      "why_it_matters": "Extreme weather driven by powerful climate phenomena causes catastrophic agricultural damage and human displacement across the globe. Understanding these shifts is crucial for managing mounting environmental and economic crises.",
+      "hn_takeaways": [
+        "The Pacific region has been hit particularly hard by severe floods in the east and prolonged droughts in the west.",
+        "Global average temperature markers continue to hit concerning historical highs."
+      ],
+      "jargon_buster": [],
+      "lang": "en",
+      "source_type": "rss",
+      "source_name": "The Guardian",
+      "published_at_iso": "2026-12-30T19:50:05+00:00",
+      "translations": {
+        "ja": {
+          "title": "記録的なエルニーニョ現象が猛威を振るい、世界平均気温が再び上昇",
+          "category": "科学",
+          "tldr": "記録的なエルニーニョ現象に起因して、世界平均気温は産業革命前と比較して摂氏2度を超えて上昇した。",
+          "why_it_matters": "強力な気候現象によって引き起こされる極端な気象は、世界中で壊滅的な農業被害や人間の移動を引き起こしている。こうした変化を理解することは、増大する環境・経済危機に対処する上で極めて重要である。",
+          "hn_takeaways": [
+            "太平洋地域は、東部での深刻な洪水や西部での長期的な干ばつにより、特に大きな打撃を受けている。",
+            "世界平均気温の指標は、懸念される歴史的最高値を更新し続けている。"
           ],
           "jargon_buster": []
         }
@@ -216,7 +258,7 @@
   ],
   "translations": {
     "ja": {
-      "hot_theme_summary": "各国首脳や国連安全保障理事会メンバーが、最近の米国によるキューバへの軍事攻撃を強く非難する一方、国内での反発や政治的緊張が高まっています。"
+      "hot_theme_summary": "最近の国際情勢では、米国によるキューバ空爆を発端とする地政学的緊張の急高まりに加え、祝日の一時的な停戦にもかかわらずウクライナにおける紛争が激化している。"
     }
   }
 }

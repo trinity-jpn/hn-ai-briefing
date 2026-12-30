@@ -1,127 +1,149 @@
-# Good Morning — World Briefing (Wednesday, December 30)
+# Good Morning — World Briefing (Thursday, December 31)
 
 *Top international news today*
 
-**Date:** `2026-12-30` · **5 stories** · ~8 min read · 🔥 1 Hot
+**Date:** `2026-12-31` · **6 stories** · ~11 min read · 🔥 2 Hot
 
 ## Today's Pulse
 
-> Global leaders and UN Security Council members strongly condemn the recent US military strikes on Cuba, while domestic backlash and political tensions mount.
+> Recent international developments feature soaring geopolitical tensions following US airstrikes on Cuba, alongside an escalation of conflict in Ukraine despite temporary holiday ceasefires.
 
 ## At a Glance
 
-1. `Hot Topic` **[US isolated as UN security council members condemn attack on Cuba](https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump)** — The Guardian
-2. **[Astronauts restore ISS functionality on third spacewalk to repair station’s cooling system](https://www.theguardian.com/science/2026/dec/29/international-space-station-repairs-spacewalk)** — The Guardian
-3. **[Trump likely violating constitution with Truth Social posts fed to Wall Street, judge finds](https://www.theguardian.com/us-news/2026/dec/29/trump-judge-truth-social-wall-street)** — The Guardian
-4. **[Australian writer who won multiple literary prizes in his debut year accused of wholesale use of generative AI](https://www.theguardian.com/technology/2026/dec/30/australian-writer-who-won-multiple-literary-prizes-in-his-debut-year-accused-of-wholesale-use-of-generative-ai)** — The Guardian
-5. **[Hawaii volcano breaks record with 59th eruption since 2024](https://www.bbc.co.uk/news/videos/cjy55nglq72vo)** — BBC World
+1. `Hot Topic` **[Cuban president vows never to surrender as world leaders condemn Trump’s airstrikes](https://www.theguardian.com/world/2026/dec/30/cuban-president-vows-never-to-surrender-as-world-leaders-condemn-trumps-airstrike)** — The Guardian
+2. `Hot Topic` **[Ukraine hit by huge missile and drone attack shortly before start of ceasefire](https://www.theguardian.com/world/2026/dec/30/ukraine-hit-by-huge-missile-and-drone-attack-on-eve-of-new-year-ceasefire)** — The Guardian
+3. **[Yemen’s Houthis claim attacks on Saudi ports, airport and power station](https://www.theguardian.com/world/2026/dec/30/yemens-houthis-attack-saudi-ports-airport-and-power-station)** — The Guardian
+4. **[Black and Asian women significantly less likely to have successful IVF, study finds](https://www.theguardian.com/society/2026/dec/30/black-and-asian-women-ivf-study)** — The Guardian
+5. **[Snapchat owner agrees to pay up to $500m in US child safety settlement](https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo)** — BBC World
+6. **[Global temperatures rise again as record-breaking El Niño wreaks havoc](https://www.theguardian.com/environment/2026/dec/30/temperatures-rise-again-el-nino-wreaks-havoc-pacific)** — The Guardian
 
 ---
 
-## 1. US isolated as UN security council members condemn attack on Cuba
+## 1. Cuban president vows never to surrender as world leaders condemn Trump’s airstrikes
+
+**🔥 Hot Topic** · *Politics*
+
+Source: [The Guardian](https://www.theguardian.com/world/2026/dec/30/cuban-president-vows-never-to-surrender-as-world-leaders-condemn-trumps-airstrike) · 🕒 2026-12-30T19:22:49+00:00 · ⏱️ 2 min read
+
+> **TL;DR:** Cuban President Miguel Díaz-Canel has vowed never to surrender following US airstrikes in Havana, as global leaders condemn the military action.
+
+**Why it matters**
+
+The sudden escalation between Washington and Havana marks a dramatic shift in US-Cuba relations, drawing sharp international criticism and raising regional security concerns. The unfolding crisis forces political figures to navigate delicate diplomatic strategies while dealing with a defiant Cuban leadership.
+
+**Key Context**
+
+- President Miguel Díaz-Canel called the US attack on a Havana shipyard 'totally ridiculous' and insisted Cuba poses no threat.
+- The Trump administration's recent military action has drawn broad condemnation from world leaders.
+- Diplomatic maneuvers are underway involving key family networks and political intermediaries in Miami and Havana.
+
+[Read Original Article ↗](https://www.theguardian.com/world/2026/dec/30/cuban-president-vows-never-to-surrender-as-world-leaders-condemn-trumps-airstrike)
+
+---
+
+## 2. Ukraine hit by huge missile and drone attack shortly before start of ceasefire
 
 **🔥 Hot Topic** · *Conflict*
 
-Source: [The Guardian](https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump) · 🕒 2026-12-29T21:44:29+00:00 · ⏱️ 2 min read
+Source: [The Guardian](https://www.theguardian.com/world/2026/dec/30/ukraine-hit-by-huge-missile-and-drone-attack-on-eve-of-new-year-ceasefire) · 🕒 2026-12-30T23:18:16+00:00 · ⏱️ 2 min read
 
-> **TL;DR:** The United States faced diplomatic isolation at an emergency UN Security Council meeting where members condemned the strikes on Cuba as a breach of international law.
+> **TL;DR:** Russia unleashed massive missile and drone strikes on Ukraine just as a short New Year's ceasefire was set to begin.
 
 **Why it matters**
 
-The military action against Havana marks a sharp escalation in a decades-long rivalry, drawing severe international condemnation from allies and adversaries alike. The lack of a clear justification has left the US diplomatically isolated and triggered intense political friction at home.
+Despite diplomatic efforts and brief holiday truces intended to halt hostilities, the conflict remains intensely destructive. These sudden pre-ceasefire bombardments demonstrate the severe fragility of any negotiated pauses in the ongoing war.
 
 **Key Context**
 
-- An emergency meeting of the UN Security Council featured widespread denunciations of the US bombing of a Havana naval shipyard.
-- UN Secretary-General António Guterres accused the US of violating international law.
-- Incoming Democratic congressional leaders and several conservative personalities have questioned the rationale and clarity behind the military action.
+- The strikes occurred right before the second of three short holiday ceasefires took effect.
+- US President Donald Trump stated a recent call with Vladimir Putin left him feeling Moscow wanted to end the war, despite ongoing attacks.
 
-[Read Original Article ↗](https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump)
+[Read Original Article ↗](https://www.theguardian.com/world/2026/dec/30/ukraine-hit-by-huge-missile-and-drone-attack-on-eve-of-new-year-ceasefire)
 
 ---
 
-## 2. Astronauts restore ISS functionality on third spacewalk to repair station’s cooling system
+## 3. Yemen’s Houthis claim attacks on Saudi ports, airport and power station
+
+*Conflict*
+
+Source: [The Guardian](https://www.theguardian.com/world/2026/dec/30/yemens-houthis-attack-saudi-ports-airport-and-power-station) · 🕒 2026-12-30T22:30:00+00:00 · ⏱️ 2 min read
+
+> **TL;DR:** Yemen’s Houthi movement claimed responsibility for coordinated drone and missile attacks targeting four sites across Saudi Arabia.
+
+**Why it matters**
+
+The strikes on critical Saudi energy and transport infrastructure underscore the persistent volatility in Middle Eastern shipping lanes and energy hubs. Such attacks threaten regional stability and international supply chains.
+
+**Key Context**
+
+- The Houthis targeted two ports, Abha airport, and a power station in Riyadh.
+- A British maritime agency earlier reported a commercial tanker being struck by an unidentified projectile near a Red Sea coast refinery.
+
+[Read Original Article ↗](https://www.theguardian.com/world/2026/dec/30/yemens-houthis-attack-saudi-ports-airport-and-power-station)
+
+---
+
+## 4. Black and Asian women significantly less likely to have successful IVF, study finds
+
+*Health*
+
+Source: [The Guardian](https://www.theguardian.com/society/2026/dec/30/black-and-asian-women-ivf-study) · 🕒 2026-12-30T23:30:34+00:00 · ⏱️ 2 min read
+
+> **TL;DR:** A comprehensive UK study reveals that Black and Asian women experience significantly lower success rates with IVF treatments.
+
+**Why it matters**
+
+Highlighting persistent racial disparities in fertility treatments brings vital public attention to healthcare equity. The findings challenge assumptions about equal medical access and outcomes, pressing policymakers to address systemic gaps in reproductive care.
+
+**Key Context**
+
+- The study controlled for variables like age, BMI, and socioeconomic status.
+- Disparities in live birth rates persist even after adjusting for these demographic and health factors.
+
+[Read Original Article ↗](https://www.theguardian.com/society/2026/dec/30/black-and-asian-women-ivf-study)
+
+---
+
+## 5. Snapchat owner agrees to pay up to $500m in US child safety settlement
+
+*Economy*
+
+Source: [BBC World](https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo) · 🕒 2026-12-30T18:02:06+00:00 · ⏱️ 1 min read
+
+> **TL;DR:** The owner of Snapchat has agreed to a massive settlement of up to $500 million over US child safety claims.
+
+**Why it matters**
+
+Major tech platforms face growing financial and regulatory pressure to protect younger demographics online. This settlement sets a high-profile precedent for mandated safety features and youth protection rules in social media.
+
+**Key Context**
+
+- Snapchat's parent company will introduce new features like daily screen-time limits for teens in select US states.
+- The agreement resolves legal scrutiny regarding platform design and child safety.
+
+[Read Original Article ↗](https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo)
+
+---
+
+## 6. Global temperatures rise again as record-breaking El Niño wreaks havoc
 
 *Science*
 
-Source: [The Guardian](https://www.theguardian.com/science/2026/dec/29/international-space-station-repairs-spacewalk) · 🕒 2026-12-29T21:03:34+00:00 · ⏱️ 1 min read
+Source: [The Guardian](https://www.theguardian.com/environment/2026/dec/30/temperatures-rise-again-el-nino-wreaks-havoc-pacific) · 🕒 2026-12-30T19:50:05+00:00 · ⏱️ 2 min read
 
-> **TL;DR:** Astronauts successfully finished repairs on the International Space Station's cooling system during a final six-hour spacewalk.
-
-**Why it matters**
-
-Maintaining the space station's external cooling loops is critical to ensuring the continuous habitation and operational safety of the orbiting laboratory. This successful mission fully restores functionality to the station's systems.
-
-**Key Context**
-
-- NASA astronaut Anil Menon and Canadian Space Agency astronaut Joshua Kutryk completed a six-hour and 27-minute spacewalk.
-- The operation was the third and final spacewalk dedicated to fixing one of the ISS's two external cooling loops.
-
-[Read Original Article ↗](https://www.theguardian.com/science/2026/dec/29/international-space-station-repairs-spacewalk)
-
----
-
-## 3. Trump likely violating constitution with Truth Social posts fed to Wall Street, judge finds
-
-*Politics*
-
-Source: [The Guardian](https://www.theguardian.com/us-news/2026/dec/29/trump-judge-truth-social-wall-street) · 🕒 2026-12-29T21:59:52+00:00 · ⏱️ 2 min read
-
-> **TL;DR:** A federal judge found that Donald Trump is likely violating the constitution by letting Wall Street firms pay for early access to his Truth Social posts.
+> **TL;DR:** Global temperatures have climbed past 2 degrees Celsius above preindustrial levels driven by a record-breaking El Niño event.
 
 **Why it matters**
 
-Allowing select financial firms to receive market-moving statements prior to the general public raises serious legal and ethical questions regarding fair market access and executive power. The ruling highlights ongoing scrutiny over the intersection of modern social media communication and presidential transparency.
+Extreme weather driven by powerful climate phenomena causes catastrophic agricultural damage and human displacement across the globe. Understanding these shifts is crucial for managing mounting environmental and economic crises.
 
 **Key Context**
 
-- Judge J. Paul Oetken issued a written ruling stating the service gives firms an unfair advantage with market-moving information.
-- The arrangement lets Wall Street firms pay $100,000 a month for quicker updates.
+- The Pacific region has been hit particularly hard by severe floods in the east and prolonged droughts in the west.
+- Global average temperature markers continue to hit concerning historical highs.
 
-[Read Original Article ↗](https://www.theguardian.com/us-news/2026/dec/29/trump-judge-truth-social-wall-street)
-
----
-
-## 4. Australian writer who won multiple literary prizes in his debut year accused of wholesale use of generative AI
-
-*Culture*
-
-Source: [The Guardian](https://www.theguardian.com/technology/2026/dec/30/australian-writer-who-won-multiple-literary-prizes-in-his-debut-year-accused-of-wholesale-use-of-generative-ai) · 🕒 2026-12-29T22:09:49+00:00 · ⏱️ 2 min read
-
-> **TL;DR:** An Australian writer who won multiple literary awards in his debut year has been accused of using generative AI to produce his work.
-
-**Why it matters**
-
-This controversy highlights the growing friction and ethical debates surrounding artificial intelligence in creative arts and traditional literature prizes. As AI tools advance, literary institutions face new challenges in authenticating authorship.
-
-**Key Context**
-
-- Kailum Graves won at least eight awards in 2026 for poetry and prose despite having published no literary works prior to this year.
-- Some prize-givers have expressed serious concerns, though Graves has denied utilizing generative AI.
-
-[Read Original Article ↗](https://www.theguardian.com/technology/2026/dec/30/australian-writer-who-won-multiple-literary-prizes-in-his-debut-year-accused-of-wholesale-use-of-generative-ai)
+[Read Original Article ↗](https://www.theguardian.com/environment/2026/dec/30/temperatures-rise-again-el-nino-wreaks-havoc-pacific)
 
 ---
 
-## 5. Hawaii volcano breaks record with 59th eruption since 2024
-
-*Science*
-
-Source: [BBC World](https://www.bbc.co.uk/news/videos/cjy55nglq72vo) · 🕒 2026-12-29T17:48:33+00:00 · ⏱️ 1 min read
-
-> **TL;DR:** Hawaii's Kilauea volcano erupted for the 59th time since 2024, breaking a modern record.
-
-**Why it matters**
-
-Frequent volcanic activity on Hawaii's Big Island continues to draw scientific interest and shapes local monitoring efforts for natural hazards. The short-lived lava fountains demonstrate the ongoing active phase of the region.
-
-**Key Context**
-
-- The Kilauea volcano erupted on December 28, with lava fountains lasting roughly two hours.
-- This marks the 59th recorded eruption for the volcano since 2024.
-
-[Read Original Article ↗](https://www.bbc.co.uk/news/videos/cjy55nglq72vo)
-
----
-
-*Curated from international news RSS feeds for 2026-12-30. Generated at `2026-12-29T22:59:00Z`.*
+*Curated from international news RSS feeds for 2026-12-31. Generated at `2026-12-30T23:42:54Z`.*
