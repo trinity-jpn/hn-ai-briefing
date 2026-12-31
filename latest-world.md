@@ -1,149 +1,134 @@
-# Good Morning — World Briefing (Thursday, December 31)
+# Good Morning — World Briefing (Friday, January 1)
 
 *Top international news today*
 
-**Date:** `2026-12-31` · **6 stories** · ~11 min read · 🔥 2 Hot
+**Date:** `2027-01-01` · **5 stories** · ~9 min read · 🔥 2 Hot
 
 ## Today's Pulse
 
-> Recent international developments feature soaring geopolitical tensions following US airstrikes on Cuba, alongside an escalation of conflict in Ukraine despite temporary holiday ceasefires.
+> Global tensions rise as geopolitical flashpoints involving the US, Cuba, and Iran shake markets and spark security alerts, while severe winter storms disrupt New Year celebrations worldwide.
 
 ## At a Glance
 
-1. `Hot Topic` **[Cuban president vows never to surrender as world leaders condemn Trump’s airstrikes](https://www.theguardian.com/world/2026/dec/30/cuban-president-vows-never-to-surrender-as-world-leaders-condemn-trumps-airstrike)** — The Guardian
-2. `Hot Topic` **[Ukraine hit by huge missile and drone attack shortly before start of ceasefire](https://www.theguardian.com/world/2026/dec/30/ukraine-hit-by-huge-missile-and-drone-attack-on-eve-of-new-year-ceasefire)** — The Guardian
-3. **[Yemen’s Houthis claim attacks on Saudi ports, airport and power station](https://www.theguardian.com/world/2026/dec/30/yemens-houthis-attack-saudi-ports-airport-and-power-station)** — The Guardian
-4. **[Black and Asian women significantly less likely to have successful IVF, study finds](https://www.theguardian.com/society/2026/dec/30/black-and-asian-women-ivf-study)** — The Guardian
-5. **[Snapchat owner agrees to pay up to $500m in US child safety settlement](https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo)** — BBC World
-6. **[Global temperatures rise again as record-breaking El Niño wreaks havoc](https://www.theguardian.com/environment/2026/dec/30/temperatures-rise-again-el-nino-wreaks-havoc-pacific)** — The Guardian
+1. `Hot Topic` **[Oil price jumps after Trump said to be weighing up fresh strikes on Iran](https://www.theguardian.com/business/2026/dec/31/oil-price-donald-trump-weighing-up-fresh-strikes-iran)** — The Guardian
+2. `Hot Topic` **[Potentially catastrophic New Year’s storm threatens southern California](https://www.theguardian.com/us-news/2026/dec/31/southern-california-storm-new-year)** — The Guardian
+3. **[Trump says US working to get stranded Americans out of Cuba](https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-americans-stranded)** — The Guardian
+4. **[Ukrainians to enter new year with power outages and threat of attacks as ceasefire ends](https://www.theguardian.com/world/2026/dec/31/ukraine-new-year-power-outages-threat-attacks-ceasefire-ends)** — The Guardian
+5. **[Tour bus crashes in Turkey, killing 23 and injuring 25](https://www.bbc.co.uk/news/articles/cxg55q0zp831o)** — BBC World
 
 ---
 
-## 1. Cuban president vows never to surrender as world leaders condemn Trump’s airstrikes
+## 1. Oil price jumps after Trump said to be weighing up fresh strikes on Iran
 
-**🔥 Hot Topic** · *Politics*
+**🔥 Hot Topic** · *Economy*
 
-Source: [The Guardian](https://www.theguardian.com/world/2026/dec/30/cuban-president-vows-never-to-surrender-as-world-leaders-condemn-trumps-airstrike) · 🕒 2026-12-30T19:22:49+00:00 · ⏱️ 2 min read
+Source: [The Guardian](https://www.theguardian.com/business/2026/dec/31/oil-price-donald-trump-weighing-up-fresh-strikes-iran) · 🕒 2026-12-31T17:05:15+00:00 · ⏱️ 2 min read
 
-> **TL;DR:** Cuban President Miguel Díaz-Canel has vowed never to surrender following US airstrikes in Havana, as global leaders condemn the military action.
+> **TL;DR:** Global oil prices jumped more than 6% after reports emerged that Donald Trump is weighing a major US military assault on Iran.
 
 **Why it matters**
 
-The sudden escalation between Washington and Havana marks a dramatic shift in US-Cuba relations, drawing sharp international criticism and raising regional security concerns. The unfolding crisis forces political figures to navigate delicate diplomatic strategies while dealing with a defiant Cuban leadership.
+The threat of military conflict in the Strait of Hormuz immediately rattles global energy markets, driving up crude prices and posing a risk to international economic stability. Traders and world capitals are closely monitoring US security meetings for signs of a large-scale escalation.
 
 **Key Context**
 
-- President Miguel Díaz-Canel called the US attack on a Havana shipyard 'totally ridiculous' and insisted Cuba poses no threat.
-- The Trump administration's recent military action has drawn broad condemnation from world leaders.
-- Diplomatic maneuvers are underway involving key family networks and political intermediaries in Miami and Havana.
+- Brent crude rose more than 6% to about $90 a barrel following reports of the meeting.
+- Iran warned it is 'locked and loaded' in response to the reports of potential US strikes.
+- The price surge puts Brent crude on track to close the year significantly higher than at the start of 2026.
 
-[Read Original Article ↗](https://www.theguardian.com/world/2026/dec/30/cuban-president-vows-never-to-surrender-as-world-leaders-condemn-trumps-airstrike)
+**Key Terms**
+
+- **Brent crude:** A major trading classification of sweet light crude oil that serves as a benchmark price for purchases of oil worldwide.
+
+[Read Original Article ↗](https://www.theguardian.com/business/2026/dec/31/oil-price-donald-trump-weighing-up-fresh-strikes-iran)
 
 ---
 
-## 2. Ukraine hit by huge missile and drone attack shortly before start of ceasefire
+## 2. Potentially catastrophic New Year’s storm threatens southern California
 
-**🔥 Hot Topic** · *Conflict*
+**🔥 Hot Topic** · *Science*
 
-Source: [The Guardian](https://www.theguardian.com/world/2026/dec/30/ukraine-hit-by-huge-missile-and-drone-attack-on-eve-of-new-year-ceasefire) · 🕒 2026-12-30T23:18:16+00:00 · ⏱️ 2 min read
+Source: [The Guardian](https://www.theguardian.com/us-news/2026/dec/31/southern-california-storm-new-year) · 🕒 2026-12-31T19:56:16+00:00 · ⏱️ 2 min read
 
-> **TL;DR:** Russia unleashed massive missile and drone strikes on Ukraine just as a short New Year's ceasefire was set to begin.
+> **TL;DR:** Southern California faces a potentially catastrophic and rare New Year's storm, triggering emergency evacuations and event postponements.
 
 **Why it matters**
 
-Despite diplomatic efforts and brief holiday truces intended to halt hostilities, the conflict remains intensely destructive. These sudden pre-ceasefire bombardments demonstrate the severe fragility of any negotiated pauses in the ongoing war.
+Extreme weather events threaten infrastructure and human safety, forcing communities to cancel major public gatherings and issue urgent evacuation orders. The National Weather Service's warning underscores the severe and unusual nature of the impending heavy rains and floods.
 
 **Key Context**
 
-- The strikes occurred right before the second of three short holiday ceasefires took effect.
-- US President Donald Trump stated a recent call with Vladimir Putin left him feeling Moscow wanted to end the war, despite ongoing attacks.
+- The National Weather Service labeled the storm an 'extreme and rare' weather event.
+- Evacuation orders have been issued covering hundreds of properties across southern California.
+- The relentless severe weather has also led to the historic postponement of California's Rose Parade.
 
-[Read Original Article ↗](https://www.theguardian.com/world/2026/dec/30/ukraine-hit-by-huge-missile-and-drone-attack-on-eve-of-new-year-ceasefire)
+[Read Original Article ↗](https://www.theguardian.com/us-news/2026/dec/31/southern-california-storm-new-year)
 
 ---
 
-## 3. Yemen’s Houthis claim attacks on Saudi ports, airport and power station
+## 3. Trump says US working to get stranded Americans out of Cuba
+
+*Politics*
+
+Source: [The Guardian](https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-americans-stranded) · 🕒 2026-12-31T20:27:00+00:00 · ⏱️ 2 min read
+
+> **TL;DR:** The US administration is working to evacuate Americans stranded in Cuba following military strikes and commercial flight disruptions.
+
+**Why it matters**
+
+Direct military action against Cuba has disrupted civilian travel and left thousands of US citizens stranded, creating an urgent diplomatic and logistical crisis for the State Department. Local populations on the island are also left facing deep uncertainty about future safety and stability.
+
+**Key Context**
+
+- Commercial flights to Cuba were disrupted following a US military strike on a naval shipyard.
+- Donald Trump confirmed that the administration is working to evacuate stranded US citizens.
+- Prominent Cuban dissident Manuel Cuesta Morúa was briefly arrested following the strike before being released under house arrest.
+
+[Read Original Article ↗](https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-americans-stranded)
+
+---
+
+## 4. Ukrainians to enter new year with power outages and threat of attacks as ceasefire ends
 
 *Conflict*
 
-Source: [The Guardian](https://www.theguardian.com/world/2026/dec/30/yemens-houthis-attack-saudi-ports-airport-and-power-station) · 🕒 2026-12-30T22:30:00+00:00 · ⏱️ 2 min read
+Source: [The Guardian](https://www.theguardian.com/world/2026/dec/31/ukraine-new-year-power-outages-threat-attacks-ceasefire-ends) · 🕒 2026-12-31T22:45:18+00:00 · ⏱️ 2 min read
 
-> **TL;DR:** Yemen’s Houthi movement claimed responsibility for coordinated drone and missile attacks targeting four sites across Saudi Arabia.
-
-**Why it matters**
-
-The strikes on critical Saudi energy and transport infrastructure underscore the persistent volatility in Middle Eastern shipping lanes and energy hubs. Such attacks threaten regional stability and international supply chains.
-
-**Key Context**
-
-- The Houthis targeted two ports, Abha airport, and a power station in Riyadh.
-- A British maritime agency earlier reported a commercial tanker being struck by an unidentified projectile near a Red Sea coast refinery.
-
-[Read Original Article ↗](https://www.theguardian.com/world/2026/dec/30/yemens-houthis-attack-saudi-ports-airport-and-power-station)
-
----
-
-## 4. Black and Asian women significantly less likely to have successful IVF, study finds
-
-*Health*
-
-Source: [The Guardian](https://www.theguardian.com/society/2026/dec/30/black-and-asian-women-ivf-study) · 🕒 2026-12-30T23:30:34+00:00 · ⏱️ 2 min read
-
-> **TL;DR:** A comprehensive UK study reveals that Black and Asian women experience significantly lower success rates with IVF treatments.
+> **TL;DR:** Ukrainians entered the new year facing power outages and ongoing attacks as a brief holiday ceasefire concluded.
 
 **Why it matters**
 
-Highlighting persistent racial disparities in fertility treatments brings vital public attention to healthcare equity. The findings challenge assumptions about equal medical access and outcomes, pressing policymakers to address systemic gaps in reproductive care.
+As the conflict nears its fifth anniversary, civilian populations continue to bear the brunt of infrastructure damage and persistent violence despite temporary truces. Reported violations of the pause highlight the severe difficulty of securing lasting peace in the region.
 
 **Key Context**
 
-- The study controlled for variables like age, BMI, and socioeconomic status.
-- Disparities in live birth rates persist even after adjusting for these demographic and health factors.
+- A 48-hour holiday ceasefire saw reported violations, including Russian drone strikes in Kharkiv.
+- Ukraine marked its fifth New Year's Day amid widespread power outages and severe winter threats.
+- Russia and Ukraine engaged in a prisoner exchange while the brief truce was in effect.
 
-[Read Original Article ↗](https://www.theguardian.com/society/2026/dec/30/black-and-asian-women-ivf-study)
+[Read Original Article ↗](https://www.theguardian.com/world/2026/dec/31/ukraine-new-year-power-outages-threat-attacks-ceasefire-ends)
 
 ---
 
-## 5. Snapchat owner agrees to pay up to $500m in US child safety settlement
+## 5. Tour bus crashes in Turkey, killing 23 and injuring 25
 
-*Economy*
+*Conflict*
 
-Source: [BBC World](https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo) · 🕒 2026-12-30T18:02:06+00:00 · ⏱️ 1 min read
+Source: [BBC World](https://www.bbc.co.uk/news/articles/cxg55q0zp831o) · 🕒 2026-12-31T11:08:35+00:00 · ⏱️ 1 min read
 
-> **TL;DR:** The owner of Snapchat has agreed to a massive settlement of up to $500 million over US child safety claims.
+> **TL;DR:** A tour bus traveling to holiday celebrations in Turkey crashed after plunging down a steep slope, resulting in 23 deaths.
 
 **Why it matters**
 
-Major tech platforms face growing financial and regulatory pressure to protect younger demographics online. This settlement sets a high-profile precedent for mandated safety features and youth protection rules in social media.
+Tragic transit accidents during holiday travel periods result in significant loss of life and bring intense scrutiny to road safety conditions on dangerous mountain routes. Local authorities are investigating the cause of the severe crash.
 
 **Key Context**
 
-- Snapchat's parent company will introduce new features like daily screen-time limits for teens in select US states.
-- The agreement resolves legal scrutiny regarding platform design and child safety.
+- The bus was carrying passengers traveling to Georgia for New Year's celebrations.
+- The vehicle plunged 50 meters down a slope, killing 23 people and injuring 25 others.
 
-[Read Original Article ↗](https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo)
-
----
-
-## 6. Global temperatures rise again as record-breaking El Niño wreaks havoc
-
-*Science*
-
-Source: [The Guardian](https://www.theguardian.com/environment/2026/dec/30/temperatures-rise-again-el-nino-wreaks-havoc-pacific) · 🕒 2026-12-30T19:50:05+00:00 · ⏱️ 2 min read
-
-> **TL;DR:** Global temperatures have climbed past 2 degrees Celsius above preindustrial levels driven by a record-breaking El Niño event.
-
-**Why it matters**
-
-Extreme weather driven by powerful climate phenomena causes catastrophic agricultural damage and human displacement across the globe. Understanding these shifts is crucial for managing mounting environmental and economic crises.
-
-**Key Context**
-
-- The Pacific region has been hit particularly hard by severe floods in the east and prolonged droughts in the west.
-- Global average temperature markers continue to hit concerning historical highs.
-
-[Read Original Article ↗](https://www.theguardian.com/environment/2026/dec/30/temperatures-rise-again-el-nino-wreaks-havoc-pacific)
+[Read Original Article ↗](https://www.bbc.co.uk/news/articles/cxg55q0zp831o)
 
 ---
 
-*Curated from international news RSS feeds for 2026-12-31. Generated at `2026-12-30T23:42:54Z`.*
+*Curated from international news RSS feeds for 2027-01-01. Generated at `2026-12-31T23:01:40Z`.*

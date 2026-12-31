@@ -1,134 +1,126 @@
-# おはようございます — Japan Briefing (Thursday, December 31)
+# おはようございます — Japan Briefing (Friday, January 1)
 
 *今日の日本の主要ニュース*
 
-**Date:** `2026-12-31` · **5 stories** · ~8 min read · 🔥 2 Hot
+**Date:** `2027-01-01` · **5 stories** · ~6 min read · 🔥 2 Hot
 
 ## Today's Pulse
 
-> 大晦日・年末年始の生活情報や気象警戒、企業の大型特損、年金・社会保障の未来など、幅広い社会・経済ニュースが注目されています。
+> 元日を迎えた日本国内は、日本海側を中心に強い冬型の気圧配置に伴う大雪や猛ふぶきに見舞われ警戒が呼びかけられているほか、各務原市での死体遺棄事件や2027年の政治・経済の展望に関する話題が報じられています。
 
 ## At a Glance
 
-1. `Hot Topic` **[【動画】31日の天気 - 年越しは本降りの雨も 年始は日本海側中心に猛吹雪のおそれ（31日7時更新）(ウェザーマップ)](https://news.yahoo.co.jp/articles/cec79bf14d4eceac1e6603ab9faf2df95ff92618?source=rss)** — Yahoo!ニュース 国内
-2. `Hot Topic` **[紀藤正樹弁護士「ちょっとびっくりなニュース」日本郵政が楽天株で718億円の特別損失(スポニチアネックス)](https://news.yahoo.co.jp/articles/edc8c3263e02fdf1ee06dc6aaeba0c406f3a2515?source=rss)** — Yahoo!ニュース 国内
-3. **[いま働く現役世代、年金は将来もらえなくなる？財政検証で過去30年並みの経済なら現役手取りの「61.2％」が「50.4％」に。年金は現役の手取りの何％になる？(LIMO)](https://news.yahoo.co.jp/articles/5340866bdd0a93c24cb89c8f447eae89074db3b5?source=rss)** — Yahoo!ニュース 経済
-4. **[新宿・歌舞伎町で訪日客狙ったぼったくり横行 酒に薬物混入疑いも 警視庁が啓発を強化(産経新聞)](https://news.yahoo.co.jp/articles/1bab31de8719d4df6592bc57ac28e6d98c0a5671?source=rss)** — Yahoo!ニュース 国内
-5. **[お年玉用にコンビニATMで「3万円」を引き出したら、まさかの手数料が発生！ 普段は無料なのに、年末年始は《休日扱い》になるのでしょうか？ メガバンク・ネット銀行の「年末年始ATM手数料」を一覧で比較！(ファイナンシャルフィールド)](https://news.yahoo.co.jp/articles/9e3d34c405e4949f2f92d877b5b91f524a604959?source=rss)** — Yahoo!ニュース 経済
+1. `Hot Topic` **[【動画】1日の天気 - 日本海側は大雪や猛ふぶき 立ち往生などに警戒 名古屋も積雪のおそれ 全国的に北風冷たく（1日7時更新）(ウェザーマップ)](https://news.yahoo.co.jp/articles/b047485e17918e442f294cb19f280ea23e3f9982?source=rss)** — Yahoo!ニュース 国内
+2. **[自宅の居間に母親の遺体を放置か…53歳女を逮捕 安否確認のため訪れた警察官が腐敗進んだ女性の遺体を発見(東海テレビ)](https://news.yahoo.co.jp/articles/6a91874bb222b2be12ba82a4086b0e10df191057?source=rss)** — Yahoo!ニュース 国内
+3. `Hot Topic` **[NY円、163円近辺(共同通信)](https://news.yahoo.co.jp/articles/89c9e62fc32760d5d4e955c2d488384793e60b05?source=rss)** — Yahoo!ニュース 経済
+4. **[【2027年・政治を予測】高市政権の最大の地雷は「憲法」 党大会で改正案が出せなければ保守層は不満 足元がぐらつくなか、存在感が増す小渕優子氏が総裁選の対抗馬に(NEWSポストセブン)](https://news.yahoo.co.jp/articles/76f2abba33ceabdb1406f93ecee6573d85e8e0a2?source=rss)** — Yahoo!ニュース 国内
+5. **[2027年の開業＆閉店まとめ 日本橋に新しいランドマーク誕生、静岡と福岡のパルコが撤退(WWDJAPAN.com)](https://news.yahoo.co.jp/articles/e92b2283daf9918b2c4fb8bfc02620263bf834cb?source=rss)** — Yahoo!ニュース 経済
 
 ---
 
-## 1. 【動画】31日の天気 - 年越しは本降りの雨も 年始は日本海側中心に猛吹雪のおそれ（31日7時更新）(ウェザーマップ)
+## 1. 【動画】1日の天気 - 日本海側は大雪や猛ふぶき 立ち往生などに警戒 名古屋も積雪のおそれ 全国的に北風冷たく（1日7時更新）(ウェザーマップ)
 
 **🔥 Hot Topic** · *社会*
 
-Source: [Yahoo!ニュース 国内](https://news.yahoo.co.jp/articles/cec79bf14d4eceac1e6603ab9faf2df95ff92618?source=rss) · 🕒 2026-12-30T23:00:00+00:00 · ⏱️ 1 min read
+Source: [Yahoo!ニュース 国内](https://news.yahoo.co.jp/articles/b047485e17918e442f294cb19f280ea23e3f9982?source=rss) · 🕒 2026-12-31T22:50:25+00:00 · ⏱️ 1 min read
 
-> **TL;DR:** 大晦日の本降りの雨や、年明けの日本海側を中心とした暴風・猛吹雪への警戒が呼びかけられています。
-
-**Why it matters**
-
-帰省や初詣などの移動が多い年末年始の時期において、交通機関への影響や路面状況の悪化に十分な注意が必要です。最新の気象情報を確認し、安全な行動を心がけましょう。
-
-**Key Context**
-
-- 大晦日は次第に雨が降り出し、本降りに変わる地域があります。
-- 年始にかけては日本海側を中心に猛吹雪や暴風となるおそれがあります。
-
-[Read Original Article ↗](https://news.yahoo.co.jp/articles/cec79bf14d4eceac1e6603ab9faf2df95ff92618?source=rss)
-
----
-
-## 2. 紀藤正樹弁護士「ちょっとびっくりなニュース」日本郵政が楽天株で718億円の特別損失(スポニチアネックス)
-
-**🔥 Hot Topic** · *経済*
-
-Source: [Yahoo!ニュース 国内](https://news.yahoo.co.jp/articles/edc8c3263e02fdf1ee06dc6aaeba0c406f3a2515?source=rss) · 🕒 2026-12-30T23:34:33+00:00 · ⏱️ 2 min read
-
-> **TL;DR:** 日本郵政は、保有する楽天グループ株の下落に伴い、2026年4〜12月期連結決算で718億円の特別損失を計上すると発表しました。
+> **TL;DR:** 元日の日本付近は強い冬型の気圧配置となり、日本海側を中心に東北から山陰にかけて大雪や猛ふぶきへの警戒が呼びかけられています。
 
 **Why it matters**
 
-大企業の巨額な株価下落による特損計上は、親会社の財務や今後の投資戦略に大きな影響を及ぼす可能性があります。市場関係者や投資家の間でも関心が集まっています。
+強い冬型の気圧配置の影響により、日本海側では積雪が急増するおそれがあります。全国的に風も強く、車の立ち往生など交通機関への影響にも注意が必要です。
 
 **Key Context**
 
-- 日本郵政が保有していた楽天グループ株の価値下落が背景にあります。
-- 2026年4〜12月期の連結決算において特別損失として処理されます。
+- 東北から山陰にかけて積雪が急増するおそれ
+- 全国的に北風が冷たく、風も強まるため猛ふぶきに警戒
 
-**Key Terms**
-
-- **特別損失:** 企業の通常の営業活動以外の原因によって発生した、臨時の損失のこと。
-
-[Read Original Article ↗](https://news.yahoo.co.jp/articles/edc8c3263e02fdf1ee06dc6aaeba0c406f3a2515?source=rss)
+[Read Original Article ↗](https://news.yahoo.co.jp/articles/b047485e17918e442f294cb19f280ea23e3f9982?source=rss)
 
 ---
 
-## 3. いま働く現役世代、年金は将来もらえなくなる？財政検証で過去30年並みの経済なら現役手取りの「61.2％」が「50.4％」に。年金は現役の手取りの何％になる？(LIMO)
-
-*経済*
-
-Source: [Yahoo!ニュース 経済](https://news.yahoo.co.jp/articles/5340866bdd0a93c24cb89c8f447eae89074db3b5?source=rss) · 🕒 2026-12-30T23:33:00+00:00 · ⏱️ 2 min read
-
-> **TL;DR:** 厚生労働省の財政検証によると、今後の経済シナリオ次第で将来の年金水準（所得代替率）が大きく変動する可能性が示されています。
-
-**Why it matters**
-
-現役世代が将来受け取る年金額の見通しは、ライフプランや老後の資産形成を考える上で極めて重要な要素です。経済動向や制度改正への関心が高まっています。
-
-**Key Context**
-
-- 過去30年並みの経済成長を想定した場合、給付水準の低下が懸念されています。
-- 現役世代の負担と将来の受給額のバランスについて議論が続いています。
-
-**Key Terms**
-
-- **所得代替率:** 年金受給開始時の世代が、現役世代の平均的な収入に対してどの程度の年金を受け取れるかを示す割合。
-
-[Read Original Article ↗](https://news.yahoo.co.jp/articles/5340866bdd0a93c24cb89c8f447eae89074db3b5?source=rss)
-
----
-
-## 4. 新宿・歌舞伎町で訪日客狙ったぼったくり横行 酒に薬物混入疑いも 警視庁が啓発を強化(産経新聞)
+## 2. 自宅の居間に母親の遺体を放置か…53歳女を逮捕 安否確認のため訪れた警察官が腐敗進んだ女性の遺体を発見(東海テレビ)
 
 *社会*
 
-Source: [Yahoo!ニュース 国内](https://news.yahoo.co.jp/articles/1bab31de8719d4df6592bc57ac28e6d98c0a5671?source=rss) · 🕒 2026-12-30T23:09:22+00:00 · ⏱️ 2 min read
+Source: [Yahoo!ニュース 国内](https://news.yahoo.co.jp/articles/6a91874bb222b2be12ba82a4086b0e10df191057?source=rss) · 🕒 2026-12-31T22:44:03+00:00 · ⏱️ 1 min read
 
-> **TL;DR:** 東京・歌舞伎町で訪日外国人観光客を狙ったぼったくりや薬物混入の疑いがある事例が横行し、警視庁が英語の啓発カードを作成して対策を強化しています。
+> **TL;DR:** 岐阜県各務原市の自宅に身元不明の遺体を遺棄したとして、53歳の無職の女が逮捕されました。
 
 **Why it matters**
 
-インバウンド観光客の増加に伴う治安面の課題が浮き彫りになっており、安全な街づくりのための行政や警察による素早い対応が求められています。
+安否確認のために自宅を訪れた警察官が、腐敗が進んだ女性の遺体を発見しました。警察は詳細な経緯や身元の確認を進めています。
 
 **Key Context**
 
-- 外国人観光客を標的にした悪質なぼったくりや被害が発生しています。
-- 警視庁が英語の啓発カードを初めて作成し、注意喚起を行っています。
+- 各務原市那加雄飛ケ丘町の無職の女が逮捕された
+- 2026年5月以降に自宅の居間に母親の遺体を放置した疑い
 
-[Read Original Article ↗](https://news.yahoo.co.jp/articles/1bab31de8719d4df6592bc57ac28e6d98c0a5671?source=rss)
+[Read Original Article ↗](https://news.yahoo.co.jp/articles/6a91874bb222b2be12ba82a4086b0e10df191057?source=rss)
 
 ---
 
-## 5. お年玉用にコンビニATMで「3万円」を引き出したら、まさかの手数料が発生！ 普段は無料なのに、年末年始は《休日扱い》になるのでしょうか？ メガバンク・ネット銀行の「年末年始ATM手数料」を一覧で比較！(ファイナンシャルフィールド)
+## 3. NY円、163円近辺(共同通信)
+
+**🔥 Hot Topic** · *経済*
+
+Source: [Yahoo!ニュース 経済](https://news.yahoo.co.jp/articles/89c9e62fc32760d5d4e955c2d488384793e60b05?source=rss) · 🕒 2026-12-31T22:47:37+00:00 · ⏱️ 1 min read
+
+> **TL;DR:** 12月31日のニューヨーク外国為替市場の円相場は、前日比58銭円安ドル高の1ドル＝162円94銭～163円04銭で取引を終えました。
+
+**Why it matters**
+
+年末の外国為替市場において円安ドル高の傾向が続いており、今後の為替動向や国内経済への影響に関心が集まります。
+
+**Key Context**
+
+- ニューヨーク外為市場で円相場は163円近辺を記録
+- 前日比で58銭の円安ドル高となった
+
+[Read Original Article ↗](https://news.yahoo.co.jp/articles/89c9e62fc32760d5d4e955c2d488384793e60b05?source=rss)
+
+---
+
+## 4. 【2027年・政治を予測】高市政権の最大の地雷は「憲法」 党大会で改正案が出せなければ保守層は不満 足元がぐらつくなか、存在感が増す小渕優子氏が総裁選の対抗馬に(NEWSポストセブン)
+
+*政治*
+
+Source: [Yahoo!ニュース 国内](https://news.yahoo.co.jp/articles/76f2abba33ceabdb1406f93ecee6573d85e8e0a2?source=rss) · 🕒 2026-12-31T22:15:00+00:00 · ⏱️ 2 min read
+
+> **TL;DR:** 2027年の政治情勢において、高市政権の最大の地雷とされる「憲法」改正への動きや保守層の動向が注目されています。
+
+**Why it matters**
+
+党大会で憲法改正案を提示できるかどうかが政権の安定を左右し、足元が揺らぐ中で対抗馬の動向にも注目が集まっています。
+
+**Key Context**
+
+- 党大会で改正案が出せなければ保守層の不満が高まる可能性がある
+- 小渕優子氏の存在感が増し、総裁選の対抗馬として浮上
+
+[Read Original Article ↗](https://news.yahoo.co.jp/articles/76f2abba33ceabdb1406f93ecee6573d85e8e0a2?source=rss)
+
+---
+
+## 5. 2027年の開業＆閉店まとめ 日本橋に新しいランドマーク誕生、静岡と福岡のパルコが撤退(WWDJAPAN.com)
 
 *経済*
 
-Source: [Yahoo!ニュース 経済](https://news.yahoo.co.jp/articles/9e3d34c405e4949f2f92d877b5b91f524a604959?source=rss) · 🕒 2026-12-30T23:40:02+00:00 · ⏱️ 1 min read
+Source: [Yahoo!ニュース 経済](https://news.yahoo.co.jp/articles/e92b2283daf9918b2c4fb8bfc02620263bf834cb?source=rss) · 🕒 2026-12-31T23:00:00+00:00 · ⏱️ 1 min read
 
-> **TL;DR:** 年末年始にお年玉などのためにコンビニATMで現金を引き出す際、休日扱いの手数料が発生する場合があるとして注意が呼びかけられています。
+> **TL;DR:** 2027年に開業・閉店を迎える主な商業施設が発表され、日本橋の新しいランドマークや地方のパルコの撤退などが予定されています。
 
 **Why it matters**
 
-普段は無料で利用できる銀行口座やATMであっても、期間中の曜日や祝日扱いによって思わぬ出費が発生するため、事前の確認が大切です。
+都市部の大型複合施設の誕生や地方都市における商業施設の再編は、地域の経済や消費動向に大きな影響を与えます。
 
 **Key Context**
 
-- 年末年始はATM利用が休日扱いとなり、通常とは手数料体系が異なることがあります。
-- メガバンクやネット銀行の規定を事前に確認しておくことが推奨されます。
+- 東京・日本橋に大型複合施設「東京ミッドタウン日本橋」が開業
+- 静岡や福岡のパルコが撤退するなど店舗の入れ替わりが進む
 
-[Read Original Article ↗](https://news.yahoo.co.jp/articles/9e3d34c405e4949f2f92d877b5b91f524a604959?source=rss)
+[Read Original Article ↗](https://news.yahoo.co.jp/articles/e92b2283daf9918b2c4fb8bfc02620263bf834cb?source=rss)
 
 ---
 
-*Curated from Japanese news RSS feeds for 2026-12-31. Generated at `2026-12-30T23:42:54Z`.*
+*Curated from Japanese news RSS feeds for 2027-01-01. Generated at `2026-12-31T23:01:40Z`.*

@@ -1,0 +1,282 @@
+{
+  "date": "2027-01-01",
+  "display_date": "Friday, January 1",
+  "generated_at": "2026-12-31T23:01:40Z",
+  "lang": "en",
+  "source_type": "hn",
+  "status": "ok",
+  "greeting": "Good Morning",
+  "subtitle": "Your Hacker News AI briefing — tailored for newcomers",
+  "hot_theme_summary": "Major user privacy scandals surrounding desktop AI applications and growing debate over aggressive corporate safety policies, model capabilities, and automated data collection.",
+  "stories": [
+    {
+      "id": 51134890,
+      "rank": 1,
+      "title": "Claude Sift Beacon Evidence",
+      "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+      "domain": "github.com",
+      "hn_url": "https://news.ycombinator.com/item?id=51134890",
+      "points": 533,
+      "comments_count": 517,
+      "is_rising": false,
+      "reading_time_min": 4,
+      "category": "Privacy & Security",
+      "is_hot": true,
+      "is_advanced": true,
+      "labels": [
+        "Hot Topic",
+        "Advanced"
+      ],
+      "tldr": "Claude's desktop application was found transmitting plaintext private chat titles and system fingerprints to a third-party fraud tracking service.",
+      "why_it_matters": "This incident highlights severe security oversight in modern AI desktop applications. Users trusting AI with private conversations or health data are exposed when background telemetry quietly siphons sensitive context to external third parties.",
+      "hn_takeaways": [
+        "Commenters note that if any telemetry is present in large software installations, users must effectively assume everything is being collected.",
+        "The discovery of hidden third-party SDKs disguised under developer domains completely shatters user trust in local desktop clients.",
+        "Many suggest shifting toward entirely local models or robust open-weight alternatives to avoid closed-source corporate tracking."
+      ],
+      "jargon_buster": [
+        {
+          "term": "Telemetry",
+          "meaning": "Automated data collection regarding how a user interacts with software, which is often sent back to the developer or third parties."
+        },
+        {
+          "term": "Hardware Fingerprint",
+          "meaning": "A unique profile of a user's specific computer components and operating system used to identify devices."
+        }
+      ],
+      "lang": "en",
+      "source_type": "hn",
+      "translations": {
+        "ja": {
+          "title": "Claudeがサードパーティの不正追跡サービスに機密情報を送信していた証拠",
+          "category": "プライバシー & セキュリティ",
+          "tldr": "Claudeのデスクトップアプリが、平文のプライベートなチャットタイトルやシステムフィンガープリントをサードパーティの不正追跡サービスに送信していることが判明しました。",
+          "why_it_matters": "このインシデントは、現代のAIデスクトップアプリにおける深刻なセキュリティ上の見落としを浮き彫りにしています。プライベートな会話や健康データをAIに預けているユーザーは、バックグラウンドのテレメトリーが機密情報を知らぬ間に外部の第三者に吸い上げられるリスクにさらされています。",
+          "hn_takeaways": [
+            "大規模なソフトウェアにテレメトリーが含まれている場合、ユーザーは事実上すべてのデータが収集されていると仮定しなければならないと指摘されています。",
+            "開発者のドメインを隠れ蓑にした隠しサードパーティSDKの発見により、ローカルのデスクトップクライアントに対するユーザーの信頼は完全に失墜しました。",
+            "クローズドソースの企業による追跡を避けるため、完全にローカルなモデルや堅牢なオープンウェイトの代替手段へ移行することを勧める声が多く上がっています。"
+          ],
+          "jargon_buster": [
+            {
+              "term": "テレメトリー",
+              "meaning": "ユーザーがソフトウェアとどのように対話しているかに関する自動データ収集のことで、多くの場合、開発者や第三者に送信されます。"
+            },
+            {
+              "term": "ハードウェアフィンガープリント",
+              "meaning": "デバイスを特定するために使用される、ユーザーの特定のコンピュータコンポーネントやオペレーティングシステムのプロファイルのこと。"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 51138528,
+      "rank": 2,
+      "title": "Grok 5",
+      "url": "https://spacexsi.com/news/grok-5",
+      "domain": "spacexsi.com",
+      "hn_url": "https://news.ycombinator.com/item?id=51138528",
+      "points": 455,
+      "comments_count": 329,
+      "is_rising": true,
+      "reading_time_min": 3,
+      "category": "Models & Research",
+      "is_hot": true,
+      "is_advanced": true,
+      "labels": [
+        "Hot Topic",
+        "Advanced"
+      ],
+      "tldr": "Grok 5 has been detailed as a massive 1.8 trillion parameter looped transformer model trained on an unprecedented 100 trillion tokens.",
+      "why_it_matters": "As frontier labs push past the trillion-parameter mark using novel training architectures, the sheer scale of compute required sets a new benchmark for what next-generation reasoning systems can achieve.",
+      "hn_takeaways": [
+        "Engineers point out that flexible reinforcement learning stacks and maximized experiment throughput are critical bottlenecks being successfully optimized by leading labs.",
+        "Commenters debate whether different top labs are independently converging on the same optimal training algorithms or finding unique paths to similar results."
+      ],
+      "jargon_buster": [
+        {
+          "term": "Transformer Model",
+          "meaning": "The foundational deep learning architecture powering modern language models, relying on 'attention mechanisms' to process text context."
+        },
+        {
+          "term": "Parameters",
+          "meaning": "The adjustable weights inside a neural network that determine how it transforms input data into an output response."
+        }
+      ],
+      "lang": "en",
+      "source_type": "hn",
+      "translations": {
+        "ja": {
+          "title": "Grok 5",
+          "category": "モデル & 研究",
+          "tldr": "Grok 5は、前例のない100兆トークンで訓練された、1兆8,000億パラメータという巨大なループ型トランスフォーマーモデルとして詳細が明かされました。",
+          "why_it_matters": "最先端のAIラボが新しい学習アーキテクチャを活用して1兆パラメータの壁を突破し続ける中、必要とされる膨大な計算規模は、次世代の推論システムが達成できることの新たなベンチマークを設定しています。",
+          "hn_takeaways": [
+            "柔軟な強化学習スタックと最大の実験スループットが、トップラボによって首尾よく最適化されている重要なボトルネックであるとエンジニアは指摘しています。",
+            "異なるトップラボが独立して同じ最適な学習アルゴリズムに収束しているのか、あるいは同様の結果に至る独自の道を見出しているのかについて、コメンテーターの間で議論が交わされています。"
+          ],
+          "jargon_buster": [
+            {
+              "term": "トランスフォーマーモデル",
+              "meaning": "テキストの文脈を処理するために「アテンション機構」に依存し、現代の言語モデルを支える基礎的なディープラーニングアーキテクチャ。"
+            },
+            {
+              "term": "パラメータ",
+              "meaning": "ニューラルネットワーク内部の調整可能な重みのことで、入力データをどのように変換して出力応答を決定するかを左右します。"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 51133672,
+      "rank": 3,
+      "title": "ChatGPT Desktop uploads local code with training and analytics off",
+      "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+      "domain": "mooth.ai",
+      "hn_url": "https://news.ycombinator.com/item?id=51133672",
+      "points": 1235,
+      "comments_count": 436,
+      "is_rising": false,
+      "reading_time_min": 3,
+      "category": "Privacy & Security",
+      "is_hot": false,
+      "is_advanced": false,
+      "labels": [],
+      "tldr": "Users discovered that ChatGPT Desktop was uploading local code files even when explicit training and analytics settings were turned off.",
+      "why_it_matters": "Developers rely heavily on privacy settings to protect proprietary code bases. When desktop applications inadvertently bypass these expectations due to bugs, it erodes trust in cloud-connected developer tools.",
+      "hn_takeaways": [
+        "Developers are increasingly looking forward to lightweight local models that can run fully offline on personal GPUs.",
+        "Discussions highlight that while server-side training opt-outs may be respected, bloated desktop wrapper apps frequently introduce unintended telemetry vectors."
+      ],
+      "jargon_buster": [
+        {
+          "term": "Git Diffs",
+          "meaning": "Changes made to code files within a version control system that show what was added, modified, or removed."
+        }
+      ],
+      "lang": "en",
+      "source_type": "hn",
+      "translations": {
+        "ja": {
+          "title": "学習とアナリティクスをオフにしてもローカルコードをアップロードしていたChatGPT Desktop",
+          "category": "プライバシー & セキュリティ",
+          "tldr": "ChatGPT Desktopが、明示的な学習およびアナリティクス設定がオフになっている場合でも、ローカルのコードファイルをアップロードしていたことが発見されました。",
+          "why_it_matters": "開発者は独自のコードベースを保護するためにプライバシー設定に大きく依存しています。デスクトップアプリケーションのバグにより意図せずこうした期待が裏切られると、クラウド接続された開発者ツールに対する信頼が損なわれます。",
+          "hn_takeaways": [
+            "個人のGPU上で完全にオフライン実行できる軽量なローカルモデルへの期待が開発者の間で高まっています。",
+            "サーバー側の学習オプトアウトは尊重されているものの、肥大化したデスクトップのラッパーアプリが意図しないテレメトリーの経路を頻繁に持ち込んでいることが議論で強調されています。"
+          ],
+          "jargon_buster": [
+            {
+              "term": "Git Diffs",
+              "meaning": "バージョン管理システム内でコードファイルに加えられた変更のことで、何が追加、修正、あるいは削除されたかを示します。"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 51136885,
+      "rank": 4,
+      "title": "River-1-Base: 2.66T-parameter open-weight model",
+      "url": "https://river.ai/river-1-base",
+      "domain": "river.ai",
+      "hn_url": "https://news.ycombinator.com/item?id=51136885",
+      "points": 394,
+      "comments_count": 84,
+      "is_rising": true,
+      "reading_time_min": 3,
+      "category": "Models & Research",
+      "is_hot": false,
+      "is_advanced": false,
+      "labels": [],
+      "tldr": "River-1-Base launched as a massive 2.66 trillion parameter open-weight model giving researchers powerful new tools.",
+      "why_it_matters": "The release of exceptionally large open-weight base models allows independent researchers and smaller organizations to study and build advanced AI systems without being locked into proprietary API providers.",
+      "hn_takeaways": [
+        "The open-weight community welcomed the release as a rare opportunity to study frontier-class base models without heavy commercial restrictions.",
+        "Users noted innovative community proposals where free access to premium models is granted in exchange for sharing model training traces."
+      ],
+      "jargon_buster": [
+        {
+          "term": "Open-Weight Model",
+          "meaning": "An AI model whose underlying neural network parameters are published publicly, allowing anyone to run, modify, or study it."
+        }
+      ],
+      "lang": "en",
+      "source_type": "hn",
+      "translations": {
+        "ja": {
+          "title": "River-1-Base: 2兆6,600億パラメータのオープンウェイトモデル",
+          "category": "モデル & 研究",
+          "tldr": "River-1-Baseが2兆6,600億パラメータという巨大なオープンウェイトモデルとして発表され、研究者に強力な新しいツールを提供しました。",
+          "why_it_matters": "例外的に巨大なオープンウェイトのベースモデルがリリースされたことで、独立した研究者や小規模な組織が、プロプライエタリなAPIプロバイダーに縛られることなく、高度なAIシステムを研究・構築できるようになります。",
+          "hn_takeaways": [
+            "オープンウェイトコミュニティは、重い商業的制限なしに最先端クラスのベースモデルを研究できる稀な機会として、今回のリリースを歓迎しました。",
+            "モデル学習のトレースを共有するのと引き換えにプレミアムモデルへの無料アクセスを許可するという、コミュニティによる革新的な提案がユーザーの間で注目されました。"
+          ],
+          "jargon_buster": [
+            {
+              "term": "オープンウェイトモデル",
+              "meaning": "基盤となるニューラルネットワークのパラメータが一般に公開されており、誰でも実行、変更、または研究できるAIモデル。"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 51130327,
+      "rank": 5,
+      "title": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
+      "url": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
+      "domain": "tamilguardian.com",
+      "hn_url": "https://news.ycombinator.com/item?id=51130327",
+      "points": 485,
+      "comments_count": 492,
+      "is_rising": false,
+      "reading_time_min": 3,
+      "category": "AI Safety & Ethics",
+      "is_hot": false,
+      "is_advanced": false,
+      "labels": [],
+      "tldr": "Investigations revealed organized networks using AI generation tools to flood social media with divisive political narratives.",
+      "why_it_matters": "Automated content generation lowers the cost of large-scale propaganda campaigns, threatening democratic discourse by manipulating public perception through subtle, repeated messaging.",
+      "hn_takeaways": [
+        "Commenters point out that social media recommendation algorithms inherently reward fast engagement loops, making them vulnerable to coordinated synthetic campaigns.",
+        "There is a growing call to hold digital platforms legally accountable as content editors rather than passive hosting providers."
+      ],
+      "jargon_buster": [
+        {
+          "term": "Recommendation Algorithm",
+          "meaning": "Software code designed to predict and serve content that keeps users engaged on a platform for as long as possible."
+        }
+      ],
+      "lang": "en",
+      "source_type": "hn",
+      "translations": {
+        "ja": {
+          "title": "スリランカの「アカデミー」、AI生成のヘイトで英国にあふれさせるために数百人を訓練",
+          "category": "AIの安全性 & 倫理",
+          "tldr": "AI生成ツールを使用して、分断を煽る政治的ナラティブでソーシャルメディアを埋め尽くす組織的ネットワークが存在することが調査で明らかになりました。",
+          "why_it_matters": "自動化されたコンテンツ生成は大規模なプロパガンダキャンペーンのコストを下げ、巧妙かつ繰り返しのメッセージを通じて世論を操作し、民主的な議論を脅かします。",
+          "hn_takeaways": [
+            "ソーシャルメディアの推薦アルゴリズムは、本質的に高速なエンゲージメントループを報酬として与えるため、組織化された合成キャンペーンに対して脆弱であるとコメンテーターは指摘しています。",
+            "デジタルプラットフォームを単なる受動的なホスティングプロバイダーではなく、コンテンツの編集者として法的に責任を問うべきだという声が高まっています。"
+          ],
+          "jargon_buster": [
+            {
+              "term": "推薦アルゴリズム",
+              "meaning": "ユーザーがプラットフォームにできるだけ長く滞在し続けるようなコンテンツを予測し、提供するように設計されたソフトウェアコード。"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "translations": {
+    "ja": {
+      "hot_theme_summary": "デスクトップAIアプリケーションを巡る大規模なプライバシー侵害スキャンダルや、企業の強引な安全性ポリシー、モデルの性能、自動化されたデータ収集に関する議論が活発化しています。"
+    }
+  }
+}

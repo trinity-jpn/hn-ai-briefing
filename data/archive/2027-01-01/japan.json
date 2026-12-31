@@ -1,0 +1,222 @@
+{
+  "date": "2027-01-01",
+  "display_date": "Friday, January 1",
+  "generated_at": "2026-12-31T23:01:40Z",
+  "lang": "ja",
+  "source_type": "rss",
+  "status": "ok",
+  "greeting": "おはようございます",
+  "subtitle": "今日の日本の主要ニュース",
+  "hot_theme_summary": "元日を迎えた日本国内は、日本海側を中心に強い冬型の気圧配置に伴う大雪や猛ふぶきに見舞われ警戒が呼びかけられているほか、各務原市での死体遺棄事件や2027年の政治・経済の展望に関する話題が報じられています。",
+  "stories": [
+    {
+      "id": 194929272012471,
+      "rank": 1,
+      "title": "【動画】1日の天気 - 日本海側は大雪や猛ふぶき 立ち往生などに警戒 名古屋も積雪のおそれ 全国的に北風冷たく（1日7時更新）(ウェザーマップ)",
+      "url": "https://news.yahoo.co.jp/articles/b047485e17918e442f294cb19f280ea23e3f9982?source=rss",
+      "domain": "news.yahoo.co.jp",
+      "hn_url": "",
+      "points": 0,
+      "comments_count": 0,
+      "is_rising": false,
+      "reading_time_min": 1,
+      "category": "社会",
+      "is_hot": true,
+      "is_advanced": false,
+      "labels": [
+        "Hot Topic"
+      ],
+      "tldr": "元日の日本付近は強い冬型の気圧配置となり、日本海側を中心に東北から山陰にかけて大雪や猛ふぶきへの警戒が呼びかけられています。",
+      "why_it_matters": "強い冬型の気圧配置の影響により、日本海側では積雪が急増するおそれがあります。全国的に風も強く、車の立ち往生など交通機関への影響にも注意が必要です。",
+      "hn_takeaways": [
+        "東北から山陰にかけて積雪が急増するおそれ",
+        "全国的に北風が冷たく、風も強まるため猛ふぶきに警戒"
+      ],
+      "jargon_buster": [],
+      "lang": "ja",
+      "source_type": "rss",
+      "source_name": "Yahoo!ニュース 国内",
+      "published_at_iso": "2026-12-31T22:50:25+00:00",
+      "translations": {
+        "en": {
+          "title": "Weather on Jan 1: Heavy Snow and Fierce Blizzards on Sea of Japan Side, Caution Urged for Traffic Stranding, Cold Northerly Winds Nationwide (Updated 7 AM, Jan 1)",
+          "category": "Society",
+          "tldr": "Japan experienced a strong winter pressure pattern on New Year's Day, with warnings issued for heavy snow and fierce blizzards mainly on the Sea of Japan side from the Tohoku region to Sanin.",
+          "why_it_matters": "The strong winter pressure pattern risks causing a rapid increase in snowfall along the Sea of Japan side. Strong, cold winds nationwide also require attention regarding potential traffic disruptions such as stranded vehicles.",
+          "hn_takeaways": [
+            "Risk of rapid snow accumulation from the Tohoku region to Sanin",
+            "Northerly winds are cold nationwide with strong gusts, prompting warnings for fierce blizzards"
+          ],
+          "jargon_buster": []
+        }
+      }
+    },
+    {
+      "id": 142865397724076,
+      "rank": 2,
+      "title": "自宅の居間に母親の遺体を放置か…53歳女を逮捕 安否確認のため訪れた警察官が腐敗進んだ女性の遺体を発見(東海テレビ)",
+      "url": "https://news.yahoo.co.jp/articles/6a91874bb222b2be12ba82a4086b0e10df191057?source=rss",
+      "domain": "news.yahoo.co.jp",
+      "hn_url": "",
+      "points": 0,
+      "comments_count": 0,
+      "is_rising": false,
+      "reading_time_min": 1,
+      "category": "社会",
+      "is_hot": false,
+      "is_advanced": false,
+      "labels": [],
+      "tldr": "岐阜県各務原市の自宅に身元不明の遺体を遺棄したとして、53歳の無職の女が逮捕されました。",
+      "why_it_matters": "安否確認のために自宅を訪れた警察官が、腐敗が進んだ女性の遺体を発見しました。警察は詳細な経緯や身元の確認を進めています。",
+      "hn_takeaways": [
+        "各務原市那加雄飛ケ丘町の無職の女が逮捕された",
+        "2026年5月以降に自宅の居間に母親の遺体を放置した疑い"
+      ],
+      "jargon_buster": [],
+      "lang": "ja",
+      "source_type": "rss",
+      "source_name": "Yahoo!ニュース 国内",
+      "published_at_iso": "2026-12-31T22:44:03+00:00",
+      "translations": {
+        "en": {
+          "title": "Mother's Body Potentially Left in Home Living Room... 53-Year-Old Woman Arrested After Police Visiting for Welfare Check Discover Severely Decomposed Body",
+          "category": "Society",
+          "tldr": "A 53-year-old unemployed woman has been arrested on suspicion of abandoning an unidentified body at her home in Kakamigahara, Gifu Prefecture.",
+          "why_it_matters": "Police officers visiting the residence to check on the occupant's safety discovered the severely decomposed body of a woman. Police are investigating the detailed circumstances and confirming the identity.",
+          "hn_takeaways": [
+            "An unemployed woman residing in Naka-Yukigaoka-cho, Kakamigahara City, was arrested",
+            "Suspected of leaving her mother's body in the home living room since May 2026 or later"
+          ],
+          "jargon_buster": []
+        }
+      }
+    },
+    {
+      "id": 130788786707459,
+      "rank": 3,
+      "title": "NY円、163円近辺(共同通信)",
+      "url": "https://news.yahoo.co.jp/articles/89c9e62fc32760d5d4e955c2d488384793e60b05?source=rss",
+      "domain": "news.yahoo.co.jp",
+      "hn_url": "",
+      "points": 0,
+      "comments_count": 0,
+      "is_rising": false,
+      "reading_time_min": 1,
+      "category": "経済",
+      "is_hot": true,
+      "is_advanced": false,
+      "labels": [
+        "Hot Topic"
+      ],
+      "tldr": "12月31日のニューヨーク外国為替市場の円相場は、前日比58銭円安ドル高の1ドル＝162円94銭～163円04銭で取引を終えました。",
+      "why_it_matters": "年末の外国為替市場において円安ドル高の傾向が続いており、今後の為替動向や国内経済への影響に関心が集まります。",
+      "hn_takeaways": [
+        "ニューヨーク外為市場で円相場は163円近辺を記録",
+        "前日比で58銭の円安ドル高となった"
+      ],
+      "jargon_buster": [],
+      "lang": "ja",
+      "source_type": "rss",
+      "source_name": "Yahoo!ニュース 経済",
+      "published_at_iso": "2026-12-31T22:47:37+00:00",
+      "translations": {
+        "en": {
+          "title": "New York Yen at Around 163 Yen",
+          "category": "Economy",
+          "tldr": "The yen ended trading in the New York foreign exchange market on December 31 at 162.94 to 163.04 against the U.S. dollar, down 58 sen from the previous day.",
+          "why_it_matters": "The trend of a weaker yen and stronger dollar continued in the year-end foreign exchange market, drawing interest regarding future currency trends and their impact on the domestic economy.",
+          "hn_takeaways": [
+            "Yen recorded around the 163 level in the New York foreign exchange market",
+            "Depreciated by 58 sen against the dollar compared to the previous day"
+          ],
+          "jargon_buster": []
+        }
+      }
+    },
+    {
+      "id": 124033171863182,
+      "rank": 4,
+      "title": "【2027年・政治を予測】高市政権の最大の地雷は「憲法」 党大会で改正案が出せなければ保守層は不満 足元がぐらつくなか、存在感が増す小渕優子氏が総裁選の対抗馬に(NEWSポストセブン)",
+      "url": "https://news.yahoo.co.jp/articles/76f2abba33ceabdb1406f93ecee6573d85e8e0a2?source=rss",
+      "domain": "news.yahoo.co.jp",
+      "hn_url": "",
+      "points": 0,
+      "comments_count": 0,
+      "is_rising": false,
+      "reading_time_min": 2,
+      "category": "政治",
+      "is_hot": false,
+      "is_advanced": false,
+      "labels": [],
+      "tldr": "2027年の政治情勢において、高市政権の最大の地雷とされる「憲法」改正への動きや保守層の動向が注目されています。",
+      "why_it_matters": "党大会で憲法改正案を提示できるかどうかが政権の安定を左右し、足元が揺らぐ中で対抗馬の動向にも注目が集まっています。",
+      "hn_takeaways": [
+        "党大会で改正案が出せなければ保守層の不満が高まる可能性がある",
+        "小渕優子氏の存在感が増し、総裁選の対抗馬として浮上"
+      ],
+      "jargon_buster": [],
+      "lang": "ja",
+      "source_type": "rss",
+      "source_name": "Yahoo!ニュース 国内",
+      "published_at_iso": "2026-12-31T22:15:00+00:00",
+      "translations": {
+        "en": {
+          "title": "Forecasting 2027 Politics: Takaichi Administration's Biggest Landmine is the 'Constitution'; Failure to Present Amendment Proposal at Party Convention Risks Conservative Discontent, While Yuko Obuchi Gains Presence as Potential Leadership Rival Amid Shaky Foundations",
+          "category": "Politics",
+          "tldr": "In the 2027 political landscape, attention is focused on moves regarding constitutional amendment—considered the Takaichi administration's biggest landmine—and the sentiment of conservative supporters.",
+          "why_it_matters": "Whether a constitutional amendment proposal can be presented at the party convention will determine the administration's stability, and as its footing wobbles, attention is also gathering on rival figures.",
+          "hn_takeaways": [
+            "Failure to submit an amendment proposal at the party convention could heighten conservative dissatisfaction",
+            "Yuko Obuchi is increasing her presence and emerging as a rival contender for the leadership election"
+          ],
+          "jargon_buster": []
+        }
+      }
+    },
+    {
+      "id": 55147279719928,
+      "rank": 5,
+      "title": "2027年の開業＆閉店まとめ 日本橋に新しいランドマーク誕生、静岡と福岡のパルコが撤退(WWDJAPAN.com)",
+      "url": "https://news.yahoo.co.jp/articles/e92b2283daf9918b2c4fb8bfc02620263bf834cb?source=rss",
+      "domain": "news.yahoo.co.jp",
+      "hn_url": "",
+      "points": 0,
+      "comments_count": 0,
+      "is_rising": false,
+      "reading_time_min": 1,
+      "category": "経済",
+      "is_hot": false,
+      "is_advanced": false,
+      "labels": [],
+      "tldr": "2027年に開業・閉店を迎える主な商業施設が発表され、日本橋の新しいランドマークや地方のパルコの撤退などが予定されています。",
+      "why_it_matters": "都市部の大型複合施設の誕生や地方都市における商業施設の再編は、地域の経済や消費動向に大きな影響を与えます。",
+      "hn_takeaways": [
+        "東京・日本橋に大型複合施設「東京ミッドタウン日本橋」が開業",
+        "静岡や福岡のパルコが撤退するなど店舗の入れ替わりが進む"
+      ],
+      "jargon_buster": [],
+      "lang": "ja",
+      "source_type": "rss",
+      "source_name": "Yahoo!ニュース 経済",
+      "published_at_iso": "2026-12-31T23:00:00+00:00",
+      "translations": {
+        "en": {
+          "title": "Summary of 2027 Openings & Closings: New Landmark Born in Nihonbashi, Shizuoka and Fukuoka Parco to Withdraw",
+          "category": "Economy",
+          "tldr": "Major commercial facilities opening and closing in 2027 have been announced, featuring a new landmark in Nihonbashi and the withdrawal of regional Parco department stores.",
+          "why_it_matters": "The emergence of large-scale urban complex facilities and the restructuring of commercial facilities in regional cities significantly impact local economies and consumer trends.",
+          "hn_takeaways": [
+            "Large-scale complex facility 'Tokyo Midtown Nihonbashi' to open in Nihonbashi, Tokyo",
+            "Store turnover is progressing with the withdrawal of Parco in locations like Shizuoka and Fukuoka"
+          ],
+          "jargon_buster": []
+        }
+      }
+    }
+  ],
+  "translations": {
+    "en": {
+      "hot_theme_summary": "As Japan welcomed New Year's Day, the Sea of Japan side faced heavy snow and fierce blizzards due to a strong winter pressure pattern, prompting warnings. Other reported topics include an abandonment of a body case in Kakamigahara and outlooks for politics and the economy in 2027."
+    }
+  }
+}
