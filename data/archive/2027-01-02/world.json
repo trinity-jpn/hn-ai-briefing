@@ -1,0 +1,228 @@
+{
+  "date": "2027-01-02",
+  "display_date": "Saturday, January 2",
+  "generated_at": "2027-01-01T22:59:15Z",
+  "lang": "en",
+  "source_type": "rss",
+  "status": "ok",
+  "greeting": "Good Morning",
+  "subtitle": "Top international news today",
+  "hot_theme_summary": "Global security and extreme weather dominate headlines as Donald Trump reviews potential military strikes on Iran and a severe winter storm halts traditions in Southern California.",
+  "stories": [
+    {
+      "id": 95195153666725,
+      "rank": 1,
+      "title": "Trump reportedly meets with aides to discuss options for new strikes on Iran",
+      "url": "https://www.theguardian.com/world/2027/jan/01/iran-diplomacy-us-israel",
+      "domain": "theguardian.com",
+      "hn_url": "",
+      "points": 0,
+      "comments_count": 0,
+      "is_rising": false,
+      "reading_time_min": 2,
+      "category": "Conflict",
+      "is_hot": true,
+      "is_advanced": false,
+      "labels": [
+        "Hot Topic"
+      ],
+      "tldr": "Donald Trump has met with top national security advisers to discuss potential new military strikes against Iran amid rising regional tensions.",
+      "why_it_matters": "Any direct military action by the United States against Iran risks escalating a volatile Middle East conflict into a broader regional war. Diplomatic channels are already straining, with Britain temporarily withdrawing staff from its Tehran embassy.",
+      "hn_takeaways": [
+        "Donald Trump met with national security advisers on Friday to discuss potential strike options.",
+        "Britain withdrew staff from its embassy in Tehran amid mounting security fears.",
+        "Trump previously stated there was nothing imminent planned against Iran."
+      ],
+      "jargon_buster": [],
+      "lang": "en",
+      "source_type": "rss",
+      "source_name": "The Guardian",
+      "published_at_iso": "2027-01-01T22:48:52+00:00",
+      "translations": {
+        "ja": {
+          "title": "トランプ氏、イランへの新たな軍事攻撃の選択肢を協議するため側近と会談か",
+          "category": "国際",
+          "tldr": "ドナルド・トランプ氏は、地域的な緊張が高まる中、イランに対する新たな軍事攻撃の可能性について協議するため、最高国家安全保障アドバイザーらと会談しました。",
+          "why_it_matters": "米国によるイランへの直接的な軍事行動は、緊迫する中東紛争をより広範な地域戦争へとエスカレートさせるリスクがあります。すでに外交チャネルは緊張しており、英国はテヘランの大使館スタッフを一時退避させています。",
+          "hn_takeaways": [
+            "ドナルド・トランプ氏は金曜日、国家安全保障アドバイザーらと会談し、攻撃の選択肢について協議した。",
+            "英国は安全保障上の懸念の高まりを受け、テヘランの大使館からスタッフを退避させた。",
+            "トランプ氏は以前、イランに対して差し迫った計画はないと述べていた。"
+          ],
+          "jargon_buster": []
+        }
+      }
+    },
+    {
+      "id": 85512985758082,
+      "rank": 2,
+      "title": "Rose Bowl halted for first time ever as tornado and heavy rain slam Los Angeles",
+      "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o",
+      "domain": "bbc.co.uk",
+      "hn_url": "",
+      "points": 0,
+      "comments_count": 0,
+      "is_rising": false,
+      "reading_time_min": 1,
+      "category": "Science",
+      "is_hot": true,
+      "is_advanced": false,
+      "labels": [
+        "Hot Topic"
+      ],
+      "tldr": "A powerful winter storm and tornado threat forced the historic postponement of the Rose Bowl for the first time in its century-long history.",
+      "why_it_matters": "Extreme weather events continue to disrupt major cultural and sporting events, underscoring the severity of ongoing climate-driven storms hitting the US West Coast.",
+      "hn_takeaways": [
+        "Flooding, evacuations, and a tornado threat forced the cancellation of the New Year's Day game.",
+        "The Rose Bowl had never been postponed in its more than 100-year history."
+      ],
+      "jargon_buster": [],
+      "lang": "en",
+      "source_type": "rss",
+      "source_name": "BBC World",
+      "published_at_iso": "2027-01-01T21:48:47+00:00",
+      "translations": {
+        "ja": {
+          "title": "ロサンゼルスを竜巻と大雨が襲い、ローズボウルが史上初めて中断",
+          "category": "科学・気象",
+          "tldr": "強力な冬の嵐と竜巻の脅威により、100年の歴史を持つローズボウルが史上初めて歴史的な延期を余儀なくされました。",
+          "why_it_matters": "異常気象が主要な文化的・スポーツ的イベントを引き続き混乱させており、米国西海岸を襲う気候変動に起因する嵐の深刻さを浮き彫りにしています。",
+          "hn_takeaways": [
+            "洪水、避難命令、竜巻の脅威により、元日の試合の中止が余儀なくされた。",
+            "100年以上の歴史の中で、ローズボウルが延期されたことは一度もなかった。"
+          ],
+          "jargon_buster": []
+        }
+      }
+    },
+    {
+      "id": 226004060797419,
+      "rank": 3,
+      "title": "Deep snow hampers rescue efforts in avalanche-hit Kashmir region",
+      "url": "https://www.theguardian.com/world/2027/jan/01/rescue-efforts-avalanche-gund-gul-sheikh-kashmir",
+      "domain": "theguardian.com",
+      "hn_url": "",
+      "points": 0,
+      "comments_count": 0,
+      "is_rising": false,
+      "reading_time_min": 2,
+      "category": "Conflict",
+      "is_hot": false,
+      "is_advanced": false,
+      "labels": [],
+      "tldr": "Deep snow and freezing temperatures are heavily hampering rescue efforts in the remote, avalanche-hit Gurez valley of Indian-administered Kashmir.",
+      "why_it_matters": "The death toll from the devastating avalanches has climbed to at least 72 people, with many more missing, highlighting the extreme vulnerability of remote mountain communities during severe winter weather.",
+      "hn_takeaways": [
+        "At least 72 people have been confirmed killed by avalanches in the Himalayas.",
+        "Villagers in Gund Gul Sheikh had to dig for survivors on their own due to downed mobile networks and blocked roads.",
+        "Rescue operations face severe delays because of deep snow and freezing conditions."
+      ],
+      "jargon_buster": [],
+      "lang": "en",
+      "source_type": "rss",
+      "source_name": "The Guardian",
+      "published_at_iso": "2027-01-01T18:28:40+00:00",
+      "translations": {
+        "ja": {
+          "title": "雪崩に見舞われたカシミール地方、多量の積雪で救助活動が難航",
+          "category": "国際",
+          "tldr": "インドが実効支配するカシミール地方の人里離れたグレス渓谷で、多量の積雪と氷点下の気温が雪崩の救助活動を大幅に妨げています。",
+          "why_it_matters": "壊滅的な雪崩による死者は少なくとも72人に上り、依然として多数の行方不明者が出ており、厳冬期における人里離れた山岳コミュニティの極端な脆弱性が浮き彫りになっています。",
+          "hn_takeaways": [
+            "ヒマラヤ山脈での雪崩により、少なくとも72人の死亡が確認されている。",
+            "グンド・グール・シェイクの村人たちは、通信網の途絶と道路の寸断により、自力で生存者の捜索を行わなければならなかった。",
+            "救助活動は深い雪と氷点下の気象条件により、大幅な遅れに直面している。"
+          ],
+          "jargon_buster": []
+        }
+      }
+    },
+    {
+      "id": 178460073384441,
+      "rank": 4,
+      "title": "Reform UK rapidly increases online ads and goes on hiring spree after £72m donation",
+      "url": "https://www.theguardian.com/politics/2027/jan/01/reform-uk-rapidly-increases-online-ads-and-goes-on-hiring-spree-after-72m-donation",
+      "domain": "theguardian.com",
+      "hn_url": "",
+      "points": 0,
+      "comments_count": 0,
+      "is_rising": false,
+      "reading_time_min": 2,
+      "category": "Politics",
+      "is_hot": false,
+      "is_advanced": false,
+      "labels": [],
+      "tldr": "Reform UK has rapidly increased its online advertising and hiring capacity after receiving a £72m donation from crypto billionaires.",
+      "why_it_matters": "The massive influx of private wealth is fundamentally transforming the political infrastructure of Nigel Farage's party as it attempts a comeback from declining poll numbers.",
+      "hn_takeaways": [
+        "Reform UK received £72m from two crypto billionaires, leading to a massive hiring spree.",
+        "The party is heavily investing in professionalizing its infrastructure and expanding its media operation.",
+        "The financial boost follows a difficult period that saw the party polling down by eight points."
+      ],
+      "jargon_buster": [],
+      "lang": "en",
+      "source_type": "rss",
+      "source_name": "The Guardian",
+      "published_at_iso": "2027-01-01T17:06:05+00:00",
+      "translations": {
+        "ja": {
+          "title": "リフォームUK、7200万ポンドの寄付を受けオンライン広告を急速に拡大し大量採用を実施",
+          "category": "政治",
+          "tldr": "リフォームUKは、暗号資産の億万長者から7200万ポンドの寄付を受けた後、オンライン広告と採用能力を急速に拡大させています。",
+          "why_it_matters": "この巨額の民間資金の流入は、支持率の低下からの巻き返しを図るナイジェル・ファラージの政党の政治的インフラを根本的に変革しつつあります。",
+          "hn_takeaways": [
+            "リフォームUKは2人の暗号資産の億万長者から7200万ポンドを受け取り、大規模な採用ラッシュにつながった。",
+            "同党はインフラのプロ化とメディア活動の拡大に多額の投資を行っている。",
+            "この財政的支援は、世論調査で8ポイント下落するなど同党にとって困難な時期の後に訪れた。"
+          ],
+          "jargon_buster": []
+        }
+      }
+    },
+    {
+      "id": 217095316700070,
+      "rank": 5,
+      "title": "Virginia governor declares state of emergency to tackle cyber threats",
+      "url": "https://www.theguardian.com/us-news/2027/jan/01/virginia-state-of-emergency-cyber-threats",
+      "domain": "theguardian.com",
+      "hn_url": "",
+      "points": 0,
+      "comments_count": 0,
+      "is_rising": false,
+      "reading_time_min": 1,
+      "category": "Politics",
+      "is_hot": false,
+      "is_advanced": false,
+      "labels": [],
+      "tldr": "Virginia Governor Abigail Spanberger declared a state of emergency to combat escalating AI-powered cyber threats against government agencies.",
+      "why_it_matters": "Virginia is now the fifth US state in just one month to take emergency legislative action against sophisticated, AI-driven cyber attacks, signaling a growing institutional vulnerability.",
+      "hn_takeaways": [
+        "Governor Abigail Spanberger issued the emergency declaration on December 31.",
+        "The move allows Virginia to rapidly deploy resources and coordinate defenses against AI-powered threats."
+      ],
+      "jargon_buster": [],
+      "lang": "en",
+      "source_type": "rss",
+      "source_name": "The Guardian",
+      "published_at_iso": "2027-01-01T17:41:06+00:00",
+      "translations": {
+        "ja": {
+          "title": "バージニア州知事、サイバー脅威に対処するため非常事態宣言を発令",
+          "category": "政治",
+          "tldr": "バージニア州のアビゲイル・スパンバーガー知事は、政府機関に対するAIを活用したサイバー脅威のエスカレートに対抗するため、非常事態宣言を発令しました。",
+          "why_it_matters": "バージニア州は、洗練されたAI駆動型のサイバー攻撃に対してわずか1ヶ月で非常事態による法制上の措置をとった米国で5番目の州となり、組織的な脆弱性の高まりを示しています。",
+          "hn_takeaways": [
+            "アビゲイル・スパンバーガー知事は12月31日に非常事態宣言を発令した。",
+            "この動きにより、バージニア州はAIを活用した脅威に対するリソースの迅速な配備と防御の調整が可能になる。"
+          ],
+          "jargon_buster": []
+        }
+      }
+    }
+  ],
+  "translations": {
+    "ja": {
+      "hot_theme_summary": "ドナルド・トランプ氏によるイランへの軍事攻撃オプションの検討や、南カリフォルニアを襲った記録的な暴風雪による伝統行事の中断など、国際安全保障と異常気象が主要なニュースとなっています。"
+    }
+  }
+}

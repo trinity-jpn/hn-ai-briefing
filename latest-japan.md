@@ -1,126 +1,130 @@
-# おはようございます — Japan Briefing (Friday, January 1)
+# おはようございます — Japan Briefing (Saturday, January 2)
 
 *今日の日本の主要ニュース*
 
-**Date:** `2027-01-01` · **5 stories** · ~6 min read · 🔥 2 Hot
+**Date:** `2027-01-02` · **5 stories** · ~9 min read · 🔥 2 Hot
 
 ## Today's Pulse
 
-> 元日を迎えた日本国内は、日本海側を中心に強い冬型の気圧配置に伴う大雪や猛ふぶきに見舞われ警戒が呼びかけられているほか、各務原市での死体遺棄事件や2027年の政治・経済の展望に関する話題が報じられています。
+> 日本列島における年末年始の交通・気象情報や、AI時代の生存戦略など社会的な話題が注目されています。
 
 ## At a Glance
 
-1. `Hot Topic` **[【動画】1日の天気 - 日本海側は大雪や猛ふぶき 立ち往生などに警戒 名古屋も積雪のおそれ 全国的に北風冷たく（1日7時更新）(ウェザーマップ)](https://news.yahoo.co.jp/articles/b047485e17918e442f294cb19f280ea23e3f9982?source=rss)** — Yahoo!ニュース 国内
-2. **[自宅の居間に母親の遺体を放置か…53歳女を逮捕 安否確認のため訪れた警察官が腐敗進んだ女性の遺体を発見(東海テレビ)](https://news.yahoo.co.jp/articles/6a91874bb222b2be12ba82a4086b0e10df191057?source=rss)** — Yahoo!ニュース 国内
-3. `Hot Topic` **[NY円、163円近辺(共同通信)](https://news.yahoo.co.jp/articles/89c9e62fc32760d5d4e955c2d488384793e60b05?source=rss)** — Yahoo!ニュース 経済
-4. **[【2027年・政治を予測】高市政権の最大の地雷は「憲法」 党大会で改正案が出せなければ保守層は不満 足元がぐらつくなか、存在感が増す小渕優子氏が総裁選の対抗馬に(NEWSポストセブン)](https://news.yahoo.co.jp/articles/76f2abba33ceabdb1406f93ecee6573d85e8e0a2?source=rss)** — Yahoo!ニュース 国内
-5. **[2027年の開業＆閉店まとめ 日本橋に新しいランドマーク誕生、静岡と福岡のパルコが撤退(WWDJAPAN.com)](https://news.yahoo.co.jp/articles/e92b2283daf9918b2c4fb8bfc02620263bf834cb?source=rss)** — Yahoo!ニュース 経済
+1. `Hot Topic` **[3日まで日本海側を中心に大雪 北海道は数年に一度の猛ふぶき 交通への影響が長引く(日本気象協会tenki.jp)](https://news.yahoo.co.jp/articles/6468d76f0bc7fe27547ef757d81bbfb4515748e5?source=rss)** — Yahoo!ニュース 国内
+2. `Hot Topic` **[ついに東海道新幹線が本気だす！ 「京都22時台発・新横浜行き」のぞみも 超過密運転でUターンラッシュに対応(乗りものニュース)](https://news.yahoo.co.jp/articles/9f8311ef228b7c029a785f0e66cc08d66dc595a3?source=rss)** — Yahoo!ニュース 経済
+3. **[2027年は「思い出作り」が流行する？ AI研究者が説く、人類がAIにとっての「佐渡島のトキ」になる生存戦略(AERA DIGITAL)](https://news.yahoo.co.jp/articles/5595e6d5b911d44de8891a0629d96fc4278ca9d0?source=rss)** — Yahoo!ニュース 国内
+4. **[初詣へ向かう家族3人が重軽傷のひき逃げ事件 ブラジル国籍の23歳男を逮捕 ドラレコ映像などから特定(東海テレビ)](https://news.yahoo.co.jp/articles/bf477672c25cbf10ccc826dc0e2fe93d6ad7726e?source=rss)** — Yahoo!ニュース 国内
+5. **[箱根駅伝、PUMA「着用者0→31人」へ快進撃 “青学元主将”がシェア3位を狙う“泥臭い”マーケ戦略(ITmedia ビジネスオンライン)](https://news.yahoo.co.jp/articles/138767c1eb64399488091d458567f242d4212ee6?source=rss)** — Yahoo!ニュース 経済
 
 ---
 
-## 1. 【動画】1日の天気 - 日本海側は大雪や猛ふぶき 立ち往生などに警戒 名古屋も積雪のおそれ 全国的に北風冷たく（1日7時更新）(ウェザーマップ)
+## 1. 3日まで日本海側を中心に大雪 北海道は数年に一度の猛ふぶき 交通への影響が長引く(日本気象協会tenki.jp)
 
 **🔥 Hot Topic** · *社会*
 
-Source: [Yahoo!ニュース 国内](https://news.yahoo.co.jp/articles/b047485e17918e442f294cb19f280ea23e3f9982?source=rss) · 🕒 2026-12-31T22:50:25+00:00 · ⏱️ 1 min read
+Source: [Yahoo!ニュース 国内](https://news.yahoo.co.jp/articles/6468d76f0bc7fe27547ef757d81bbfb4515748e5?source=rss) · 🕒 2027-01-01T22:22:04+00:00 · ⏱️ 2 min read
 
-> **TL;DR:** 元日の日本付近は強い冬型の気圧配置となり、日本海側を中心に東北から山陰にかけて大雪や猛ふぶきへの警戒が呼びかけられています。
-
-**Why it matters**
-
-強い冬型の気圧配置の影響により、日本海側では積雪が急増するおそれがあります。全国的に風も強く、車の立ち往生など交通機関への影響にも注意が必要です。
-
-**Key Context**
-
-- 東北から山陰にかけて積雪が急増するおそれ
-- 全国的に北風が冷たく、風も強まるため猛ふぶきに警戒
-
-[Read Original Article ↗](https://news.yahoo.co.jp/articles/b047485e17918e442f294cb19f280ea23e3f9982?source=rss)
-
----
-
-## 2. 自宅の居間に母親の遺体を放置か…53歳女を逮捕 安否確認のため訪れた警察官が腐敗進んだ女性の遺体を発見(東海テレビ)
-
-*社会*
-
-Source: [Yahoo!ニュース 国内](https://news.yahoo.co.jp/articles/6a91874bb222b2be12ba82a4086b0e10df191057?source=rss) · 🕒 2026-12-31T22:44:03+00:00 · ⏱️ 1 min read
-
-> **TL;DR:** 岐阜県各務原市の自宅に身元不明の遺体を遺棄したとして、53歳の無職の女が逮捕されました。
+> **TL;DR:** 強い冬型の気圧配置の影響により、北海道や日本海側を中心に3日にかけて大雪や猛ふぶきへの警戒が呼びかけられています。
 
 **Why it matters**
 
-安否確認のために自宅を訪れた警察官が、腐敗が進んだ女性の遺体を発見しました。警察は詳細な経緯や身元の確認を進めています。
+帰省やUターンの移動が集中する時期であり、交通機関への影響が長引く恐れがあるため十分な注意が必要です。最新の気象情報を確認し、無理のない行動を心がけましょう。
 
 **Key Context**
 
-- 各務原市那加雄飛ケ丘町の無職の女が逮捕された
-- 2026年5月以降に自宅の居間に母親の遺体を放置した疑い
+- 北海道北部では数年に一度の猛ふぶきとなるおそれがあります。
+- 東北の日本海側や北陸、長野県などの山間部でも大雪への警戒が必要です。
 
-[Read Original Article ↗](https://news.yahoo.co.jp/articles/6a91874bb222b2be12ba82a4086b0e10df191057?source=rss)
+[Read Original Article ↗](https://news.yahoo.co.jp/articles/6468d76f0bc7fe27547ef757d81bbfb4515748e5?source=rss)
 
 ---
 
-## 3. NY円、163円近辺(共同通信)
+## 2. ついに東海道新幹線が本気だす！ 「京都22時台発・新横浜行き」のぞみも 超過密運転でUターンラッシュに対応(乗りものニュース)
 
 **🔥 Hot Topic** · *経済*
 
-Source: [Yahoo!ニュース 経済](https://news.yahoo.co.jp/articles/89c9e62fc32760d5d4e955c2d488384793e60b05?source=rss) · 🕒 2026-12-31T22:47:37+00:00 · ⏱️ 1 min read
+Source: [Yahoo!ニュース 経済](https://news.yahoo.co.jp/articles/9f8311ef228b7c029a785f0e66cc08d66dc595a3?source=rss) · 🕒 2027-01-01T22:42:00+00:00 · ⏱️ 2 min read
 
-> **TL;DR:** 12月31日のニューヨーク外国為替市場の円相場は、前日比58銭円安ドル高の1ドル＝162円94銭～163円04銭で取引を終えました。
-
-**Why it matters**
-
-年末の外国為替市場において円安ドル高の傾向が続いており、今後の為替動向や国内経済への影響に関心が集まります。
-
-**Key Context**
-
-- ニューヨーク外為市場で円相場は163円近辺を記録
-- 前日比で58銭の円安ドル高となった
-
-[Read Original Article ↗](https://news.yahoo.co.jp/articles/89c9e62fc32760d5d4e955c2d488384793e60b05?source=rss)
-
----
-
-## 4. 【2027年・政治を予測】高市政権の最大の地雷は「憲法」 党大会で改正案が出せなければ保守層は不満 足元がぐらつくなか、存在感が増す小渕優子氏が総裁選の対抗馬に(NEWSポストセブン)
-
-*政治*
-
-Source: [Yahoo!ニュース 国内](https://news.yahoo.co.jp/articles/76f2abba33ceabdb1406f93ecee6573d85e8e0a2?source=rss) · 🕒 2026-12-31T22:15:00+00:00 · ⏱️ 2 min read
-
-> **TL;DR:** 2027年の政治情勢において、高市政権の最大の地雷とされる「憲法」改正への動きや保守層の動向が注目されています。
+> **TL;DR:** Uターンラッシュのピークを迎える2027年1月3日、東海道新幹線が過去最多水準の運転本数を計画し、深夜帯の臨時列車も運行します。
 
 **Why it matters**
 
-党大会で憲法改正案を提示できるかどうかが政権の安定を左右し、足元が揺らぐ中で対抗馬の動向にも注目が集まっています。
+年末年始の移動需要に確実に応えるため、鉄道会社側が超過密ダイヤで対応しています。混雑が予想されるため、利用者は事前の指定席状況の確認や時間に余裕を持った行動が求められます。
 
 **Key Context**
 
-- 党大会で改正案が出せなければ保守層の不満が高まる可能性がある
-- 小渕優子氏の存在感が増し、総裁選の対抗馬として浮上
+- 1月3日には上下合わせて487本の過去最多水準の運転本数が計画されています。
+- 京都22時台発の新横浜行き「のぞみ」など、超過密運転でUターンに対応します。
 
-[Read Original Article ↗](https://news.yahoo.co.jp/articles/76f2abba33ceabdb1406f93ecee6573d85e8e0a2?source=rss)
+[Read Original Article ↗](https://news.yahoo.co.jp/articles/9f8311ef228b7c029a785f0e66cc08d66dc595a3?source=rss)
 
 ---
 
-## 5. 2027年の開業＆閉店まとめ 日本橋に新しいランドマーク誕生、静岡と福岡のパルコが撤退(WWDJAPAN.com)
+## 3. 2027年は「思い出作り」が流行する？ AI研究者が説く、人類がAIにとっての「佐渡島のトキ」になる生存戦略(AERA DIGITAL)
+
+*社会*
+
+Source: [Yahoo!ニュース 国内](https://news.yahoo.co.jp/articles/5595e6d5b911d44de8891a0629d96fc4278ca9d0?source=rss) · 🕒 2027-01-01T22:30:37+00:00 · ⏱️ 2 min read
+
+> **TL;DR:** AIが人間の知能を超える時代を見据え、人類の生存戦略や「思い出作り」の重要性をAI研究者が説いています。
+
+**Why it matters**
+
+技術が急速に進化する中で、人間がこれからの社会やAIとどのように共生していくのかを考える一つの視点を提供しています。これからの時代における人間らしい価値の再定義が問われています。
+
+**Key Context**
+
+- 千葉工業大学のAGI研究者が新著の刊行に合わせて展望を語っています。
+- 人類の生存戦略についてユニークな比喩を用いて解説されています。
+
+**Key Terms**
+
+- **AGI:** 汎用人工知能（Artificial General Intelligence）の略で、人間のように様々なタスクを自ら学習・理解し実行できるAIを指します。
+
+[Read Original Article ↗](https://news.yahoo.co.jp/articles/5595e6d5b911d44de8891a0629d96fc4278ca9d0?source=rss)
+
+---
+
+## 4. 初詣へ向かう家族3人が重軽傷のひき逃げ事件 ブラジル国籍の23歳男を逮捕 ドラレコ映像などから特定(東海テレビ)
+
+*社会*
+
+Source: [Yahoo!ニュース 国内](https://news.yahoo.co.jp/articles/bf477672c25cbf10ccc826dc0e2fe93d6ad7726e?source=rss) · 🕒 2027-01-01T22:11:12+00:00 · ⏱️ 1 min read
+
+> **TL;DR:** 三重県四日市市で初詣に向かう家族3人がはねられ重軽傷を負ったひき逃げ事件で、ブラジル国籍の男が逮捕されました。
+
+**Why it matters**
+
+新年の穏やかな日常を狙った痛ましい事故であり、ドライブレコーダーの映像などが早期の特定と逮捕の決め手となりました。警察による厳格な捜査が進められています。
+
+**Key Context**
+
+- 事故現場から逃走したとして、鈴鹿市に住むブラジル国籍のとび職の男が逮捕されました。
+- 被害にあった家族は初詣の途中で事故に巻き込まれました。
+
+[Read Original Article ↗](https://news.yahoo.co.jp/articles/bf477672c25cbf10ccc826dc0e2fe93d6ad7726e?source=rss)
+
+---
+
+## 5. 箱根駅伝、PUMA「着用者0→31人」へ快進撃 “青学元主将”がシェア3位を狙う“泥臭い”マーケ戦略(ITmedia ビジネスオンライン)
 
 *経済*
 
-Source: [Yahoo!ニュース 経済](https://news.yahoo.co.jp/articles/e92b2283daf9918b2c4fb8bfc02620263bf834cb?source=rss) · 🕒 2026-12-31T23:00:00+00:00 · ⏱️ 1 min read
+Source: [Yahoo!ニュース 経済](https://news.yahoo.co.jp/articles/138767c1eb64399488091d458567f242d4212ee6?source=rss) · 🕒 2027-01-01T22:45:19+00:00 · ⏱️ 2 min read
 
-> **TL;DR:** 2027年に開業・閉店を迎える主な商業施設が発表され、日本橋の新しいランドマークや地方のパルコの撤退などが予定されています。
+> **TL;DR:** 箱根駅伝のランナーの間でスポーツブランド「PUMA」のシューズ着用者が急増し、シェア拡大を見せています。
 
 **Why it matters**
 
-都市部の大型複合施設の誕生や地方都市における商業施設の再編は、地域の経済や消費動向に大きな影響を与えます。
+かつてはサッカーのイメージが強かったブランドが、青学元主将などを通じた地道なマーケティング戦略によって、長距離・駅伝市場で大きな存在感を発揮するに至った事例です。
 
 **Key Context**
 
-- 東京・日本橋に大型複合施設「東京ミッドタウン日本橋」が開業
-- 静岡や福岡のパルコが撤退するなど店舗の入れ替わりが進む
+- 2021年の大会では着用者が0人でしたが、わずか5年で31人へと急増しました。
+- シェア3位を狙うための独自の営業・マーケティング戦略が展開されています。
 
-[Read Original Article ↗](https://news.yahoo.co.jp/articles/e92b2283daf9918b2c4fb8bfc02620263bf834cb?source=rss)
+[Read Original Article ↗](https://news.yahoo.co.jp/articles/138767c1eb64399488091d458567f242d4212ee6?source=rss)
 
 ---
 
-*Curated from Japanese news RSS feeds for 2027-01-01. Generated at `2026-12-31T23:01:40Z`.*
+*Curated from Japanese news RSS feeds for 2027-01-02. Generated at `2027-01-01T22:59:15Z`.*

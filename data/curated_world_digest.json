@@ -1,117 +1,147 @@
 {
-  "date": "2027-01-01",
-  "display_date": "Friday, January 1",
-  "generated_at": "2026-12-31T23:01:40Z",
+  "date": "2027-01-02",
+  "display_date": "Saturday, January 2",
+  "generated_at": "2027-01-01T22:59:15Z",
   "lang": "en",
   "source_type": "rss",
   "status": "ok",
   "greeting": "Good Morning",
   "subtitle": "Top international news today",
-  "hot_theme_summary": "Global tensions rise as geopolitical flashpoints involving the US, Cuba, and Iran shake markets and spark security alerts, while severe winter storms disrupt New Year celebrations worldwide.",
+  "hot_theme_summary": "Global security and extreme weather dominate headlines as Donald Trump reviews potential military strikes on Iran and a severe winter storm halts traditions in Southern California.",
   "stories": [
     {
-      "id": 280499159724029,
+      "id": 95195153666725,
       "rank": 1,
-      "title": "Oil price jumps after Trump said to be weighing up fresh strikes on Iran",
-      "url": "https://www.theguardian.com/business/2026/dec/31/oil-price-donald-trump-weighing-up-fresh-strikes-iran",
+      "title": "Trump reportedly meets with aides to discuss options for new strikes on Iran",
+      "url": "https://www.theguardian.com/world/2027/jan/01/iran-diplomacy-us-israel",
       "domain": "theguardian.com",
       "hn_url": "",
       "points": 0,
       "comments_count": 0,
       "is_rising": false,
       "reading_time_min": 2,
-      "category": "Economy",
+      "category": "Conflict",
       "is_hot": true,
       "is_advanced": false,
       "labels": [
         "Hot Topic"
       ],
-      "tldr": "Global oil prices jumped more than 6% after reports emerged that Donald Trump is weighing a major US military assault on Iran.",
-      "why_it_matters": "The threat of military conflict in the Strait of Hormuz immediately rattles global energy markets, driving up crude prices and posing a risk to international economic stability. Traders and world capitals are closely monitoring US security meetings for signs of a large-scale escalation.",
+      "tldr": "Donald Trump has met with top national security advisers to discuss potential new military strikes against Iran amid rising regional tensions.",
+      "why_it_matters": "Any direct military action by the United States against Iran risks escalating a volatile Middle East conflict into a broader regional war. Diplomatic channels are already straining, with Britain temporarily withdrawing staff from its Tehran embassy.",
       "hn_takeaways": [
-        "Brent crude rose more than 6% to about $90 a barrel following reports of the meeting.",
-        "Iran warned it is 'locked and loaded' in response to the reports of potential US strikes.",
-        "The price surge puts Brent crude on track to close the year significantly higher than at the start of 2026."
-      ],
-      "jargon_buster": [
-        {
-          "term": "Brent crude",
-          "meaning": "A major trading classification of sweet light crude oil that serves as a benchmark price for purchases of oil worldwide."
-        }
-      ],
-      "lang": "en",
-      "source_type": "rss",
-      "source_name": "The Guardian",
-      "published_at_iso": "2026-12-31T17:05:15+00:00",
-      "translations": {
-        "ja": {
-          "title": "トランプ氏がイランに対する新たな攻撃を検討との報道を受け、原油価格が急騰",
-          "category": "経済",
-          "tldr": "ドナルド・トランプ氏がイランに対する大規模な米軍の攻撃を検討しているとの報道を受け、世界の原油価格が6%以上急騰しました。",
-          "why_it_matters": "ホルムズ海峡における軍事衝突の脅威は世界のエネルギー市場を直ちに揺るがし、原油価格の高騰を招いて国際的な経済の安定を危うくします。トレーダーや各国首脳らは、大規模なエスカレーションの兆候がないか米国の安保会合を注視しています。",
-          "hn_takeaways": [
-            "会合の報道を受け、ブレント原油は6%以上上昇し、1バレル約90ドルとなりました。",
-            "イランは、米国による攻撃の可能性に関する報道に対し「準備万端である」と警告しました。",
-            "この価格急騰により、ブレント原油は2026年年初を大きく上回る水準で年を締めくくる見通しとなりました。"
-          ],
-          "jargon_buster": [
-            {
-              "term": "Brent crude",
-              "meaning": "世界中の原油取引の価格基準となる、軽質低硫黄原油の主要な取引分類。"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": 234529849547199,
-      "rank": 2,
-      "title": "Potentially catastrophic New Year’s storm threatens southern California",
-      "url": "https://www.theguardian.com/us-news/2026/dec/31/southern-california-storm-new-year",
-      "domain": "theguardian.com",
-      "hn_url": "",
-      "points": 0,
-      "comments_count": 0,
-      "is_rising": false,
-      "reading_time_min": 2,
-      "category": "Science",
-      "is_hot": true,
-      "is_advanced": false,
-      "labels": [
-        "Hot Topic"
-      ],
-      "tldr": "Southern California faces a potentially catastrophic and rare New Year's storm, triggering emergency evacuations and event postponements.",
-      "why_it_matters": "Extreme weather events threaten infrastructure and human safety, forcing communities to cancel major public gatherings and issue urgent evacuation orders. The National Weather Service's warning underscores the severe and unusual nature of the impending heavy rains and floods.",
-      "hn_takeaways": [
-        "The National Weather Service labeled the storm an 'extreme and rare' weather event.",
-        "Evacuation orders have been issued covering hundreds of properties across southern California.",
-        "The relentless severe weather has also led to the historic postponement of California's Rose Parade."
+        "Donald Trump met with national security advisers on Friday to discuss potential strike options.",
+        "Britain withdrew staff from its embassy in Tehran amid mounting security fears.",
+        "Trump previously stated there was nothing imminent planned against Iran."
       ],
       "jargon_buster": [],
       "lang": "en",
       "source_type": "rss",
       "source_name": "The Guardian",
-      "published_at_iso": "2026-12-31T19:56:16+00:00",
+      "published_at_iso": "2027-01-01T22:48:52+00:00",
       "translations": {
         "ja": {
-          "title": "南カリフォルニアに壊滅的な被害をもたらすおそれのある新年の嵐が接近",
-          "category": "科学",
-          "tldr": "南カリフォルニアで滅多にない壊滅的な新年の嵐が予想され、緊急避難やイベントの延期が引き起こされています。",
-          "why_it_matters": "異常気象はインフラや人命を脅かし、地域社会に大規模な公共の集まりの中止や緊急避難命令の発令を強いています。気象庁による警告は、差し迫った大雨と洪水の異例かつ深刻な性質を浮き彫りにしています。",
+          "title": "トランプ氏、イランへの新たな軍事攻撃の選択肢を協議するため側近と会談か",
+          "category": "国際",
+          "tldr": "ドナルド・トランプ氏は、地域的な緊張が高まる中、イランに対する新たな軍事攻撃の可能性について協議するため、最高国家安全保障アドバイザーらと会談しました。",
+          "why_it_matters": "米国によるイランへの直接的な軍事行動は、緊迫する中東紛争をより広範な地域戦争へとエスカレートさせるリスクがあります。すでに外交チャネルは緊張しており、英国はテヘランの大使館スタッフを一時退避させています。",
           "hn_takeaways": [
-            "気象庁はこの嵐を「極めて異例かつ稀」な気象現象と呼んでいます。",
-            "南カリフォルニアの数百の物件を対象に避難命令が発令されました。",
-            "容赦ない悪天候により、カリフォルニア州の伝統あるローズパレードも歴史的な延期となりました。"
+            "ドナルド・トランプ氏は金曜日、国家安全保障アドバイザーらと会談し、攻撃の選択肢について協議した。",
+            "英国は安全保障上の懸念の高まりを受け、テヘランの大使館からスタッフを退避させた。",
+            "トランプ氏は以前、イランに対して差し迫った計画はないと述べていた。"
           ],
           "jargon_buster": []
         }
       }
     },
     {
-      "id": 34895675971456,
+      "id": 85512985758082,
+      "rank": 2,
+      "title": "Rose Bowl halted for first time ever as tornado and heavy rain slam Los Angeles",
+      "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o",
+      "domain": "bbc.co.uk",
+      "hn_url": "",
+      "points": 0,
+      "comments_count": 0,
+      "is_rising": false,
+      "reading_time_min": 1,
+      "category": "Science",
+      "is_hot": true,
+      "is_advanced": false,
+      "labels": [
+        "Hot Topic"
+      ],
+      "tldr": "A powerful winter storm and tornado threat forced the historic postponement of the Rose Bowl for the first time in its century-long history.",
+      "why_it_matters": "Extreme weather events continue to disrupt major cultural and sporting events, underscoring the severity of ongoing climate-driven storms hitting the US West Coast.",
+      "hn_takeaways": [
+        "Flooding, evacuations, and a tornado threat forced the cancellation of the New Year's Day game.",
+        "The Rose Bowl had never been postponed in its more than 100-year history."
+      ],
+      "jargon_buster": [],
+      "lang": "en",
+      "source_type": "rss",
+      "source_name": "BBC World",
+      "published_at_iso": "2027-01-01T21:48:47+00:00",
+      "translations": {
+        "ja": {
+          "title": "ロサンゼルスを竜巻と大雨が襲い、ローズボウルが史上初めて中断",
+          "category": "科学・気象",
+          "tldr": "強力な冬の嵐と竜巻の脅威により、100年の歴史を持つローズボウルが史上初めて歴史的な延期を余儀なくされました。",
+          "why_it_matters": "異常気象が主要な文化的・スポーツ的イベントを引き続き混乱させており、米国西海岸を襲う気候変動に起因する嵐の深刻さを浮き彫りにしています。",
+          "hn_takeaways": [
+            "洪水、避難命令、竜巻の脅威により、元日の試合の中止が余儀なくされた。",
+            "100年以上の歴史の中で、ローズボウルが延期されたことは一度もなかった。"
+          ],
+          "jargon_buster": []
+        }
+      }
+    },
+    {
+      "id": 226004060797419,
       "rank": 3,
-      "title": "Trump says US working to get stranded Americans out of Cuba",
-      "url": "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-americans-stranded",
+      "title": "Deep snow hampers rescue efforts in avalanche-hit Kashmir region",
+      "url": "https://www.theguardian.com/world/2027/jan/01/rescue-efforts-avalanche-gund-gul-sheikh-kashmir",
+      "domain": "theguardian.com",
+      "hn_url": "",
+      "points": 0,
+      "comments_count": 0,
+      "is_rising": false,
+      "reading_time_min": 2,
+      "category": "Conflict",
+      "is_hot": false,
+      "is_advanced": false,
+      "labels": [],
+      "tldr": "Deep snow and freezing temperatures are heavily hampering rescue efforts in the remote, avalanche-hit Gurez valley of Indian-administered Kashmir.",
+      "why_it_matters": "The death toll from the devastating avalanches has climbed to at least 72 people, with many more missing, highlighting the extreme vulnerability of remote mountain communities during severe winter weather.",
+      "hn_takeaways": [
+        "At least 72 people have been confirmed killed by avalanches in the Himalayas.",
+        "Villagers in Gund Gul Sheikh had to dig for survivors on their own due to downed mobile networks and blocked roads.",
+        "Rescue operations face severe delays because of deep snow and freezing conditions."
+      ],
+      "jargon_buster": [],
+      "lang": "en",
+      "source_type": "rss",
+      "source_name": "The Guardian",
+      "published_at_iso": "2027-01-01T18:28:40+00:00",
+      "translations": {
+        "ja": {
+          "title": "雪崩に見舞われたカシミール地方、多量の積雪で救助活動が難航",
+          "category": "国際",
+          "tldr": "インドが実効支配するカシミール地方の人里離れたグレス渓谷で、多量の積雪と氷点下の気温が雪崩の救助活動を大幅に妨げています。",
+          "why_it_matters": "壊滅的な雪崩による死者は少なくとも72人に上り、依然として多数の行方不明者が出ており、厳冬期における人里離れた山岳コミュニティの極端な脆弱性が浮き彫りになっています。",
+          "hn_takeaways": [
+            "ヒマラヤ山脈での雪崩により、少なくとも72人の死亡が確認されている。",
+            "グンド・グール・シェイクの村人たちは、通信網の途絶と道路の寸断により、自力で生存者の捜索を行わなければならなかった。",
+            "救助活動は深い雪と氷点下の気象条件により、大幅な遅れに直面している。"
+          ],
+          "jargon_buster": []
+        }
+      }
+    },
+    {
+      "id": 178460073384441,
+      "rank": 4,
+      "title": "Reform UK rapidly increases online ads and goes on hiring spree after £72m donation",
+      "url": "https://www.theguardian.com/politics/2027/jan/01/reform-uk-rapidly-increases-online-ads-and-goes-on-hiring-spree-after-72m-donation",
       "domain": "theguardian.com",
       "hn_url": "",
       "points": 0,
@@ -122,110 +152,68 @@
       "is_hot": false,
       "is_advanced": false,
       "labels": [],
-      "tldr": "The US administration is working to evacuate Americans stranded in Cuba following military strikes and commercial flight disruptions.",
-      "why_it_matters": "Direct military action against Cuba has disrupted civilian travel and left thousands of US citizens stranded, creating an urgent diplomatic and logistical crisis for the State Department. Local populations on the island are also left facing deep uncertainty about future safety and stability.",
+      "tldr": "Reform UK has rapidly increased its online advertising and hiring capacity after receiving a £72m donation from crypto billionaires.",
+      "why_it_matters": "The massive influx of private wealth is fundamentally transforming the political infrastructure of Nigel Farage's party as it attempts a comeback from declining poll numbers.",
       "hn_takeaways": [
-        "Commercial flights to Cuba were disrupted following a US military strike on a naval shipyard.",
-        "Donald Trump confirmed that the administration is working to evacuate stranded US citizens.",
-        "Prominent Cuban dissident Manuel Cuesta Morúa was briefly arrested following the strike before being released under house arrest."
+        "Reform UK received £72m from two crypto billionaires, leading to a massive hiring spree.",
+        "The party is heavily investing in professionalizing its infrastructure and expanding its media operation.",
+        "The financial boost follows a difficult period that saw the party polling down by eight points."
       ],
       "jargon_buster": [],
       "lang": "en",
       "source_type": "rss",
       "source_name": "The Guardian",
-      "published_at_iso": "2026-12-31T20:27:00+00:00",
+      "published_at_iso": "2027-01-01T17:06:05+00:00",
       "translations": {
         "ja": {
-          "title": "キューバで足止めされた米国人の帰国支援に取り組むとトランプ氏",
+          "title": "リフォームUK、7200万ポンドの寄付を受けオンライン広告を急速に拡大し大量採用を実施",
           "category": "政治",
-          "tldr": "米政府は、軍事攻撃と民間航空便の混乱を受けてキューバで足止めされた米国人の退避作業を進めています。",
-          "why_it_matters": "キューバに対する直接的な軍事行動は民間人の移動を妨げ、数千人の米国人市民を足止めさせ、国務省にとって緊急の外交・ロジスティクスの危機を生み出しています。島内の住民もまた、将来の安全と安定に対する深い不確実性に直面しています。",
+          "tldr": "リフォームUKは、暗号資産の億万長者から7200万ポンドの寄付を受けた後、オンライン広告と採用能力を急速に拡大させています。",
+          "why_it_matters": "この巨額の民間資金の流入は、支持率の低下からの巻き返しを図るナイジェル・ファラージの政党の政治的インフラを根本的に変革しつつあります。",
           "hn_takeaways": [
-            "海軍造船所に対する米軍の攻撃を受けて、キューバ行きの民間航空便が混乱しました。",
-            "ドナルド・トランプ氏は、政府が足止めされた米国市民の退避に取り組んでいることを認めました。",
-            "著名なキューバ人反体制派マヌエル・クエスタ・モルア氏が攻撃後に一時拘束され、その後自宅軟禁下に置かれました。"
+            "リフォームUKは2人の暗号資産の億万長者から7200万ポンドを受け取り、大規模な採用ラッシュにつながった。",
+            "同党はインフラのプロ化とメディア活動の拡大に多額の投資を行っている。",
+            "この財政的支援は、世論調査で8ポイント下落するなど同党にとって困難な時期の後に訪れた。"
           ],
           "jargon_buster": []
         }
       }
     },
     {
-      "id": 246052375235079,
-      "rank": 4,
-      "title": "Ukrainians to enter new year with power outages and threat of attacks as ceasefire ends",
-      "url": "https://www.theguardian.com/world/2026/dec/31/ukraine-new-year-power-outages-threat-attacks-ceasefire-ends",
+      "id": 217095316700070,
+      "rank": 5,
+      "title": "Virginia governor declares state of emergency to tackle cyber threats",
+      "url": "https://www.theguardian.com/us-news/2027/jan/01/virginia-state-of-emergency-cyber-threats",
       "domain": "theguardian.com",
       "hn_url": "",
       "points": 0,
       "comments_count": 0,
       "is_rising": false,
-      "reading_time_min": 2,
-      "category": "Conflict",
+      "reading_time_min": 1,
+      "category": "Politics",
       "is_hot": false,
       "is_advanced": false,
       "labels": [],
-      "tldr": "Ukrainians entered the new year facing power outages and ongoing attacks as a brief holiday ceasefire concluded.",
-      "why_it_matters": "As the conflict nears its fifth anniversary, civilian populations continue to bear the brunt of infrastructure damage and persistent violence despite temporary truces. Reported violations of the pause highlight the severe difficulty of securing lasting peace in the region.",
+      "tldr": "Virginia Governor Abigail Spanberger declared a state of emergency to combat escalating AI-powered cyber threats against government agencies.",
+      "why_it_matters": "Virginia is now the fifth US state in just one month to take emergency legislative action against sophisticated, AI-driven cyber attacks, signaling a growing institutional vulnerability.",
       "hn_takeaways": [
-        "A 48-hour holiday ceasefire saw reported violations, including Russian drone strikes in Kharkiv.",
-        "Ukraine marked its fifth New Year's Day amid widespread power outages and severe winter threats.",
-        "Russia and Ukraine engaged in a prisoner exchange while the brief truce was in effect."
+        "Governor Abigail Spanberger issued the emergency declaration on December 31.",
+        "The move allows Virginia to rapidly deploy resources and coordinate defenses against AI-powered threats."
       ],
       "jargon_buster": [],
       "lang": "en",
       "source_type": "rss",
       "source_name": "The Guardian",
-      "published_at_iso": "2026-12-31T22:45:18+00:00",
+      "published_at_iso": "2027-01-01T17:41:06+00:00",
       "translations": {
         "ja": {
-          "title": "休戦協定の終了に伴い、停電と攻撃の脅威の中で新年を迎えるウクライナ",
-          "category": "紛争",
-          "tldr": "短い休戦期間が終わり、ウクライナの人々は停電と続く攻撃の脅威に直面しながら新年を迎えました。",
-          "why_it_matters": "紛争が5年目に近づく中、一時的な休戦にもかかわらず、市民はインフラの破壊と根強い暴力の矢面に立ち続けています。休戦の違反が報告されたことは、地域で持続的な平和を確保することの深刻な難しさを浮き彫りにしています。",
+          "title": "バージニア州知事、サイバー脅威に対処するため非常事態宣言を発令",
+          "category": "政治",
+          "tldr": "バージニア州のアビゲイル・スパンバーガー知事は、政府機関に対するAIを活用したサイバー脅威のエスカレートに対抗するため、非常事態宣言を発令しました。",
+          "why_it_matters": "バージニア州は、洗練されたAI駆動型のサイバー攻撃に対してわずか1ヶ月で非常事態による法制上の措置をとった米国で5番目の州となり、組織的な脆弱性の高まりを示しています。",
           "hn_takeaways": [
-            "48時間の休日休戦の間、ハルキウでのロシアのドローン攻撃を含む違反が報告されました。",
-            "ウクライナは、大規模な停電と厳しい冬の脅威の中で5回目の元日を迎えました。",
-            "ロシアとウクライナは、短い休戦の効力発動中に捕虜交換を行いました。"
-          ],
-          "jargon_buster": []
-        }
-      }
-    },
-    {
-      "id": 245597492551661,
-      "rank": 5,
-      "title": "Tour bus crashes in Turkey, killing 23 and injuring 25",
-      "url": "https://www.bbc.co.uk/news/articles/cxg55q0zp831o",
-      "domain": "bbc.co.uk",
-      "hn_url": "",
-      "points": 0,
-      "comments_count": 0,
-      "is_rising": false,
-      "reading_time_min": 1,
-      "category": "Conflict",
-      "is_hot": false,
-      "is_advanced": false,
-      "labels": [],
-      "tldr": "A tour bus traveling to holiday celebrations in Turkey crashed after plunging down a steep slope, resulting in 23 deaths.",
-      "why_it_matters": "Tragic transit accidents during holiday travel periods result in significant loss of life and bring intense scrutiny to road safety conditions on dangerous mountain routes. Local authorities are investigating the cause of the severe crash.",
-      "hn_takeaways": [
-        "The bus was carrying passengers traveling to Georgia for New Year's celebrations.",
-        "The vehicle plunged 50 meters down a slope, killing 23 people and injuring 25 others."
-      ],
-      "jargon_buster": [],
-      "lang": "en",
-      "source_type": "rss",
-      "source_name": "BBC World",
-      "published_at_iso": "2026-12-31T11:08:35+00:00",
-      "translations": {
-        "ja": {
-          "title": "トルコで観光バスが転落、23人が死亡、25人が負傷",
-          "category": "紛争",
-          "tldr": "トルコで祝祭に向かっていた観光バスが急斜面から転落し、23人が死亡しました。",
-          "why_it_matters": "休日の旅行シーズンにおける悲惨な交通事故は多くの尊い命を奪い、危険な山岳ルートにおける交通安全状況への厳しい監視の目を向けさせています。現地当局は重大な事故の原因を調査しています。",
-          "hn_takeaways": [
-            "バスには新年の祝賀のためにジョージアへ向かう乗客が乗っていました。",
-            "車両は斜面を50メートル転落し、23人が死亡、25人が負傷しました。"
+            "アビゲイル・スパンバーガー知事は12月31日に非常事態宣言を発令した。",
+            "この動きにより、バージニア州はAIを活用した脅威に対するリソースの迅速な配備と防御の調整が可能になる。"
           ],
           "jargon_buster": []
         }
@@ -234,7 +222,7 @@
   ],
   "translations": {
     "ja": {
-      "hot_theme_summary": "米国、キューバ、イランを巡る地政学的緊張の激化が市場を揺るがし安全保障上の警戒感が高まる中、猛烈な冬の嵐が世界各地の新年の祝賀行事に混乱をもたらしています。"
+      "hot_theme_summary": "ドナルド・トランプ氏によるイランへの軍事攻撃オプションの検討や、南カリフォルニアを襲った記録的な暴風雪による伝統行事の中断など、国際安全保障と異常気象が主要なニュースとなっています。"
     }
   }
 }

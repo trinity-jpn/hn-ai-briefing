@@ -1,134 +1,129 @@
-# Good Morning — World Briefing (Friday, January 1)
+# Good Morning — World Briefing (Saturday, January 2)
 
 *Top international news today*
 
-**Date:** `2027-01-01` · **5 stories** · ~9 min read · 🔥 2 Hot
+**Date:** `2027-01-02` · **5 stories** · ~8 min read · 🔥 2 Hot
 
 ## Today's Pulse
 
-> Global tensions rise as geopolitical flashpoints involving the US, Cuba, and Iran shake markets and spark security alerts, while severe winter storms disrupt New Year celebrations worldwide.
+> Global security and extreme weather dominate headlines as Donald Trump reviews potential military strikes on Iran and a severe winter storm halts traditions in Southern California.
 
 ## At a Glance
 
-1. `Hot Topic` **[Oil price jumps after Trump said to be weighing up fresh strikes on Iran](https://www.theguardian.com/business/2026/dec/31/oil-price-donald-trump-weighing-up-fresh-strikes-iran)** — The Guardian
-2. `Hot Topic` **[Potentially catastrophic New Year’s storm threatens southern California](https://www.theguardian.com/us-news/2026/dec/31/southern-california-storm-new-year)** — The Guardian
-3. **[Trump says US working to get stranded Americans out of Cuba](https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-americans-stranded)** — The Guardian
-4. **[Ukrainians to enter new year with power outages and threat of attacks as ceasefire ends](https://www.theguardian.com/world/2026/dec/31/ukraine-new-year-power-outages-threat-attacks-ceasefire-ends)** — The Guardian
-5. **[Tour bus crashes in Turkey, killing 23 and injuring 25](https://www.bbc.co.uk/news/articles/cxg55q0zp831o)** — BBC World
+1. `Hot Topic` **[Trump reportedly meets with aides to discuss options for new strikes on Iran](https://www.theguardian.com/world/2027/jan/01/iran-diplomacy-us-israel)** — The Guardian
+2. `Hot Topic` **[Rose Bowl halted for first time ever as tornado and heavy rain slam Los Angeles](https://www.bbc.co.uk/news/articles/cw622g1xkmn2o)** — BBC World
+3. **[Deep snow hampers rescue efforts in avalanche-hit Kashmir region](https://www.theguardian.com/world/2027/jan/01/rescue-efforts-avalanche-gund-gul-sheikh-kashmir)** — The Guardian
+4. **[Reform UK rapidly increases online ads and goes on hiring spree after £72m donation](https://www.theguardian.com/politics/2027/jan/01/reform-uk-rapidly-increases-online-ads-and-goes-on-hiring-spree-after-72m-donation)** — The Guardian
+5. **[Virginia governor declares state of emergency to tackle cyber threats](https://www.theguardian.com/us-news/2027/jan/01/virginia-state-of-emergency-cyber-threats)** — The Guardian
 
 ---
 
-## 1. Oil price jumps after Trump said to be weighing up fresh strikes on Iran
+## 1. Trump reportedly meets with aides to discuss options for new strikes on Iran
 
-**🔥 Hot Topic** · *Economy*
+**🔥 Hot Topic** · *Conflict*
 
-Source: [The Guardian](https://www.theguardian.com/business/2026/dec/31/oil-price-donald-trump-weighing-up-fresh-strikes-iran) · 🕒 2026-12-31T17:05:15+00:00 · ⏱️ 2 min read
+Source: [The Guardian](https://www.theguardian.com/world/2027/jan/01/iran-diplomacy-us-israel) · 🕒 2027-01-01T22:48:52+00:00 · ⏱️ 2 min read
 
-> **TL;DR:** Global oil prices jumped more than 6% after reports emerged that Donald Trump is weighing a major US military assault on Iran.
+> **TL;DR:** Donald Trump has met with top national security advisers to discuss potential new military strikes against Iran amid rising regional tensions.
 
 **Why it matters**
 
-The threat of military conflict in the Strait of Hormuz immediately rattles global energy markets, driving up crude prices and posing a risk to international economic stability. Traders and world capitals are closely monitoring US security meetings for signs of a large-scale escalation.
+Any direct military action by the United States against Iran risks escalating a volatile Middle East conflict into a broader regional war. Diplomatic channels are already straining, with Britain temporarily withdrawing staff from its Tehran embassy.
 
 **Key Context**
 
-- Brent crude rose more than 6% to about $90 a barrel following reports of the meeting.
-- Iran warned it is 'locked and loaded' in response to the reports of potential US strikes.
-- The price surge puts Brent crude on track to close the year significantly higher than at the start of 2026.
+- Donald Trump met with national security advisers on Friday to discuss potential strike options.
+- Britain withdrew staff from its embassy in Tehran amid mounting security fears.
+- Trump previously stated there was nothing imminent planned against Iran.
 
-**Key Terms**
-
-- **Brent crude:** A major trading classification of sweet light crude oil that serves as a benchmark price for purchases of oil worldwide.
-
-[Read Original Article ↗](https://www.theguardian.com/business/2026/dec/31/oil-price-donald-trump-weighing-up-fresh-strikes-iran)
+[Read Original Article ↗](https://www.theguardian.com/world/2027/jan/01/iran-diplomacy-us-israel)
 
 ---
 
-## 2. Potentially catastrophic New Year’s storm threatens southern California
+## 2. Rose Bowl halted for first time ever as tornado and heavy rain slam Los Angeles
 
 **🔥 Hot Topic** · *Science*
 
-Source: [The Guardian](https://www.theguardian.com/us-news/2026/dec/31/southern-california-storm-new-year) · 🕒 2026-12-31T19:56:16+00:00 · ⏱️ 2 min read
+Source: [BBC World](https://www.bbc.co.uk/news/articles/cw622g1xkmn2o) · 🕒 2027-01-01T21:48:47+00:00 · ⏱️ 1 min read
 
-> **TL;DR:** Southern California faces a potentially catastrophic and rare New Year's storm, triggering emergency evacuations and event postponements.
+> **TL;DR:** A powerful winter storm and tornado threat forced the historic postponement of the Rose Bowl for the first time in its century-long history.
 
 **Why it matters**
 
-Extreme weather events threaten infrastructure and human safety, forcing communities to cancel major public gatherings and issue urgent evacuation orders. The National Weather Service's warning underscores the severe and unusual nature of the impending heavy rains and floods.
+Extreme weather events continue to disrupt major cultural and sporting events, underscoring the severity of ongoing climate-driven storms hitting the US West Coast.
 
 **Key Context**
 
-- The National Weather Service labeled the storm an 'extreme and rare' weather event.
-- Evacuation orders have been issued covering hundreds of properties across southern California.
-- The relentless severe weather has also led to the historic postponement of California's Rose Parade.
+- Flooding, evacuations, and a tornado threat forced the cancellation of the New Year's Day game.
+- The Rose Bowl had never been postponed in its more than 100-year history.
 
-[Read Original Article ↗](https://www.theguardian.com/us-news/2026/dec/31/southern-california-storm-new-year)
+[Read Original Article ↗](https://www.bbc.co.uk/news/articles/cw622g1xkmn2o)
 
 ---
 
-## 3. Trump says US working to get stranded Americans out of Cuba
+## 3. Deep snow hampers rescue efforts in avalanche-hit Kashmir region
+
+*Conflict*
+
+Source: [The Guardian](https://www.theguardian.com/world/2027/jan/01/rescue-efforts-avalanche-gund-gul-sheikh-kashmir) · 🕒 2027-01-01T18:28:40+00:00 · ⏱️ 2 min read
+
+> **TL;DR:** Deep snow and freezing temperatures are heavily hampering rescue efforts in the remote, avalanche-hit Gurez valley of Indian-administered Kashmir.
+
+**Why it matters**
+
+The death toll from the devastating avalanches has climbed to at least 72 people, with many more missing, highlighting the extreme vulnerability of remote mountain communities during severe winter weather.
+
+**Key Context**
+
+- At least 72 people have been confirmed killed by avalanches in the Himalayas.
+- Villagers in Gund Gul Sheikh had to dig for survivors on their own due to downed mobile networks and blocked roads.
+- Rescue operations face severe delays because of deep snow and freezing conditions.
+
+[Read Original Article ↗](https://www.theguardian.com/world/2027/jan/01/rescue-efforts-avalanche-gund-gul-sheikh-kashmir)
+
+---
+
+## 4. Reform UK rapidly increases online ads and goes on hiring spree after £72m donation
 
 *Politics*
 
-Source: [The Guardian](https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-americans-stranded) · 🕒 2026-12-31T20:27:00+00:00 · ⏱️ 2 min read
+Source: [The Guardian](https://www.theguardian.com/politics/2027/jan/01/reform-uk-rapidly-increases-online-ads-and-goes-on-hiring-spree-after-72m-donation) · 🕒 2027-01-01T17:06:05+00:00 · ⏱️ 2 min read
 
-> **TL;DR:** The US administration is working to evacuate Americans stranded in Cuba following military strikes and commercial flight disruptions.
-
-**Why it matters**
-
-Direct military action against Cuba has disrupted civilian travel and left thousands of US citizens stranded, creating an urgent diplomatic and logistical crisis for the State Department. Local populations on the island are also left facing deep uncertainty about future safety and stability.
-
-**Key Context**
-
-- Commercial flights to Cuba were disrupted following a US military strike on a naval shipyard.
-- Donald Trump confirmed that the administration is working to evacuate stranded US citizens.
-- Prominent Cuban dissident Manuel Cuesta Morúa was briefly arrested following the strike before being released under house arrest.
-
-[Read Original Article ↗](https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-americans-stranded)
-
----
-
-## 4. Ukrainians to enter new year with power outages and threat of attacks as ceasefire ends
-
-*Conflict*
-
-Source: [The Guardian](https://www.theguardian.com/world/2026/dec/31/ukraine-new-year-power-outages-threat-attacks-ceasefire-ends) · 🕒 2026-12-31T22:45:18+00:00 · ⏱️ 2 min read
-
-> **TL;DR:** Ukrainians entered the new year facing power outages and ongoing attacks as a brief holiday ceasefire concluded.
+> **TL;DR:** Reform UK has rapidly increased its online advertising and hiring capacity after receiving a £72m donation from crypto billionaires.
 
 **Why it matters**
 
-As the conflict nears its fifth anniversary, civilian populations continue to bear the brunt of infrastructure damage and persistent violence despite temporary truces. Reported violations of the pause highlight the severe difficulty of securing lasting peace in the region.
+The massive influx of private wealth is fundamentally transforming the political infrastructure of Nigel Farage's party as it attempts a comeback from declining poll numbers.
 
 **Key Context**
 
-- A 48-hour holiday ceasefire saw reported violations, including Russian drone strikes in Kharkiv.
-- Ukraine marked its fifth New Year's Day amid widespread power outages and severe winter threats.
-- Russia and Ukraine engaged in a prisoner exchange while the brief truce was in effect.
+- Reform UK received £72m from two crypto billionaires, leading to a massive hiring spree.
+- The party is heavily investing in professionalizing its infrastructure and expanding its media operation.
+- The financial boost follows a difficult period that saw the party polling down by eight points.
 
-[Read Original Article ↗](https://www.theguardian.com/world/2026/dec/31/ukraine-new-year-power-outages-threat-attacks-ceasefire-ends)
+[Read Original Article ↗](https://www.theguardian.com/politics/2027/jan/01/reform-uk-rapidly-increases-online-ads-and-goes-on-hiring-spree-after-72m-donation)
 
 ---
 
-## 5. Tour bus crashes in Turkey, killing 23 and injuring 25
+## 5. Virginia governor declares state of emergency to tackle cyber threats
 
-*Conflict*
+*Politics*
 
-Source: [BBC World](https://www.bbc.co.uk/news/articles/cxg55q0zp831o) · 🕒 2026-12-31T11:08:35+00:00 · ⏱️ 1 min read
+Source: [The Guardian](https://www.theguardian.com/us-news/2027/jan/01/virginia-state-of-emergency-cyber-threats) · 🕒 2027-01-01T17:41:06+00:00 · ⏱️ 1 min read
 
-> **TL;DR:** A tour bus traveling to holiday celebrations in Turkey crashed after plunging down a steep slope, resulting in 23 deaths.
+> **TL;DR:** Virginia Governor Abigail Spanberger declared a state of emergency to combat escalating AI-powered cyber threats against government agencies.
 
 **Why it matters**
 
-Tragic transit accidents during holiday travel periods result in significant loss of life and bring intense scrutiny to road safety conditions on dangerous mountain routes. Local authorities are investigating the cause of the severe crash.
+Virginia is now the fifth US state in just one month to take emergency legislative action against sophisticated, AI-driven cyber attacks, signaling a growing institutional vulnerability.
 
 **Key Context**
 
-- The bus was carrying passengers traveling to Georgia for New Year's celebrations.
-- The vehicle plunged 50 meters down a slope, killing 23 people and injuring 25 others.
+- Governor Abigail Spanberger issued the emergency declaration on December 31.
+- The move allows Virginia to rapidly deploy resources and coordinate defenses against AI-powered threats.
 
-[Read Original Article ↗](https://www.bbc.co.uk/news/articles/cxg55q0zp831o)
+[Read Original Article ↗](https://www.theguardian.com/us-news/2027/jan/01/virginia-state-of-emergency-cyber-threats)
 
 ---
 
-*Curated from international news RSS feeds for 2027-01-01. Generated at `2026-12-31T23:01:40Z`.*
+*Curated from international news RSS feeds for 2027-01-02. Generated at `2027-01-01T22:59:15Z`.*
